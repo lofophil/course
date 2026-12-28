@@ -1,0 +1,24 @@
+{
+  "style": "Photorealistic live-action drama still, shot on a full-frame cinema camera with a 50mm lens, shallow depth of field and natural skin texture. Bright soft daylight, clean neutral whites with gently warm skin tones and light wood, low contrast, no heavy colour grading.",
+  "people": {
+    "nora": {
+      "look": "A woman of about 38 with Mediterranean features, light olive skin and an oval face with faint fine lines at the corners of her brown eyes. She has straight dark brown shoulder-length hair with a side parting, a medium build, light natural make-up, no glasses, and a calm, attentive expression.",
+      "wear": "A plain terracotta knitted cardigan, open over a plain cream crew-neck top, with dark navy straight trousers and simple brown leather shoes. No jewellery, no logos, no patterns."
+    },
+    "leo": {
+      "look": "A man of about 27 with South Asian features, medium brown skin and a long, narrow face. He has short curly black hair, thin round black-framed glasses, a clean-shaven chin, a slim build, and a curious, quick expression.",
+      "wear": "A plain dark green cotton overshirt, open over a plain white crew-neck T-shirt, with light grey trousers and white canvas shoes. No logos, no patterns."
+    }
+  },
+  "sets": {
+    "workroom": {
+      "prompt": "An empty bright project workroom seen at eye level from the front. A long light-wood table stands in the centre, running from left to right, with one simple grey chair at its left end and one at its right end. The white back wall holds a wide, completely empty cork board, with a low closed white cabinet and one green potted plant below it. Large windows just outside the left edge of the picture and behind the camera fill the room with soft, even morning daylight, so every corner is well lit. The table top is clear. No people, no screens, no books, no posters, no text."
+    },
+    "corner": {
+      "prompt": "An empty small study corner in a bright flat, seen at eye level from the front. A narrow light-wood desk stands against a plain pale-blue wall, with one wooden chair in front of it, a white desk lamp on the right end of the desk and an empty wooden shelf above it. A tall window with thin white curtains on the left gives soft, bright late-afternoon daylight that reaches the whole desk. The desk top is clear apart from the lamp. No people, no screens, no books, no posters, no text."
+    },
+    "courtyard": {
+      "prompt": "An empty quiet courtyard between low modern brick buildings, seen at eye level. A straight pale stone path leads from the foreground to the back, with a long wooden bench on the right side of the path and young green trees on the left. Bright, slightly overcast late-morning light, soft and even, without hard shadows. No people, no vehicles, no signs, no text."
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+ "questions": [
+  {
+   "id": "Q1",
+   "objective": "O1",
+   "type": "choice",
+   "question": "Four people each write down one step for their own project. Whose step is complete?",
+   "options": [
+    "A Write the report, format it neatly, and save it in the project folder.",
+    "B Read the survey answers, think about them, and make sure none were skipped.",
+    "C Read the interview notes, save a list of themes, and see whether each theme points to a note.",
+    "D Save a lesson script, then ask the chat that wrote it whether the script is good."
+   ]
+  },
+  {
+   "id": "Q2",
+   "objective": "O1",
+   "type": "blank",
+   "question": "Complete Leo's step \"Find sources\". Input: ____. Output file: ____. Check: ____."
+  },
+  {
+   "id": "Q3",
+   "objective": "O1",
+   "type": "short",
+   "question": "A developer's whole list is: \"Step 1: build the app. Step 2: finished.\" What is the main weakness of this list, and how would you improve it?"
+  },
+  {
+   "id": "Q4",
+   "objective": "O2",
+   "type": "choice",
+   "question": "A teacher is making a course with these steps: plan, script, recording, independent review, rework. Where do the two gates go?",
+   "options": [
+    "A After the script and after the recording",
+    "B After the plan and after rework",
+    "C After the plan and after the script",
+    "D After the recording and after the independent review"
+   ]
+  },
+  {
+   "id": "Q5",
+   "objective": "O2",
+   "type": "true-false",
+   "question": "True or false: between Gate 1 and Gate 2, the person has to watch every step."
+  },
+  {
+   "id": "Q6",
+   "objective": "O2",
+   "type": "short",
+   "question": "At Gate 2, one claim in your paper is marked \"not verified\". What does the mark tell you, and what do you have to decide?"
+  },
+  {
+   "id": "Q7",
+   "objective": "O1",
+   "type": "short",
+   "question": "Write 5–7 steps for one of your own projects. For each step, give the input, the output file and the check. Include an independent review."
+  },
+  {
+   "id": "Q8",
+   "objective": "O2",
+   "type": "short",
+   "question": "Mark Gate 1 and Gate 2 in the list you wrote for Q7. For each gate, write the question you will answer there."
+  }
+ ]
+}

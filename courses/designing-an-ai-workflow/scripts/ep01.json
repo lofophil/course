@@ -1,0 +1,493 @@
+{
+ "id": "ep01",
+ "title": "Why Can't One Long Chat Finish a Project?",
+ "lexicon": {
+  "AI": "A I",
+  "Gate 1": "Gate one",
+  "Gate 2": "Gate two"
+ },
+ "chapters": [
+  {
+   "title": "One Long Chat, Three Problems",
+   "shots": [
+    {
+     "id": "s01",
+     "kind": "talk",
+     "who": "leo",
+     "set": "workroom",
+     "say": [
+      "The AI changed my research question, and I never asked it to."
+     ],
+     "show": "Leo 坐在工作室桌子右端，看向画面左侧的 Nora；双手按着一叠白纸，皱眉，又急又不服气。"
+    },
+    {
+     "id": "s02",
+     "kind": "talk",
+     "who": "nora",
+     "set": "workroom",
+     "say": [
+      "When did it change?",
+      "Which version is right?"
+     ],
+     "show": "Nora 坐在工作室桌子左端，看向画面右侧的 Leo；语气平静，真想知道答案，不是责备。"
+    },
+    {
+     "id": "s03",
+     "kind": "board",
+     "who": "leo",
+     "say": [
+      "I don't know.",
+      "It's buried somewhere in one long chat."
+     ],
+     "show": "深色空间里，一条很长的发光对话流不断向上流动，由许多灰蓝色小气泡组成，气泡里不写字；One long chat 从开头就在，文字保持静止。第 1 句：流中三个琥珀色气泡（研究问题的三个版本）先后亮起，旁边出现 Which version?。第 2 句：新消息不断从下方涌入，三个琥珀色气泡被压到深处、变小变暗，说到 long chat 时已经找不到；Which version? 仍留着，没有答案。不出现人物。底部留出嵌入字幕区。",
+     "text": [
+      "One long chat",
+      "Which version?"
+     ]
+    },
+    {
+     "id": "s04",
+     "kind": "talk",
+     "who": "nora",
+     "set": "workroom",
+     "say": [
+      "Did anyone else check the paper itself?"
+     ],
+     "show": "Nora 坐在工作室桌子左端，看向画面右侧的 Leo；身体稍微前倾，等他回答。"
+    },
+    {
+     "id": "s05",
+     "kind": "talk",
+     "who": "leo",
+     "set": "workroom",
+     "say": [
+      "I asked the same chat.",
+      "It said my paper looked great."
+     ],
+     "show": "Leo 坐在工作室桌子右端，看向画面左侧的 Nora；说第一句时还有底气，第二句越说越慢，自己也不信了。"
+    },
+    {
+     "id": "s06",
+     "kind": "board",
+     "who": "nora",
+     "say": [
+      "I see three problems.",
+      "First, a long chat's summary can leave out early decisions.",
+      "Second, there's no separate file to check.",
+      "Third, the AI checks its own work and may miss mistakes."
+     ],
+     "show": "接着 s03 的发光对话流，移到左侧继续流动，气泡不写字；右侧依次出现三行问题，文字静止。第 1 句：标题出现，对话流中一个琥珀色气泡（早先的决定）亮着。第 2 句：上段旧消息被压缩成一小段摘要，琥珀色气泡没有进入摘要，从流中脱落、消失；第一行出现，来源和日期同时出现在左下角并保留到切镜。第 3 句：对话流旁出现一个文件形状的虚线空舱位，光流经过却没有东西落进去；第二行出现。第 4 句：标着 AI 的蓝色节点亮起，它发出的光绕一圈回到自己；第三行出现。三行都保留到切镜。底部留出嵌入字幕区。",
+     "text": [
+      "One long chat, three problems",
+      "1  Early decisions can get lost",
+      "2  No separate file to check",
+      "3  The maker checks its own work",
+      "AI",
+      "Source for 1: Claude Code docs, checked 27 December 2026"
+     ]
+    },
+    {
+     "id": "s07",
+     "kind": "talk",
+     "who": "nora",
+     "set": "workroom",
+     "say": [
+      "So how can one person make only two decisions, let several AI platforms do the work, and still know what to trust?"
+     ],
+     "show": "Nora 近景，坐在工作室桌子左端，看向画面右侧的 Leo，认真提出全系列的总问题，说完看着 Leo。"
+    }
+   ]
+  },
+  {
+   "title": "From One Chat to Six Steps",
+   "shots": [
+    {
+     "id": "s08",
+     "kind": "talk",
+     "who": "leo",
+     "set": "workroom",
+     "say": [
+      "Easy enough, right?",
+      "Step one, write the paper.",
+      "Step two, finished."
+     ],
+     "show": "Leo 坐在工作室桌子右端，看向画面左侧的 Nora；半开玩笑，一只手按着桌上一张空白卡片。"
+    },
+    {
+     "id": "s09",
+     "kind": "talk",
+     "who": "nora",
+     "set": "workroom",
+     "say": [
+      "So you can't check anything until it's finished.",
+      "Try a smaller piece."
+     ],
+     "show": "Nora 坐在工作室桌子左端，看向画面右侧的 Leo，忍住笑。第二句略向前倾，等他再试一次。"
+    },
+    {
+     "id": "s10",
+     "kind": "board",
+     "who": "nora",
+     "say": [
+      "Take finding sources.",
+      "You read the plan, your input.",
+      "You save a source list, your output file.",
+      "Here's the check.",
+      "Does every source have a link?",
+      "A step is one piece of work with all three."
+     ],
+     "show": "全集共用的发光线在这里第一次出现：一条横向流动的蓝色光线，线上的光点代表文件。第 1 句：标题和线中间的蓝色节点 Find sources 亮起。第 2 句：左侧文件 plan 亮起，标 Input，光点带着它沿线流入节点。第 3 句：节点亮一下，光点带着 source list 从右侧流出，停成文件，标 Output file。第 4 句：线上文件之后出现一个检查口，标 Check。第 5 句：检查问题出现，光点通过检查口时打勾。第 6 句：光点从头再走一遍，依次点亮 Input、Output file、Check，三处最后同时亮着。检查口用蓝色，不用琥珀色菱形，以免和 Gate 混淆。左下角全程标 Teaching example，底部留出嵌入字幕区。",
+     "text": [
+      "One step",
+      "Find sources",
+      "Input",
+      "plan",
+      "Output file",
+      "source list",
+      "Check",
+      "Does every source have a link?",
+      "Teaching example"
+     ]
+    },
+    {
+     "id": "s11",
+     "kind": "talk",
+     "who": "leo",
+     "set": "workroom",
+     "say": [
+      "Then my steps are plan, find sources, analyze and write."
+     ],
+     "show": "Leo 坐在工作室桌子右端，看向画面左侧的 Nora；眼睛一亮，边想边说，语速稍快。"
+    },
+    {
+     "id": "s12",
+     "kind": "talk",
+     "who": "nora",
+     "set": "workroom",
+     "say": [
+      "And who checks the draft once it's written?"
+     ],
+     "show": "Nora 坐在工作室桌子左端，看向画面右侧的 Leo；抬起眉毛，等他自己说出来。"
+    },
+    {
+     "id": "s13",
+     "kind": "talk",
+     "who": "leo",
+     "set": "workroom",
+     "say": [
+      "The same chat?",
+      "Wait, it wrote the paper.",
+      "I need someone else."
+     ],
+     "show": "Leo 坐在工作室桌子右端，看向画面左侧的 Nora。第一句脱口而出，第二句突然反应过来，摇头失笑，第三句自己改口。"
+    },
+    {
+     "id": "s14",
+     "kind": "talk",
+     "who": "nora",
+     "set": "workroom",
+     "say": [
+      "Start a fresh conversation with an AI.",
+      "That's a new session.",
+      "A reviewer who didn't write the draft checks it.",
+      "That's an independent review."
+     ],
+     "show": "Nora 坐在工作室桌子左端，看向画面右侧的 Leo。先点头肯定他换审查者的想法，再解释怎样让 AI 独立审查。"
+    },
+    {
+     "id": "s15",
+     "kind": "board",
+     "who": "leo",
+     "say": [
+      "Here's my paper on shared bikes on campus in six steps.",
+      "The plan starts with my notes and must state one clear question.",
+      "Later steps read earlier files.",
+      "The review gives a location for each problem it finds.",
+      "Rework means fixing those problems.",
+      "Then the draft gets reviewed again."
+     ],
+     "show": "不用表格。沿用 s10 的发光线，依次连着六个蓝色节点，每个节点带自己的产出文件和检查；Step、Output file、Check 作为三类内容的标签，对齐清楚。第 1 句：标题出现，线向前流，六个节点名依次亮起。第 2 句：第 1 步的产出和检查出现，高亮 One clear question。第 3 句：光点带着前一步的文件沿线流进后一步，依次点亮第 2–4 步，让观众看到后面的输入来自前面的文件；这三步的文字最晚在本句结束时出全。第 4 句：第 5 步的产出和检查出现，高亮 Every problem found points to a place。第 5 句：审查文件流入第 6 步，产出 final version 出现。第 6 句：第 6 步的检查出现，光点从第 6 步沿弧线回到第 5 步。出现过的文字都静止并保留到切镜。左下角全程标 Teaching example，底部留出嵌入字幕区。",
+     "text": [
+      "Leo's paper in six steps",
+      "Step",
+      "Output file",
+      "Check",
+      "1  Plan",
+      "plan",
+      "One clear question",
+      "2  Find sources",
+      "source list",
+      "Every source has a link",
+      "3  Analyze",
+      "results",
+      "A second run gives the same numbers",
+      "4  Write",
+      "draft",
+      "Citations and numbers match the files",
+      "5  Independent review",
+      "review",
+      "Every problem found points to a place",
+      "6  Rework",
+      "final version",
+      "Reviewed again, at most two rounds",
+      "Teaching example"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Where the Person Decides",
+   "shots": [
+    {
+     "id": "s16",
+     "kind": "scene",
+     "who": "leo",
+     "set": "courtyard",
+     "people": [
+      "nora",
+      "leo"
+     ],
+     "say": [
+      "Do I have to watch all six steps?"
+     ],
+     "show": "Nora 和 Leo 沿着庭院的石板路并肩慢慢走，Leo 转头看 Nora。Leo 的声音作旁白，两人嘴不动。"
+    },
+    {
+     "id": "s17",
+     "kind": "talk",
+     "who": "nora",
+     "set": "courtyard",
+     "say": [
+      "You plan to decide twice.",
+      "When's your first decision?"
+     ],
+     "show": "Nora 坐在庭院长椅上，看向画面右侧的 Leo，轻松地反问。"
+    },
+    {
+     "id": "s18",
+     "kind": "talk",
+     "who": "leo",
+     "set": "courtyard",
+     "say": [
+      "After the draft, when there's something to read."
+     ],
+     "show": "Leo 坐在庭院长椅上，看向画面左侧的 Nora，答得很快、很有把握。"
+    },
+    {
+     "id": "s19",
+     "kind": "talk",
+     "who": "nora",
+     "set": "courtyard",
+     "say": [
+      "And if the research question is wrong?"
+     ],
+     "show": "Nora 近景，不急着纠正，安静地看着画面右侧的 Leo。"
+    },
+    {
+     "id": "s20",
+     "kind": "talk",
+     "who": "leo",
+     "set": "courtyard",
+     "say": [
+      "Then my sources, analysis and draft all start from the wrong question."
+     ],
+     "show": "Leo 近景，边想边说，说到最后明白过来，肩膀垂下。"
+    },
+    {
+     "id": "s21",
+     "kind": "talk",
+     "who": "nora",
+     "set": "courtyard",
+     "say": [
+      "Decide right after the plan, while a change is still cheap.",
+      "That's Gate 1: approve the plan."
+     ],
+     "show": "Nora 中景，坐在长椅上，一只手掌向下轻轻一按，表示“就在这里”。"
+    },
+    {
+     "id": "s22",
+     "kind": "talk",
+     "who": "nora",
+     "set": "courtyard",
+     "say": [
+      "You can say no.",
+      "In one real paper project, the plan went back twice before approval."
+     ],
+     "show": "Nora 近景，坦率地讲真实案例。"
+    },
+    {
+     "id": "s23",
+     "kind": "talk",
+     "who": "leo",
+     "set": "courtyard",
+     "say": [
+      "And the second decision is at the end?"
+     ],
+     "show": "Leo 中景，身体转向 Nora，追问。"
+    },
+    {
+     "id": "s24",
+     "kind": "talk",
+     "who": "nora",
+     "set": "courtyard",
+     "say": [
+      "At Gate 2, you accept the result or send it back.",
+      "Check the evidence, especially anything marked not verified."
+     ],
+     "show": "Nora 中景，说第二句时语气加重。"
+    },
+    {
+     "id": "s25",
+     "kind": "talk",
+     "who": "leo",
+     "set": "courtyard",
+     "say": [
+      "So if it's marked not verified, it's wrong?"
+     ],
+     "show": "Leo 近景，歪头，猜错了。"
+    },
+    {
+     "id": "s26",
+     "kind": "talk",
+     "who": "nora",
+     "set": "courtyard",
+     "say": [
+      "It means there's no evidence yet.",
+      "It doesn't mean wrong, and it doesn't mean passed."
+     ],
+     "show": "Nora 近景，耐心纠正，说完微微一笑。"
+    },
+    {
+     "id": "s27",
+     "kind": "board",
+     "who": "nora",
+     "say": [
+      "Compare research, software and courses.",
+      "All start with a plan and Gate 1.",
+      "Every step has a check.",
+      "Here we check the whole result and rework it if needed.",
+      "Gate 2 comes last.",
+      "You can comment anytime without watching every step."
+     ],
+     "show": "本集最重要的一张图。Research、Software、Course 是三条并行的发光流，从左到右一起经过 Plan、Gate 1、Make、Check、Rework、Gate 2。步骤是蓝色节点，两道 Gate 是横跨三条流的琥珀色菱形闸口，光点代表文件。第 1 句：标题、三条流和流名亮起。第 2 句：三个光点一起经过 Plan，在 Gate 1 前停住；approve the plan 出现，闸口亮起放行。第 3 句：光点进入 Make，三条流各自的产出出现，小对勾沿流逐个亮起，表示每一步都有检查。第 4 句：光点到 Check，三条流各自的检查方法出现；随后进入 Rework，at most 2 rounds 出现，光沿弧线从 Rework 回流到 Check。第 5 句：光点在 Gate 2 前停住，accept the result 出现，闸口亮起放行。第 6 句：两道 Gate 之间出现虚线括号和 Comments welcome, watching optional，括号内的光继续自己流动。文字静止，出现后保留到切镜。底部留出嵌入字幕区。",
+     "text": [
+      "Three workflows, one skeleton",
+      "Plan",
+      "Gate 1",
+      "Make",
+      "Check",
+      "Rework",
+      "Gate 2",
+      "Research",
+      "Software",
+      "Course",
+      "approve the plan",
+      "paper",
+      "app",
+      "script, voice, pictures",
+      "review, citation check",
+      "tests, review",
+      "test learner, review",
+      "at most 2 rounds",
+      "accept the result",
+      "Comments welcome, watching optional"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Your Turn",
+   "shots": [
+    {
+     "id": "s28",
+     "kind": "board",
+     "who": "leo",
+     "say": [
+      "Gate 1 goes after the plan. Is this the right question?",
+      "Gate 2 goes after rework. Do I accept this paper?"
+     ],
+     "show": "沿用 s15 的发光线和六个节点，编号、名称和顺序相同，一屏保留完整顺序。第 1 步 Plan 后和第 6 步 Rework 后各有一个琥珀色菱形闸口 Gate 1、Gate 2，旁边各列一道决定题。用括号把第 2–4 步合标为 Make，第 5 步对应 Check，第 6 步对应 Rework；Check 只括住独立审查，区别于 s15 每步各自的检查。第 1 句：光点经过 Plan，在 Gate 1 前停住，Gate 1 和第一个问题亮起。第 2 句：光点放行，沿 Make、Check、Rework 流过并点亮它们，在 Gate 2 前停住，Gate 2 和第二个问题亮起；光点停在这里不穿过，表示等人决定。第一处高亮保留。左下角全程标 Teaching example，底部留出嵌入字幕区。",
+     "text": [
+      "Leo's paper in six steps",
+      "1  Plan",
+      "Gate 1",
+      "Is this the right question?",
+      "Make",
+      "2  Find sources",
+      "3  Analyze",
+      "4  Write",
+      "Check",
+      "5  Independent review",
+      "Rework",
+      "6  Rework",
+      "Gate 2",
+      "Do I accept this paper?",
+      "Teaching example"
+     ]
+    },
+    {
+     "id": "s29",
+     "kind": "board",
+     "who": "nora",
+     "say": [
+      "Try your own project.",
+      "Write five to seven steps, each with an input, an output file and a check.",
+      "Mark both gates and write what you decide.",
+      {
+       "pause": 1.5
+      }
+     ],
+     "show": "同一条发光线，这次线上是等观众填写的空舱位。第 1 句：标题出现，线亮起。第 2 句：线依次接上七行空舱位，行号 1–7，第 6、7 行用虚线表示可有可无；四列表头 Step、Input、Output file、Check 出现，旁边写 5–7 steps。第 3 句：琥珀色菱形 Gate 1 落在第 1 行之后，Gate 2 落在最后一行之后，各带一条 I decide: ____。两道 Gate 出现后，线和光点停止流动；停顿时整屏静止，方便观众抄写。底部留出嵌入字幕区。",
+     "text": [
+      "Your turn",
+      "5–7 steps",
+      "Step",
+      "Input",
+      "Output file",
+      "Check",
+      "Gate 1",
+      "Gate 2",
+      "I decide: ____"
+     ]
+    },
+    {
+     "id": "s30",
+     "kind": "talk",
+     "who": "leo",
+     "set": "workroom",
+     "say": [
+      "How do I get an AI to follow my steps?"
+     ],
+     "show": "Leo 坐在工作室桌子右端，看向画面左侧的 Nora，刚才的得意变成了困惑。"
+    },
+    {
+     "id": "s31",
+     "kind": "talk",
+     "who": "nora",
+     "set": "workroom",
+     "say": [
+      "Next, we'll write one complete request to an AI and see what to do when something fails."
+     ],
+     "show": "Nora 坐在工作室桌子左端，看向画面右侧的 Leo，笑容温和，预告下一集。"
+    },
+    {
+     "id": "s32",
+     "kind": "board",
+     "who": "nora",
+     "say": [
+      "Long chats can hide your decisions.",
+      "Steps leave files you can check, and you decide at the two gates."
+     ],
+     "show": "片尾画面，把开头的对话流和全集的发光线放在一起。第 1 句：标题出现，左侧 s03 的对话流变慢、变暗，里面的琥珀色气泡随之隐没。第 2 句：右侧的步骤线亮起，光点沿线流过一排蓝色节点，每个节点留下一个文件；琥珀色闸口 Gate 1、Gate 2 依次亮起，上方各有一个人形图标；随后出现下一集标题。结尾时对话流是暗的，步骤线、文件和两道 Gate 保持发光。人物说明从第 1 句起一直停留，位于嵌入字幕区上方。",
+     "text": [
+      "Steps leave files. Gates keep decisions.",
+      "Gate 1",
+      "Gate 2",
+      "Next: How Do You Call Several AI Platforms, and What If Something Fails?",
+      "Nora and Leo are fictional characters generated with AI."
+     ]
+    }
+   ]
+  }
+ ]
+}

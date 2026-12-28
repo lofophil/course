@@ -1,0 +1,46 @@
+{
+ "answers": [
+  {
+   "id": "Q1",
+   "answer": "The missing part is required output files. One possible line is \"In review.md, give a verdict of pass or revise and explain where and why any claims in the article lack support, then record done or blocked in report.json.\" Other filenames are fine if you specify what goes in each file.",
+   "why": "The fact checker did not write the article. The call gives that reviewer a rule and a task, and names article.md and sources.md as inputs. It never says where to save the review and the step status for the next session.",
+   "shot": "s05"
+  },
+  {
+   "id": "Q2",
+   "answer": "False",
+   "why": "In this workflow every step starts a new session, and a new session has not seen the earlier chat. The files carry the work, so the agreed version must be a file listed in the call.",
+   "shot": "s06"
+  },
+  {
+   "id": "Q3",
+   "answer": "Role: You are an independent reviewer who did not write this lesson. Review it without rewriting it.\nRules: Do not invent facts. Identify where each problem occurs and mark anything without evidence as \"not verified.\"\nTask: Check whether the draft covers every learning goal in the plan.\nInput files: Read lesson_plan.md and lesson_draft.md.\nRequired output files: In review.md, give a verdict of pass or revise and explain each problem and its location. In report.json, record done or blocked and include a question for the teacher if blocked.",
+   "why": "A new session needs the reviewer's role, the rules and a specific check. Both files are needed to compare the goals with the draft. The review and the status report both belong under required output files. Other wording and output filenames are fine if all five parts are clear.",
+   "shot": "s05"
+  },
+  {
+   "id": "Q4",
+   "answer": "C",
+   "why": "The account has run out of capacity for now. Rewriting the call cannot restore it. With no other platform available, the program waits for the reset and continues automatically.",
+   "shot": "s12"
+  },
+  {
+   "id": "Q5",
+   "answer": "A",
+   "why": "The draft has reached the two-round limit. The problem may come from an earlier step, so the reviewer finds the cause and chooses where to restart. If the problem remains unresolved, the workflow stops and asks the person.",
+   "shot": "s18"
+  },
+  {
+   "id": "Q6",
+   "answer": "Stop, report \"blocked\" and ask the teacher, \"Do we have permission to use this photo, or should we leave it out?\"",
+   "why": "Another platform would see the same files. They contain no evidence of permission. The teacher can check with the owner or decide to leave the photo out.",
+   "shot": "s24"
+  },
+  {
+   "id": "Q7",
+   "answer": "D",
+   "why": "The AI that wrote the draft may miss its own mistakes. An independent reviewer checks the revised draft in a new session.",
+   "shot": "s16"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "run": "E-20261227-185414",
+  "version": 1,
+  "files": {
+    "courses/designing-an-ai-workflow/code/scenes/ep01.py": "1523226e0e2fc2b834ba7c35dd652b2368879e57",
+    "courses/designing-an-ai-workflow/code/scenes/ep02.py": "bd1dcb9e5e1cd11aa9f130cf3e40528dc4f6b533",
+    "courses/designing-an-ai-workflow/code/stage.py": "40a297a0d21b36eb77fcc90cb0ed5a89d3870f91",
+    "courses/designing-an-ai-workflow/code/theme.py": "5560d549cbf54f5253ddabf5553c19d0231102e9",
+    "courses/designing-an-ai-workflow/exercises/ep01.answers.json": "3595f10f88fe92bf698c6f3279ee1de110a8412c",
+    "courses/designing-an-ai-workflow/exercises/ep01.questions.json": "f9cffa2bef3b4a178f7d7e62877bbda3b91cec42",
+    "courses/designing-an-ai-workflow/exercises/ep02.answers.json": "b6f0fd5332fe5e12c811d916c1cdaa8c5656b8ad",
+    "courses/designing-an-ai-workflow/exercises/ep02.questions.json": "283d399adb04fa2e5b0a770343583a4d6aac0a76",
+    "courses/designing-an-ai-workflow/handout.pdf": "8e5679667e66f735a44acb8c23c091f23a13cf6c",
+    "courses/designing-an-ai-workflow/README.md": "2aaa09e9aa8ff15aa9c89e9a994319322d39eddb",
+    "courses/designing-an-ai-workflow/scripts/ep01.json": "2f89b2c9f1dbca357389b4eef3137dafbcd2c46b",
+    "courses/designing-an-ai-workflow/scripts/ep02.json": "eb13ff8deae6ce3430c002af49ea513c22be5312",
+    "courses/designing-an-ai-workflow/shots/ep01.json": "4415fcfef13170849ff507d2557baf42f2d647ee",
+    "courses/designing-an-ai-workflow/shots/ep02.json": "7ca97b2190810f5a8d86139747e9386e5ee5218b",
+    "courses/designing-an-ai-workflow/shots/look.json": "e440db50c9b37dd6cbc73479aba206f7d0eabcc3",
+    "courses/designing-an-ai-workflow/sources.json": "7c30b6bc375bb39c9472ec748d6c02bb1d2cccb7",
+    "courses/designing-an-ai-workflow/subtitles/ep01.srt": "4e74f9ef1ad436021d025d8d56277f54fbdeb5bb",
+    "courses/designing-an-ai-workflow/subtitles/ep02.srt": "033a3f9c683d9f9f77d0d91a434ba6a88736fbf7"
+  }
+}

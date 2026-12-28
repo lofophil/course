@@ -1,0 +1,68 @@
+{
+ "questions": [
+  {
+   "id": "Q1",
+   "objective": "O3",
+   "type": "short",
+   "question": "A colleague sends this call to a new session: \"You are a fact checker who did not write this article. Do not invent facts. Check whether every claim is supported by the sources. Read article.md and sources.md.\" One of the five parts of a call is missing. Which part is it? Write one line that adds it.",
+   "options": []
+  },
+  {
+   "id": "Q2",
+   "objective": "O3",
+   "type": "true-false",
+   "question": "In the workflow shown in this episode, the call for the next step can say \"use the version we agreed on in the chat\", because the AI will see that chat.",
+   "options": ["True", "False"]
+  },
+  {
+   "id": "Q3",
+   "objective": "O3",
+   "type": "short",
+   "question": "A teacher wants an independent review of a draft lesson. The folder contains lesson_plan.md, which lists the learning goals, and lesson_draft.md. Write a complete call for this step. Name each of its five parts and write one or two sentences for each.",
+   "options": []
+  },
+  {
+   "id": "Q4",
+   "objective": "O4",
+   "type": "choice",
+   "question": "An AI is halfway through writing a report when its account reaches a usage limit. No other platform is available. What should happen next?",
+   "options": [
+    "A Rewrite the call, because the AI did not understand the task.",
+    "B Start the project again, because the work so far cannot be used.",
+    "C Wait for the reset and then continue, because only capacity is missing.",
+    "D Send the report to an independent review, because its content must change."
+   ]
+  },
+  {
+   "id": "Q5",
+   "objective": "O4",
+   "type": "choice",
+   "question": "A review says \"revise\". The draft is fixed, reviewed again, fixed again, and it still fails after the second round of rework. What should happen next?",
+   "options": [
+    "A Find the cause and choose the step to restart from.",
+    "B Continue with a third, fourth and fifth round until it passes.",
+    "C Ask the AI that wrote the draft whether it is good now.",
+    "D Wait a few hours and run the same review again."
+   ]
+  },
+  {
+   "id": "Q6",
+   "objective": "O4",
+   "type": "short",
+   "question": "A step in a course project needs a photo. The files do not say whether the teacher is allowed to use it. What should the step do next? Explain why sending the same files to another AI platform would or would not help.",
+   "options": []
+  },
+  {
+   "id": "Q7",
+   "objective": "O4",
+   "type": "choice",
+   "question": "A review sends a draft back, and the problems are then fixed. Who should check the new version, and why?",
+   "options": [
+    "A The session that wrote it, because it knows the draft best.",
+    "B Nobody, because the problems have already been fixed.",
+    "C A program that waits for the usage limit to reset, because it follows the same rules every time.",
+    "D A reviewer in a new session, because the AI that wrote the draft may miss its own mistakes."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+1
+00:00:00,250 --> 00:00:02,385
+I opened a new session and typed
+
+2
+00:00:02,385 --> 00:00:03,550
+"Review my paper."
+
+3
+00:00:03,830 --> 00:00:05,473
+It asked me, "Which paper?"
+
+4
+00:00:06,090 --> 00:00:08,344
+A new session is a fresh conversation.
+
+5
+00:00:08,624 --> 00:00:10,370
+It hasn't seen your old chat.
+
+6
+00:00:10,970 --> 00:00:12,681
+So all it had was three words.
+
+7
+00:00:13,290 --> 00:00:16,413
+One written request gives the AI everything it needs.
+
+8
+00:00:16,693 --> 00:00:17,640
+That's a call.
+
+9
+00:00:18,250 --> 00:00:19,568
+It has five parts.
+
+10
+00:00:19,848 --> 00:00:20,109
+Role:
+
+11
+00:00:20,109 --> 00:00:22,772
+an independent reviewer who didn't write the draft.
+
+12
+00:00:23,052 --> 00:00:24,525
+Rules: don't invent facts
+
+13
+00:00:24,525 --> 00:00:26,791
+and point to the place of every problem.
+
+14
+00:00:27,071 --> 00:00:29,274
+Task: does the draft answer the question
+
+15
+00:00:29,274 --> 00:00:30,832
+and is every claim supported?
+
+16
+00:00:31,112 --> 00:00:34,001
+Input files: the plan, sources, results and draft.
+
+17
+00:00:34,281 --> 00:00:35,617
+Required output files:
+
+18
+00:00:35,617 --> 00:00:38,349
+a review and a report saying done or blocked.
+
+19
+00:00:38,970 --> 00:00:41,093
+Here, every call starts a new session.
+
+20
+00:00:41,373 --> 00:00:42,755
+Files carry the work.
+
+21
+00:00:43,035 --> 00:00:44,147
+The chat doesn't.
+
+22
+00:00:44,770 --> 00:00:46,192
+And who do I send it to?
+
+23
+00:00:46,810 --> 00:00:49,076
+Claude Code and Codex write and review.
+
+24
+00:00:49,356 --> 00:00:52,348
+One command sends the whole call without opening a chat.
+
+25
+00:00:52,628 --> 00:00:55,579
+Open models on your computer make pictures and voices.
+
+26
+00:00:55,859 --> 00:00:58,899
+A program runs steps and checks results without AI.
+
+27
+00:00:59,179 --> 00:01:02,083
+You handle both gates and questions only you can answer.
+
+28
+00:01:04,190 --> 00:01:06,084
+The review just stopped halfway through.
+
+29
+00:01:08,690 --> 00:01:10,037
+I hit a usage limit.
+
+30
+00:01:10,317 --> 00:01:11,606
+Should I rewrite the call?
+
+31
+00:01:12,210 --> 00:01:13,372
+The call is fine.
+
+32
+00:01:13,652 --> 00:01:15,513
+You've used up your allowance for now.
+
+33
+00:01:16,130 --> 00:01:17,794
+Switch platforms if you can.
+
+34
+00:01:18,074 --> 00:01:18,628
+Otherwise
+
+35
+00:01:18,628 --> 00:01:21,395
+the program resumes automatically after the reset.
+
+36
+00:01:22,010 --> 00:01:25,523
+One real paper hit usage limits nine times in four days.
+
+37
+00:01:25,803 --> 00:01:28,568
+Work resumed automatically after each reset.
+
+38
+00:01:28,848 --> 00:01:31,564
+The paper was awaiting Gate 2, still unpublished.
+
+39
+00:01:32,170 --> 00:01:34,293
+That case used signed-in subscriptions.
+
+40
+00:01:34,573 --> 00:01:36,256
+Here's the official advice.
+
+41
+00:01:44,536 --> 00:01:46,361
+Check your account's current terms.
+
+42
+00:01:46,970 --> 00:01:49,243
+We're back, and the review says "revise."
+
+43
+00:01:50,823 --> 00:01:53,409
+I'll ask the AI that wrote it if it's good now.
+
+44
+00:01:54,010 --> 00:01:56,416
+The AI that wrote it may miss its own mistakes.
+
+45
+00:01:56,696 --> 00:01:57,583
+After revisions
+
+46
+00:01:57,583 --> 00:01:59,966
+get an independent review in a new session.
+
+47
+00:02:00,570 --> 00:02:02,485
+What if the draft still doesn't pass?
+
+48
+00:02:03,090 --> 00:02:04,861
+Two rounds of rework, at most.
+
+49
+00:02:05,141 --> 00:02:06,094
+If it still fails
+
+50
+00:02:06,094 --> 00:02:08,688
+the reviewer finds the cause and chooses where to
+
+51
+00:02:08,688 --> 00:02:09,112
+restart.
+
+52
+00:02:09,730 --> 00:02:10,821
+I fixed the draft.
+
+53
+00:02:13,101 --> 00:02:15,269
+The new reviewer's report said "blocked."
+
+54
+00:02:17,370 --> 00:02:19,815
+It needs proof I can use this dataset.
+
+55
+00:02:20,095 --> 00:02:21,767
+I'll try the other platform.
+
+56
+00:02:22,370 --> 00:02:24,670
+Would another platform know if you have permission?
+
+57
+00:02:26,810 --> 00:02:28,431
+Same files, same question.
+
+58
+00:02:30,211 --> 00:02:32,427
+I'll leave it out until the owner answers.
+
+59
+00:02:33,050 --> 00:02:35,675
+The real paper stalled over data permission too.
+
+60
+00:02:35,955 --> 00:02:38,284
+Work resumed after a person decided.
+
+61
+00:02:38,890 --> 00:02:41,003
+At the usage limit, switch or wait.
+
+62
+00:02:41,283 --> 00:02:44,083
+An independent reviewer sends weak drafts back.
+
+63
+00:02:44,363 --> 00:02:46,991
+If only I can decide, stop and ask me.
+
+64
+00:02:53,610 --> 00:02:55,368
+You promised me two decisions.
+
+65
+00:02:55,648 --> 00:02:57,685
+Yesterday I made an extra one.
+
+66
+00:02:58,290 --> 00:02:59,330
+Two are planned.
+
+67
+00:02:59,610 --> 00:03:01,495
+But at Gate 1 you can send a plan back
+
+68
+00:03:01,495 --> 00:03:03,186
+and a blocked step still needs you.
+
+69
+00:03:05,010 --> 00:03:06,910
+And at Gate 2, what can I trust?
+
+70
+00:03:07,530 --> 00:03:09,488
+Trust only what the evidence shows.
+
+71
+00:03:09,768 --> 00:03:11,951
+"Not verified" means we lack evidence.
+
+72
+00:03:12,231 --> 00:03:13,615
+It could still be right.
+
+73
+00:03:15,130 --> 00:03:16,827
+As of 27 December 2026
+
+74
+00:03:16,827 --> 00:03:20,220
+no paper or course has completed this workflow
+
+75
+00:03:20,220 --> 00:03:21,769
+from start to finish.
+
+76
+00:03:22,370 --> 00:03:23,835
+So I approve the plan
+
+77
+00:03:23,835 --> 00:03:25,832
+answer what only I can answer
+
+78
+00:03:25,832 --> 00:03:27,963
+and accept or reject the result.
+
+79
+00:03:28,243 --> 00:03:30,939
+Without evidence, I mark it "not verified."
+
+80
+00:03:31,570 --> 00:03:34,371
+Pick one step and write all five parts of its call.
+
+81
+00:03:34,651 --> 00:03:36,017
+Plan for each failure.
+
+82
+00:03:36,297 --> 00:03:38,686
+Next up: software, research and courses.
+

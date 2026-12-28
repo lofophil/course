@@ -1,0 +1,52 @@
+{
+ "answers": [
+  {
+   "id": "Q1",
+   "answer": "C",
+   "why": "C names an input (the interview notes), an output file (the list of themes) and a check (each theme points to a note). A has no input and no check. B has no output file. D names no input, and the maker checks its own work.",
+   "shot": "s10"
+  },
+  {
+   "id": "Q2",
+   "answer": "Input: the plan. Output file: a list of sources. Check: does every source have a link?",
+   "why": "The step reads the plan and leaves a file. The check is a question you can answer by opening that file.",
+   "shot": "s10"
+  },
+  {
+   "id": "Q3",
+   "answer": "Nothing can be checked until the whole app exists. Split it into smaller steps, each with an input, an output file and a check. For example: plan, code, test, independent review, rework. Other sensible steps are also correct.",
+   "why": "Leo made the same mistake with his paper. A smaller step leaves a file that can be checked before the next step uses it.",
+   "shot": "s09"
+  },
+  {
+   "id": "Q4",
+   "answer": "B",
+   "why": "Gate 1 comes right after the plan, while a change is still cheap. Gate 2 comes after rework, when the finished result can be accepted or sent back.",
+   "shot": "s27"
+  },
+  {
+   "id": "Q5",
+   "answer": "False",
+   "why": "The person can leave comments at any time, but does not have to watch. The two planned decisions are at the gates.",
+   "shot": "s27"
+  },
+  {
+   "id": "Q6",
+   "answer": "It tells you that there is no evidence for the claim yet. It does not mean the claim is wrong, and it does not mean it passed. You decide whether to accept the paper with this gap or send it back.",
+   "why": "Gate 2 is a real decision. You accept the result or send it back, and you look hard at anything marked not verified.",
+   "shot": "s26"
+  },
+  {
+   "id": "Q7",
+   "answer": "Answers will differ. A good answer has 5–7 steps, and every step has all three parts. Later steps read files from earlier steps, and one step is an independent review. Example for a short report: (1) Plan. Input: my notes. Output file: plan. Check: it states one clear question. (2) Find sources. Input: plan. Output file: source list. Check: every source has a link. (3) Write. Input: plan and source list. Output file: draft. Check: citations match the source list. (4) Independent review. Input: plan, source list and draft. Output file: review. Check: the review gives a location in the draft for each problem it finds. (5) Rework. Input: draft and review. Output file: final version. Check: it is reviewed again.",
+   "why": "The next step needs a file it can use. An independent reviewer who did not write the draft can point to specific passages for revision.",
+   "shot": "s15"
+  },
+  {
+   "id": "Q8",
+   "answer": "Gate 1 goes right after the plan, for example: \"Is this the right question for my project?\" Gate 2 goes after rework, for example: \"Do I accept this result, including anything marked not verified?\" At both gates you may also send the work back.",
+   "why": "At Gate 1 you approve the plan. At Gate 2 you accept the result. Leo places his two gates in the same way.",
+   "shot": "s28"
+  }
+ ]
+}

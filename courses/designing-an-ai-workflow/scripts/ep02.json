@@ -1,0 +1,481 @@
+{
+ "id": "ep02",
+ "title": "How Do You Call Several AI Platforms, and What If Something Fails?",
+ "lexicon": {
+  "AI": "A I",
+  "Claude Code": "Clawd Code",
+  "Codex": "Code ex",
+  "Gate 1": "Gate one",
+  "Gate 2": "Gate two",
+  "27 December 2026": "the twenty-seventh of December twenty twenty-six"
+ },
+ "chapters": [
+  {
+   "title": "Which Paper?",
+   "shots": [
+    {
+     "id": "s01",
+     "kind": "talk",
+     "who": "leo",
+     "set": "workroom",
+     "say": [
+      "I opened a new session and typed, \"Review my paper.\"",
+      "It asked me, \"Which paper?\""
+     ],
+     "show": "Leo 坐在桌子右端，面前放着一叠白纸，看向画面左侧的 Nora；说第二句时摊开一只手，又好笑又着急。"
+    },
+    {
+     "id": "s02",
+     "kind": "talk",
+     "who": "nora",
+     "set": "workroom",
+     "say": [
+      "A new session is a fresh conversation.",
+      "It hasn't seen your old chat."
+     ],
+     "show": "Nora 坐在桌子左端，看向画面右侧的 Leo，平静地指出原因。"
+    },
+    {
+     "id": "s03",
+     "kind": "talk",
+     "who": "leo",
+     "set": "workroom",
+     "say": [
+      "So all it had was three words."
+     ],
+     "show": "Leo 近景，低头看那叠纸，自嘲地笑。"
+    },
+    {
+     "id": "s04",
+     "kind": "talk",
+     "who": "nora",
+     "set": "workroom",
+     "say": [
+      "One written request gives the AI everything it needs.",
+      "That's a call."
+     ],
+     "show": "Nora 中景，身体微微前倾，语气直接、友好。"
+    },
+    {
+     "id": "s05",
+     "kind": "board",
+     "who": "nora",
+     "say": [
+      "It has five parts.",
+      "Role: an independent reviewer who didn't write the draft.",
+      "Rules: don't invent facts, and point to the place of every problem.",
+      "Task: does the draft answer the question, and is every claim supported?",
+      "Input files: the plan, sources, results and draft.",
+      "Required output files: a review and a report saying done or blocked."
+     ],
+     "show": "不用表格。一个蓝色发光的调用包，标题 One call: independent review，左上角标 Teaching example，一条流动的发光线从包中穿过。第 1 句：线依次接上包内五个空舱位，舱位上出现五个部分的名称，内容为空。第 2–6 句：每句有一个光点沿线进入对应舱位，舱位点亮并展开内容；讲过的内容保留、清楚可读。第 6 句：线从 Required output files 舱位流出两个文件，先 review.md，说到 a report 时再出 report.json，各带说明；两个文件都连着这一个舱位，表明报告不是第六部分。底部留出嵌入字幕区。",
+     "text": [
+      "Teaching example",
+      "One call: independent review",
+      "Role",
+      "Rules",
+      "Task",
+      "Input files",
+      "Required output files",
+      "Independent reviewer. You didn't write the draft. Don't rewrite it.",
+      "Don't invent facts. Point to the place of every problem. No evidence: write \"not verified\".",
+      "Does the draft answer the question in the plan? Is every claim supported?",
+      "plan.md, sources.md, results.md, draft.md",
+      "review.md: pass or revise, with reasons",
+      "report.json: done or blocked. If blocked, ask a question."
+     ]
+    },
+    {
+     "id": "s06",
+     "kind": "talk",
+     "who": "nora",
+     "set": "workroom",
+     "say": [
+      "Here, every call starts a new session.",
+      "Files carry the work.",
+      "The chat doesn't."
+     ],
+     "show": "Nora 中景，一只手平放在桌上的一张空白卡片上。"
+    }
+   ]
+  },
+  {
+   "title": "Who Does What",
+   "shots": [
+    {
+     "id": "s07",
+     "kind": "talk",
+     "who": "leo",
+     "set": "workroom",
+     "say": [
+      "And who do I send it to?"
+     ],
+     "show": "Leo 近景，已经跟上了，好奇地问。"
+    },
+    {
+     "id": "s08",
+     "kind": "board",
+     "who": "nora",
+     "say": [
+      "Claude Code and Codex write and review.",
+      "One command sends the whole call without opening a chat.",
+      "Open models on your computer make pictures and voices.",
+      "A program runs steps and checks results without AI.",
+      "You handle both gates and questions only you can answer."
+     ],
+     "show": "不用表格。一条流动的发光线依次连接四个节点，前三个是蓝色，最后一个是琥珀色；每句线向前流到一个节点并点亮它。第 1 句：节点 Claude Code, Codex 和分工亮起。第 2 句：节点旁并排出现两条大字命令 claude -p \"<your call>\" 和 codex exec \"<your call>\"，同步高亮两处 <your call>；s05 的调用包缩小后沿线流入这个节点，表示 <your call> 就是全部五个部分。调用包只进入这个节点。命令下方另起一行小字 Short form. Writing files needs an extra permission option: see the handout. 查询日期放右上角。命令和提示保留到切镜，不画终端输出。第 3、4 句：线依次流到本机模型和程序两个节点，各自的分工出现。第 5 句：线流到人的节点，人形图标亮起，两个 Gate 以琥珀色菱形标在线上，并出现 Questions only you can answer。命令始终是全屏最大、最清楚的内容。底部留出嵌入字幕区。",
+     "text": [
+      "Who does what",
+      "Claude Code, Codex",
+      "Plan, write, review",
+      "claude -p \"<your call>\"",
+      "codex exec \"<your call>\"",
+      "Short form. Writing files needs an extra permission option: see the handout.",
+      "Checked 27 December 2026",
+      "Open models on your computer",
+      "Pictures and voices for a course",
+      "Program",
+      "Starts steps, compares results",
+      "You",
+      "Gate 1: approve the plan",
+      "Gate 2: accept the result",
+      "Questions only you can answer"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Three Things Go Wrong",
+   "shots": [
+    {
+     "id": "s09",
+     "kind": "talk",
+     "who": "leo",
+     "set": "corner",
+     "say": [
+      {"pause": 1.5},
+      "The review just stopped halfway through.",
+      {"pause": 2}
+     ],
+     "show": "当天午后，Leo 坐在书桌前，近景只见脸和肩，画面里只有他，桌面空着。开头他微微低头，停一下，再抬眼对画面左侧窗边的 Nora 说这一句，语气意外、不解。说完他皱着眉停住，等 Nora 回应，下一镜才说原因。动作小，光线和背景保持不变。"
+    },
+    {
+     "id": "s10",
+     "kind": "talk",
+     "who": "leo",
+     "set": "corner",
+     "say": [
+      "I hit a usage limit.",
+      "Should I rewrite the call?"
+     ],
+     "show": "Leo 坐在书桌前，转头看向画面左侧站在窗边的 Nora，着急。"
+    },
+    {
+     "id": "s11",
+     "kind": "talk",
+     "who": "nora",
+     "set": "corner",
+     "say": [
+      "The call is fine.",
+      "You've used up your allowance for now."
+     ],
+     "show": "Nora 站在窗边，看向画面右侧的 Leo，语气平静。"
+    },
+    {
+     "id": "s12",
+     "kind": "talk",
+     "who": "nora",
+     "set": "corner",
+     "say": [
+      "Switch platforms if you can.",
+      "Otherwise, the program resumes automatically after the reset."
+     ],
+     "show": "Nora 换成近景，说得清楚、不急。"
+    },
+    {
+     "id": "s13",
+     "kind": "board",
+     "who": "nora",
+     "say": [
+      "One real paper hit usage limits nine times in four days.",
+      "Work resumed automatically after each reset.",
+      "The paper was awaiting Gate 2, still unpublished."
+     ],
+     "show": "真实案例，不标 Teaching example。一条发光线从左通向右端的 Gate 2。第 1 句：线上依次出现九个相同、等距的暂停标记，并显示次数和天数；此时线是暗的。标记只表示次数，不画日期刻度，Marks show the count, not the timing 从第 1 句起一直可见。第 2 句：光点沿线前进，每到一个标记短暂停住，标记变成继续标记，线再向前亮起，共九次。第 3 句：光点流到琥珀色的 Gate 2 菱形前停住，不穿过；两行状态出现，上方标明 As of 27 December 2026，日期同时限定验收和发表状态。底部留出嵌入字幕区。",
+     "text": [
+      "Real case: one paper",
+      "9 usage limits in 4 days",
+      "Marks show the count, not the timing",
+      "Continued after each reset",
+      "As of 27 December 2026",
+      "Gate 2: waiting",
+      "Not published"
+     ]
+    },
+    {
+     "id": "s14",
+     "kind": "board",
+     "who": "nora",
+     "say": [
+      "That case used signed-in subscriptions.",
+      "Here's the official advice.",
+      {
+       "pause": 8
+      },
+      "Check your account's current terms."
+     ],
+     "show": "面板改用与其他教学画面一致的发光线框样式，由同一条发光线连接。第 1 句：显示标题和案例登录方式，线流到两块面板的位置。第 2 句开始时，两家官方建议、查询日期和提醒同时出现，用大字分行排；随后线和光点都停下，整屏静止 8 秒供阅读，没有任何流动效果。最后一句高亮日期和提醒，建议仍可见。两家面板大小和亮度相同，不作许可判断。底部留出嵌入字幕区。",
+     "text": [
+      "How the real case was run",
+      "Command-line tools, signed in with subscription accounts",
+      "OpenAI docs: API keys are the recommended default for automation.",
+      "Anthropic docs: claude -p on a plan login uses your plan's limits. Those limits assume ordinary, individual use.",
+      "Checked 27 December 2026. Read the current terms for your own account."
+     ]
+    },
+    {
+     "id": "s15",
+     "kind": "talk",
+     "who": "leo",
+     "set": "corner",
+     "say": [
+      "We're back, and the review says \"revise.\"",
+      {"pause": 1.3},
+      "I'll ask the AI that wrote it if it's good now."
+     ],
+     "show": "Leo 坐在书桌前，先松一口气，随即又皱眉，转头看向 Nora。"
+    },
+    {
+     "id": "s16",
+     "kind": "talk",
+     "who": "nora",
+     "set": "corner",
+     "say": [
+      "The AI that wrote it may miss its own mistakes.",
+      "After revisions, get an independent review in a new session."
+     ],
+     "show": "Nora 中景，温和地拦住他。"
+    },
+    {
+     "id": "s17",
+     "kind": "talk",
+     "who": "leo",
+     "set": "corner",
+     "say": [
+      "What if the draft still doesn't pass?"
+     ],
+     "show": "Leo 近景，有点担心。"
+    },
+    {
+     "id": "s18",
+     "kind": "board",
+     "who": "nora",
+     "say": [
+      "Two rounds of rework, at most.",
+      "If it still fails, the reviewer finds the cause and chooses where to restart."
+     ],
+     "show": "接 Leo 的假设提问。左下角全程标 Teaching example，底部留出嵌入字幕区。第 1 句，深蓝底上两条虚线弧连接 Independent review 和 Rework，上方常显 At most 2 rounds。蓝色光点从独立审查出发，经返工回到独立审查，走两圈就停，每次折返点亮一段弧。第 2 句，说到 If it still fails 时，循环变暗，带同名标注的虚线从独立审查引出。光点沿线到 Find the cause。说到 chooses 时，线沿上方弧线折回左侧的 Earlier step，光点落在这里。同时从该节点引出一条未点亮的虚线支路，末端配琥珀色人形和大字 Still stuck: ask the person。条件提示保留到切镜，表示假设，不暗示 Leo 已经返工两轮。",
+     "text": [
+      "Teaching example",
+      "Independent review",
+      "Rework",
+      "At most 2 rounds",
+      "If it still fails",
+      "Find the cause",
+      "Earlier step",
+      "Still stuck: ask the person"
+     ]
+    },
+    {
+     "id": "s19",
+     "kind": "talk",
+     "who": "leo",
+     "set": "corner",
+     "say": [
+      "I fixed the draft.",
+      {"pause": 2},
+      "The new reviewer's report said \"blocked.\"",
+      {"pause": 1.5}
+     ],
+     "show": "切回同一书桌，Leo 中近景，画面里只有他，桌面空着，没有稿纸和电脑。他对画面左侧的 Nora 说话。第 1 句带一点笑意，松了口气。停顿时笑意慢慢收起。第 2 句说到 blocked 时轻轻皱眉，说完困惑地停住。动作小，光线、墙面和衣服颜色保持不变。"
+    },
+    {
+     "id": "s20",
+     "kind": "talk",
+     "who": "leo",
+     "set": "corner",
+     "say": [
+      "It needs proof I can use this dataset.",
+      "I'll try the other platform."
+     ],
+     "show": "Leo 转向画面左侧的 Nora，反应很快，以为已经学会了。"
+    },
+    {
+     "id": "s21",
+     "kind": "talk",
+     "who": "nora",
+     "set": "corner",
+     "say": [
+      "Would another platform know if you have permission?",
+      {"pause": 1.5}
+     ],
+     "show": "Nora 近景，只问一句，微微侧头等他想。"
+    },
+    {
+     "id": "s22",
+     "kind": "talk",
+     "who": "leo",
+     "set": "corner",
+     "say": [
+      "Same files, same question.",
+      {"pause": 1.5},
+      "I'll leave it out until the owner answers."
+     ],
+     "show": "Leo 近景，刚要回答又停住，想明白了；说第二句时坐直，第一次自己作出决定。"
+    },
+    {
+     "id": "s23",
+     "kind": "talk",
+     "who": "nora",
+     "set": "corner",
+     "say": [
+      "The real paper stalled over data permission too.",
+      "Work resumed after a person decided."
+     ],
+     "show": "Nora 中景，语气平实，像在陈述记录。"
+    },
+    {
+     "id": "s24",
+     "kind": "board",
+     "who": "leo",
+     "say": [
+      "At the usage limit, switch or wait.",
+      "An independent reviewer sends weak drafts back.",
+      "If only I can decide, stop and ask me.",
+      {
+       "pause": 6
+      }
+     ],
+     "show": "不用表格。一条发光线从左侧分成三条支路，每条支路从左到右依次是故障、处理办法、理由，上方标 What happened、What to do、Why。开场时三条支路和全部文字都已在位，未讲到的稍暗但能读。每句有光点沿一条支路流过并点亮它。第 1 句：光点停一下再继续向前。第 2 句：光点到独立审查后沿弧线折回，表示退回；下方分两行写两轮上限和之后的做法，其中 Still stuck: ask the person 单独一行，用与处理办法相同的大字，不能是小字。第 3 句：光点在琥珀色人形图标前停住。末句后三条支路同时全亮，高亮三条理由，What to do 和 Why 全部可见，线和光点停下，整屏静止 6 秒。底部留出嵌入字幕区。",
+     "text": [
+      "Three failures, three responses",
+      "What happened",
+      "What to do",
+      "Why",
+      "Usage limit",
+      "Switch platform, or wait and continue",
+      "Only capacity is missing.",
+      "Not good enough",
+      "Independent review sends it back",
+      "At most 2 rounds, then find the cause. Still stuck: ask the person",
+      "The content must change.",
+      "Only a person can decide",
+      "Stop, report \"blocked\", ask",
+      "Another AI doesn't have the answer either."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What Can You Trust?",
+   "shots": [
+    {
+     "id": "s25",
+     "kind": "talk",
+     "who": "leo",
+     "set": "courtyard",
+     "say": [
+      "You promised me two decisions.",
+      "Yesterday I made an extra one."
+     ],
+     "show": "第二天上午的庭院。Leo 坐在长椅上，膝上放着一叠白纸，转向画面左侧的 Nora，半开玩笑地抱怨。"
+    },
+    {
+     "id": "s26",
+     "kind": "talk",
+     "who": "nora",
+     "set": "courtyard",
+     "say": [
+      "Two are planned.",
+      "But at Gate 1 you can send a plan back, and a blocked step still needs you."
+     ],
+     "show": "Nora 坐在长椅上，看向画面右侧的 Leo，笑着承认。"
+    },
+    {
+     "id": "s27",
+     "kind": "talk",
+     "who": "leo",
+     "set": "courtyard",
+     "say": [
+      {"pause": 1.2},
+      "And at Gate 2, what can I trust?"
+     ],
+     "show": "Leo 近景，先低头看膝上的稿纸，收起笑意，再抬头认真地问。"
+    },
+    {
+     "id": "s28",
+     "kind": "board",
+     "who": "nora",
+     "say": [
+      "Trust only what the evidence shows.",
+      "\"Not verified\" means we lack evidence.",
+      "It could still be right.",
+      {"pause": 0.9}
+     ],
+     "show": "深蓝底，左下角全程标 Teaching example，底部留出嵌入字幕区。蓝色发光线带着 Claim A、Claim B、Claim C 三个空心节点依次穿过标有 Check 的光环。第 1 句，前两项通过光环，各自连上上方的 Evidence 文件图标，连线闭合时对应节点才点亮，实线保留。第 2 句，第三项通过光环，没有证据可连，保留灰蓝色空心轮廓，旁边用清晰的暖白字标 not verified。第 3 句，光环淡出，三项并排停留，前两项仍连着各自的证据，第三项及标注保留到切镜。不画叉，不用红色，不写论文内容或数据。",
+     "text": [
+      "Teaching example",
+      "Claim A",
+      "Claim B",
+      "Claim C",
+      "Check",
+      "Evidence",
+      "not verified"
+     ]
+    },
+    {
+     "id": "s29",
+     "kind": "talk",
+     "who": "nora",
+     "set": "courtyard",
+     "say": [
+      "As of 27 December 2026, no paper or course has completed this workflow from start to finish."
+     ],
+     "show": "Nora 换成中景，坦白承认，不回避。"
+    },
+    {
+     "id": "s30",
+     "kind": "talk",
+     "who": "leo",
+     "set": "courtyard",
+     "say": [
+      "So I approve the plan, answer what only I can answer, and accept or reject the result.",
+      "Without evidence, I mark it \"not verified.\""
+     ],
+     "show": "与 s25 同样的长椅和景别，画面里只有 Leo。他坐在长椅上，膝上放着那叠白纸，看向画面左侧的 Nora，自己把结论说出来；神情踏实、认真，不再开玩笑。说第二句时语速放慢，轻轻点头。"
+    },
+    {
+     "id": "s31",
+     "kind": "board",
+     "who": "nora",
+     "say": [
+      "Pick one step and write all five parts of its call.",
+      "Plan for each failure.",
+      "Next up: software, research and courses."
+     ],
+     "show": "片尾画面，不用文字列表。全集的发光线流到末端，依次接上两个任务节点和三门后续课程。第 1 句：线流到任务 1，节点点亮，五个部分的名称在旁边排成一行。第 2 句：线流到任务 2，节点点亮，三种故障的名称排成一行。第 3 句：线的末端分向 Software、Research、Course 三个发光方框，依次点亮。底部两行说明从第 1 句起一直停留到结束，位于嵌入字幕区上方。",
+     "text": [
+      "Your turn",
+      "1. Pick one step. Write its call.",
+      "Role, rules, task, input files, required output files",
+      "2. Plan for each failure.",
+      "Usage limit, not good enough, only a person can decide",
+      "Next: Software, Research, Course",
+      "Nora and Leo are fictional characters generated with AI.",
+      "Commands and terms checked 27 December 2026."
+     ]
+    }
+   ]
+  }
+ ]
+}

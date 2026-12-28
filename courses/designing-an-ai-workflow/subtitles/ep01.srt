@@ -1,0 +1,340 @@
+1
+00:00:00,250 --> 00:00:02,569
+The AI changed my research question
+
+2
+00:00:02,569 --> 00:00:04,115
+and I never asked it to.
+
+3
+00:00:04,730 --> 00:00:05,908
+When did it change?
+
+4
+00:00:06,188 --> 00:00:07,613
+Which version is right?
+
+5
+00:00:08,250 --> 00:00:09,058
+I don't know.
+
+6
+00:00:09,338 --> 00:00:11,474
+It's buried somewhere in one long chat.
+
+7
+00:00:12,090 --> 00:00:14,235
+Did anyone else check the paper itself?
+
+8
+00:00:14,850 --> 00:00:16,053
+I asked the same chat.
+
+9
+00:00:16,333 --> 00:00:17,944
+It said my paper looked great.
+
+10
+00:00:18,570 --> 00:00:20,022
+I see three problems.
+
+11
+00:00:20,302 --> 00:00:20,642
+First
+
+12
+00:00:20,642 --> 00:00:23,588
+a long chat's summary can leave out early decisions.
+
+13
+00:00:23,868 --> 00:00:26,137
+Second, there's no separate file to check.
+
+14
+00:00:26,417 --> 00:00:26,755
+Third
+
+15
+00:00:26,755 --> 00:00:29,519
+the AI checks its own work and may miss mistakes.
+
+16
+00:00:30,130 --> 00:00:32,761
+So how can one person make only two decisions
+
+17
+00:00:32,761 --> 00:00:34,878
+let several AI platforms do the work
+
+18
+00:00:34,878 --> 00:00:36,537
+and still know what to trust?
+
+19
+00:00:37,170 --> 00:00:38,234
+Easy enough, right?
+
+20
+00:00:38,514 --> 00:00:40,027
+Step one, write the paper.
+
+21
+00:00:40,307 --> 00:00:41,505
+Step two, finished.
+
+22
+00:00:42,130 --> 00:00:44,321
+So you can't check anything until it's finished.
+
+23
+00:00:44,601 --> 00:00:45,972
+Try a smaller piece.
+
+24
+00:00:46,610 --> 00:00:48,046
+Take finding sources.
+
+25
+00:00:48,326 --> 00:00:50,030
+You read the plan, your input.
+
+26
+00:00:50,310 --> 00:00:52,423
+You save a source list, your output file.
+
+27
+00:00:52,703 --> 00:00:53,813
+Here's the check.
+
+28
+00:00:54,093 --> 00:00:55,691
+Does every source have a link?
+
+29
+00:00:55,971 --> 00:00:58,237
+A step is one piece of work with all three.
+
+30
+00:00:58,850 --> 00:01:01,108
+Then my steps are plan, find sources
+
+31
+00:01:01,108 --> 00:01:02,207
+analyze and write.
+
+32
+00:01:02,810 --> 00:01:04,947
+And who checks the draft once it's written?
+
+33
+00:01:05,570 --> 00:01:06,443
+The same chat?
+
+34
+00:01:06,723 --> 00:01:08,067
+Wait, it wrote the paper.
+
+35
+00:01:08,347 --> 00:01:09,588
+I need someone else.
+
+36
+00:01:10,210 --> 00:01:12,465
+Start a fresh conversation with an AI.
+
+37
+00:01:12,745 --> 00:01:13,979
+That's a new session.
+
+38
+00:01:14,259 --> 00:01:16,599
+A reviewer who didn't write the draft checks it.
+
+39
+00:01:16,879 --> 00:01:18,608
+That's an independent review.
+
+40
+00:01:19,210 --> 00:01:22,712
+Here's my paper on shared bikes on campus in six steps.
+
+41
+00:01:22,992 --> 00:01:25,746
+The plan starts with my notes and must state one
+
+42
+00:01:25,746 --> 00:01:26,607
+clear question.
+
+43
+00:01:26,887 --> 00:01:28,892
+Later steps read earlier files.
+
+44
+00:01:29,172 --> 00:01:32,281
+The review gives a location for each problem it finds.
+
+45
+00:01:32,561 --> 00:01:34,734
+Rework means fixing those problems.
+
+46
+00:01:35,014 --> 00:01:36,834
+Then the draft gets reviewed again.
+
+47
+00:01:37,450 --> 00:01:39,274
+Do I have to watch all six steps?
+
+48
+00:01:39,890 --> 00:01:41,489
+You plan to decide twice.
+
+49
+00:01:41,768 --> 00:01:43,387
+When's your first decision?
+
+50
+00:01:44,010 --> 00:01:46,427
+After the draft, when there's something to read.
+
+51
+00:01:47,050 --> 00:01:48,998
+And if the research question is wrong?
+
+52
+00:01:49,610 --> 00:01:50,613
+Then my sources
+
+53
+00:01:50,613 --> 00:01:53,935
+analysis and draft all start from the wrong question.
+
+54
+00:01:54,570 --> 00:01:56,033
+Decide right after the plan
+
+55
+00:01:56,033 --> 00:01:57,601
+while a change is still cheap.
+
+56
+00:01:57,881 --> 00:01:59,747
+That's Gate 1: approve the plan.
+
+57
+00:02:00,370 --> 00:02:01,490
+You can say no.
+
+58
+00:02:01,770 --> 00:02:03,250
+In one real paper project
+
+59
+00:02:03,250 --> 00:02:05,583
+the plan went back twice before approval.
+
+60
+00:02:06,210 --> 00:02:08,246
+And the second decision is at the end?
+
+61
+00:02:08,850 --> 00:02:11,461
+At Gate 2, you accept the result or send it back.
+
+62
+00:02:11,741 --> 00:02:12,787
+Check the evidence
+
+63
+00:02:12,787 --> 00:02:14,990
+especially anything marked not verified.
+
+64
+00:02:15,610 --> 00:02:17,920
+So if it's marked not verified, it's wrong?
+
+65
+00:02:18,530 --> 00:02:20,560
+It means there's no evidence yet.
+
+66
+00:02:20,840 --> 00:02:23,198
+It doesn't mean wrong, and it doesn't mean passed.
+
+67
+00:02:23,810 --> 00:02:26,063
+Compare research, software and courses.
+
+68
+00:02:26,343 --> 00:02:28,293
+All start with a plan and Gate 1.
+
+69
+00:02:28,573 --> 00:02:30,060
+Every step has a check.
+
+70
+00:02:30,340 --> 00:02:33,223
+Here we check the whole result and rework it if needed.
+
+71
+00:02:33,503 --> 00:02:34,994
+Gate 2 comes last.
+
+72
+00:02:35,274 --> 00:02:38,165
+You can comment anytime without watching every step.
+
+73
+00:02:38,770 --> 00:02:42,343
+Gate 1 goes after the plan. Is this the right question?
+
+74
+00:02:42,623 --> 00:02:46,053
+Gate 2 goes after rework. Do I accept this paper?
+
+75
+00:02:46,690 --> 00:02:48,132
+Try your own project.
+
+76
+00:02:48,412 --> 00:02:50,948
+Write five to seven steps, each with an input
+
+77
+00:02:50,948 --> 00:02:52,437
+an output file and a check.
+
+78
+00:02:52,717 --> 00:02:54,957
+Mark both gates and write what you decide.
+
+79
+00:02:57,090 --> 00:02:59,478
+How do I get an AI to follow my steps?
+
+80
+00:03:00,090 --> 00:03:00,370
+Next
+
+81
+00:03:00,370 --> 00:03:03,114
+we'll write one complete request to an AI and see
+
+82
+00:03:03,114 --> 00:03:04,906
+what to do when something fails.
+
+83
+00:03:05,530 --> 00:03:07,506
+Long chats can hide your decisions.
+
+84
+00:03:07,786 --> 00:03:09,445
+Steps leave files you can check
+
+85
+00:03:09,445 --> 00:03:11,104
+and you decide at the two gates.
+
