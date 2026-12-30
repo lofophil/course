@@ -125,7 +125,7 @@ class Agent:
         elif rel.endswith('publish/posts.json'):
             J(dict(items=[dict(key=e, youtube=dict(title='Vegetation index ' + e, description='Learn it. AI-generated people and voices.', tags=['NDVI']), shorts=dict(title='One number', text='Full episode on this channel. AI-generated people and voices'), **{k: {f: 'AI-generated people and voices'} for k, f in (('x', 'text'), ('facebook', 'text'), ('instagram', 'caption'), ('tiktok', 'caption'))}) for e in live]))
         elif name == 'manifest.json':
-            J({**dict(slug='vegetation-indices', title='植被指数', title_en='Vegetation Indices', title_zh='植被指数', summary_en='Learn the index.', summary_zh='学会植被指数。'), **do.get('man', {})})
+            J({**dict(slug='vegetation-indices', title='植被指数', title_en='Vegetation Indices', title_zh='植被指数', summary_en='Learn the index.', summary_zh='学会植被指数。', category_en='Vegetation', category_zh='植被'), **do.get('man', {})})
         elif name == 'index.html':
             zh = '/zh/' in rel
             p.write_text(f'<html><p>AI 制作</p><a href="{"../../../courses/vegetation-indices/" if zh else ""}handout.pdf">讲义</a>\n<!-- VIDEOS -->\n{"<p>内容</p>" * 260}{do.get("site", "")}</html>', encoding='utf-8')
@@ -539,6 +539,7 @@ class CourseTest(unittest.TestCase):
         self.assertEqual((v['youtube']['posts'][1]['file'].split('/')[-2:], v['x']['posts'][0]['file'].split('/')[-2:]), (['episodes', 'ep02.mp4'], ['shorts', 'ep01.mp4']))
         self.assertEqual((v['github']['repo'], v['github']['prefix'], {'README.md', 'handout.pdf', 'exercises/ep01.questions.json'} <= {f['dest'] for f in v['github']['files']}), ('lofophil/course', 'courses/vegetation-indices/', True))
         self.assertIn('handout.pdf', [f['dest'] for f in v['website']['files']])
+        self.assertEqual((v['website']['card']['category_en'], v['website']['card']['category_zh']), ('Vegetation', '植被'))
         FLOW.approve(rid, 'H2', publish=self.social())
         plan = common.load_run(rid)['publish']
         both = [p['when'] for p in publisher.selection(common.load_run(rid) | dict(publish=None), self.social(together=True))['channels']['x']['posts']]
