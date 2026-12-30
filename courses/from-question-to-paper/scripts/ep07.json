@@ -1,0 +1,489 @@
+{
+  "id": "ep07",
+  "title": "Every Number Has an Address",
+  "lexicon": {
+    "Solvane": "Sol vane",
+    "AI": "A I",
+    "GitHub": "Git Hub",
+    "numbers.json": "numbers dot jay son"
+  },
+  "chapters": [
+    {
+      "title": "What Did We Actually Compare?",
+      "shots": [
+        {
+          "id": "s01",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "hall",
+          "say": [
+            "How's this for an opening line?",
+            "Climate warming caused more hot days in Port Solvane."
+          ],
+          "show": "观测大厅近景。Ethan 面向画外右侧的 Claire，先试探她的反应，再自信地背出开场白。背后弧屏只有地球和云层。"
+        },
+        {
+          "id": "s02",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "There's Port Solvane.",
+            "Every reading came from that one station.",
+            "Which possible causes of that change did we compare?",
+            {
+              "pause": 0.8
+            }
+          ],
+          "show": "第 1 句起用约 4 秒从程序绘制的地球推近到虚构海岸城市，沿用样片底图。第 2 句落在站点，唯一的目标框圈住气象站。第 3 句保留整座城市作对照，留一拍让观众寻找其他观测点。地图配经纬网及度数、指北针、公里比例尺和高程色标，全程保留两项示意标识。",
+          "text": [
+            "(a) Port Solvane",
+            "Weather station",
+            "N",
+            "km",
+            "Elevation (m)",
+            "Illustration",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s03",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "hall",
+          "say": [
+            "We compared thermometers.",
+            "We measured how much their readings differed."
+          ],
+          "show": "回到原近景。Ethan 答得很快，说到读数差时才发觉答偏了，笑意收住。"
+        },
+        {
+          "id": "s04",
+          "kind": "talk",
+          "who": "claire",
+          "set": "hall",
+          "say": [
+            "And how do we know hot days increased?"
+          ],
+          "show": "反打 Claire 中近景，朝画外左侧轻轻偏头，把问题落在增多这件事上。"
+        },
+        {
+          "id": "s05",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "hall",
+          "say": [
+            "I wrote this from memory.",
+            "Three point eight nine more hot days per decade."
+          ],
+          "show": "Ethan 略仰头回想，笃定地报数。"
+        },
+        {
+          "id": "s06",
+          "kind": "talk",
+          "who": "claire",
+          "set": "hall",
+          "say": [
+            "Can you show me where that came from?"
+          ],
+          "show": "Claire 近景，带着笑意等他指出出处。"
+        },
+        {
+          "id": "s07",
+          "kind": "board",
+          "who": "ethan",
+          "say": [
+            "There's three point eight nine.",
+            {
+              "pause": 0.8
+            },
+            "Wait, that's before the thermometer correction.",
+            "The corrected estimate is zero point six zero days per decade."
+          ],
+          "show": "第 1 句打开上集结果文件的自绘摘录，先框第一行末尾的两位小数。停顿时目标框沿原行移到字段名。第 2 句框住校正前标签，第 3 句移到校正后整行。两行均保留原值和论文显示值，单位放在列头，不重新计算趋势。",
+          "text": [
+            "(a) Annual hot-day trend",
+            "08_Results/hot-days/experiments/results.json",
+            "Key",
+            "Stored value",
+            "Days per decade (rounded)",
+            "Before correction",
+            "trend_spliced.value",
+            "3.8940",
+            "3.89",
+            "After correction",
+            "trend_corrected.value",
+            "0.5957",
+            "0.60",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s08",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "You remembered the digits perfectly.",
+            "You just gave them the wrong label."
+          ],
+          "show": "切数据实验室。Claire 站在白桌旁朝左侧轻笑，给 Ethan 留下自己改句子的机会。"
+        },
+        {
+          "id": "s09",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "So I change the number and keep my opening?"
+          ],
+          "show": "Ethan 中景，试图保住原句，身体微微前倾。"
+        },
+        {
+          "id": "s10",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "What range fits the data?",
+            "Include it with your estimate."
+          ],
+          "show": "Claire 近景，语气像请他当场读出改稿。"
+        }
+      ]
+    },
+    {
+      "title": "Which Sentences Can Stay?",
+      "shots": [
+        {
+          "id": "s11",
+          "kind": "board",
+          "who": "ethan",
+          "say": [
+            "At this station, we estimated zero point six zero more hot days per decade after correction.",
+            "The confidence interval runs from minus one point zero two to two point two one.",
+            "We used forty years of records."
+          ],
+          "show": "第 1 句展示站点校正趋势的点估计，横轴为每十年天数。第 2 句展开水平区间线和端点数值，零位用细虚线，图例标明点和线段的含义。第 3 句补上样本年数。置信水平是方法标注，图题下给出数据出处。",
+          "text": [
+            "(a) Port Solvane station after correction",
+            "Hot-day trend (days per decade)",
+            "Estimate",
+            "0.60",
+            "95% confidence interval",
+            "−1.02",
+            "0",
+            "2.21",
+            "n = 40 years",
+            "results.json · trend_corrected",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s12",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "That's your result.",
+            "Could I say the count stayed flat?"
+          ],
+          "show": "Claire 近景，第二句一本正经地试探，目光停在画外的 Ethan 身上。"
+        },
+        {
+          "id": "s13",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Wait, an increase still fits that range.",
+            "So does a decrease.",
+            "We can't confirm an increase."
+          ],
+          "show": "Ethan 先皱眉，随即想通，末句放慢，把能留下的那句话说清。"
+        },
+        {
+          "id": "s14",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Keep that last sentence.",
+            "It explains what the evidence allows us to say.",
+            "That's your interpretation."
+          ],
+          "show": "Claire 中近景，听到末句，眼睛一亮，点头肯定。"
+        },
+        {
+          "id": "s15",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "How about this?",
+            "Climate warming might explain the increase."
+          ],
+          "show": "Ethan 近景，像试读另一个版本，刻意重读表示可能的词。"
+        },
+        {
+          "id": "s16",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Did we test that idea against other explanations?"
+          ],
+          "show": "Claire 略抬眉，等他自己发现即使语气变软，证据也没有增加。"
+        },
+        {
+          "id": "s17",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "We didn't test the cause.",
+            "Even with the word might, it's still speculation.",
+            "I'm cutting it."
+          ],
+          "show": "Ethan 中近景，轻轻摇头，最后一句干脆说完。"
+        },
+        {
+          "id": "s18",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Our course worksheet gives each sentence a row.",
+            "Label each claim.",
+            "List the file and key.",
+            "The key identifies the evidence inside that file.",
+            "Add what the evidence can't establish.",
+            "Mark the cause as not verified.",
+            {
+              "pause": 1.6
+            }
+          ],
+          "show": "第 1、2 句出现课程自制表，先排前两行的结论和类别。每次只放大当前行，结论列分行，不缩小字号硬塞字段。第 3、4 句补证据，完整文件路径置于表头，文件列用短名，键列共用前缀并逐行排开。第 5 句补局限，框住解释行的零值说明。第 6 句加入待删的推测行，文件和键两格合并显示未核实；停顿时划去这行，前两行留下。",
+          "text": [
+            "(a) claim_table.csv · Course worksheet only",
+            "08_Results/hot-days/experiments/results.json",
+            "Claim",
+            "Type",
+            "Evidence file",
+            "Key",
+            "Limit",
+            "Estimated change at this station after correction: +0.60 hot days per decade (−1.02 to 2.21, n = 40 years).",
+            "Result",
+            "results.json",
+            "trend_corrected.value",
+            "trend_corrected.ci",
+            "trend_corrected.n",
+            "One station only",
+            "We cannot confirm an increase.",
+            "Interpretation",
+            "trend_corrected.ci",
+            "verdicts.HY2",
+            "Interval includes zero. An increase remains possible.",
+            "Climate warming might explain the increase.",
+            "Speculation",
+            "not verified",
+            "No causes compared. Remove.",
+            "Teaching example, simulated data"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Give Every Number an Address",
+      "shots": [
+        {
+          "id": "s19",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Suppose I only link the estimate.",
+            "Can you check that whole sentence?"
+          ],
+          "show": "Ethan 侧身靠近白桌，期待这次能少写几条记录。"
+        },
+        {
+          "id": "s20",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "I'd still need both ends of the interval.",
+            "Where would I find your sample size?"
+          ],
+          "show": "Claire 反打，看向画外左侧，最后一句把问题还给他。"
+        },
+        {
+          "id": "s21",
+          "kind": "board",
+          "who": "ethan",
+          "say": [
+            "In numbers.json, every number gets an entry.",
+            "Text is what readers see.",
+            "File and key locate the original value.",
+            "Scale is one because the units match.",
+            {
+              "pause": 1
+            },
+            "Register both endpoints and the sample size too.",
+            {
+              "pause": 1
+            }
+          ],
+          "show": "第 1 句在稿件结果句上依次框选估计、区间两端和年数。第 2 至 4 句切到 numbers.json 的单条记录，按字段分行排版，依次框选显示文本、文件与键、倍率。旁列对照原值与印刷值。停顿后第 5 句切为同文件的另外三条映射，路径和倍率沿用上条，放在公用栏，保留末帧供暂停核对。负号在登记文本中用半角连字符。",
+          "text": [
+            "(a) manuscript.md",
+            "0.60 hot days per decade (-1.02 to 2.21, n = 40 years)",
+            "(b) numbers.json · One entry",
+            "{\"text\":\"0.60\",\"file\":\"08_Results/hot-days/experiments/results.json\",\"key\":\"trend_corrected.value\",\"scale\":1}",
+            "0.5957 → 0.60",
+            "(c) Same file and scale",
+            "text",
+            "key",
+            "-1.02",
+            "trend_corrected.ci.0",
+            "2.21",
+            "trend_corrected.ci.1",
+            "40",
+            "trend_corrected.n",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s22",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Could I have started writing while the experiment ran?"
+          ],
+          "show": "回到 Ethan 近景，像是突然想起实验运行时那段等待。"
+        },
+        {
+          "id": "s23",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Open both writing templates on GitHub.",
+            "AI can draft the introduction and methods during the experiment.",
+            "Review the results and rerun the analysis before completing the manuscript.",
+            "Then check the paper itself."
+          ],
+          "show": "自绘仓库，始终保留仓库名、目录与授权署名。第 1 句展开两份真实文件。第 2 句打开第一份，旁栏列写作参考材料和初稿；第 3 句用同一个框先停在结果审查与重跑（区分程序自动重跑和模板使用者自行重跑），再打开第二份，显示补入的结果材料与产物。第 4 句将焦点交给待查的论文，不提前演示审核。材料按全程写作用途归纳，不表示某个模板的逐项必填字段。此处是教学摘要，不模拟网页正文，也不显示本地路径。",
+          "text": [
+            "github.com/lofophil/research",
+            "AI_Workflow/06_AI_Paper/templates/",
+            "(a) 09_draft.md",
+            "Writing materials",
+            "During the experiment",
+            "review.md",
+            "references.bib",
+            "data_card.md",
+            "Introduction and methods → draft.md",
+            "(b) Results review and rerun",
+            "Program: automatic rerun",
+            "Templates: rerun it yourself",
+            "(c) 11_manuscript.md",
+            "draft.md + results.json + analysis.md",
+            "manuscript.md + numbers.json",
+            "AI Paper by lofophil, https://github.com/lofophil/research",
+            "CC BY 4.0",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s24",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "deck",
+          "say": [
+            "If AI drafts it, who checks every claim against the evidence?"
+          ],
+          "show": "夜晚观景台中景，远处只有虚化的城市灯光和白色气象站。Ethan 对画外右侧发问。"
+        },
+        {
+          "id": "s25",
+          "kind": "talk",
+          "who": "claire",
+          "set": "deck",
+          "say": [
+            "You're the author, so you're responsible.",
+            "Explain how you used AI.",
+            "Follow your university's rules and your journal's rules."
+          ],
+          "show": "Claire 近景，平视 Ethan，语气坦率。"
+        }
+      ]
+    },
+    {
+      "title": "Check Your Own Draft",
+      "shots": [
+        {
+          "id": "s26",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "deck",
+          "say": [
+            "My turn to check you.",
+            "Every number matches, but your draft says warming caused it.",
+            "What needs fixing?"
+          ],
+          "show": "Ethan 反打，带着笑意反过来考 Claire，重读造成一词。"
+        },
+        {
+          "id": "s27",
+          "kind": "talk",
+          "who": "claire",
+          "set": "deck",
+          "say": [
+            "Send the manuscript back for revision.",
+            "If a result we need is missing, go back to the experiment."
+          ],
+          "show": "Claire 接受挑战，先笑着承认要改稿，再认真说明缺结果时的退回位置。"
+        },
+        {
+          "id": "s28",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "deck",
+          "say": [
+            "Here's my opening.",
+            "After correction, we can't confirm an increase in hot days at this station."
+          ],
+          "show": "Ethan 望向远处气象站，转回 Claire 的方向念出新开头，语气平实而笃定。"
+        },
+        {
+          "id": "s29",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Take three sentences from your draft.",
+            "Label each claim and record its evidence and limits.",
+            "Trace every number to its file and key.",
+            {
+              "pause": 1
+            },
+            "Next time, we'll check the whole paper."
+          ],
+          "show": "开幅先并列显示三项检查清单。第 1 句在清单上方加任务标题，第 2 句用目标框带读类别、证据与局限，第 3 句移到数字出处。停顿时收成论文图版，左栏为课程自制表，中央由初稿到论文，右栏是登记表与估计值出处。末句停在三联图版，所有文件名清晰可读。",
+          "text": [
+            "Your task · Three sentences",
+            "Result, interpretation or speculation?",
+            "Evidence and limit for each claim?",
+            "File and key for every number?",
+            "(a) claim_table.csv · Course worksheet only",
+            "(b) draft.md → manuscript.md",
+            "After correction, we cannot confirm an increase in hot days at this station.",
+            "(c) numbers.json",
+            "0.60 hot days per decade",
+            "results.json → trend_corrected.value",
+            "Teaching example, simulated data"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "questions": [
+    {
+      "id": "Q1",
+      "objective": "O11",
+      "type": "short",
+      "question": "An AI attributes a formula to a paper. The DOI leads to the right title, but you have read only the abstract. What status should you record for the formula, and what would you check next?"
+    },
+    {
+      "id": "Q2",
+      "objective": "O11",
+      "type": "short",
+      "question": "Start a method table row for the daily gap in the guide. Give the formula, define each symbol with units where appropriate, and identify the source and printed page."
+    },
+    {
+      "id": "Q3",
+      "objective": "O11",
+      "type": "short",
+      "question": "Finish that row with two conditions for using the method, one assumption about the old setup and one limitation of applying a single correction all year."
+    },
+    {
+      "id": "Q4",
+      "objective": "O12",
+      "type": "choice",
+      "question": "Which baseline lets Ethan measure how much the correction changes the hot-day trend?",
+      "options": [
+        "A. Count hot days only in years when both thermometers ran.",
+        "B. Join the records at the same switch date without correction and use the same hot-day rule.",
+        "C. Join the corrected records and lower the hot-day threshold.",
+        "D. Compare the old thermometer's winter readings with the new one's summer readings."
+      ]
+    },
+    {
+      "id": "Q5",
+      "objective": "O12",
+      "type": "short",
+      "question": "Design a small test of the bias code before the full run. What data would you use, what would you compare, and what would you do if the estimate missed the known answer by a wide margin?"
+    },
+    {
+      "id": "Q6",
+      "objective": "O12",
+      "type": "short",
+      "question": "In the pilot where the gap grew with heat, the code produced an average bias of 0.45 °C. Which further comparison exposed a problem, and how much evidence did it provide?"
+    }
+  ]
+}

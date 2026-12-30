@@ -1,0 +1,480 @@
+{
+  "id": "ep03",
+  "title": "Know Where Your Data Came From",
+  "lexicon": {
+    "AI": "A I",
+    "Solvane": "Sol vane",
+    "NOAA": "Noah",
+    "SHA-256": "S H A two fifty six",
+    "GitHub": "Git hub",
+    "readme": "read me"
+  },
+  "chapters": [
+    {
+      "title": "Can We Share It?",
+      "shots": [
+        {
+          "id": "s01",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "hall",
+          "say": [
+            "The link my AI found works!",
+            "Can I put the data in our shared folder?"
+          ],
+          "show": "大厅中近景。Ethan 朝画外右侧的 Claire 探身，笑着等她点头。身后弧屏只有地球和云。"
+        },
+        {
+          "id": "s02",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Would we get the same version if we looked tomorrow?",
+            "Where does it say we're allowed to share the file?"
+          ],
+          "show": "第 1 句前 4 秒沿卫星视角从地球推近到自绘海岸城市和气象站，沿用样片地图，配经纬度、比例尺、指北针、高程色标及站点图例。第 2 句在右侧留白依次框出两项待核问题。模拟标记只放在地图内，地图仅定位。",
+          "text": [
+            "(a) Port Solvane",
+            "Weather station",
+            "Elevation (m)",
+            "Illustration",
+            "Teaching example, simulated data",
+            "(b) Before sharing",
+            "Which version?",
+            "May we share it?"
+          ]
+        },
+        {
+          "id": "s03",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "hall",
+          "say": [
+            "Well, I can show you the download button."
+          ],
+          "show": "近景。Ethan 笑容收住，避开 Claire 的视线，略显心虚地强调 download button。"
+        },
+        {
+          "id": "s04",
+          "kind": "talk",
+          "who": "claire",
+          "set": "hall",
+          "say": [
+            "Port Solvane is fictional.",
+            "A program generated our readings.",
+            "Let's check a real weather archive for the same years."
+          ],
+          "show": "反打 Claire，接住他的玩笑，提出用真实资料练习。说到相同时段时略微挑眉。"
+        }
+      ]
+    },
+    {
+      "title": "Follow the Link Back to the Source",
+      "shots": [
+        {
+          "id": "s05",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Start with NOAA, the US weather and ocean agency.",
+            "Open its daily station archive.",
+            "Under Updates, follow the version link.",
+            "We downloaded this file without signing in.",
+            "Each daily update gets a unique number."
+          ],
+          "show": "按 S9、S10 自绘核查路径，页脚左侧单列模拟项目标签，右侧真实示范用独立底色。第 1 句显示机构全称和缩写。第 2 句标明产品。第 3 句用目标框指向版本链接。第 4 句显示真实下载地址、日期、大小和访问条件。第 5 句框住当日版本号。这里只讲版本说明文件，站点文件的测试结果放在 s07。",
+          "text": [
+            "Port Solvane",
+            "Teaching example, simulated data",
+            "(a) Real source check  |  Daily station records",
+            "National Oceanic and Atmospheric Administration (NOAA)",
+            "National Centers for Environmental Information (NCEI)",
+            "Global Historical Climatology Network daily (GHCN-Daily)",
+            "Updates → version number",
+            "(b) Version file only",
+            "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-version.txt",
+            "2026-12-28  |  270 bytes  |  No sign-in",
+            "3.35-upd-2026122618"
+          ]
+        },
+        {
+          "id": "s06",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Wait, that's the update date.",
+            "When was the thermometer actually running?"
+          ],
+          "show": "实验室桌边。Ethan 眉头微皱，抬眼向画外左侧追问。"
+        },
+        {
+          "id": "s07",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Open the station list called Inventory.",
+            "Find your station's daily maximum temperature.",
+            "Compare its first and last years with your plan."
+          ],
+          "show": "第 1 句重绘 S9 的 Inventory 入口；第 2 句用目标框依次框住站号和观测项目；第 3 句对照起止年份和模拟方案要求，年份下方出现“首末年份看不出缺测”的提示，随后分两行显示：站点文件访问（只测过一个文件，2026-12-28 未登录即可下载）、站点时段（由观众对照自己的方案）。两个分图区分实际查找步骤与模拟目标，不写站名和站号，不展示站点数据。",
+          "text": [
+            "(a) NCEI  |  Inventory",
+            "Station ID  +  TMAX (daily maximum temperature)",
+            "First year  |  Last year",
+            "First and last years do not show gaps",
+            "Station file access  |  one file tested 2026-12-28, no sign-in",
+            "Station period  |  check against your plan",
+            "(b) Port Solvane  |  Planned period",
+            "1986–2025",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s08",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Right, the early years might only have rainfall."
+          ],
+          "show": "Ethan 略偏头，像是刚想到了能把自己难住的例子。"
+        },
+        {
+          "id": "s09",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Exactly, so check first.",
+            "We tested one station file, and it downloaded without signing in.",
+            "What about sharing?"
+          ],
+          "show": "Claire 轻轻点头，平实地说出测试结果，再微微挑眉，把话题带回共享文件夹。"
+        },
+        {
+          "id": "s10",
+          "kind": "board",
+          "who": "ethan",
+          "say": [
+            "Neither the product page nor the readme lists a licence.",
+            "The NOAA open data programme lists one.",
+            "Does that cover direct downloads too?"
+          ],
+          "show": "左下保留独立的虚构项目标签。第 1 句在真实来源栏列出产品页及说明文件未注明许可。第 2 句在另一栏重绘 S12 条目摘要，明确分发渠道、许可、署名请求和该渠道账号要求。第 3 句只框住两种渠道之间的问号，不替直接下载下结论。",
+          "text": [
+            "Port Solvane",
+            "Teaching example, simulated data",
+            "(a) Direct from NCEI",
+            "Product page + readme.txt",
+            "Licence not stated",
+            "(b) NOAA Open Data Dissemination on AWS",
+            "https://registry.opendata.aws/noaa-ghcn/",
+            "CC0 1.0  |  Credit requested",
+            "No AWS account required",
+            "Same terms for a direct copy?"
+          ]
+        },
+        {
+          "id": "s11",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Let's not guess.",
+            "Read which copies those terms cover."
+          ],
+          "show": "近景，Claire 略微侧头，示意他自己去看条款范围，然后等他回答。"
+        },
+        {
+          "id": "s12",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "I can't tell.",
+            "I'll mark the direct download licence as not verified.",
+            "The shared folder stays empty."
+          ],
+          "show": "Ethan 想了一下，诚实承认只找到了一个渠道。末句收回前倾的身体。"
+        },
+        {
+          "id": "s13",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Case B is an unpublished study.",
+            "Work paused over an unclear licence.",
+            "A person authorised internal analysis only.",
+            "They still needed confirmation before submission."
+          ],
+          "show": "Claire 近景，收起笑意。说到 only 时语气加重，明确不能向外分发。"
+        }
+      ]
+    },
+    {
+      "title": "Would You Catch One Changed Digit?",
+      "shots": [
+        {
+          "id": "s14",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Could you catch a single changed digit just by checking the file size?"
+          ],
+          "show": "Ethan 想起两支温度计的记录，带着挑战的神情转向 Claire，双手留在画外。"
+        },
+        {
+          "id": "s15",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "We changed one digit in a temporary copy.",
+            "The size didn't change.",
+            "But the string of characters calculated from the file changed.",
+            "That string is called a checksum.",
+            "We used a method called SHA-256."
+          ],
+          "show": "第 1 句按 S20 重绘旧温度计文件，在临时副本栏仅框选变动的末位，原文件不动。第 2 句并排对齐字节数。第 3 至 5 句依次显示比较结果、术语和算法名。仅表述已核实的比较结果，不虚构字符。",
+          "text": [
+            "(a) thermometer_old.csv",
+            "Original  |  58.7 °F  |  123,044 bytes",
+            "(b) Temporary copy",
+            "One edit  |  58.1 °F  |  123,044 bytes",
+            "(c) Same size, different contents",
+            "Checksum  |  SHA-256  |  Mismatch",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s16",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Can a checksum tell me the download finished?"
+          ],
+          "show": "Ethan 挑眉，想立刻用新办法检验刚才的版本文件。"
+        },
+        {
+          "id": "s17",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Suppose you got half the file.",
+            "That half gets a checksum too."
+          ],
+          "show": "Claire 在设想只拿到半份文件后略停一下，给 Ethan 留出想通的机会。"
+        },
+        {
+          "id": "s18",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "I need the provider's checksum for the complete file from that exact release."
+          ],
+          "show": "反打近景。Ethan 说到 complete 时抬头，重读 exact。"
+        },
+        {
+          "id": "s19",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Compare every character.",
+            "We saved the version file's checksum locally.",
+            "We calculated it again.",
+            "This match only shows our copy stayed unchanged."
+          ],
+          "show": "返回真实版本说明文件，模拟标记留在单独的 Port Solvane 项目页脚。第 1 句显示比较规则，并提示大小写不影响比较。第 2 句展示下载后由 PowerShell 实算的完整值。第 3 句将 Python 重读文件实算值在下方对齐，两行均为本地值，目标框圈住匹配标记。第 4 句落到首次完整性仍待核实。使用等宽字体，必要时两值各按相同位置折行。",
+          "text": [
+            "Port Solvane",
+            "Teaching example, simulated data",
+            "(a) ghcnd-version.txt  |  SHA-256",
+            "Compare all 64 characters",
+            "Upper or lower case does not matter",
+            "Saved locally  |  2026-12-28",
+            "5CD38D49B448F66E81D593CE271820C96181BB44802DAC76445C680B27FC795E",
+            "(b) Local recheck",
+            "5CD38D49B448F66E81D593CE271820C96181BB44802DAC76445C680B27FC795E",
+            "Match since download",
+            "Complete at first download?  not verified"
+          ]
+        },
+        {
+          "id": "s20",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "So matching a trusted original checks the copy.",
+            "The thermometer could still be wrong.",
+            "And I still need permission to share it."
+          ],
+          "show": "Ethan 想起换过的温度计，笑意淡下来。最后一句带点笑意，回应开场的共享文件夹。"
+        },
+        {
+          "id": "s21",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "If checksums differ, stop.",
+            "Check the address and version, fix the list, then download and compare again."
+          ],
+          "show": "Claire 接住他的判断，语气果断，末句放缓。"
+        }
+      ]
+    },
+    {
+      "title": "Open the Download List on GitHub",
+      "shots": [
+        {
+          "id": "s22",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Open this English template on GitHub.",
+            "Give your AI the approved plan, study rules and source check.",
+            "It drafts the download list and source notes.",
+            "Keep only approved items."
+          ],
+          "show": "第 1 句在仓库根下展开 S2 路径并打开英文模板，自绘摘要，不复制原文。第 2 句按口播顺序分三组列出模板要读的五个文件：方案两个、规则一个、来源核查两个。第 3 句连接到两份草稿。第 4 句只保留获批项目的范围。下沿保留署名与模拟示例标签。",
+          "text": [
+            "github.com/lofophil/research",
+            "AI_Workflow/06_AI_Paper/templates/05_sources.md",
+            "(a) Inputs after Gate 1",
+            "plan.md  +  plan.json",
+            "protocol.json",
+            "source_check.json  +  source_check.md",
+            "(b) AI drafts",
+            "downloads.json",
+            "data_sources.md",
+            "Approved data only",
+            "Teaching example, simulated data",
+            "AI Paper by lofophil, https://github.com/lofophil/research"
+          ]
+        },
+        {
+          "id": "s23",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Does the template actually get those files for me?"
+          ],
+          "show": "Ethan 站直身子，试图确认模板能帮他省下哪一步。"
+        },
+        {
+          "id": "s24",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "You run the download and save the log.",
+            "The installed program requires secure web links.",
+            "It rejects links containing keys and records the checksum."
+          ],
+          "show": "第 1 句在模板侧显示自己用程序下载后要存的字段。第 2 句在同一仓库打开 S5 的程序路径，框出链接要求。第 3 句显示其余两项已核查功能，仅作代码导读，不显示运行画面。模拟标签只放在练习栏。",
+          "text": [
+            "(a) Template route",
+            "download_log.json",
+            "Address  |  Size in bytes  |  Date  |  SHA-256",
+            "Teaching example, simulated data",
+            "(b) Installed workflow  |  Code overview",
+            "github.com/lofophil/research",
+            "AI_Workflow/00_Platform/06_Python_Workers/downloader.py",
+            "HTTPS only  |  No keys in links  |  SHA-256"
+          ]
+        },
+        {
+          "id": "s25",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Missing a required account?",
+            "I'll stop and ask the project lead."
+          ],
+          "show": "Ethan 主动提出可能卡住的一项，末句用肯定的语气自己作答。"
+        },
+        {
+          "id": "s26",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Do the same if permission is unclear.",
+            "Never give your AI passwords or access keys."
+          ],
+          "show": "Claire 近景，点头确认由人处理，语气平实。"
+        }
+      ]
+    },
+    {
+      "title": "Check One Source of Your Own",
+      "shots": [
+        {
+          "id": "s27",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "deck",
+          "say": [
+            "Right source, version and dates?",
+            "Permission and account requirements confirmed?",
+            "Does the checksum match a trusted original?"
+          ],
+          "show": "夜晚观景台，Ethan 朝镜头逐项自查，右后方露出虚焦的气象站。"
+        },
+        {
+          "id": "s28",
+          "kind": "talk",
+          "who": "claire",
+          "set": "deck",
+          "say": [
+            "Pick one source for your project.",
+            "Record its version, period, licence link and account requirements.",
+            "Mark anything unconfirmed as not verified."
+          ],
+          "show": "反打 Claire 正对镜头发出任务，城市灯光在身后虚化。"
+        },
+        {
+          "id": "s29",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "deck",
+          "say": [
+            "We generated our readings.",
+            "I'll log the program and the number we started with."
+          ],
+          "show": "Ethan 望向屋顶仪器箱又转向 Claire，把真实下载和模拟来源分开。"
+        },
+        {
+          "id": "s30",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Record that number as the seed and mark both files as generated.",
+            "Next time we'll clean copies and check the originals for changes."
+          ],
+          "show": "第 1 句用论文图版并列清单、来源说明和日志，三份文件上方标出共同的保存文件夹，目标框落在生成方式、脚本和固定种子上；S20 两个原始文件按顺序列在日志下方。第 2 句框住两份原件和校验项，定格交给下集。",
+          "text": [
+            "Port Solvane  |  hot-days",
+            "08_Results/hot-days/data/",
+            "(a) downloads.json",
+            "(b) data_sources.md",
+            "(c) download_log.json",
+            "generated  |  make_data.py  |  seed 20261228",
+            "01_Raw_Data/port_solvane/",
+            "thermometer_old.csv  |  123,044 bytes",
+            "thermometer_new.csv  |  122,821 bytes",
+            "Check SHA-256 before and after cleaning",
+            "Teaching example, simulated data"
+          ]
+        }
+      ]
+    }
+  ]
+}

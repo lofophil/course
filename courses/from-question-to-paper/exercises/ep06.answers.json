@@ -1,0 +1,46 @@
+{
+  "answers": [
+    {
+      "id": "Q1",
+      "answer": "The corrected trend was +0.60 hot days per decade (95% confidence interval −1.02 to 2.21, n = 40 years), calculated by analyse.py and recorded in results.json under trend_corrected.",
+      "why": "The estimate needs units, an interval, a sample size and a source script. The trend uses one count per year, so the sample size is in years.",
+      "shot": "s06"
+    },
+    {
+      "id": "Q2",
+      "answer": "B",
+      "why": "Under the assumptions, about 95% of intervals constructed this way across repeated studies would cover the true trend. That percentage does not give the probability for this particular interval.",
+      "shot": "s12"
+    },
+    {
+      "id": "Q3",
+      "answer": "Supported.",
+      "why": "Even the lower end, 0.7864 °C, exceeds 0.2 °C. The entire interval is above the planned line.",
+      "shot": "s14"
+    },
+    {
+      "id": "Q4",
+      "answer": "Insufficient evidence. An increase is still possible.",
+      "why": "The interval includes the decision line at zero. A decrease, no change and an increase all fit the data under the assumptions.",
+      "shot": "s17"
+    },
+    {
+      "id": "Q5",
+      "answer": "Rejected. A small positive difference could still fit.",
+      "why": "The upper end is below the planned 0.2 °C line. The interval still includes positive values up to 0.0433 °C.",
+      "shot": "s17"
+    },
+    {
+      "id": "Q6",
+      "answer": "The estimate depends on the assumed bias: it is 0.85 at the lower limit and 0.60 at the upper limit. They are separate trend estimates using the lower and upper limits of the estimated thermometer bias, respectively. Label them as two checks on the correction.",
+      "why": "The reported trend interval holds the bias fixed. The two checks show how the estimate changes when the bias changes. They do not form a new confidence interval.",
+      "shot": "s21"
+    },
+    {
+      "id": "Q7",
+      "answer": "Keep 35 °C as the primary analysis and its verdict unchanged. Label 34 °C as an additional analysis chosen after seeing the results.",
+      "why": "The lower cutoff counts extra days and changes the question. The 34 °C interval also includes zero, so the larger estimate still cannot confirm an increase.",
+      "shot": "s23"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "questions": [
+    {
+      "id": "Q1",
+      "objective": "O15",
+      "type": "short",
+      "question": "Label each sentence as a result, an interpretation or speculation. (a) The corrected estimate was 0.60 hot days per decade, with an interval from −1.02 to 2.21. (b) We cannot confirm an increase. (c) Climate warming might explain the change.",
+      "options": []
+    },
+    {
+      "id": "Q2",
+      "objective": "O15",
+      "type": "short",
+      "question": "Complete a row in claim_table.csv for the sentence “We cannot confirm an increase in hot days at this station after correction.” Include its type, an evidence file and key, and a limit.",
+      "options": []
+    },
+    {
+      "id": "Q3",
+      "objective": "O16",
+      "type": "choice",
+      "question": "Ethan finds 3.89 in the results file. Why does it fail the check for a sentence about the corrected trend?",
+      "options": [
+        "A. It is the upper end of the corrected interval.",
+        "B. It describes the record before correction.",
+        "C. It is a temperature difference in degrees.",
+        "D. It is a yearly rate that needs converting to decades."
+      ]
+    },
+    {
+      "id": "Q4",
+      "objective": "O16",
+      "type": "short",
+      "question": "The manuscript prints 0.60 hot days per decade after correction. The stored estimate is 0.5957 in the same units. Write the four fields of its numbers.json entry.",
+      "options": []
+    },
+    {
+      "id": "Q5",
+      "objective": "O16",
+      "type": "short",
+      "question": "You have registered the estimate in “0.60 hot days per decade (−1.02 to 2.21, n = 40 years).” Which numbers still need entries? Give the results key for each.",
+      "options": []
+    },
+    {
+      "id": "Q6",
+      "objective": "O15",
+      "type": "short",
+      "question": "Where should you send each problem for revision? (a) The paper claims a cause the analysis never tested, and the sentence can be removed. (b) A result needed to answer the study question is missing.",
+      "options": []
+    }
+  ]
+}

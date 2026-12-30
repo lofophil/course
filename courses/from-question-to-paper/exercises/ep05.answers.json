@@ -1,0 +1,40 @@
+{
+  "answers": [
+    {
+      "id": "Q1",
+      "answer": "Record “not verified” for the formula. Find it in the full text and read the surrounding conditions before citing it.",
+      "why": "The DOI and title identify the paper. Ethan could trace the daily difference to a page of the guide, but he had checked only the paper's title and abstract.",
+      "shot": "s07"
+    },
+    {
+      "id": "Q2",
+      "answer": "D(t) = X(t) − Y(t). On day t, X is the new thermometer's maximum, Y is the old reference maximum and D is the gap. All three temperatures or differences are in °C. The source is WMO-No. 1245 (2020), section 2.4.5, printed page 19.",
+      "why": "The order matters. A positive gap means the new thermometer reads higher. Averaging the gaps is a separate choice made for this course.",
+      "shot": "s07"
+    },
+    {
+      "id": "Q3",
+      "answer": "Use paired readings from the same day and roughly bell-shaped temperature data for this additive comparison. Assume the old setup represents earlier conditions. A single annual correction can miss seasonal changes.",
+      "why": "Pairing different dates can mix weather changes into the gap. Even with correct pairs, a larger gap in summer could leave summer too warm and winter too cold after correction.",
+      "shot": "s10"
+    },
+    {
+      "id": "Q4",
+      "answer": "B. Join the uncorrected records and keep the same switch date and hot-day rule.",
+      "why": "Both records use the old readings through 2006 and the new readings from 2007. Both count daily maxima of at least 35.0 °C. This keeps the correction as the only difference.",
+      "shot": "s14"
+    },
+    {
+      "id": "Q5",
+      "answer": "Generate separate paired readings with a known gap. Before running the pilot, write down how large an error you will accept. Compare the program's estimate with that gap. If the error is larger than that, stop, revisit the method or fix the code, and repeat the pilot before the full run.",
+      "why": "A separate pilot gives you an answer to check without using the reserved year or opening the main study's sealed answer. The constant-gap pilot estimated 0.49 °C for a known 0.50 °C gap.",
+      "shot": "s18"
+    },
+    {
+      "id": "Q6",
+      "answer": "Compare corrected readings with old readings on hot days in the pilot's second year. The corrected readings averaged 0.75 °C higher across just four hot days.",
+      "why": "An average correction can leave a gap on hot days. Four days illustrate how the shortcut can fail in this pilot. They cannot establish what happens in the main record.",
+      "shot": "s20"
+    }
+  ]
+}

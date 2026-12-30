@@ -1,0 +1,344 @@
+1
+00:00:00,250 --> 00:00:01,549
+The AI found a formula.
+
+2
+00:00:01,829 --> 00:00:03,227
+Can I fix every reading now?
+
+3
+00:00:03,850 --> 00:00:06,298
+Imagine this at the Port Solvane station.
+
+4
+00:00:06,578 --> 00:00:08,412
+Both thermometers agree in winter
+
+5
+00:00:08,412 --> 00:00:10,515
+but in summer the new one reads higher.
+
+6
+00:00:11,130 --> 00:00:13,030
+I'd subtract the average gap all year.
+
+7
+00:00:13,310 --> 00:00:14,879
+Wait, that would make winter too cold.
+
+8
+00:00:15,490 --> 00:00:16,919
+And leave summer too warm.
+
+9
+00:00:17,199 --> 00:00:19,329
+Which page says to use one average all year?
+
+10
+00:00:19,930 --> 00:00:21,075
+I have a link to a paper.
+
+11
+00:00:21,355 --> 00:00:23,048
+I haven't actually seen the formula.
+
+12
+00:00:23,650 --> 00:00:25,221
+AI can invent references.
+
+13
+00:00:25,501 --> 00:00:28,695
+Follow each paper's permanent identifier, its DOI.
+
+14
+00:00:28,975 --> 00:00:31,428
+Check the title and find the formula inside.
+
+15
+00:00:32,050 --> 00:00:33,866
+I've only checked the title and abstract.
+
+16
+00:00:34,146 --> 00:00:35,696
+The formula is not verified.
+
+17
+00:00:35,976 --> 00:00:39,448
+The World Meteorological Organization's guide
+
+18
+00:00:39,448 --> 00:00:40,837
+gives a daily gap.
+
+19
+00:00:41,117 --> 00:00:42,118
+It's new minus old.
+
+20
+00:00:42,730 --> 00:00:45,408
+Could I use yesterday's old reading if today's is
+
+21
+00:00:45,408 --> 00:00:45,845
+missing?
+
+22
+00:00:46,450 --> 00:00:47,987
+Then you'd mix in a change in the weather.
+
+23
+00:00:48,267 --> 00:00:49,283
+I'd skip that pair.
+
+24
+00:00:49,890 --> 00:00:51,255
+Check for same-day pairs.
+
+25
+00:00:51,535 --> 00:00:54,088
+This approach also calls for roughly bell-shaped
+
+26
+00:00:54,088 --> 00:00:54,992
+temperature data.
+
+27
+00:00:55,272 --> 00:00:58,434
+We assume the old setup represents earlier conditions.
+
+28
+00:00:58,714 --> 00:01:01,540
+One annual correction can miss seasonal changes.
+
+29
+00:01:02,170 --> 00:01:03,739
+So the guide gives me a daily gap.
+
+30
+00:01:04,019 --> 00:01:06,588
+Using one average for every day was my shortcut.
+
+31
+00:01:07,210 --> 00:01:08,183
+Let's test it.
+
+32
+00:01:08,463 --> 00:01:10,620
+What will you compare the corrected record with?
+
+33
+00:01:11,250 --> 00:01:12,664
+Keep the simplest comparison.
+
+34
+00:01:12,944 --> 00:01:15,292
+Join the records as they are and count hot days
+
+35
+00:01:15,292 --> 00:01:15,792
+each year.
+
+36
+00:01:16,072 --> 00:01:17,041
+That's our baseline.
+
+37
+00:01:17,650 --> 00:01:19,418
+Check the protocol and data card.
+
+38
+00:01:19,698 --> 00:01:22,470
+The average gap between thermometers is our bias.
+
+39
+00:01:22,750 --> 00:01:24,780
+Estimate it from first-year pairs alone.
+
+40
+00:01:25,060 --> 00:01:26,572
+Reserve year two for checking.
+
+41
+00:01:26,852 --> 00:01:27,780
+After the switch
+
+42
+00:01:27,780 --> 00:01:29,801
+subtract that bias from new readings.
+
+43
+00:01:30,410 --> 00:01:32,800
+We're trusting one year to stand for all the others.
+
+44
+00:01:33,080 --> 00:01:34,438
+What if that year was unusual?
+
+45
+00:01:35,050 --> 00:01:36,229
+That could mislead us.
+
+46
+00:01:36,509 --> 00:01:38,739
+We're assuming a steady gap across years and
+
+47
+00:01:38,739 --> 00:01:39,398
+temperatures.
+
+48
+00:01:39,678 --> 00:01:40,965
+How would you test the code?
+
+49
+00:01:41,570 --> 00:01:42,999
+I could peek at the sealed answer.
+
+50
+00:01:43,279 --> 00:01:43,526
+Wait
+
+51
+00:01:43,526 --> 00:01:45,996
+let's simulate a separate sample with a known gap.
+
+52
+00:01:46,610 --> 00:01:48,199
+That small trial is a pilot.
+
+53
+00:01:48,479 --> 00:01:50,750
+We set a steady gap of half a degree Celsius.
+
+54
+00:01:51,030 --> 00:01:51,953
+What should we get?
+
+55
+00:01:53,733 --> 00:01:55,595
+We got zero point four nine degrees.
+
+56
+00:01:55,875 --> 00:01:56,996
+That's pretty close.
+
+57
+00:01:57,610 --> 00:01:59,806
+You gave my shortcut exactly what it wanted.
+
+58
+00:02:00,086 --> 00:02:01,432
+Make the gap grow with the heat.
+
+59
+00:02:02,050 --> 00:02:03,346
+We still get an average.
+
+60
+00:02:03,626 --> 00:02:04,569
+But on hot days
+
+61
+00:02:04,569 --> 00:02:07,514
+corrected readings still average three quarters of
+
+62
+00:02:07,514 --> 00:02:09,164
+a degree above the old ones.
+
+63
+00:02:09,444 --> 00:02:10,749
+That's just four days.
+
+64
+00:02:11,370 --> 00:02:13,958
+So I could get the same answer every run and still
+
+65
+00:02:13,958 --> 00:02:15,096
+leave summer too warm.
+
+66
+00:02:15,730 --> 00:02:18,760
+A match only tells us the calculation is repeatable.
+
+67
+00:02:19,040 --> 00:02:22,498
+Even a successful pilot only covers the cases we tried.
+
+68
+00:02:23,130 --> 00:02:23,669
+On GitHub
+
+69
+00:02:23,669 --> 00:02:26,526
+the literature template guides AI through the review.
+
+70
+00:02:26,806 --> 00:02:28,984
+The method template covers coding and testing.
+
+71
+00:02:29,264 --> 00:02:31,052
+Here's the real project's pilot folder.
+
+72
+00:02:31,690 --> 00:02:33,939
+Before you run it, what will you check yourself?
+
+73
+00:02:34,570 --> 00:02:36,755
+Check what AI extracted against the original.
+
+74
+00:02:37,035 --> 00:02:37,982
+Keep the baseline.
+
+75
+00:02:38,262 --> 00:02:40,253
+Test the code AI wrote on separate data.
+
+76
+00:02:40,890 --> 00:02:43,225
+If the program misses the known answer, stop.
+
+77
+00:02:43,505 --> 00:02:45,578
+Revisit the method or fix the code
+
+78
+00:02:45,578 --> 00:02:46,466
+then try again.
+
+79
+00:02:47,090 --> 00:02:48,365
+Pick a paper from your field.
+
+80
+00:02:48,645 --> 00:02:49,489
+Fill in one row.
+
+81
+00:02:49,769 --> 00:02:51,484
+Which assumption would you challenge first?
+
+82
+00:02:52,090 --> 00:02:54,853
+Keep the method table and pilot record together.
+
+83
+00:02:55,133 --> 00:02:57,238
+This correction still assumes a steady gap.
+
+84
+00:02:57,518 --> 00:02:59,357
+Carry that limit into the results.
+
+85
+00:02:59,637 --> 00:03:01,962
+Next time we'll measure how much the correction
+
+86
+00:03:01,962 --> 00:03:02,852
+changes the trend.
+

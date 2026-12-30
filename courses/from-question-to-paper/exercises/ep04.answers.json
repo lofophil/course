@@ -1,0 +1,40 @@
+{
+  "answers": [
+    {
+      "id": "Q1",
+      "answer": "Keep both originals read-only. Follow protocol.json and write new files to 02_Processed_Data/. Before and after the run, compare each raw file's SHA-256 checksum with its entry in download_log.json.",
+      "why": "The log gives you a reference from before processing. A match checks file contents. You still need to check how the script interpreted those contents.",
+      "shot": "s06"
+    },
+    {
+      "id": "Q2",
+      "answer": "1998-07-03. Mark -9999.0 as missing and leave the gap unfilled. Convert 95.0 °F to 35 °C.",
+      "why": "The old file gives the day first. Flag missing codes before converting valid temperatures or taking averages. The conversion gives (95 − 32) × 5/9 = 35.",
+      "shot": "s16"
+    },
+    {
+      "id": "Q3",
+      "answer": "C",
+      "why": "A day can move to another month within the same year. In the old record, July's hot-day count fell from 134 to 92 under the wrong reading while the annual trends matched.",
+      "shot": "s12"
+    },
+    {
+      "id": "Q4",
+      "answer": "Use the 358 valid same-day pairs from 2005 to estimate the average of new minus old. Fix that estimate, then check it on the 359 valid pairs from 2006.",
+      "why": "A valid pair has both readings for the same date. Nothing from 2006 helps choose or adjust the estimate being checked.",
+      "shot": "s23"
+    },
+    {
+      "id": "Q5",
+      "answer": "False",
+      "why": "The test year influenced the choice of method. That is data leakage even though the arithmetic for each estimate used only 2005.",
+      "shot": "s22"
+    },
+    {
+      "id": "Q6",
+      "answer": "Source: Port Solvane station simulation, make_data.py, seed 20261228. Version and publication licence: not verified. Each file has 7,670 rows. Flag -9999.0 as missing and leave gaps unfilled (old 88 days, new 80). Convert valid old readings to °C and keep new readings in °C. Read old dates day first, standardize both files to YYYY-MM-DD and pair valid readings by date. Estimate bias in 2005 (358 pairs) and check it in 2006 (359 pairs). One station cannot represent the whole city.",
+      "why": "The card lets another researcher trace the inputs, reconstruct the processing and see what was left out. The station limit prevents a citywide claim.",
+      "shot": "s28"
+    }
+  ]
+}

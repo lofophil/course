@@ -1,0 +1,356 @@
+1
+00:00:00,250 --> 00:00:03,066
+I asked AI how climate change affects my city
+
+2
+00:00:03,066 --> 00:00:04,229
+and got nine pages.
+
+3
+00:00:04,509 --> 00:00:06,002
+Why can't I check a single line?
+
+4
+00:00:06,610 --> 00:00:07,824
+This is Port Solvane
+
+5
+00:00:07,824 --> 00:00:09,789
+a city we made up for this course.
+
+6
+00:00:10,069 --> 00:00:13,195
+Ethan has noticed more hot days at its weather station.
+
+7
+00:00:13,810 --> 00:00:16,392
+Because it never says which station, which years
+
+8
+00:00:16,392 --> 00:00:17,551
+or compared with what.
+
+9
+00:00:18,170 --> 00:00:19,964
+Easy. I'll write a longer, better prompt!
+
+10
+00:00:20,570 --> 00:00:22,730
+A better prompt won't fix a vague topic.
+
+11
+00:00:23,010 --> 00:00:25,223
+What result would prove your nine pages wrong?
+
+12
+00:00:25,850 --> 00:00:26,797
+Um, nothing could.
+
+13
+00:00:27,077 --> 00:00:28,883
+They just say that climate change matters.
+
+14
+00:00:29,490 --> 00:00:31,576
+A question you can test names four things.
+
+15
+00:00:31,856 --> 00:00:33,740
+The place, the period, what you compare
+
+16
+00:00:33,740 --> 00:00:35,200
+and what would prove you wrong.
+
+17
+00:00:35,480 --> 00:00:37,188
+Ethan's topic names none of them.
+
+18
+00:00:37,810 --> 00:00:42,088
+Okay. The Port Solvane station, 1986 to 2025.
+
+19
+00:00:42,368 --> 00:00:44,392
+Did the number of hot days per year increase?
+
+20
+00:00:45,010 --> 00:00:45,644
+Much better!
+
+21
+00:00:45,644 --> 00:00:47,808
+But that station changed its thermometer.
+
+22
+00:00:48,088 --> 00:00:49,832
+What if the new one simply reads higher?
+
+23
+00:00:50,450 --> 00:00:52,767
+Then some of my extra hot days could come from the
+
+24
+00:00:52,767 --> 00:00:53,277
+instrument!
+
+25
+00:00:53,890 --> 00:00:55,430
+So here is the main question.
+
+26
+00:00:55,710 --> 00:00:59,186
+After removing the effect of the new thermometer
+
+27
+00:00:59,186 --> 00:01:02,450
+did hot days per year at this station increase
+
+28
+00:01:02,450 --> 00:01:03,727
+from 1986 to 2025?
+
+29
+00:01:04,007 --> 00:01:08,704
+Both thermometers ran side by side in 2005 and 2006.
+
+30
+00:01:08,984 --> 00:01:10,676
+That gives us three sub-questions.
+
+31
+00:01:10,956 --> 00:01:12,150
+How far apart are they?
+
+32
+00:01:12,430 --> 00:01:14,560
+How much does the correction change the trend?
+
+33
+00:01:14,840 --> 00:01:16,319
+And is there still an increase?
+
+34
+00:01:16,930 --> 00:01:18,543
+Only three? I have eleven more!
+
+35
+00:01:19,170 --> 00:01:20,038
+Three at most.
+
+36
+00:01:20,318 --> 00:01:22,737
+If it doesn't help answer the main question, cut it.
+
+37
+00:01:23,370 --> 00:01:24,469
+Now my hypothesis.
+
+38
+00:01:24,749 --> 00:01:26,558
+The new thermometer may have some effect.
+
+39
+00:01:27,170 --> 00:01:30,144
+A hypothesis is a claim that a result can prove wrong.
+
+40
+00:01:30,424 --> 00:01:32,085
+Which result would prove yours wrong?
+
+41
+00:01:32,690 --> 00:01:34,574
+May have some effect? I can never lose!
+
+42
+00:01:34,854 --> 00:01:35,098
+Okay:
+
+43
+00:01:35,098 --> 00:01:37,542
+the new thermometer reads higher than the old one.
+
+44
+00:01:38,170 --> 00:01:39,401
+Now write the second half:
+
+45
+00:01:39,401 --> 00:01:40,631
+what would prove it wrong.
+
+46
+00:01:40,911 --> 00:01:43,432
+HY1: the new thermometer reads higher.
+
+47
+00:01:43,712 --> 00:01:46,821
+Wrong if the average gap is clearly below 0.2
+
+48
+00:01:46,821 --> 00:01:47,926
+degrees Celsius.
+
+49
+00:01:48,206 --> 00:01:51,462
+HY2: hot days still increase after the correction.
+
+50
+00:01:51,742 --> 00:01:53,286
+Wrong if they clearly decrease.
+
+51
+00:01:53,566 --> 00:01:56,209
+HY3: the gap is larger on hot days.
+
+52
+00:01:56,489 --> 00:02:00,161
+Wrong if the extra gap is clearly below 0.2 degrees.
+
+53
+00:02:00,770 --> 00:02:02,656
+And if the result isn't clear either way?
+
+54
+00:02:03,290 --> 00:02:04,195
+Great question!
+
+55
+00:02:04,475 --> 00:02:06,412
+Then we say insufficient evidence.
+
+56
+00:02:06,692 --> 00:02:09,075
+We'll fix that rule before we see any result.
+
+57
+00:02:09,690 --> 00:02:11,682
+Where can I see how real projects do this?
+
+58
+00:02:12,290 --> 00:02:15,143
+In a repository, an online folder of files.
+
+59
+00:02:15,770 --> 00:02:16,382
+On GitHub
+
+60
+00:02:16,382 --> 00:02:19,015
+the research repository holds the workflow.
+
+61
+00:02:19,295 --> 00:02:22,031
+Begin with Getting Started, then open templates.
+
+62
+00:02:22,311 --> 00:02:25,571
+The course repository is for handouts and exercises.
+
+63
+00:02:25,851 --> 00:02:28,236
+And the OzAtlas website has Research
+
+64
+00:02:28,236 --> 00:02:29,397
+Tools and Courses.
+
+65
+00:02:30,010 --> 00:02:33,224
+Now open a real project in the research repository.
+
+66
+00:02:33,504 --> 00:02:36,251
+Its third hypothesis is about map resolution.
+
+67
+00:02:36,531 --> 00:02:39,251
+Right beside it is the result that would reject it.
+
+68
+00:02:39,890 --> 00:02:41,485
+Can I just copy that into my card?
+
+69
+00:02:42,090 --> 00:02:43,643
+No, all rights are reserved.
+
+70
+00:02:43,923 --> 00:02:45,770
+Learn the pattern, then write your own.
+
+71
+00:02:46,370 --> 00:02:48,340
+So could AI just pick the question for me?
+
+72
+00:02:48,970 --> 00:02:50,581
+It can suggest better wording.
+
+73
+00:02:50,861 --> 00:02:52,015
+But you bring the topic
+
+74
+00:02:52,015 --> 00:02:53,362
+and you choose the question.
+
+75
+00:02:53,642 --> 00:02:55,003
+Your name is on the paper.
+
+76
+00:02:55,610 --> 00:02:57,861
+My question card is full, so now I check it.
+
+77
+00:02:58,490 --> 00:03:00,538
+Are the place, period and comparison named?
+
+78
+00:03:00,818 --> 00:03:02,614
+Are there three sub-questions or fewer?
+
+79
+00:03:02,894 --> 00:03:05,100
+Does every hypothesis have a result that would
+
+80
+00:03:05,100 --> 00:03:05,820
+prove it wrong?
+
+81
+00:03:06,100 --> 00:03:08,234
+If any answer is no, I rewrite the question.
+
+82
+00:03:08,850 --> 00:03:11,377
+Your turn. Fill in one card for your own topic.
+
+83
+00:03:11,657 --> 00:03:13,067
+The hardest line comes last:
+
+84
+00:03:13,067 --> 00:03:14,427
+what would prove you wrong?
+
+85
+00:03:15,050 --> 00:03:16,987
+One question, and three ways to be wrong!
+
+86
+00:03:17,267 --> 00:03:18,578
+Let's calculate it right now.
+
+87
+00:03:19,210 --> 00:03:19,924
+Not yet.
+
+88
+00:03:20,204 --> 00:03:20,751
+Next time
+
+89
+00:03:20,751 --> 00:03:23,320
+we write the plan before we look at any result.
+

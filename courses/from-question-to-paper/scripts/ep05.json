@@ -1,0 +1,186 @@
+{
+  "id": "ep05",
+  "title": "Borrow a Method, Test It First",
+  "lexicon": {
+    "AI": "A I",
+    "DOI": "D O I",
+    "Solvane": "Sol vane",
+    "GitHub": "Git Hub",
+    "Meteorological": "mee tee uh ruh LOJ ih kul"
+  },
+  "chapters": [
+    {
+      "title": "One Fix for Every Day?",
+      "shots": [
+        {
+          "id": "s01", "kind": "talk", "who": "ethan", "set": "hall",
+          "say": ["The AI found a formula.", "Can I fix every reading now?"],
+          "show": "观测大厅中近景。Ethan 身后的弧屏只有蓝色地球。他朝画右的 Claire 探身，等她点头就要开始。"
+        },
+        {
+          "id": "s02", "kind": "board", "who": "claire",
+          "say": ["Imagine this at the Port Solvane station.", "Both thermometers agree in winter, but in summer the new one reads higher."],
+          "show": "第1句用样片的程序地图在4秒内从地球推近到虚构城市，目标框落在气象站，保留经纬网、比例尺、指北针和高程色标。第2句切成明确标为假设的两格示意图，冬季两枚温度计等高，说到 in summer 时夏季格的新表升高。只示意关系，不画测量值。模拟标注用于各教学画面，s07 前两句和 s23 除外。素材依据 S20。",
+          "text": ["(a) Study area", "Port Solvane", "Weather station", "Elevation (m)", "Illustration", "(b) What if?", "Winter", "Summer", "Old thermometer", "New thermometer", "Teaching example, simulated data"]
+        },
+        {
+          "id": "s03", "kind": "talk", "who": "ethan", "set": "hall",
+          "say": ["I'd subtract the average gap all year.", "Wait, that would make winter too cold."],
+          "show": "Ethan 近景。前句答得很快，后句看回画右，眉头收起，自己叫停。"
+        },
+        {
+          "id": "s04", "kind": "talk", "who": "claire", "set": "hall",
+          "say": ["And leave summer too warm.", "Which page says to use one average all year?"],
+          "show": "反打 Claire，视线朝画左。她接完后半个推论，略微偏头等他指出出处。"
+        },
+        {
+          "id": "s05", "kind": "talk", "who": "ethan", "set": "hall",
+          "say": ["I have a link to a paper.", "I haven't actually seen the formula."],
+          "show": "Ethan 半身，身体从前倾慢慢站直，承认自己只看了推荐。"
+        }
+      ]
+    },
+    {
+      "title": "Read Past the Formula",
+      "shots": [
+        {
+          "id": "s06", "kind": "talk", "who": "claire", "set": "lab",
+          "say": ["AI can invent references.", "Follow each paper's permanent identifier, its DOI.", "Check the title and find the formula inside."],
+          "show": "切玻璃实验室。Claire 在空长桌右端，视线朝画左。说到最后一句时语速放缓。背景屏只有云。依据 S18。"
+        },
+        {
+          "id": "s07", "kind": "board", "who": "ethan",
+          "say": ["I've only checked the title and abstract.", "The formula is not verified.", "The World Meteorological Organization's guide gives a daily gap.", "It's new minus old."],
+          "show": "第1、2句重绘 S16 的论文题名、DOI 和核实范围，不把公式归给这篇论文，此时不出现模拟数据标注。第3句切换至 S17，标明纸本页码，展开课程方法表一行的前三项，模拟数据标注此时才出现。第4句在公式下对齐新旧日最高温、差值与单位，同日位置上下对齐。只排自己的表，不截原文。",
+          "text": ["(a) Paper check", "A daily homogenized temperature data set for Australia", "Trewin (2013)", "DOI 10.1002/joc.3530", "Abstract checked", "Formula: not verified", "(b) Method table", "Source", "WMO-No. 1245 (2020) · §2.4.5 · p. 19", "Formula", "D(t) = X(t) − Y(t)", "Variables and units", "t = day", "X = new maximum (°C)", "Y = old reference maximum (°C)", "D = gap (°C)", "Teaching example, simulated data"]
+        },
+        {
+          "id": "s08", "kind": "talk", "who": "claire", "set": "lab",
+          "say": ["Could I use yesterday's old reading if today's is missing?"],
+          "show": "Claire 近景，朝画左挑眉，把一个看似省事的补法抛给 Ethan。"
+        },
+        {
+          "id": "s09", "kind": "talk", "who": "ethan", "set": "lab",
+          "say": ["Then you'd mix in a change in the weather.", "I'd skip that pair."],
+          "show": "Ethan 反打，轻轻摇头，第二句回答得很肯定。"
+        },
+        {
+          "id": "s10", "kind": "board", "who": "claire",
+          "say": ["Check for same-day pairs.", "This approach also calls for roughly bell-shaped temperature data.", "We assume the old setup represents earlier conditions.", "One annual correction can miss seasonal changes."],
+          "show": "延续同一行的另三项，S17 纸本页码随项显示。第1、2句框出适用条件，差值用减法，变量分布用无数据的钟形示意图解释。第3句框出需要相信的前提。第4句框移到局限，重现开场冬季与夏季的假想温度计。只用目标框引导。",
+          "text": ["(c) Method table · same row", "Conditions", "Same-day parallel readings", "Additive difference", "Roughly normal temperatures", "Illustration", "Assumption", "Old setup represents earlier conditions", "Limit", "One annual adjustment can miss seasonal shifts", "Winter", "Summer", "WMO-No. 1245 · §§2.1, 2.4, 2.4.5, 2.6 · pp. 10, 16, 19, 21", "Teaching example, simulated data"]
+        },
+        {
+          "id": "s11", "kind": "talk", "who": "ethan", "set": "lab",
+          "say": ["So the guide gives me a daily gap.", "Using one average for every day was my shortcut."],
+          "show": "Ethan 中近景，朝画右。说到自己加上的那一步时露出一点不好意思的笑。"
+        }
+      ]
+    },
+    {
+      "title": "Keep a Comparison",
+      "shots": [
+        {
+          "id": "s12", "kind": "talk", "who": "claire", "set": "lab",
+          "say": ["Let's test it.", "What will you compare the corrected record with?"],
+          "show": "Claire 微笑着接受这个提议，随即追问。镜头略拉宽，露出空桌边沿。"
+        },
+        {
+          "id": "s13", "kind": "talk", "who": "ethan", "set": "lab",
+          "say": ["Keep the simplest comparison.", "Join the records as they are and count hot days each year.", "That's our baseline."],
+          "show": "Ethan 从桌边抬起目光，想到可以保留一份对照，最后一句轻轻点头。"
+        },
+        {
+          "id": "s14", "kind": "board", "who": "claire",
+          "say": ["Check the protocol and data card.", "The average gap between thermometers is our bias.", "Estimate it from first-year pairs alone.", "Reserve year two for checking.", "After the switch, subtract that bias from new readings."],
+          "show": "第1句并列方案和数据卡，展开同一时间轴上的两条记录。第2至4句放大并行期，2005 年有效配对连到平均式，2006 年只连到检查格。第5句回到两条记录，上方基线不校正，下方仅在 2007 年起的新表段标校正式。两条均按同一阈值计数。明确标为课程简化，依据 S20，不出现计算结果。",
+          "text": ["(a) protocol.json + data_card.md", "Year", "Old · 1986–2006", "New · 2007–2025", "(b) Both thermometers", "2005 · Estimate", "2006 · Check only", "Course simplification", "b = mean(T_new − T_old)", "Daily maxima and bias in °C", "(c) Baseline · no correction", "Corrected · from 2007", "T_corrected = T_new − b", "Count days with a maximum ≥ 35.0 °C each year", "Teaching example, simulated data"]
+        },
+        {
+          "id": "s15", "kind": "talk", "who": "ethan", "set": "lab",
+          "say": ["We're trusting one year to stand for all the others.", "What if that year was unusual?"],
+          "show": "Ethan 近景，笑意收住，目光转向画右，主动指出估计年份的局限。"
+        },
+        {
+          "id": "s16", "kind": "talk", "who": "claire", "set": "lab",
+          "say": ["That could mislead us.", "We're assuming a steady gap across years and temperatures.", "How would you test the code?"],
+          "show": "Claire 肯定他的担心，最后一句略向前倾，希望他想出不用主数据的办法。"
+        },
+        {
+          "id": "s17", "kind": "talk", "who": "ethan", "set": "lab",
+          "say": ["I could peek at the sealed answer.", "Wait, let's simulate a separate sample with a known gap."],
+          "show": "Ethan 朝画右试探，随即自己摇头，想到替代方案后眉眼舒展。全程没有打开任何东西。"
+        }
+      ]
+    },
+    {
+      "title": "Try to Break the Shortcut",
+      "shots": [
+        {
+          "id": "s18", "kind": "board", "who": "claire",
+          "say": ["That small trial is a pilot.", "We set a steady gap of half a degree Celsius.", "What should we get?", {"pause": 1.5}, "We got zero point four nine degrees.", "That's pretty close."],
+          "show": "第1句标出另用种子的独立试跑，只读取 S20 已运行的 demos.py 对应 out/demos.json 的 pilot_constant。第2句亮出 2001 年配对数和设定值。第3句后留空让观众预判，第4句展开估计值，第5句保留对照，均为两位小数。不填造通过阈值。",
+          "text": ["(a) Separate pilot · constant gap", "demos.py → out/demos.json", "pilot_constant", "2001 · 365 pairs", "Known gap", "0.50 °C", "Estimated bias", "0.49 °C", "Teaching example, simulated data"]
+        },
+        {
+          "id": "s19", "kind": "talk", "who": "ethan", "set": "lab",
+          "say": ["You gave my shortcut exactly what it wanted.", "Make the gap grow with the heat."],
+          "show": "Ethan 近景，带笑提出挑战，重音落在最后的热天上。"
+        },
+        {
+          "id": "s20", "kind": "board", "who": "claire",
+          "say": ["We still get an average.", "But on hot days, corrected readings still average three quarters of a degree above the old ones.", "That's just four days."],
+          "show": "第1句只显 S20 同一试跑记录的 pilot_grows_with_heat 平均偏差。第2句展开次年高温日的校正后差值定义，明确方向，再显带正号的均值。第3句框住样本量，仅作示意。用数值表，不虚构单日点或主研究结果。",
+          "text": ["(b) Separate pilot · gap grows with heat", "pilot_grows_with_heat", "2001 · Estimated bias", "0.45 °C", "2002 · Hot days", "Mean of corrected minus old", "+0.75 °C", "n = 4 days · Illustration only", "Teaching example, simulated data"]
+        },
+        {
+          "id": "s21", "kind": "talk", "who": "ethan", "set": "lab",
+          "say": ["So I could get the same answer every run and still leave summer too warm."],
+          "show": "Ethan 同开场近景，收起得意，想起夏季的反例，向画右确认。"
+        },
+        {
+          "id": "s22", "kind": "talk", "who": "claire", "set": "lab",
+          "say": ["A match only tells us the calculation is repeatable.", "Even a successful pilot only covers the cases we tried."],
+          "show": "Claire 中近景，先点头，再平静地给试跑划定范围。"
+        }
+      ]
+    },
+    {
+      "title": "Open the Files and Check Your Row",
+      "shots": [
+        {
+          "id": "s23", "kind": "board", "who": "ethan",
+          "say": ["On GitHub, the literature template guides AI through the review.", "The method template covers coding and testing.", "Here's the real project's pilot folder."],
+          "show": "在同一仓库根目录下重绘两个分支。第1句打开英文 04_literature.md，第2句切换到 07_method.md，各只显示文件名与自拟用途，底部署名常驻。第3句从仓库根展开案例 B 的 pilot 目录，定位 check_truth.py，仅展示路径，不展示源码、姓名或结果。本镜是真实仓库，不加模拟数据标注。依据 S2、S3、S24。",
+          "text": ["github.com/lofophil/research", "(a) AI_Workflow/06_AI_Paper/templates/", "04_literature.md", "AI extracts the method", "07_method.md", "Write code and run a pilot", "(b) Case B · View only", "projects/05_C_Factor/code/R-20261220-225634/experiments/pilot/", "check_truth.py", "AI Paper by lofophil, https://github.com/lofophil/research", "Templates · CC BY 4.0"]
+        },
+        {
+          "id": "s24", "kind": "talk", "who": "claire", "set": "deck",
+          "say": ["Before you run it, what will you check yourself?"],
+          "show": "夜晚观景台，Claire 身后虚化的气象站与城市灯光入画。她侧身望向画左的 Ethan。"
+        },
+        {
+          "id": "s25", "kind": "talk", "who": "ethan", "set": "deck",
+          "say": ["Check what AI extracted against the original.", "Keep the baseline.", "Test the code AI wrote on separate data."],
+          "show": "Ethan 中近景，面向画右，逐项回应，最后强调样本要分开。"
+        },
+        {
+          "id": "s26", "kind": "talk", "who": "claire", "set": "deck",
+          "say": ["If the program misses the known answer, stop.", "Revisit the method or fix the code, then try again."],
+          "show": "Claire 近景，语气明确，轻轻摇头表示不进入正式实验。"
+        },
+        {
+          "id": "s27", "kind": "talk", "who": "ethan", "set": "deck",
+          "say": ["Pick a paper from your field.", "Fill in one row.", "Which assumption would you challenge first?"],
+          "show": "Ethan 转向镜头，像邀请同学接着出题一样发问，留下思考空间。"
+        },
+        {
+          "id": "s28", "kind": "board", "who": "claire",
+          "say": ["Keep the method table and pilot record together.", "This correction still assumes a steady gap.", "Carry that limit into the results.", "Next time we'll measure how much the correction changes the trend."],
+          "show": "第1句将产出排成论文图版。左列收拢模板 04 的三个文件，中列放课程自制工作表及六个列名，右列列出代码和试跑记录。第2句在右列 pilot.md 下显出局限一行，第3句用目标框框住这一行。第4句框住右列交接给正式实验。工作表不列为仓库模板产物，依据 S2、S20。",
+          "text": ["(a) Literature", "review.md", "references.bib", "evidence_matrix.csv", "(b) Course worksheet only", "method_table.csv", "Formula", "Variables and units", "Conditions", "Assumptions", "Limits", "Source", "(c) Method and pilot", "Code", "pilot.md", "Limit: assumes a steady gap", "Next · Full comparison", "Teaching example, simulated data"]
+        }
+      ]
+    }
+  ]
+}

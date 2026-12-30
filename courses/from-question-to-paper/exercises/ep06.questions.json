@@ -1,0 +1,57 @@
+{
+  "questions": [
+    {
+      "id": "Q1",
+      "objective": "O13",
+      "type": "short",
+      "question": "A colleague writes, “The corrected trend was positive.” Replace that sentence with a numerical report for Port Solvane that another researcher could check.",
+      "options": []
+    },
+    {
+      "id": "Q2",
+      "objective": "O13",
+      "type": "choice",
+      "question": "What does the 95% in a 95% confidence interval describe?",
+      "options": [
+        "A. The fraction of annual counts inside the interval",
+        "B. How often intervals built this way would cover the true trend across repeated studies",
+        "C. The probability that the true trend falls inside this particular interval"
+      ]
+    },
+    {
+      "id": "Q3",
+      "objective": "O14",
+      "type": "short",
+      "question": "For HY1 the estimated mean difference was 0.8166 °C, with a 95% interval of 0.7864 to 0.8468 °C. The plan set the line at 0.2 °C. Give the verdict and justify it.",
+      "options": []
+    },
+    {
+      "id": "Q4",
+      "objective": "O14",
+      "type": "short",
+      "question": "For HY2, the corrected trend has a 95% interval of −1.02 to 2.21 hot days per decade. Apply the planned rule and explain what remains possible.",
+      "options": []
+    },
+    {
+      "id": "Q5",
+      "objective": "O14",
+      "type": "short",
+      "question": "For HY3, the extra gap on hot days has a 95% interval of −0.1851 to 0.0433 °C. The decision line is 0.2 °C. What verdict follows, and could a small positive difference still fit?",
+      "options": []
+    },
+    {
+      "id": "Q6",
+      "objective": "O13",
+      "type": "short",
+      "question": "What do the two trend estimates of 0.85 and 0.60 days per decade tell you about the correction? How should you label them in a report?",
+      "options": []
+    },
+    {
+      "id": "Q7",
+      "objective": "O14",
+      "type": "short",
+      "question": "After seeing the results, Ethan tries a 34 °C cutoff. How should he report that analysis alongside the one using 35 °C?",
+      "options": []
+    }
+  ]
+}

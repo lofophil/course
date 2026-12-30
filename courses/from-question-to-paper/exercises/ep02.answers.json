@@ -1,0 +1,46 @@
+{
+  "answers": [
+    {
+      "id": "Q1",
+      "answer": "Report both the uncorrected and corrected trends in days per decade. Find both entries, trend_spliced and trend_corrected, in results.json. Check that analysis.md states days per decade.",
+      "why": "This names the required work, the evidence files and what to look for in each one. The entries are in results.json, and the units are in analysis.md. Either direction of change can pass the check.",
+      "shot": "s23"
+    },
+    {
+      "id": "Q2",
+      "answer": "Report a 95% confidence interval for each trend. Check results.json for a lower and an upper limit for each interval.",
+      "why": "A reviewer can identify an incomplete interval even if both trend estimates are present.",
+      "shot": "s29"
+    },
+    {
+      "id": "Q3",
+      "answer": "C. Complete both checks before asking AI to draft the plan for human review.",
+      "why": "The literature scan and source check can run together. The plan uses both files, and a person must approve it before the next pair of tasks begins.",
+      "shot": "s10"
+    },
+    {
+      "id": "Q4",
+      "answer": "Save it in protocol.json before seeing any results. Count days with a daily maximum of at least 35.0 °C. Measure the trend in corrected annual counts in days per decade. Compare its entire 95% confidence interval with zero. Use supported if entirely above, rejected if entirely below, and insufficient evidence if it includes zero.",
+      "why": "The daily cutoff determines which days count. Zero is the dividing line for the trend. Saving the rule before seeing the graph prevents choosing a test to suit the result.",
+      "shot": "s21"
+    },
+    {
+      "id": "Q5",
+      "answer": "Insufficient evidence. The interval includes zero at its lower endpoint.",
+      "why": "The whole interval must lie above zero for support. A positive estimate alone still leaves no change compatible with this interval.",
+      "shot": "s21"
+    },
+    {
+      "id": "Q6",
+      "answer": "Return the plan to step 03. No result can count against this hypothesis. Specify a result that would rule it out and resubmit before starting the analysis.",
+      "why": "A completed form can still leave the hypothesis impossible to test. The reviewer records what needs to change.",
+      "shot": "s30"
+    },
+    {
+      "id": "Q7",
+      "answer": "Approve the revised plan. Every criterion can be checked, and the rules already specify what would count against the hypothesis.",
+      "why": "The revision meets the checklist. A human can approve the plan without knowing which verdict the experiment will yield.",
+      "shot": "s30"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "answers": [
+    {
+      "id": "Q1",
+      "answer": "(a) Result. (b) Interpretation. (c) Speculation.",
+      "why": "The estimate and interval report the measurement. The second sentence explains what the interval allows us to say. The third proposes a cause the study never tested.",
+      "shot": "s18"
+    },
+    {
+      "id": "Q2",
+      "answer": "Claim — We cannot confirm an increase in hot days at this station after correction. Type — Interpretation. File — 08_Results/hot-days/experiments/results.json. Key — trend_corrected.ci. Limit — An increase remains possible.",
+      "why": "The interval includes zero and extends in both directions. It supports a statement about uncertainty. It cannot establish that the count stayed flat.",
+      "shot": "s18"
+    },
+    {
+      "id": "Q3",
+      "answer": "B. It describes the record before correction.",
+      "why": "The value at trend_spliced.value rounds to 3.89. The corrected estimate comes from trend_corrected.value and rounds to 0.60. Both use days per decade.",
+      "shot": "s07"
+    },
+    {
+      "id": "Q4",
+      "answer": "{\"text\":\"0.60\",\"file\":\"08_Results/hot-days/experiments/results.json\",\"key\":\"trend_corrected.value\",\"scale\":1}",
+      "why": "The text preserves both printed decimal places. The file and key locate the estimate. Rounding changes the display while the units stay the same, so the scale is one.",
+      "shot": "s21"
+    },
+    {
+      "id": "Q5",
+      "answer": "−1.02 → trend_corrected.ci.0, 2.21 → trend_corrected.ci.1, 40 → trend_corrected.n. All three use 08_Results/hot-days/experiments/results.json.",
+      "why": "The estimate's key points to a single value. Each end of the interval has its own position, and the year count is a separate item.",
+      "shot": "s21"
+    },
+    {
+      "id": "Q6",
+      "answer": "(a) Return to the manuscript. (b) Return to the experiment.",
+      "why": "The author can remove an unsupported claim by revising the wording. Writing alone cannot supply missing experimental evidence.",
+      "shot": "s27"
+    }
+  ]
+}

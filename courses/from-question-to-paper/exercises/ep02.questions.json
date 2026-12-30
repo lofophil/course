@@ -1,0 +1,52 @@
+{
+  "questions": [
+    {
+      "id": "Q1",
+      "objective": "O3",
+      "type": "short",
+      "question": "In our Port Solvane plan, a draft criterion says, “Compare the trends carefully.” Rewrite this as one acceptance criterion another researcher could verify."
+    },
+    {
+      "id": "Q2",
+      "objective": "O3",
+      "type": "short",
+      "question": "Add a separate acceptance criterion for uncertainty in the two trends."
+    },
+    {
+      "id": "Q3",
+      "objective": "O5",
+      "type": "choice",
+      "question": "Which sequence gets a plan ready for human approval?",
+      "options": [
+        "A. Finish the literature scan, approve the plan, then check the data source.",
+        "B. Run both checks, start the experiment, then send the plan for approval.",
+        "C. Run both checks together, wait for both files, then draft the plan for review.",
+        "D. Draft the plan from the source check alone and ask AI to approve it."
+      ]
+    },
+    {
+      "id": "Q4",
+      "objective": "O4",
+      "type": "short",
+      "question": "Write the protocol entry for testing whether hot days increased after correction at Port Solvane. Include when you would save it."
+    },
+    {
+      "id": "Q5",
+      "objective": "O4",
+      "type": "short",
+      "question": "In a hypothetical study using our rule, the estimated trend is positive and the lower end of the interval is exactly zero. What verdict applies, and why?"
+    },
+    {
+      "id": "Q6",
+      "objective": "O5",
+      "type": "short",
+      "question": "At Gate 1, a team has filled in every field. Its rule treats an increase, a decrease and no change as support for the same hypothesis. Write your decision and a reason for the team."
+    },
+    {
+      "id": "Q7",
+      "objective": "O5",
+      "type": "short",
+      "question": "The revised plan has both preliminary checks, one clear goal and a feasible method. Each criterion names its evidence and check. The protocol fixes the measure, cutoff and all three verdicts before analysis. Write your Gate 1 decision and reason."
+    }
+  ]
+}

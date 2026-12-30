@@ -1,0 +1,52 @@
+{
+  "answers": [
+    {
+      "id": "Q1",
+      "answer": "B. Ask an independent reviewer to trace the dates.",
+      "why": "The shifted copy produced matching runs. Someone who did not make it can compare the pairs with the original dates. Even that review can miss other errors.",
+      "shot": "s05"
+    },
+    {
+      "id": "Q2",
+      "answer": "Use the reference and number check. Print 0.60. Does the cited study actually support the claim? Independent review of the paper answers it.",
+      "why": "At the printed precision, 0.5957 rounds to 0.60. A matching title and DOI identify a study. The Australian study still cannot confirm a trend at the fictional station. An independent reviewer compares what the study found with what the draft claims.",
+      "shot": "s12"
+    },
+    {
+      "id": "Q3",
+      "answer": "The next check found two issues. Check the revised draft again. After correction, everything matched.",
+      "why": "The report described the version that was checked. A later edit could change a number or citation.",
+      "shot": "s20"
+    },
+    {
+      "id": "Q4",
+      "answer": "Return to step 08, the experiment. Fix the dates and recalculate before reviewing the results again.",
+      "why": "The shift changed the estimate and the decision about the increase. Editing the paper alone would leave the faulty calculation in place.",
+      "shot": "s18"
+    },
+    {
+      "id": "Q5",
+      "answer": "Return to step 11, the manuscript. Remove or rewrite the unsupported claim and check the revised paper again.",
+      "why": "The problem is how the source is used. The calculation can stand, so this goes to the manuscript.",
+      "shot": "s18"
+    },
+    {
+      "id": "Q6",
+      "answer": "Accept. The paper follows the agreed rule and reports the uncertainty. Keep the verdict of insufficient evidence.",
+      "why": "Every requirement is met, including the date pairs and the traced estimate. A real increase in the simulation can fit the interval even when the station record cannot confirm it. The hidden answer adds nothing to the evidence available in that record.",
+      "shot": "s31"
+    },
+    {
+      "id": "Q7",
+      "answer": "AI_Workflow/06_AI_Paper/templates/12_review_paper.md and AI_Workflow/06_AI_Paper/engine/paper_auto.py",
+      "why": "The template assigns the finished paper review. The engine file contains the automated checks. Template 10 is for reviewing results earlier.",
+      "shot": "s36"
+    },
+    {
+      "id": "Q8",
+      "answer": "github.com/lofophil/course → courses/<name>/handout.pdf, and ozatlas.github.io → Courses → AI workflows. Look for From Question to Paper.",
+      "why": "Each course has its own folder, and one PDF covers the whole course. The Courses section groups courses by topic. Confirm this course's folder name once it is online.",
+      "shot": "s38"
+    }
+  ]
+}

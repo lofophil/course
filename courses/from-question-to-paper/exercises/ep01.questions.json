@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "id": "Q1",
+      "objective": "O1",
+      "type": "choice",
+      "question": "Which question names a place, a period and a comparison?",
+      "options": [
+        "A How does heat affect people who live in cities?",
+        "B Did the number of hot days per year at the Port Solvane station increase from 1986 to 2025?",
+        "C What are all the effects of climate change on Port Solvane?",
+        "D Has the weather at the Port Solvane station been unusual recently?"
+      ]
+    },
+    {
+      "id": "Q2",
+      "objective": "O1",
+      "type": "short",
+      "question": "The Port Solvane station changed its thermometer during the record. Why does the main question begin with \"After removing the effect of the new thermometer\"? Answer in one or two sentences."
+    },
+    {
+      "id": "Q3",
+      "objective": "O1",
+      "type": "choice",
+      "question": "A question card has space for only three sub-questions. Which of these deserves a place on the Port Solvane card?",
+      "options": [
+        "A Which city has the best weather stations?",
+        "B How do people in Port Solvane feel about hot weather?",
+        "C How much does the correction change the trend?",
+        "D Who makes the most popular thermometer?"
+      ]
+    },
+    {
+      "id": "Q4",
+      "objective": "O2",
+      "type": "true-false",
+      "question": "\"The new thermometer may have some effect\" is a hypothesis that a result could prove wrong.",
+      "options": ["True", "False"]
+    },
+    {
+      "id": "Q5",
+      "objective": "O2",
+      "type": "choice",
+      "question": "HY2 says that hot days still increase after the correction. Which result would prove HY2 wrong?",
+      "options": [
+        "A The corrected record shows that hot days clearly decrease.",
+        "B The two thermometers show different temperatures.",
+        "C The corrected record does not give a clear answer either way.",
+        "D The number of hot days changes from one year to the next."
+      ]
+    },
+    {
+      "id": "Q6",
+      "objective": "O2",
+      "type": "short",
+      "question": "Fill in the last part of a question card for your own topic. Write one hypothesis, then complete this sentence: \"It is wrong if ...\""
+    }
+  ]
+}

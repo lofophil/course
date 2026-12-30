@@ -1,0 +1,468 @@
+1
+00:00:00,250 --> 00:00:01,180
+The rerun matched!
+
+2
+00:00:01,460 --> 00:00:02,768
+That means we're right, doesn't it?
+
+3
+00:00:03,370 --> 00:00:05,572
+Here's our weather station in Port Solvane.
+
+4
+00:00:05,852 --> 00:00:07,676
+When both thermometers were running
+
+5
+00:00:07,676 --> 00:00:09,499
+which days did your program pair up?
+
+6
+00:00:10,130 --> 00:00:11,286
+The same day, obviously.
+
+7
+00:00:11,566 --> 00:00:12,840
+Wait, did you change something?
+
+8
+00:00:13,450 --> 00:00:16,358
+I made a copy and moved the old dates forward a month.
+
+9
+00:00:16,638 --> 00:00:17,827
+I did it on purpose.
+
+10
+00:00:18,450 --> 00:00:20,554
+I paired July readings with August readings.
+
+11
+00:00:20,834 --> 00:00:21,857
+Both runs matched.
+
+12
+00:00:22,137 --> 00:00:24,605
+That mistake turned insufficient evidence into
+
+13
+00:00:24,605 --> 00:00:25,892
+support for an increase.
+
+14
+00:00:26,530 --> 00:00:28,499
+Reruns check whether the numbers agree.
+
+15
+00:00:28,779 --> 00:00:30,471
+Could the same mistake happen twice?
+
+16
+00:00:31,090 --> 00:00:31,650
+Absolutely
+
+17
+00:00:31,650 --> 00:00:34,143
+so I'd have someone else compare those pairs with
+
+18
+00:00:34,143 --> 00:00:34,855
+the originals.
+
+19
+00:00:35,490 --> 00:00:36,903
+That's independent review.
+
+20
+00:00:37,183 --> 00:00:37,550
+For AI
+
+21
+00:00:37,550 --> 00:00:40,064
+start a fresh session with a reviewer who didn't
+
+22
+00:00:40,064 --> 00:00:40,955
+produce the work.
+
+23
+00:00:41,570 --> 00:00:43,199
+I'd ask about the statistics, too.
+
+24
+00:00:43,479 --> 00:00:45,236
+Did we leave out inconvenient results?
+
+25
+00:00:45,850 --> 00:00:46,577
+Good question
+
+26
+00:00:46,577 --> 00:00:48,757
+though even careful reviewers miss things.
+
+27
+00:00:49,370 --> 00:00:50,754
+The second copy looks fine.
+
+28
+00:00:51,034 --> 00:00:52,819
+I recognize that Australian study.
+
+29
+00:00:53,450 --> 00:00:55,658
+Try our local reference and number check.
+
+30
+00:00:55,938 --> 00:00:57,997
+Compare printed and rounded values.
+
+31
+00:00:58,277 --> 00:01:00,937
+Check the title and identifier, the DOI
+
+32
+00:01:00,937 --> 00:01:02,599
+against our saved record.
+
+33
+00:01:03,210 --> 00:01:04,309
+The digits got swapped.
+
+34
+00:01:04,589 --> 00:01:05,840
+But the reference matches!
+
+35
+00:01:06,450 --> 00:01:07,433
+Read that claim.
+
+36
+00:01:07,713 --> 00:01:09,596
+Where in Australia is Port Solvane?
+
+37
+00:01:10,210 --> 00:01:11,023
+It isn't there.
+
+38
+00:01:11,303 --> 00:01:13,675
+Australian data can't confirm a rise at our
+
+39
+00:01:13,675 --> 00:01:14,668
+fictional station.
+
+40
+00:01:15,290 --> 00:01:18,237
+Software can flag a nonexistent DOI or a
+
+41
+00:01:18,237 --> 00:01:19,490
+mismatched title.
+
+42
+00:01:19,770 --> 00:01:22,300
+An independent reviewer has to judge whether the
+
+43
+00:01:22,300 --> 00:01:23,671
+source supports the claim.
+
+44
+00:01:24,290 --> 00:01:25,176
+I'll fix both.
+
+45
+00:01:25,456 --> 00:01:26,627
+Must we rerun everything?
+
+46
+00:01:27,250 --> 00:01:29,159
+Only if we need new calculations.
+
+47
+00:01:29,439 --> 00:01:31,581
+The date shift goes back to the experiment.
+
+48
+00:01:31,861 --> 00:01:33,772
+These edits belong in the manuscript.
+
+49
+00:01:34,410 --> 00:01:35,980
+Has anyone caught a real month error?
+
+50
+00:01:36,610 --> 00:01:38,422
+In Case B, the rerun matched.
+
+51
+00:01:38,701 --> 00:01:41,247
+Independent review caught a month error and
+
+52
+00:01:41,247 --> 00:01:42,491
+statistical problems.
+
+53
+00:01:42,771 --> 00:01:45,004
+References and numbers matched initially.
+
+54
+00:01:45,284 --> 00:01:47,983
+A second check after revision found two issues.
+
+55
+00:01:48,263 --> 00:01:50,250
+After correction, everything matched.
+
+56
+00:01:50,850 --> 00:01:52,250
+A clean report can go stale.
+
+57
+00:01:52,530 --> 00:01:53,480
+Did they accept it?
+
+58
+00:01:54,090 --> 00:01:55,832
+It's waiting for human acceptance.
+
+59
+00:01:56,112 --> 00:01:57,394
+It hasn't been published.
+
+60
+00:01:58,010 --> 00:02:00,005
+What if two rounds of revisions aren't enough?
+
+61
+00:02:00,610 --> 00:02:01,516
+Find the cause.
+
+62
+00:02:01,796 --> 00:02:03,006
+Still stuck after that?
+
+63
+00:02:03,286 --> 00:02:04,647
+Stop and ask a person.
+
+64
+00:02:05,250 --> 00:02:06,677
+Open these GitHub templates.
+
+65
+00:02:06,957 --> 00:02:09,457
+Review results and rerun the experiment before
+
+66
+00:02:09,457 --> 00:02:10,599
+completing the paper.
+
+67
+00:02:10,879 --> 00:02:13,562
+Then review the paper and check references and numbers.
+
+68
+00:02:14,170 --> 00:02:17,338
+At Gate 2, a person accepts or returns the paper.
+
+69
+00:02:17,618 --> 00:02:18,930
+Would you sign our original?
+
+70
+00:02:19,530 --> 00:02:22,119
+Check each requirement against the files from all
+
+71
+00:02:22,119 --> 00:02:22,911
+seven episodes.
+
+72
+00:02:23,191 --> 00:02:25,035
+Mark it met, unmet, or not verified.
+
+73
+00:02:25,315 --> 00:02:27,143
+Missing evidence means sending it back.
+
+74
+00:02:27,770 --> 00:02:29,653
+Every requirement is marked met.
+
+75
+00:02:29,933 --> 00:02:32,409
+Would you accept it when the interval includes zero?
+
+76
+00:02:33,010 --> 00:02:33,838
+I'd accept it.
+
+77
+00:02:34,118 --> 00:02:36,370
+Dates pair up, and the estimate matches the file.
+
+78
+00:02:36,650 --> 00:02:39,013
+We reported uncertainty and followed our rule.
+
+79
+00:02:39,293 --> 00:02:40,361
+Can we open the answer?
+
+80
+00:02:40,970 --> 00:02:41,746
+Now we can.
+
+81
+00:02:42,026 --> 00:02:43,261
+Hot days increased.
+
+82
+00:02:43,541 --> 00:02:46,676
+The new thermometer read high and exaggerated the rise.
+
+83
+00:02:46,956 --> 00:02:48,583
+The true trend fits our interval.
+
+84
+00:02:49,210 --> 00:02:50,066
+So it was both!
+
+85
+00:02:50,346 --> 00:02:52,984
+But forty years at one station still couldn't settle it.
+
+86
+00:02:53,264 --> 00:02:55,518
+I'll keep the verdict of insufficient evidence.
+
+87
+00:02:56,130 --> 00:02:57,938
+Real studies have no answer key.
+
+88
+00:02:58,218 --> 00:02:59,586
+Authors are responsible.
+
+89
+00:02:59,866 --> 00:03:03,687
+Follow university and journal rules on AI before release.
+
+90
+00:03:04,290 --> 00:03:05,932
+How do I start on my own laptop?
+
+91
+00:03:06,570 --> 00:03:08,886
+Open the research repository on GitHub.
+
+92
+00:03:09,166 --> 00:03:10,237
+Start with this guide.
+
+93
+00:03:10,517 --> 00:03:13,675
+Use English templates on any computer with an AI
+
+94
+00:03:13,675 --> 00:03:17,227
+assistant that reads and writes files and runs Python.
+
+95
+00:03:17,850 --> 00:03:20,338
+I handle downloads, reruns, checks and revisions.
+
+96
+00:03:20,618 --> 00:03:21,622
+What about the program?
+
+97
+00:03:22,250 --> 00:03:24,171
+It automates those steps on Windows.
+
+98
+00:03:24,451 --> 00:03:26,464
+Open this file for reruns and checks.
+
+99
+00:03:26,744 --> 00:03:28,771
+Check whole numbers missing from your list.
+
+100
+00:03:29,051 --> 00:03:30,270
+Software can miss them.
+
+101
+00:03:30,890 --> 00:03:32,212
+Can I reuse those templates?
+
+102
+00:03:32,492 --> 00:03:33,515
+And where's the handout?
+
+103
+00:03:34,130 --> 00:03:35,171
+Yes, with credit.
+
+104
+00:03:35,451 --> 00:03:37,278
+The research project is view only.
+
+105
+00:03:37,558 --> 00:03:38,463
+For the handout
+
+106
+00:03:38,463 --> 00:03:40,613
+open courses in the course repository.
+
+107
+00:03:40,893 --> 00:03:42,968
+One PDF covers the whole course.
+
+108
+00:03:43,248 --> 00:03:44,545
+Videos live elsewhere.
+
+109
+00:03:44,825 --> 00:03:46,970
+OzAtlas offers English and Chinese.
+
+110
+00:03:47,250 --> 00:03:49,167
+Research lists projects and papers.
+
+111
+00:03:49,447 --> 00:03:50,856
+Tools has free downloads.
+
+112
+00:03:51,136 --> 00:03:53,367
+Under Courses, choose AI workflows.
+
+113
+00:03:53,970 --> 00:03:55,970
+Matching runs can't prove the method works.
+
+114
+00:03:56,250 --> 00:03:58,007
+Before you celebrate, check your dates.
+
+115
+00:03:58,610 --> 00:04:01,168
+Trace one claim from your draft to its evidence.
+
+116
+00:04:01,448 --> 00:04:03,099
+Write your decision and reasons.
+
+117
+00:04:03,379 --> 00:04:04,792
+If it goes back, say where.
+

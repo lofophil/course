@@ -1,0 +1,130 @@
+{
+  "id": "ep01",
+  "shots": [
+    {
+      "id": "s01", "size": "medium shot",
+      "frame": "Eye-level medium shot, framed from the waist up. ethan stands on the open floor in the middle of the hall; the only desk is the small pale-grey one far behind him, below the screen, as in the picture. He is framed just left of the centre of the picture, chest turned three-quarters towards the right side of the picture, face in clear three-quarter view, eyes looking out past the right edge. Eyebrows raised, bright excited smile; both hands empty, the right one held open at waist height. The glowing Earth on the curved wall is soft and out of focus behind him. Bright soft light from above the camera on his face, cool blue rim light from behind. Only ethan is in the picture, with nobody and nothing in front of him.",
+      "motion": "ethan talks with excitement, then his eyebrows draw together in a puzzled frown and he turns his open hand palm up once. He tilts his head slightly. Slow push-in."
+    },
+    {
+      "id": "s03", "size": "medium close-up",
+      "frame": "Eye-level medium close-up, framed from mid-chest up. claire stands just right of the centre of the picture, chest turned three-quarters towards the left side of the picture, face in clear three-quarter view, eyes looking out past the left edge. Gentle, attentive expression; arms relaxed below the picture. Behind her the blue Earth on the curved wall and one slim warm orange lamp are soft and out of focus; the left side of the picture shows only the empty blurred hall. Bright soft light from above the camera on her face, cool teal rim light on her hair. Only claire is in the picture.",
+      "motion": "claire talks calmly and gives three small, separate nods while she lists three things. Her eyes stay on the same point past the left edge. Static camera."
+    },
+    {
+      "id": "s04", "size": "medium shot",
+      "frame": "Eye-level medium shot, framed from the waist up. ethan stands on the open floor in the middle of the hall; the only desk is the small pale-grey one far behind him, below the screen, as in the picture. He is framed just left of the centre of the picture, chest turned three-quarters towards the right side of the picture, face in clear three-quarter view, eyes looking out past the right edge. Eyes wide and bright with a new idea, a quick confident grin; both hands empty and loosely raised at waist height. Behind him, the screen shows only the Earth and a few stars, soft and out of focus. Bright soft light from above the camera on his face, cool blue rim light from behind. Only ethan is in the picture, with nobody and nothing in front of him.",
+      "motion": "ethan leans forward from the waist as he talks, eager to start. He gives one quick nod. Static camera."
+    },
+    {
+      "id": "s05", "size": "medium close-up",
+      "frame": "Eye-level medium close-up, framed from the upper chest up. claire stands just right of the centre of the picture, chest turned three-quarters towards the left side of the picture, face in clear three-quarter view, eyes looking out past the left edge. Amused, friendly smile; arms relaxed below the picture. Behind her the blue Earth on the curved wall is a soft glow, out of focus; the left side of the picture shows only the empty blurred hall. Bright soft light from above the camera on her face, cool teal rim light on her hair. Only claire is in the picture.",
+      "motion": "claire shakes her head once with a smile while she talks, then the smile fades into a serious, questioning look and she holds still, waiting for an answer. Slow push-in."
+    },
+    {
+      "id": "s06", "size": "close-up",
+      "frame": "Eye-level close-up, framed from the collarbones up with a little space above the hair. ethan is just left of the centre of the picture, shoulders turned three-quarters towards the right side of the picture, face in clear three-quarter view, eyes looking out past the right edge. Lips slightly parted, caught without an answer, eyebrows a little raised. The blue Earth on the curved wall is a soft glow, out of focus behind him. Bright soft light from above the camera on his face, cool blue rim light on his hair. Only ethan is in the picture.",
+      "motion": "ethan hesitates and looks down for a moment, then looks back past the right edge and talks with a small embarrassed smile. Static camera."
+    },
+    {
+      "id": "s08", "size": "medium shot", "take": 2,
+      "frame": "Eye-level medium shot, framed from the waist up. ethan stands just left of the centre of the picture, chest turned three-quarters towards the right side of the picture, face in clear three-quarter view, eyes looking out past the right edge. Thoughtful, concentrated expression; the fingertips of his left hand rest on the bare table top, the other hand hangs at his side, both hands empty. The one long white table from the picture stands in the foreground across the bottom of the picture, between the camera and him. It is the only table in the room; behind him there is empty floor and the glass partition from the picture. No chairs in the foreground. Bright daylight from the front left on his face, cool teal accent light behind. Only ethan is in the picture.",
+      "motion": "ethan talks slowly at first, thinking, then straightens up and becomes more and more sure of himself. He taps the table top once with his fingertips. Slow push-in."
+    },
+    {
+      "id": "s09", "size": "medium close-up",
+      "frame": "Eye-level medium close-up, framed from mid-chest up. claire stands just right of the centre of the picture, chest turned three-quarters towards the left side of the picture, face in clear three-quarter view, eyes looking out past the left edge. Delighted, open smile; arms relaxed below the picture. The room behind her is soft and out of focus, with everything in the same place as in the picture. Bright daylight from the front left on her face, cool teal accent light behind. Only claire is in the picture.",
+      "motion": "claire talks with real pleasure, then tilts her head slightly to one side as she asks a question. One eyebrow lifts a little. Static camera."
+    },
+    {
+      "id": "s10", "size": "close-up",
+      "frame": "Eye-level close-up, framed from the collarbones up with a little space above the hair. ethan is just left of the centre of the picture, shoulders turned three-quarters towards the right side of the picture, face in clear three-quarter view, eyes looking out past the right edge. Surprised, still expression, lips slightly parted. The room behind him is soft and out of focus, with everything in the same place as in the picture. Bright soft daylight from the front left on his face, cool teal accent light behind. His short hair is solid black, exactly as in the picture. Only ethan is in the picture.",
+      "motion": "ethan freezes for a moment, then his eyebrows rise and his face opens into an excited look of discovery while he talks. He gives a tiny nod. Slow push-in."
+    },
+    {
+      "id": "s12", "size": "medium shot",
+      "frame": "Eye-level medium shot, framed from the waist up. ethan stands just left of the centre of the picture, leaning forward with both palms flat on the bare table top, chest turned three-quarters towards the right side of the picture, face in clear three-quarter view, eyes looking out past the right edge. Broad, playful grin, eyebrows raised in protest. The one long white table from the picture stands in the foreground across the bottom of the picture, between the camera and him. It is the only table in the room; behind him there is empty floor and the glass partition from the picture. No chairs in the foreground. Bright daylight from the front left on his face, cool teal accent light behind. Only ethan is in the picture.",
+      "motion": "ethan leans further over the table and protests with a laugh while he talks, both palms staying on the table top. He shakes his head slightly. Static camera."
+    },
+    {
+      "id": "s13", "size": "medium close-up",
+      "frame": "Eye-level medium close-up, framed from mid-chest up. claire stands just right of the centre of the picture, chest turned three-quarters towards the left side of the picture, face in clear three-quarter view, eyes looking out past the left edge. Amused smile, just after a laugh; arms relaxed below the picture. Behind her the light-wood shelf with the green plant and the warm orange lamp are soft and out of focus. Bright daylight from the front left on her face, cool teal accent light behind. Only claire is in the picture.",
+      "motion": "claire's amused smile settles into a firm, friendly look while she talks. She shakes her head gently once. Static camera."
+    },
+    {
+      "id": "s14", "size": "medium shot",
+      "frame": "Eye-level medium shot, framed from the waist up. ethan stands tall and straight just left of the centre of the picture behind the long white table from the picture, chest turned three-quarters towards the right side of the picture, face in clear three-quarter view, eyes looking out past the right edge. Proud, formal expression with his chin slightly raised, like a person about to make an announcement; both empty hands hang at his sides. Behind him the bright white doorway and the plain grey wall are soft and out of focus. Bright daylight from the front left on his face, cool teal accent light behind. Only ethan is in the picture.",
+      "motion": "ethan squares his shoulders and talks as if he is making an official announcement, then waits with a confident smile. Static camera."
+    },
+    {
+      "id": "s15", "size": "close-up",
+      "frame": "Eye-level close-up, framed from the collarbones up with a little space above the hair. claire is just right of the centre of the picture, shoulders turned three-quarters towards the left side of the picture, face in clear three-quarter view, eyes looking out past the left edge. Calm, clear, patient expression. The room behind her is a soft blur, exactly as in the picture; the only plant is the small one on the wall shelf. Bright daylight from the front left on her face, natural hair colour, no coloured light on the hair. Only claire is in the picture.",
+      "motion": "claire explains calmly, then raises one eyebrow as she asks a question and waits with the start of a smile. Slow push-in."
+    },
+    {
+      "id": "s16", "size": "medium close-up",
+      "frame": "Eye-level medium close-up, framed from mid-chest up. ethan stands just left of the centre of the picture, chest turned three-quarters towards the right side of the picture, face in clear three-quarter view, eyes looking out past the right edge. Doubtful half-smile, eyebrows drawn slightly together; arms relaxed below the picture. The room behind him is soft and out of focus, with everything in the same place as in the picture. Bright daylight from the front left on his face, cool teal accent light behind. Only ethan is in the picture.",
+      "motion": "ethan talks and laughs at himself with a wry smile, pauses for a breath, then talks slowly and clearly with a steady look. He gives one small nod at the end. Static camera."
+    },
+    {
+      "id": "s18", "size": "close-up",
+      "frame": "Eye-level close-up, framed from the collarbones up with a little space above the hair. ethan is just left of the centre of the picture, shoulders turned three-quarters towards the right side of the picture, face in clear three-quarter view, eyes looking out past the right edge. A slight, curious frown, eyes focused. The room behind him is soft and out of focus, with everything in the same place as in the picture. Bright soft daylight from the front left on his face, cool teal accent light behind. His short hair is solid black, exactly as in the picture. Only ethan is in the picture.",
+      "motion": "ethan narrows his eyes a little in thought as he asks a question. His head tips slightly to one side. Static camera."
+    },
+    {
+      "id": "s19", "size": "medium shot",
+      "frame": "Eye-level medium shot, framed from the waist up. claire stands just right of the centre of the picture behind the long white table from the picture, chest turned three-quarters towards the left side of the picture, face in clear three-quarter view, eyes looking out past the left edge. Eyes shining, a wide pleased smile; one empty hand rests on the bare table top, the other hangs at her side. Behind her the light-wood shelf with the green plant and the warm orange lamp are soft and out of focus. Bright daylight from the front left on her face, cool teal accent light behind. Only claire is in the picture.",
+      "motion": "claire lights up with pleasure, then slows down and talks clearly and seriously. Her hand stays on the table top and she nods once at the end. Slow push-in."
+    },
+    {
+      "id": "s20", "size": "medium close-up",
+      "frame": "Eye-level medium close-up, framed from mid-chest up. ethan stands just left of the centre of the picture, chest turned three-quarters towards the right side of the picture, face in clear three-quarter view, eyes looking out past the right edge. Curious, eager expression with raised eyebrows; arms relaxed below the picture. The bright white doorway and plain grey wall are soft and out of focus behind him. Bright daylight from the front left on his face, cool teal accent light behind. Only ethan is in the picture.",
+      "motion": "ethan leans in slightly as he asks a question. His eyebrows lift at the end. Static camera."
+    },
+    {
+      "id": "s21", "size": "medium shot",
+      "frame": "Eye-level medium shot, framed from the waist up. claire stands just right of the centre of the picture, chest turned three-quarters towards the left side of the picture, face in clear three-quarter view, eyes looking out past the left edge. Warm, helpful smile; both empty hands rest lightly on the bare table top. The one long white table from the picture stands in the foreground across the bottom of the picture, between the camera and her. It is the only table in the room; behind her there is empty floor and the glass partition from the picture. No chairs in the foreground. Bright daylight from the front left on her face, cool teal accent light behind. Only claire is in the picture.",
+      "motion": "claire talks with a smile, then tips her head to one side as an invitation to come and look. Her hands stay on the table top. Static camera."
+    },
+    {
+      "id": "s24", "size": "medium close-up",
+      "frame": "Eye-level medium close-up, framed from mid-chest up. ethan stands just left of the centre of the picture, chest turned three-quarters towards the right side of the picture, face in clear three-quarter view, eyes looking out past the right edge. Bright eyes and a hopeful, cheeky smile; arms relaxed below the picture. The bright white doorway and plain grey wall are soft and out of focus behind him. Bright daylight from the front left on his face, cool teal accent light behind. Only ethan is in the picture.",
+      "motion": "ethan asks a question with a hopeful grin and raises both eyebrows. He leans forward a little. Static camera."
+    },
+    {
+      "id": "s25", "size": "close-up",
+      "frame": "Eye-level close-up, framed from the collarbones up with a little space above the hair. claire is just right of the centre of the picture, shoulders turned three-quarters towards the left side of the picture, face in clear three-quarter view, eyes looking out past the left edge. Amused smile with a firm look in her eyes. The room behind her is a soft blur, exactly as in the picture; the only plant is the small one on the wall shelf. Bright daylight from the front left on her face, natural hair colour, no coloured light on the hair. Only claire is in the picture.",
+      "motion": "claire shakes her head once with a smile while she talks, then gives a short, encouraging nod. Static camera."
+    },
+    {
+      "id": "s26", "size": "medium close-up",
+      "frame": "Eye-level medium close-up, framed from mid-chest up, outdoors on the open roof deck at night. ethan stands just left of the centre of the picture with the glass railing from the picture behind him, chest turned three-quarters towards the right side of the picture, face in clear three-quarter view, eyes looking out past the right edge. Playful, half-joking smile; arms relaxed below the picture. Behind him only small blurred city lights along the horizon and a plain, empty, deep blue night sky. Bright soft neutral light from above the camera on his face, cool blue rim light on his hair. Only ethan is in the picture.",
+      "motion": "ethan asks a question half as a joke, with one eyebrow raised. He gives a small shrug. Static camera."
+    },
+    {
+      "id": "s27", "size": "medium shot",
+      "frame": "Eye-level medium shot, framed from the waist up, outdoors on the roof deck at night. claire stands just right of the centre of the picture, leaning her back lightly against the glass railing, one hand resting on the handrail beside her, chest turned three-quarters towards the left side of the picture, face in clear three-quarter view, eyes looking out past the left edge. Friendly but serious expression. Close behind her the glass railing from the picture runs straight across the whole width of the picture; beyond it the dark city with small soft lights, far out of focus, fills the background up to the top edge. Bright soft neutral light from above the camera on her face and hair. Only claire is in the picture.",
+      "motion": "claire talks in a friendly, steady way, then slows down and holds a serious look at the end. Her hand stays on the handrail. Slow push-in."
+    },
+    {
+      "id": "s28", "size": "medium close-up",
+      "frame": "Eye-level medium close-up, framed from mid-chest up, outdoors on the open roof deck at night. ethan stands just left of the centre of the picture with the glass railing from the picture behind him, chest turned three-quarters towards the right side of the picture, face in clear three-quarter view, eyes looking out past the right edge. Quiet, satisfied smile, shoulders relaxed; both arms hang down, hands empty and below the picture. Behind him only small blurred city lights along the horizon and a plain, empty, deep blue night sky. Bright soft neutral light from above the camera on his face, cool blue rim light on his hair. Only ethan is in the picture.",
+      "motion": "ethan talks with a satisfied smile, his eyes on the same point past the right edge. He gives one small nod at the end. Static camera."
+    },
+    {
+      "id": "s30", "size": "medium shot",
+      "frame": "Eye-level medium shot, framed from the waist up, outdoors on the roof deck at night. claire stands in the centre of the picture, body and face straight to the camera, eyes looking directly into the lens. Warm, encouraging smile; both empty hands held loosely together at waist height. Close behind her the glass railing from the picture runs straight across the whole width of the picture; beyond it the dark city with small soft lights, far out of focus, fills the background up to the top edge. Bright soft neutral light from above the camera on her face and hair. Only claire is in the picture.",
+      "motion": "claire talks directly to the camera and opens her hands once towards the viewer. Then she holds still with a kind, expectant look. Slow push-in."
+    },
+    {
+      "id": "s31", "size": "close-up",
+      "frame": "Eye-level close-up, framed from the collarbones up with a little space above the hair, outdoors on the open roof deck at night. ethan is just left of the centre of the picture, shoulders turned three-quarters towards the right side of the picture, face in clear three-quarter view, eyes looking out past the right edge. Satisfied, happy smile. Behind him only small blurred city lights and a plain, empty, deep blue night sky. Bright soft neutral light from above the camera on his face, cool blue rim light on his hair. Only ethan is in the picture.",
+      "motion": "ethan talks with a satisfied smile, then suddenly speeds up, eyes wide, keen to begin at once. He gives a quick nod towards the right side of the picture. Static camera."
+    },
+    {
+      "id": "s32", "size": "medium close-up",
+      "frame": "Eye-level medium close-up, framed from the upper chest up, outdoors on the open roof deck at night. With lips closed, pressed into a small smile, claire stands just right of the centre of the picture, chest turned three-quarters towards the left side of the picture, face in clear three-quarter view, eyes looking out past the left edge. Her arms are relaxed below the picture. Close behind her the glass railing from the picture runs straight across the whole width of the picture; beyond it the dark city with small soft lights, far out of focus, fills the background up to the top edge. Bright soft neutral light from above the camera on her face and hair. Only claire is in the picture.",
+      "motion": "claire shakes her head gently once with a held-back smile, then talks with a calm, certain look and holds it to the end. Slow push-in."
+    }
+  ]
+}

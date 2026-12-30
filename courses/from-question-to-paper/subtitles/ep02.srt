@@ -1,0 +1,344 @@
+1
+00:00:00,250 --> 00:00:01,619
+Can we run the numbers first?
+
+2
+00:00:01,899 --> 00:00:03,992
+I'll define a hot day after I see the graph.
+
+3
+00:00:04,610 --> 00:00:07,774
+Imagine trying two different cutoffs at Port Solvane.
+
+4
+00:00:08,054 --> 00:00:10,726
+Only one shows an increase after the thermometer
+
+5
+00:00:10,726 --> 00:00:11,338
+correction.
+
+6
+00:00:11,618 --> 00:00:12,566
+Which would you pick?
+
+7
+00:00:13,170 --> 00:00:14,353
+The one showing an increase.
+
+8
+00:00:15,234 --> 00:00:16,439
+Oh, I just picked my answer.
+
+9
+00:00:17,050 --> 00:00:19,715
+Try enough cutoffs and a chance increase can look
+
+10
+00:00:19,715 --> 00:00:20,313
+convincing.
+
+11
+00:00:20,930 --> 00:00:22,814
+What if the graph gives me a better idea?
+
+12
+00:00:23,450 --> 00:00:25,488
+Explore it, but say when you got the idea.
+
+13
+00:00:25,768 --> 00:00:27,155
+Keep the original test.
+
+14
+00:00:27,770 --> 00:00:29,750
+Our question card calls for a correction.
+
+15
+00:00:30,030 --> 00:00:30,915
+Can we do that?
+
+16
+00:00:31,530 --> 00:00:34,871
+I'll ask AI to find papers on comparing thermometers.
+
+17
+00:00:35,151 --> 00:00:36,314
+What records would help?
+
+18
+00:00:36,930 --> 00:00:38,268
+Days when both ran together!
+
+19
+00:00:38,548 --> 00:00:40,267
+Can AI check dates at the same time?
+
+20
+00:00:40,890 --> 00:00:43,019
+Yes, start both with our question card.
+
+21
+00:00:43,299 --> 00:00:45,954
+AI needs both files before drafting the plan.
+
+22
+00:00:46,234 --> 00:00:49,412
+A person must approve the plan before work continues.
+
+23
+00:00:49,692 --> 00:00:51,610
+Jobs side by side can overlap.
+
+24
+00:00:51,890 --> 00:00:53,794
+Where arrows meet, wait for all of them.
+
+25
+00:00:56,410 --> 00:00:58,900
+We'll compare trends in yearly hot day counts with
+
+26
+00:00:58,900 --> 00:01:00,045
+and without correction.
+
+27
+00:01:00,325 --> 00:01:02,065
+Can we explain citywide warming too?
+
+28
+00:01:02,690 --> 00:01:04,475
+One station can't tell us that.
+
+29
+00:01:04,755 --> 00:01:06,099
+When would you accept the work?
+
+30
+00:01:06,730 --> 00:01:08,255
+We have to show an increase, of course.
+
+31
+00:01:08,890 --> 00:01:11,234
+Suppose we document a decrease perfectly.
+
+32
+00:01:11,514 --> 00:01:12,729
+Would that mean we failed?
+
+33
+00:01:13,330 --> 00:01:15,469
+No, report both trends in days per decade.
+
+34
+00:01:15,749 --> 00:01:18,251
+I'd look for both entries in the results file
+
+35
+00:01:18,251 --> 00:01:19,883
+and the units in the analysis.
+
+36
+00:01:20,490 --> 00:01:22,119
+That's an acceptance criterion.
+
+37
+00:01:22,399 --> 00:01:24,929
+You specify what's required and how to check it.
+
+38
+00:01:25,530 --> 00:01:28,079
+Let's count days when the high reaches thirty-five
+
+39
+00:01:28,079 --> 00:01:29,303
+degrees Celsius or more.
+
+40
+00:01:29,930 --> 00:01:31,535
+That's our cutoff for this study.
+
+41
+00:01:31,815 --> 00:01:34,087
+How will you judge an increase after correction?
+
+42
+00:01:34,690 --> 00:01:36,554
+A positive trend should be enough, shouldn't it?
+
+43
+00:01:37,170 --> 00:01:39,218
+Several trends could fit the same data.
+
+44
+00:01:39,498 --> 00:01:42,040
+We'll show that range with a ninety-five percent
+
+45
+00:01:42,040 --> 00:01:43,099
+confidence interval.
+
+46
+00:01:43,379 --> 00:01:45,136
+Compare the whole interval with zero.
+
+47
+00:01:45,416 --> 00:01:48,145
+Entirely above means the increase is supported.
+
+48
+00:01:48,425 --> 00:01:50,581
+Entirely below means it's rejected.
+
+49
+00:01:51,210 --> 00:01:52,895
+What if the estimate is positive
+
+50
+00:01:52,895 --> 00:01:54,477
+but the interval includes zero?
+
+51
+00:01:54,757 --> 00:01:56,198
+No change still fits the data.
+
+52
+00:01:56,478 --> 00:01:57,825
+That's insufficient evidence.
+
+53
+00:01:58,450 --> 00:01:59,448
+Save the measure
+
+54
+00:01:59,448 --> 00:02:02,208
+cutoff and decision rule before seeing results.
+
+55
+00:02:02,488 --> 00:02:03,900
+That's our written protocol.
+
+56
+00:02:04,530 --> 00:02:06,387
+Here's the planning template on GitHub.
+
+57
+00:02:06,667 --> 00:02:08,470
+Our question and hypotheses go here.
+
+58
+00:02:08,750 --> 00:02:10,841
+Each acceptance criterion needs a check.
+
+59
+00:02:11,121 --> 00:02:12,651
+The protocol gets its own file.
+
+60
+00:02:14,770 --> 00:02:17,682
+A person approves or returns the plan with written
+
+61
+00:02:17,682 --> 00:02:18,148
+reasons.
+
+62
+00:02:18,428 --> 00:02:19,365
+That's Gate 1.
+
+63
+00:02:19,970 --> 00:02:22,222
+Does anyone actually send a finished plan back?
+
+64
+00:02:22,850 --> 00:02:25,639
+Case B is a real paper project on GitHub.
+
+65
+00:02:25,919 --> 00:02:27,345
+The plan came back twice.
+
+66
+00:02:27,626 --> 00:02:30,107
+The focus shifted away from ranking sensors.
+
+67
+00:02:30,387 --> 00:02:33,048
+What can continue the record when the old data stop?
+
+68
+00:02:33,328 --> 00:02:35,063
+How much would the conclusions change?
+
+69
+00:02:35,343 --> 00:02:36,661
+The third version passed.
+
+70
+00:02:37,290 --> 00:02:40,000
+My last criterion just says to report uncertainty.
+
+71
+00:02:40,280 --> 00:02:41,216
+I'd send it back.
+
+72
+00:02:41,496 --> 00:02:42,389
+There's no check.
+
+73
+00:02:43,010 --> 00:02:43,920
+Write that down.
+
+74
+00:02:44,200 --> 00:02:45,873
+What should I look for when you resubmit?
+
+75
+00:02:46,490 --> 00:02:48,715
+Check both limits of each trend's confidence
+
+76
+00:02:48,715 --> 00:02:50,182
+interval in the results file.
+
+77
+00:02:50,810 --> 00:02:51,887
+Now I'd approve it.
+
+78
+00:02:52,167 --> 00:02:53,740
+Every criterion has a check.
+
+79
+00:02:54,020 --> 00:02:56,670
+We've agreed in advance what would count against
+
+80
+00:02:56,670 --> 00:02:57,498
+our hypothesis.
+
+81
+00:02:58,130 --> 00:02:59,129
+Try this yourself.
+
+82
+00:02:59,409 --> 00:03:01,723
+Write three acceptance criteria for your question.
+
+83
+00:03:02,003 --> 00:03:04,057
+Give each a check and add one decision rule.
+
+84
+00:03:04,690 --> 00:03:06,807
+We've set the rules before seeing results.
+
+85
+00:03:07,087 --> 00:03:07,616
+Next time
+
+86
+00:03:07,616 --> 00:03:09,838
+we'll turn this plan into a download list.
+

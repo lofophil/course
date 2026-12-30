@@ -1,0 +1,46 @@
+{
+  "answers": [
+    {
+      "id": "Q1",
+      "answer": "NOAA NCEI, GHCN-Daily, 3.35-upd-2026122618. Follow the version number link under Updates to ghcnd-version.txt.",
+      "why": "Each daily update has a unique version. The archive address alone could lead to a later release.",
+      "shot": "s05"
+    },
+    {
+      "id": "Q2",
+      "answer": "B",
+      "why": "The inventory lists years for each station and measurement. A station may have reported rainfall before it began reporting daily maximum temperature.",
+      "shot": "s07"
+    },
+    {
+      "id": "Q3",
+      "answer": "Account: the tested file needed no sign-in, with the test date. Licence for the direct download: not verified. Ask the project lead to confirm the licence, and do not share the file until then.",
+      "why": "The test answers the account question for that one file only. Being able to download a file does not give permission to share it, and a licence listed for another channel may not cover this copy.",
+      "shot": "s12"
+    },
+    {
+      "id": "Q4",
+      "answer": "C",
+      "why": "Replacing one digit left the size unchanged. The checksum calculated from the contents changed.",
+      "shot": "s15"
+    },
+    {
+      "id": "Q5",
+      "answer": "Compare all 64 characters with the provider's trusted SHA-256 checksum for the complete file from the same release.",
+      "why": "A partial file has a checksum too. A trusted reference for that exact file lets you test whether your copy matches the complete original.",
+      "shot": "s18"
+    },
+    {
+      "id": "Q6",
+      "answer": "False",
+      "why": "The match indicates that the local file stayed unchanged. Both checks could have used the same incomplete copy.",
+      "shot": "s19"
+    },
+    {
+      "id": "Q7",
+      "answer": "Stop. Check the address and release, correct the download list if needed, then download again and compare the full checksums.",
+      "why": "The mismatch means the files differ. Checking the address and version helps avoid downloading the wrong file again.",
+      "shot": "s21"
+    }
+  ]
+}

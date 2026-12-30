@@ -1,0 +1,58 @@
+{
+  "questions": [
+    {
+      "id": "Q1",
+      "objective": "O17",
+      "type": "choice",
+      "question": "Two runs give the same trend. A colleague suspects that July readings were paired with August readings. Which action best tests that suspicion?",
+      "options": [
+        "A. Run the same calculation once more.",
+        "B. Have an independent reviewer compare paired dates with the originals.",
+        "C. Check the titles in the reference list.",
+        "D. Compare the printed trend with the saved trend."
+      ]
+    },
+    {
+      "id": "Q2",
+      "objective": "O17",
+      "type": "short",
+      "question": "A draft reports 0.06 hot days per decade. Its evidence file gives 0.5957. Which check would you use, what should appear at two decimal places, what question about a citation would remain open, and which check answers it?"
+    },
+    {
+      "id": "Q3",
+      "objective": "O17",
+      "type": "short",
+      "question": "A colleague says the first clean check in Case B covered the final draft. What happened after revision, and what should the team do when a draft changes?"
+    },
+    {
+      "id": "Q4",
+      "objective": "O18",
+      "type": "short",
+      "question": "Write a Gate 2 decision for a paper whose trend was computed with dates shifted by one month. Include the reason and the destination of any return."
+    },
+    {
+      "id": "Q5",
+      "objective": "O18",
+      "type": "short",
+      "question": "The calculation is sound, but a sentence cites a study of a different place as proof of the local trend. Write the Gate 2 decision, reason and next step."
+    },
+    {
+      "id": "Q6",
+      "objective": "O18",
+      "type": "short",
+      "question": "All required checks are met. The paper reports the estimate and says the evidence is insufficient because the interval includes zero. Write a Gate 2 decision with a reason. Would opening the sealed answer later change that verdict?"
+    },
+    {
+      "id": "Q7",
+      "objective": "O19",
+      "type": "short",
+      "question": "Starting at github.com/lofophil/research, give the two paths for the finished paper review template and the program file for reruns and checks."
+    },
+    {
+      "id": "Q8",
+      "objective": "O19",
+      "type": "short",
+      "question": "Where would you look for this course's handout on GitHub and on OzAtlas? Give the repository and file path pattern, then the site and menu route."
+    }
+  ]
+}

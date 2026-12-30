@@ -1,0 +1,503 @@
+{
+  "id": "ep06",
+  "title": "Let the Result Be What It Is",
+  "lexicon": {
+    "Solvane": "Sol vane",
+    "AI": "A I",
+    "GitHub": "Git hub",
+    "analyse.py": "analyse dot pie",
+    "results.json": "results dot jay son",
+    "stats.py": "stats dot pie",
+    "2006": "two thousand six"
+  },
+  "chapters": [
+    {
+      "title": "One Degree Lower?",
+      "shots": [
+        {
+          "id": "s01",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "hall",
+          "say": [
+            "After the thermometer correction, the increase in hot days almost vanished.",
+            "Can we lower the cutoff by one degree?"
+          ],
+          "show": "大厅近景。Ethan 原本满脸期待，说到增幅时笑容收住，试探着望向画外右侧。"
+        },
+        {
+          "id": "s02",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "We agreed on thirty-five degrees Celsius for Port Solvane.",
+            {
+              "pause": 1.3
+            },
+            "Which days would your new rule add?"
+          ],
+          "show": "第 1 句前 4 秒内从程序绘制的地球推近至虚构城市和气象站，复用样片地图底图与经纬网、比例尺、指北针、高程色标，保留示意标记。停顿时切至站点日最高气温刻度。第 2 句用同一目标框圈出新纳入的区间，左实心右空心，无观测点。",
+          "text": [
+            "(a) Port Solvane",
+            "Weather station",
+            "Elevation (m)",
+            "Illustration",
+            "(b) Daily maximum (°C)",
+            "Planned ≥ 35 °C",
+            "Proposed ≥ 34 °C",
+            "Extra days: 34 °C ≤ daily maximum < 35 °C",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s03",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "hall",
+          "say": [
+            "I'd count cooler days too.",
+            "That changes the question."
+          ],
+          "show": "Ethan 侧面中近景，回答前微微皱眉，第二句望回 Claire，自己听出了问题。"
+        },
+        {
+          "id": "s04",
+          "kind": "talk",
+          "who": "claire",
+          "set": "hall",
+          "say": [
+            "Keep the original question.",
+            "Which file shows the change?"
+          ],
+          "show": "Claire 反打，语气好奇，略向前倾，等他拿出依据。"
+        },
+        {
+          "id": "s05",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "I ran the script from our successful pilot on the full cleaned record.",
+            "I only checked the graph."
+          ],
+          "show": "切至实验室桌旁中景，Ethan 先很有把握，最后承认自己只看了图。背后是虚化的玻璃隔墙。"
+        }
+      ]
+    },
+    {
+      "title": "What Else Fits the Data?",
+      "shots": [
+        {
+          "id": "s06",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Let's open results.json.",
+            "Dots show annual hot day counts.",
+            "Lines show the trends.",
+            "The correction cuts the estimated rise from three point eight nine to zero point six zero hot days per decade."
+          ],
+          "show": "第 1 句将方案、处理后数据、试跑脚本和结果文件列在图上方。第 2 句用 S20 的 out/hot_days_per_year.csv 逐年实值绘制上下两幅同尺度散点图；不得补造点。第 3 句叠加各自拟合直线，斜率核对 out/results.json 的 trend_spliced、trend_corrected。第 4 句目标框从未校正移至校正行，旁注为估计值、95% 区间和样本数，区间指趋势。前后图中均保留脚本名和样本量。",
+          "text": [
+            "protocol.json + Processed data + analyse.py",
+            "08_Results/hot-days/experiments/results.json",
+            "(a) Joined without correction",
+            "(b) Corrected",
+            "Year (1986–2025)",
+            "Hot days per year",
+            "Annual count",
+            "Fitted trend",
+            "Trend in hot days per decade [95% interval]",
+            "trend_spliced   3.89 [2.06, 5.73]   n = 40 years",
+            "trend_corrected   0.60 [−1.02, 2.21]   n = 40 years",
+            "Daily maximum ≥ 35 °C",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s07",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Wait, the corrected line still slopes up.",
+            "Why can't I say hot days increased?"
+          ],
+          "show": "Ethan 近景，挑眉，像是终于找到了能替原判辩护的证据。"
+        },
+        {
+          "id": "s08",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "That range shows which trends fit the data if our assumptions hold."
+          ],
+          "show": "Claire 近景，看着画外的 Ethan，重读 range，让他回想刚才的图。"
+        },
+        {
+          "id": "s09",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "It goes from a drop to a rise.",
+            "Even a flat trend fits."
+          ],
+          "show": "Ethan 顺着画外图的方向缓缓抬眼，在 flat 处停住视线。"
+        },
+        {
+          "id": "s10",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "That's a confidence interval.",
+            "Wider means more uncertainty."
+          ],
+          "show": "Claire 半身反打，轻轻点头确认他读对了范围。"
+        },
+        {
+          "id": "s11",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "So there's a ninety-five percent chance the true trend falls inside?"
+          ],
+          "show": "Ethan 近景，本来打算下结论，句尾改成了询问。"
+        },
+        {
+          "id": "s12",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Imagine repeating the study under the same assumptions.",
+            "About ninety-five percent of those intervals would cover the true trend."
+          ],
+          "show": "Claire 平视近景，放慢 those intervals，强调设想中的一批研究。"
+        },
+        {
+          "id": "s13",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "That's across many studies.",
+            "I can't give this interval those odds."
+          ],
+          "show": "Ethan 反打，第一句说给自己听，第二句抬眼向 Claire 确认。"
+        }
+      ]
+    },
+    {
+      "title": "Three Hypotheses, Three Decisions",
+      "shots": [
+        {
+          "id": "s14",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Compare the whole interval with our preselected line.",
+            "Entirely above means supported.",
+            "Entirely below means rejected.",
+            "If it includes the line, that's insufficient evidence.",
+            "Try our first hypothesis.",
+            {
+              "pause": 1.5
+            }
+          ],
+          "show": "第 1 句展示事前方案中的判定规则。第 2 至 4 句依次框选三种规则，始终写明看整个区间。第 5 句切到 HY1 横轴，取 S20 bias_c，竖虚线为 0.2 °C，点为均值，带端帽横线为区间；停顿留给观众判断。",
+          "text": [
+            "(a) Decision rule fixed before the run",
+            "Entire 95% confidence interval above → supported",
+            "Entire interval below → rejected",
+            "Line in interval → insufficient evidence",
+            "(b) HY1 · Does the new thermometer read higher?",
+            "2005 mean difference, new − old (°C)",
+            "Decision line = 0.2 °C",
+            "Estimate and 95% confidence interval",
+            "bias_c   0.8166 [0.7864, 0.8468] °C",
+            "n = 358 paired days",
+            "analyse.py → results.json",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s15",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "It's entirely above the line.",
+            "That supports our prediction that the new thermometer reads higher."
+          ],
+          "show": "Ethan 近景，终于能笃定地下判定，眉眼舒展。"
+        },
+        {
+          "id": "s16",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "What about the rise after correction?",
+            "Still tempted to say yes?"
+          ],
+          "show": "Claire 轻笑，接回 Ethan 刚才的辩解，眼神落在画外左侧。"
+        },
+        {
+          "id": "s17",
+          "kind": "board",
+          "who": "ethan",
+          "say": [
+            "Zero is inside the interval.",
+            "That's insufficient evidence for an increase.",
+            "A rise is still possible.",
+            "For the extra gap on hot days, even the upper limit is below our line of zero point two degrees.",
+            "That hypothesis is rejected."
+          ],
+          "show": "前 3 句把 HY2 的趋势点和水平区间对准零线，显示判定。后 2 句切换到独立的摄氏度轴，用目标框对照 HY3 区间上端和 0.2 °C 线并显示判定。两图均按 S20 原值定位，标签列齐估计、区间、样本数和脚本。热日依据旧表，差值为新减旧。",
+          "text": [
+            "(a) HY2 · Increase after correction",
+            "Hot days per decade",
+            "Decision line = 0",
+            "trend_corrected   0.60 [−1.02, 2.21]   n = 40 years",
+            "insufficient evidence",
+            "(b) HY3 · Larger gap on hot days?",
+            "Mean gap on hot days − mean gap on other days (°C)",
+            "Gap = new − old",
+            "2005–2006 · Hot by old thermometer",
+            "Decision line = 0.2 °C",
+            "hot_day_extra_c   −0.0709 [−0.1851, 0.0433] °C",
+            "27 hot and 690 other paired days",
+            "rejected",
+            "Point = estimate   Bar = 95% confidence interval",
+            "analyse.py → results.json",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s18",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "So the gap is identical on hot and cooler days?"
+          ],
+          "show": "Claire 略偏头，把语气落在 identical，想知道他会不会说得太满。"
+        },
+        {
+          "id": "s19",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "A small difference still fits the data.",
+            "Only twenty-seven hot days had paired readings."
+          ],
+          "show": "Ethan 摇头，收起刚下判定时的笑意，强调样本少。"
+        },
+        {
+          "id": "s20",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "We estimated the average gap between thermometers.",
+            "What if we're off?"
+          ],
+          "show": "Claire 中近景，提出校正本身也会出错，背景只见抽象云图。"
+        },
+        {
+          "id": "s21",
+          "kind": "board",
+          "who": "ethan",
+          "say": [
+            "On the 2006 check, corrected readings averaged zero point zero four degrees below the old ones.",
+            "That's small, but the interval excludes zero.",
+            "The trend interval leaves out uncertainty in the average gap.",
+            "The gap's lower and upper limits give trends of zero point eight five and zero point six zero days per decade."
+          ],
+          "show": "分两屏。第 1 至 2 句只显示 (a)：摄氏度横轴，按 S20 的 check_residual_c 画点和带端帽区间，竖虚线为零；第 2 句用目标框圈出区间上端与零线之间的空隙，并出现 0.1 °C 记录步长说明；不显示任何假设判定。第 3 句切到 (b)，标出原趋势区间把仪器偏差 b 当成定值。第 4 句在下方展开 (c)，按 S20 的 trend_corrected_at_bias_ci 逐行框选输入和对应点估计，不连成新区间；上端一行旁注说明为何与主估计相同。",
+          "text": [
+            "(a) Check on 2006 · mean of corrected new − old (°C)",
+            "check_residual_c   −0.0424 [−0.0718, −0.0129] °C",
+            "n = 359 paired days",
+            "Zero = no average difference",
+            "Point = estimate   Bar = 95% confidence interval",
+            "Smaller than the 0.1 °C recording step",
+            "analyse.py → results.json · check_residual_c",
+            "(b) Corrected trend with b held fixed",
+            "b = mean of new − old, 2005 · 358 pairs",
+            "b   0.8166 [0.7864, 0.8468] °C",
+            "0.60 [−1.02, 2.21] hot days per decade · n = 40 years",
+            "Uncertainty in b excluded",
+            "(c) Two checks · Trend estimates only",
+            "Lower limit of b   0.7864 °C → 0.85 days per decade",
+            "Upper limit of b   0.8468 °C → 0.60 days per decade",
+            "Same counts as the main estimate: readings are recorded to 0.1 °C",
+            "analyse.py → results.json · trend_corrected_at_bias_ci",
+            "Teaching example, simulated data"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Keep the Original Question",
+      "shots": [
+        {
+          "id": "s22",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Still want to try your lower cutoff?",
+            "How would you label it?"
+          ],
+          "show": "Claire 带着笑意，给 Ethan 一个保留新想法的机会。"
+        },
+        {
+          "id": "s23",
+          "kind": "board",
+          "who": "ethan",
+          "say": [
+            "An extra analysis, added afterward.",
+            "At thirty-four degrees, the estimate rises, but the interval still includes zero.",
+            "Thirty-five stays our main cutoff."
+          ],
+          "show": "第 1 句保留原主分析。第 2 句展开下方补充行，用 S20 的 threshold_34_posthoc.trend_corrected 画出同一横轴上的点和区间。第 3 句两行同时保留，标签明确主次。",
+          "text": [
+            "(a) Primary · Daily maximum ≥ 35 °C",
+            "0.60 [−1.02, 2.21]",
+            "(b) Added after seeing results · Daily maximum ≥ 34 °C",
+            "1.77 [−0.27, 3.80]",
+            "Corrected trend (hot days per decade)",
+            "Point = estimate   Bar = 95% confidence interval",
+            "Zero = no change · n = 40 years each",
+            "analyse.py → results.json · Primary",
+            "demos.py → demos.json · Supplement",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s24",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "On GitHub, open the experiment template.",
+            "Never edit a number by hand.",
+            "In Case B, a real project, stats.py holds the trend tests.",
+            "After review and revision, one verdict changed from supported to insufficient evidence."
+          ],
+          "show": "第 1 至 2 句重绘 GitHub 英文模板路径和打开的文件，框出原文并保留署名。第 3 句切至案例 B 文件路径，只显示打开的文件名及只读标记，不复制代码。第 4 句另列运行记录中的审查过程，注明由中文翻译，不展示假设内容、数值、图或研究结论。模拟数据标记限定在课程示例小页签内，不标到真实案例上。",
+          "text": [
+            "GitHub · github.com/lofophil/research",
+            "(a) AI_Workflow/06_AI_Paper/templates/08_experiment.md",
+            "Never edit a number by hand",
+            "AI Paper by lofophil, https://github.com/lofophil/research",
+            "CC BY 4.0",
+            "(b) projects/05_C_Factor/code/R-20261220-225634/experiments/stats.py",
+            "Case B · Real project · View only",
+            "Review and revision",
+            "supported → insufficient evidence",
+            "Translated from Chinese",
+            "Course example · Port Solvane",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s25",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Even a matching rerun can't tell us the method is sound."
+          ],
+          "show": "Ethan 中景，略抬眉，意识到代码每次都算出相同结果也有局限。"
+        },
+        {
+          "id": "s26",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "The program calculates.",
+            "AI organizes the results.",
+            "We check verdicts against the plan.",
+            "What's on your checklist?"
+          ],
+          "show": "Claire 正面近景，把最后一道核查交给 Ethan。"
+        },
+        {
+          "id": "s27",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Estimate with units, confidence interval, sample size and source script.",
+            "For our trend, that's analyse.py."
+          ],
+          "show": "Ethan 近景，最后主动报出来源，等 Claire 确认。"
+        },
+        {
+          "id": "s28",
+          "kind": "talk",
+          "who": "claire",
+          "set": "deck",
+          "say": [
+            "If evidence is missing, mark it as not verified.",
+            "Go back to the experiment."
+          ],
+          "show": "转到夜晚观景台，Claire 侧对虚化的气象站，面向镜头提醒观众缺项怎么处理。"
+        },
+        {
+          "id": "s29",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "deck",
+          "say": [
+            "Choose a paper on your topic.",
+            "Report its main result using our checklist.",
+            "Apply the original rule if it's documented."
+          ],
+          "show": "Ethan 中近景接过任务，正对观众，城市灯光在远处虚化。"
+        },
+        {
+          "id": "s30",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "We can't confirm an increase.",
+            "Next time, we'll use results.json to write a claim we can defend.",
+            {
+              "pause": 1.7
+            }
+          ],
+          "show": "第 1 句收成论文图版，左列复用 s06 年计数图，中央对齐三项判定，右列按模板 08 的实际文件夹分四组列出产物，results.json 和 run_log.md 缩进在同一文件夹下。第 2 句仅框出交给下集的结果文件，底部保留观众核对栏。",
+          "text": [
+            "(a) Port Solvane · Hot days per year",
+            "Year (1986–2025)",
+            "Joined",
+            "Corrected",
+            "(b) Decisions",
+            "HY1 · supported",
+            "HY2 · insufficient evidence",
+            "HY3 · rejected",
+            "(c) Experiment outputs",
+            "08_Results/hot-days/experiments/",
+            "results.json",
+            "run_log.md",
+            "08_Results/hot-days/analysis/analysis.md",
+            "05_Images/hot-days/figures/",
+            "04_Code/hot-days/reproduce.json",
+            "Check each result",
+            "Estimate + units · 95% confidence interval · Sample size · Source script · Verdict",
+            "Missing evidence → not verified → return to experiment",
+            "Teaching example, simulated data"
+          ]
+        }
+      ]
+    }
+  ]
+}

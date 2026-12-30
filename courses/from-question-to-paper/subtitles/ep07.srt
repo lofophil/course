@@ -1,0 +1,324 @@
+1
+00:00:00,250 --> 00:00:01,606
+How's this for an opening line?
+
+2
+00:00:01,886 --> 00:00:04,746
+Climate warming caused more hot days in Port Solvane.
+
+3
+00:00:05,370 --> 00:00:06,604
+There's Port Solvane.
+
+4
+00:00:06,884 --> 00:00:08,946
+Every reading came from that one station.
+
+5
+00:00:09,226 --> 00:00:12,000
+Which possible causes of that change did we compare?
+
+6
+00:00:13,410 --> 00:00:14,687
+We compared thermometers.
+
+7
+00:00:14,967 --> 00:00:16,835
+We measured how much their readings differed.
+
+8
+00:00:17,450 --> 00:00:19,337
+And how do we know hot days increased?
+
+9
+00:00:19,970 --> 00:00:21,172
+I wrote this from memory.
+
+10
+00:00:21,452 --> 00:00:23,696
+Three point eight nine more hot days per decade.
+
+11
+00:00:24,330 --> 00:00:26,064
+Can you show me where that came from?
+
+12
+00:00:26,690 --> 00:00:27,884
+There's three point eight nine.
+
+13
+00:00:28,964 --> 00:00:30,976
+Wait, that's before the thermometer correction.
+
+14
+00:00:31,256 --> 00:00:34,108
+The corrected estimate is zero point six zero days
+
+15
+00:00:34,108 --> 00:00:34,736
+per decade.
+
+16
+00:00:35,370 --> 00:00:37,118
+You remembered the digits perfectly.
+
+17
+00:00:37,398 --> 00:00:39,034
+You just gave them the wrong label.
+
+18
+00:00:39,650 --> 00:00:41,661
+So I change the number and keep my opening?
+
+19
+00:00:42,290 --> 00:00:43,595
+What range fits the data?
+
+20
+00:00:43,875 --> 00:00:45,328
+Include it with your estimate.
+
+21
+00:00:45,930 --> 00:00:46,904
+At this station
+
+22
+00:00:46,904 --> 00:00:49,949
+we estimated zero point six zero more hot days per
+
+23
+00:00:49,949 --> 00:00:51,410
+decade after correction.
+
+24
+00:00:51,690 --> 00:00:54,565
+The confidence interval runs from minus one point
+
+25
+00:00:54,565 --> 00:00:56,326
+zero two to two point two one.
+
+26
+00:00:56,606 --> 00:00:58,157
+We used forty years of records.
+
+27
+00:00:58,770 --> 00:00:59,822
+That's your result.
+
+28
+00:01:00,102 --> 00:01:01,696
+Could I say the count stayed flat?
+
+29
+00:01:02,330 --> 00:01:04,168
+Wait, an increase still fits that range.
+
+30
+00:01:04,448 --> 00:01:05,444
+So does a decrease.
+
+31
+00:01:05,724 --> 00:01:07,139
+We can't confirm an increase.
+
+32
+00:01:07,770 --> 00:01:09,061
+Keep that last sentence.
+
+33
+00:01:09,341 --> 00:01:11,753
+It explains what the evidence allows us to say.
+
+34
+00:01:12,033 --> 00:01:13,403
+That's your interpretation.
+
+35
+00:01:14,010 --> 00:01:14,872
+How about this?
+
+36
+00:01:15,152 --> 00:01:17,067
+Climate warming might explain the increase.
+
+37
+00:01:17,690 --> 00:01:20,430
+Did we test that idea against other explanations?
+
+38
+00:01:21,050 --> 00:01:22,226
+We didn't test the cause.
+
+39
+00:01:22,506 --> 00:01:24,799
+Even with the word might, it's still speculation.
+
+40
+00:01:25,079 --> 00:01:25,909
+I'm cutting it.
+
+41
+00:01:26,530 --> 00:01:28,780
+Our course worksheet gives each sentence a row.
+
+42
+00:01:29,060 --> 00:01:30,122
+Label each claim.
+
+43
+00:01:30,402 --> 00:01:31,606
+List the file and key.
+
+44
+00:01:31,886 --> 00:01:34,789
+The key identifies the evidence inside that file.
+
+45
+00:01:35,069 --> 00:01:36,921
+Add what the evidence can't establish.
+
+46
+00:01:37,201 --> 00:01:38,931
+Mark the cause as not verified.
+
+47
+00:01:41,170 --> 00:01:42,564
+Suppose I only link the estimate.
+
+48
+00:01:42,844 --> 00:01:44,297
+Can you check that whole sentence?
+
+49
+00:01:44,930 --> 00:01:46,947
+I'd still need both ends of the interval.
+
+50
+00:01:47,227 --> 00:01:48,934
+Where would I find your sample size?
+
+51
+00:01:49,570 --> 00:01:52,516
+In numbers.json, every number gets an entry.
+
+52
+00:01:52,796 --> 00:01:54,020
+Text is what readers see.
+
+53
+00:01:54,300 --> 00:01:56,199
+File and key locate the original value.
+
+54
+00:01:56,479 --> 00:01:58,335
+Scale is one because the units match.
+
+55
+00:01:59,615 --> 00:02:02,084
+Register both endpoints and the sample size too.
+
+56
+00:02:03,690 --> 00:02:06,098
+Could I have started writing while the experiment ran?
+
+57
+00:02:06,730 --> 00:02:08,767
+Open both writing templates on GitHub.
+
+58
+00:02:09,047 --> 00:02:11,817
+AI can draft the introduction and methods during
+
+59
+00:02:11,817 --> 00:02:12,682
+the experiment.
+
+60
+00:02:12,962 --> 00:02:15,767
+Review the results and rerun the analysis before
+
+61
+00:02:15,767 --> 00:02:17,286
+completing the manuscript.
+
+62
+00:02:17,566 --> 00:02:19,052
+Then check the paper itself.
+
+63
+00:02:19,690 --> 00:02:20,520
+If AI drafts it
+
+64
+00:02:20,520 --> 00:02:22,804
+who checks every claim against the evidence?
+
+65
+00:02:23,410 --> 00:02:25,258
+You're the author, so you're responsible.
+
+66
+00:02:25,538 --> 00:02:27,129
+Explain how you used AI.
+
+67
+00:02:27,409 --> 00:02:30,332
+Follow your university's rules and your journal's rules.
+
+68
+00:02:30,970 --> 00:02:32,019
+My turn to check you.
+
+69
+00:02:32,299 --> 00:02:33,303
+Every number matches
+
+70
+00:02:33,303 --> 00:02:35,121
+but your draft says warming caused it.
+
+71
+00:02:35,401 --> 00:02:36,389
+What needs fixing?
+
+72
+00:02:37,010 --> 00:02:38,932
+Send the manuscript back for revision.
+
+73
+00:02:39,212 --> 00:02:40,916
+If a result we need is missing
+
+74
+00:02:40,916 --> 00:02:42,346
+go back to the experiment.
+
+75
+00:02:42,970 --> 00:02:43,883
+Here's my opening.
+
+76
+00:02:44,163 --> 00:02:45,062
+After correction
+
+77
+00:02:45,062 --> 00:02:48,075
+we can't confirm an increase in hot days at this station.
+
+78
+00:02:48,690 --> 00:02:50,589
+Take three sentences from your draft.
+
+79
+00:02:50,869 --> 00:02:53,849
+Label each claim and record its evidence and limits.
+
+80
+00:02:54,129 --> 00:02:56,031
+Trace every number to its file and key.
+
+81
+00:02:57,311 --> 00:02:59,272
+Next time, we'll check the whole paper.
+

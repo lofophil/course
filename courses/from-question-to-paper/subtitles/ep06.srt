@@ -1,0 +1,380 @@
+1
+00:00:00,250 --> 00:00:02,003
+After the thermometer correction
+
+2
+00:00:02,003 --> 00:00:04,180
+the increase in hot days almost vanished.
+
+3
+00:00:04,460 --> 00:00:06,185
+Can we lower the cutoff by one degree?
+
+4
+00:00:06,810 --> 00:00:09,721
+We agreed on thirty-five degrees Celsius for Port
+
+5
+00:00:09,721 --> 00:00:10,196
+Solvane.
+
+6
+00:00:11,776 --> 00:00:13,316
+Which days would your new rule add?
+
+7
+00:00:13,930 --> 00:00:15,253
+I'd count cooler days too.
+
+8
+00:00:15,533 --> 00:00:16,802
+That changes the question.
+
+9
+00:00:17,410 --> 00:00:18,875
+Keep the original question.
+
+10
+00:00:19,155 --> 00:00:20,566
+Which file shows the change?
+
+11
+00:00:21,170 --> 00:00:23,669
+I ran the script from our successful pilot on the
+
+12
+00:00:23,669 --> 00:00:24,689
+full cleaned record.
+
+13
+00:00:24,969 --> 00:00:26,122
+I only checked the graph.
+
+14
+00:00:26,730 --> 00:00:28,569
+Let's open results.json.
+
+15
+00:00:28,849 --> 00:00:30,586
+Dots show annual hot day counts.
+
+16
+00:00:30,866 --> 00:00:32,056
+Lines show the trends.
+
+17
+00:00:32,336 --> 00:00:35,340
+The correction cuts the estimated rise from three
+
+18
+00:00:35,340 --> 00:00:38,283
+point eight nine to zero point six zero hot days
+
+19
+00:00:38,283 --> 00:00:38,957
+per decade.
+
+20
+00:00:39,570 --> 00:00:41,479
+Wait, the corrected line still slopes up.
+
+21
+00:00:41,759 --> 00:00:43,511
+Why can't I say hot days increased?
+
+22
+00:00:44,130 --> 00:00:46,798
+That range shows which trends fit the data if our
+
+23
+00:00:46,798 --> 00:00:47,724
+assumptions hold.
+
+24
+00:00:48,330 --> 00:00:49,795
+It goes from a drop to a rise.
+
+25
+00:00:50,075 --> 00:00:51,405
+Even a flat trend fits.
+
+26
+00:00:52,010 --> 00:00:53,475
+That's a confidence interval.
+
+27
+00:00:53,755 --> 00:00:55,301
+Wider means more uncertainty.
+
+28
+00:00:55,930 --> 00:00:58,243
+So there's a ninety-five percent chance the true
+
+29
+00:00:58,243 --> 00:00:59,158
+trend falls inside?
+
+30
+00:00:59,770 --> 00:01:02,604
+Imagine repeating the study under the same assumptions.
+
+31
+00:01:02,884 --> 00:01:05,557
+About ninety-five percent of those intervals would
+
+32
+00:01:05,557 --> 00:01:06,680
+cover the true trend.
+
+33
+00:01:07,290 --> 00:01:08,611
+That's across many studies.
+
+34
+00:01:08,891 --> 00:01:10,649
+I can't give this interval those odds.
+
+35
+00:01:11,250 --> 00:01:14,028
+Compare the whole interval with our preselected line.
+
+36
+00:01:14,308 --> 00:01:16,103
+Entirely above means supported.
+
+37
+00:01:16,383 --> 00:01:18,248
+Entirely below means rejected.
+
+38
+00:01:18,528 --> 00:01:19,838
+If it includes the line
+
+39
+00:01:19,838 --> 00:01:21,422
+that's insufficient evidence.
+
+40
+00:01:21,702 --> 00:01:23,232
+Try our first hypothesis.
+
+41
+00:01:25,370 --> 00:01:26,781
+It's entirely above the line.
+
+42
+00:01:27,061 --> 00:01:29,152
+That supports our prediction that the new
+
+43
+00:01:29,152 --> 00:01:30,427
+thermometer reads higher.
+
+44
+00:01:31,050 --> 00:01:32,817
+What about the rise after correction?
+
+45
+00:01:33,097 --> 00:01:34,540
+Still tempted to say yes?
+
+46
+00:01:35,170 --> 00:01:36,497
+Zero is inside the interval.
+
+47
+00:01:36,777 --> 00:01:38,839
+That's insufficient evidence for an increase.
+
+48
+00:01:39,119 --> 00:01:40,365
+A rise is still possible.
+
+49
+00:01:40,645 --> 00:01:42,461
+For the extra gap on hot days
+
+50
+00:01:42,461 --> 00:01:45,246
+even the upper limit is below our line of zero
+
+51
+00:01:45,246 --> 00:01:46,336
+point two degrees.
+
+52
+00:01:46,616 --> 00:01:48,124
+That hypothesis is rejected.
+
+53
+00:01:48,730 --> 00:01:51,575
+So the gap is identical on hot and cooler days?
+
+54
+00:01:52,210 --> 00:01:53,932
+A small difference still fits the data.
+
+55
+00:01:54,212 --> 00:01:56,612
+Only twenty-seven hot days had paired readings.
+
+56
+00:01:57,250 --> 00:02:00,053
+We estimated the average gap between thermometers.
+
+57
+00:02:00,333 --> 00:02:01,196
+What if we're off?
+
+58
+00:02:01,810 --> 00:02:03,000
+On the 2006 check
+
+59
+00:02:03,000 --> 00:02:06,175
+corrected readings averaged zero point zero four
+
+60
+00:02:06,175 --> 00:02:07,960
+degrees below the old ones.
+
+61
+00:02:08,240 --> 00:02:10,303
+That's small, but the interval excludes zero.
+
+62
+00:02:10,583 --> 00:02:13,034
+The trend interval leaves out uncertainty in the
+
+63
+00:02:13,034 --> 00:02:13,647
+average gap.
+
+64
+00:02:13,927 --> 00:02:16,777
+The gap's lower and upper limits give trends of
+
+65
+00:02:16,777 --> 00:02:19,810
+zero point eight five and zero point six zero days
+
+66
+00:02:19,810 --> 00:02:20,477
+per decade.
+
+67
+00:02:21,090 --> 00:02:22,852
+Still want to try your lower cutoff?
+
+68
+00:02:23,132 --> 00:02:24,270
+How would you label it?
+
+69
+00:02:24,890 --> 00:02:26,965
+An extra analysis, added afterward.
+
+70
+00:02:27,246 --> 00:02:29,591
+At thirty-four degrees, the estimate rises
+
+71
+00:02:29,591 --> 00:02:31,609
+but the interval still includes zero.
+
+72
+00:02:31,889 --> 00:02:33,455
+Thirty-five stays our main cutoff.
+
+73
+00:02:34,090 --> 00:02:36,650
+On GitHub, open the experiment template.
+
+74
+00:02:36,930 --> 00:02:38,502
+Never edit a number by hand.
+
+75
+00:02:38,782 --> 00:02:40,679
+In Case B, a real project
+
+76
+00:02:40,679 --> 00:02:42,940
+stats.py holds the trend tests.
+
+77
+00:02:43,220 --> 00:02:44,851
+After review and revision
+
+78
+00:02:44,851 --> 00:02:47,987
+one verdict changed from supported to insufficient
+
+79
+00:02:47,987 --> 00:02:48,551
+evidence.
+
+80
+00:02:49,170 --> 00:02:51,944
+Even a matching rerun can't tell us the method is sound.
+
+81
+00:02:52,570 --> 00:02:53,919
+The program calculates.
+
+82
+00:02:54,199 --> 00:02:55,927
+AI organizes the results.
+
+83
+00:02:56,207 --> 00:02:57,908
+We check verdicts against the plan.
+
+84
+00:02:58,188 --> 00:02:59,343
+What's on your checklist?
+
+85
+00:02:59,970 --> 00:03:02,165
+Estimate with units, confidence interval
+
+86
+00:03:02,165 --> 00:03:03,771
+sample size and source script.
+
+87
+00:03:04,051 --> 00:03:05,941
+For our trend, that's analyse.py.
+
+88
+00:03:06,570 --> 00:03:09,432
+If evidence is missing, mark it as not verified.
+
+89
+00:03:09,712 --> 00:03:11,120
+Go back to the experiment.
+
+90
+00:03:11,730 --> 00:03:13,072
+Choose a paper on your topic.
+
+91
+00:03:13,352 --> 00:03:15,510
+Report its main result using our checklist.
+
+92
+00:03:15,790 --> 00:03:17,910
+Apply the original rule if it's documented.
+
+93
+00:03:18,530 --> 00:03:20,076
+We can't confirm an increase.
+
+94
+00:03:20,356 --> 00:03:21,006
+Next time
+
+95
+00:03:21,006 --> 00:03:24,516
+we'll use results.json to write a claim we can defend.
+

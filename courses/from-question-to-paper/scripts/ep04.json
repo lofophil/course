@@ -1,0 +1,476 @@
+{
+  "id": "ep04",
+  "title": "Clean Without Breaking",
+  "lexicon": {
+    "2005": "two thousand five",
+    "2006": "two thousand six",
+    "Solvane": "Sol vane",
+    "AI": "A I",
+    "Fahrenheit": "FAIR un hite",
+    "Celsius": "SELL see us",
+    "GitHub": "Git Hub",
+    "Case B": "Case Bee"
+  },
+  "chapters": [
+    {
+      "title": "Where Did January Get Those Hot Days?",
+      "shots": [
+        {
+          "id": "s01",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Why did January gain eleven hot days?",
+            "I only reformatted dates!"
+          ],
+          "show": "实验室近景。Ethan 望着画外右侧的 Claire，前半句惊讶，后半句急着为自己辩解。背景只有虚化云图。"
+        },
+        {
+          "id": "s02",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Let's go back to the station at Port Solvane.",
+            "We've got two files of daily high temperatures.",
+            "Which did you edit?"
+          ],
+          "show": "第1句用主题的地球推近镜头，约3.5秒落到虚构城市，目标框标出气象站；保留经纬度、指北针、比例尺、高程色标及示意标记。第2句切至站点的两个文件名与记录年份，第3句并排停留。数据来自模拟气象站，地图仅定位。",
+          "text": [
+            "(a) Study area",
+            "Illustration",
+            "Port Solvane",
+            "Weather station",
+            "N",
+            "10 km",
+            "Elevation (m)",
+            "(b) Daily maximum temperature",
+            "thermometer_old.csv",
+            "1986–2006",
+            "thermometer_new.csv",
+            "2005–2025",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s03",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "I edited the old thermometer's original file.",
+            "I haven't saved yet."
+          ],
+          "show": "反打中近景。Ethan 说到原件时笑容收住，抬眼等答复。"
+        },
+        {
+          "id": "s04",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "If you overwrite it, what can you check your dates against?"
+          ],
+          "show": "Claire 身后透出暖色台灯，目光朝左，问得很轻，重音落在核对依据上。"
+        },
+        {
+          "id": "s05",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "I'll discard my edits.",
+            "Can we check both files against the download log?"
+          ],
+          "show": "Ethan 肩膀放松，想起上一集的记录，抬起眉毛。"
+        },
+        {
+          "id": "s06",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Compare each file's fingerprint, or checksum, with the log.",
+            "Make both read-only.",
+            "Have AI write a script following the approved plan.",
+            "Save outputs separately when you run it.",
+            "Check both originals again."
+          ],
+          "show": "第1句在深色细网格上并列两份原始文件和下载记录，以连线提示逐份比对，不造校验串或通过标志。第2句给原始目录加锁。第3句展开方案规则到脚本的箭头。第4句只将输出箭头引到新目录，第5句指回原件复核。全屏只用图层展开。",
+          "text": [
+            "(a) Before processing",
+            "01_Raw_Data/port_solvane/",
+            "thermometer_old.csv",
+            "thermometer_new.csv",
+            "download_log.json",
+            "Compare SHA-256 checksums",
+            "Read only",
+            "(b) Processing",
+            "protocol.json",
+            "R3 · AI drafts the script",
+            "Program runs it",
+            "02_Processed_Data/",
+            "(c) After processing",
+            "Recheck both originals against the log",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s07",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Could the checksums match even if I got the month wrong?"
+          ],
+          "show": "Ethan 侧脸近景，望向右侧画外，语气由试探转为追问。"
+        },
+        {
+          "id": "s08",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Yes, a checksum only tells us whether the file changed.",
+            "Read this date aloud."
+          ],
+          "show": "Claire 点头，随即用一个小问题让 Ethan 自己验证。"
+        },
+        {
+          "id": "s09",
+          "kind": "board",
+          "who": "ethan",
+          "say": [
+            "That's March seventh.",
+            {
+              "pause": 0.8
+            },
+            "Wait, the old file puts the day first.",
+            "That's July third!",
+            "The program could accept either date."
+          ],
+          "show": "第1句只出原串和他猜的日期，停顿给观众判断。第2句显出旧文件格式，目标框圈出日。第3句把正确日期放在另一侧。第4句下方并排显示两种格式均可解析，注明旧文件模拟误读中移动的行数（S20，misread.rows_moved），不把这行当成实测高温日。",
+          "text": [
+            "(a) Old file",
+            "03/07/1998",
+            "(b) Month first",
+            "7 March 1998",
+            "(c) Day first",
+            "DD/MM/YYYY",
+            "3 July 1998",
+            "1998-07-03",
+            "2,772 dates moved in the old file",
+            "Teaching example, simulated data"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Check the Months and the Units",
+      "shots": [
+        {
+          "id": "s10",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Move a hot day from July to March.",
+            "Does the yearly total change?"
+          ],
+          "show": "Claire 近景，向左略一偏头，留给对方思考。"
+        },
+        {
+          "id": "s11",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "It stays the same.",
+            "Checking annual totals would miss it."
+          ],
+          "show": "Ethan 本想马上回答，讲到后半句时放慢，意识到漏查了什么。"
+        },
+        {
+          "id": "s12",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Plot monthly averages and hot-day counts.",
+            "Look how much cooler July appears when we swap day and month.",
+            {
+              "pause": 0.8
+            },
+            "July loses hot days, too.",
+            "The annual trends still match."
+          ],
+          "show": "第1句出旧仪器全时段标题和图例。只画有核实值的七月对照，青圆表示日先、橙方表示误读，横轴分别为温度和天数。第2句先画 (a) 七月日最高温均值双点并标数，停顿。第3句再展 (b) 七月高温日合计双点，附一月增量回应开场。第4句只出年度趋势相同的图注。数据取 S20 误读演示，不补其他月份或编造年度曲线。",
+          "text": [
+            "Old thermometer · 1986–2006",
+            "Day first",
+            "Misread where possible",
+            "(a) July mean daily maximum",
+            "Temperature (°C)",
+            "32.4",
+            "28.5",
+            "(b) July hot days",
+            "Total days at or above 35 °C",
+            "134",
+            "92",
+            "January gained 11 hot days",
+            "Annual trends unchanged",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s13",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "I'll check a few dates and readings against the originals by hand.",
+            "Hang on, the old file's in Fahrenheit!"
+          ],
+          "show": "Ethan 看向画外左下方再抬眼，兴奋地发现另一个陷阱。"
+        },
+        {
+          "id": "s14",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Read those as Celsius and every valid day counts as hot.",
+            "Even in January."
+          ],
+          "show": "Claire 带着一点笑意，后半句特意放慢，呼应开头一月的异常。"
+        },
+        {
+          "id": "s15",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "I'll convert the whole column, then.",
+            "What about that huge negative number?"
+          ],
+          "show": "Ethan 略微前倾，话说到一半想起异常值，神情疑惑。"
+        },
+        {
+          "id": "s16",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "That's a missing value code.",
+            "Flag it in both files first.",
+            "Leave gaps unfilled.",
+            "Convert valid Fahrenheit readings to Celsius.",
+            "Ninety-five becomes thirty-five, our cutoff.",
+            "Use year, month, day in both files."
+          ],
+          "show": "第1至3句在两列字段下同时标出缺测码变为空值，保留日期，不填零，不纳入均值（旧88天、新80天）。第4句仅旧列按公式换算，新列保持摄氏度。第5句给出单位换算例子，非某日记录。第6句分层替换日期格式，保留旧日期抽查行。",
+          "text": [
+            "(a) Missing readings",
+            "Old · tmax_f (°F)",
+            "New · tmax_c (°C)",
+            "-9999.0 → missing",
+            "No filling · exclude from averages",
+            "Missing days · old 88 / new 80",
+            "(b) Daily maximum",
+            "T_C = (T_F − 32) × 5/9",
+            "95 °F = 35 °C",
+            "Hot day ≥ 35.0 °C",
+            "(c) Date",
+            "Old · DD/MM/YYYY",
+            "New · YYYY-MM-DD",
+            "03/07/1998 → 1998-07-03",
+            "Teaching example, simulated data"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Save a Year for the Check",
+      "shots": [
+        {
+          "id": "s17",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "I'll pair readings by date for the two years both thermometers ran."
+          ],
+          "show": "实验室近景。Ethan 望着画外右侧的 Claire，边想边说出配对办法，说完轻轻点头。画面里只有 Ethan。"
+        },
+        {
+          "id": "s18",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Each pair needs both readings.",
+            "Which pairs will you use to estimate the average gap?"
+          ],
+          "show": "Claire 中近景，望向左侧，两句间眼神从肯定变成询问。"
+        },
+        {
+          "id": "s19",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "All of them, surely?",
+            "Why waste a whole year of perfectly good readings?"
+          ],
+          "show": "Ethan 笑着扬眉，显然觉得自己有个好主意。"
+        },
+        {
+          "id": "s20",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "If both years shape your estimate, which year gives you a fair test?"
+          ],
+          "show": "反打 Claire，平视静候回应，语气好奇。"
+        },
+        {
+          "id": "s21",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Oh, I'd be grading myself on the practice questions.",
+            "Is that data leakage?"
+          ],
+          "show": "Ethan 收住笑，想明白后轻笑一下。"
+        },
+        {
+          "id": "s22",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Yes, information from the test reaches your method too early.",
+            "Even a peek counts if it changes your approach."
+          ],
+          "show": "Claire 点头，强调因看过检验数据而调整方法的风险。"
+        },
+        {
+          "id": "s23",
+          "kind": "board",
+          "who": "ethan",
+          "say": [
+            "I'll estimate the average gap, or bias, from 2005 alone.",
+            "Subtract old from new, then average the differences.",
+            "I'll freeze that estimate before checking it against 2006."
+          ],
+          "show": "第1句将并行期沿时间轴分成两个完整年度，标出有效配对数。第2句仅从左栏引箭头到偏差 b。第3句锁定 b 后再引到右栏检验，不画回流。此划分只指估计和检验偏差。",
+          "text": [
+            "(a) Parallel period · 24 months",
+            "Year",
+            "2005 · Estimate",
+            "358 valid pairs",
+            "2006 · Check",
+            "359 valid pairs",
+            "(b) Bias (°C)",
+            "b = mean(T_new − T_old) in 2005",
+            "Fix b before the 2006 check",
+            "Teaching example, simulated data"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What Goes on the Data Card?",
+      "shots": [
+        {
+          "id": "s24",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Open the data template on GitHub.",
+            "It calls for a manual spot check.",
+            "Here's Case B's checking script, for viewing only."
+          ],
+          "show": "第1、2句重绘 research 路径，展开英文模板，突出手工抽查这项任务的英文意译，底部署名。第3句切至案例 B 真实路径，逐层展开至 checks.py，使用只读打开状态，仅显示路径和文件名；不显示代码、作者、图或结果。模拟标签仅贴 Port Solvane 课程示例侧栏，与真实仓库区分。",
+          "text": [
+            "github.com/lofophil/research",
+            "(a) Processing task",
+            "AI_Workflow/06_AI_Paper/templates/06_data.md",
+            "Compare sample rows with the originals by hand.",
+            "Adapted under CC BY 4.0",
+            "AI Paper by lofophil, https://github.com/lofophil/research",
+            "(b) Case B · View only",
+            "projects/05_C_Factor/code/R-20261220-225634/data/checks.py",
+            "Port Solvane",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s25",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "I'll record the source, version, licence and each processing step.",
+            "That'll be our data card.",
+            "What should I double-check?"
+          ],
+          "show": "Ethan 中近景，朝右侧提出记录办法，最后一句请 Claire 把关。"
+        },
+        {
+          "id": "s26",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Check units, dates, gaps and the split.",
+            "Fix processing errors here.",
+            "If an original doesn't match the log, go back to the download step."
+          ],
+          "show": "Claire 朝镜头逐项提醒，最后一句放慢。"
+        },
+        {
+          "id": "s27",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "deck",
+          "say": [
+            "The card needs a limit, too.",
+            "One station can't speak for the whole city or tell us which thermometer was right."
+          ],
+          "show": "夜晚观景台。Ethan 身后是亮着灯的城市，远处只有一座虚焦的气象站；望向画外的 Claire。"
+        },
+        {
+          "id": "s28",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Make your own data card, including counts and gaps.",
+            "Name one question your data can't answer.",
+            {
+              "pause": 1.4
+            },
+            "Next time, we'll use the card to choose a method and try it on a small sample."
+          ],
+          "show": "夜景切深蓝细网格。第1句按统一论文图版展开 data_card.md，(a) 来源行使用 S20 的脚本名与种子，未核实的版本和发布许可如实标记；(b) 展示处理步骤、每文件行数和缺测天数；(c) 以两个短栏对照偏差估计和检验。第2句目标框落在单站局限，留时间思考。第3句完整图版和英文短图注停留至片尾。",
+          "text": [
+            "data_card.md",
+            "(a) Source",
+            "Port Solvane · generated · make_data.py · seed 20261228",
+            "Version and publication licence · not verified",
+            "(b) Processing",
+            "Flag gaps → convert °F to °C → align dates → pair by day",
+            "7,670 rows per file",
+            "Missing days · old 88 / new 80",
+            "(c) Bias check",
+            "2005 · estimate (358 pairs)",
+            "2006 · check (359 pairs)",
+            "Limit · one station cannot represent the city",
+            "Fig. 4",
+            "What we kept, changed and set aside",
+            "Teaching example, simulated data"
+          ]
+        }
+      ]
+    }
+  ]
+}

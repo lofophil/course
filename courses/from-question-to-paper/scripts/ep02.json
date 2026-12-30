@@ -1,0 +1,537 @@
+{
+  "id": "ep02",
+  "title": "Plan Before You Look",
+  "lexicon": {
+    "Solvane": "Sol vane",
+    "AI": "A I",
+    "Gate 1": "Gate one",
+    "GitHub": "Git hub",
+    "Case B": "Case bee"
+  },
+  "chapters": [
+    {
+      "title": "Which Cutoff Would You Pick?",
+      "shots": [
+        {
+          "id": "s01",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "hall",
+          "say": [
+            "Can we run the numbers first?",
+            "I'll define a hot day after I see the graph."
+          ],
+          "show": "大厅近景，Ethan 朝画右的 Claire 探身，第二句说得理直气壮。弧幕只有云层和地球。"
+        },
+        {
+          "id": "s02",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Imagine trying two different cutoffs at Port Solvane.",
+            "Only one shows an increase after the thermometer correction.",
+            "Which would you pick?"
+          ],
+          "show": "第1句沿用样片程序地图，3.5 秒内从地球推近至 (a) 城市，标气象站、经纬度、比例尺、指北针与高程色标。第2句切到 (b) 假想选择，两张等大的卡并列，均不画实测曲线。第3句只用目标框框住两张卡，保留假设标识。",
+          "text": [
+            "(a) Study area",
+            "Port Solvane",
+            "Weather station",
+            "Elevation (m)",
+            "10 km",
+            "N",
+            "Illustration",
+            "(b) Suppose we try two cutoffs",
+            "Hypothetical choices",
+            "Increase",
+            "No increase",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s03",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "hall",
+          "say": [
+            "The one showing an increase.",
+            {
+              "pause": 0.6
+            },
+            "Oh, I just picked my answer."
+          ],
+          "show": "反打，Ethan 脱口而出。停顿时笑容收住，意识到自己先挑了答案，后半句放慢。"
+        },
+        {
+          "id": "s04",
+          "kind": "talk",
+          "who": "claire",
+          "set": "hall",
+          "say": [
+            "Try enough cutoffs and a chance increase can look convincing."
+          ],
+          "show": "Claire 近景，接住他的目光，语气平静，重音落在 chance。"
+        },
+        {
+          "id": "s05",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "hall",
+          "say": [
+            "What if the graph gives me a better idea?"
+          ],
+          "show": "Ethan 不甘心放弃新想法，略歪头向画右追问，重读 better。"
+        },
+        {
+          "id": "s06",
+          "kind": "talk",
+          "who": "claire",
+          "set": "hall",
+          "say": [
+            "Explore it, but say when you got the idea.",
+            "Keep the original test."
+          ],
+          "show": "Claire 近景，先点头允许探索，再收住笑意，提醒他保留最初的检验。"
+        }
+      ]
+    },
+    {
+      "title": "Can We Check the Plan?",
+      "shots": [
+        {
+          "id": "s07",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Our question card calls for a correction.",
+            "Can we do that?"
+          ],
+          "show": "切到日间实验室，Ethan 在白色长桌前面向画右，语气从兴奋转为认真。"
+        },
+        {
+          "id": "s08",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "I'll ask AI to find papers on comparing thermometers.",
+            "What records would help?"
+          ],
+          "show": "Claire 在玻璃隔间前朝画左回答，说到站点时略停，等他提条件。"
+        },
+        {
+          "id": "s09",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Days when both ran together!",
+            "Can AI check dates at the same time?"
+          ],
+          "show": "Ethan 眼睛一亮，随即确认能不能同时做，身后云图虚焦。"
+        },
+        {
+          "id": "s10",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Yes, start both with our question card.",
+            "AI needs both files before drafting the plan.",
+            "A person must approve the plan before work continues.",
+            "Jobs side by side can overlap.",
+            "Where arrows meet, wait for all of them.",
+            {
+              "pause": 2
+            }
+          ],
+          "show": "第1句从问题卡展开 (a) 两列，显示初查、来源核查与各自文件。第2句两箭头汇入方案。第3句在方案下接人工关口，批准后才展开 (b)。第4、5句同一图内按依赖连线，04 综述与 05 下载清单可并行，清单后下载、处理与方法试跑可重叠。06、07 都完成再到 08；04、06、07 三条箭头汇入 09，所以 04 要单独画一条箭头指向 09。08 实验可与 09 初稿并行；初稿、结果审查和重跑三条箭头汇入全文，全文后并行论文审查和引文数字核对，最后人验收。仅逐层展开，退回箭头指向 03。第3句起在同一张图内依次取景放大，先看 04 至 07，再看 08 至验收，停顿时给全图。图例说明同排左右并列可并行、汇合须等齐。",
+          "text": [
+            "(a) Before approval",
+            "question_card.md",
+            "01 Literature scan",
+            "scan.md",
+            "02 Source check",
+            "source_check.json",
+            "03 Plan",
+            "Gate 1 (H1)",
+            "Return",
+            "Approve",
+            "(b) After approval",
+            "04 Literature review",
+            "05 Download list",
+            "Download",
+            "06 Process data",
+            "07 Test method on a small sample",
+            "08 Experiment",
+            "09 Start draft",
+            "Review results",
+            "Rerun calculations",
+            "Complete paper",
+            "Review paper",
+            "Check references and numbers",
+            "Gate 2 · Human acceptance",
+            "Side by side = can overlap",
+            "Join = wait for all",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s11",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "We'll compare trends in yearly hot day counts with and without correction.",
+            "Can we explain citywide warming too?"
+          ],
+          "show": "Ethan 中近景，前半句像在试说任务，后半句又想多加一个目标。"
+        },
+        {
+          "id": "s12",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "One station can't tell us that.",
+            "When would you accept the work?"
+          ],
+          "show": "Claire 近景，先轻摇头划清范围，再把验收问题递回去。"
+        },
+        {
+          "id": "s13",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "We have to show an increase, of course."
+          ],
+          "show": "Ethan 近景，自信地接话，像是已经可以开工。"
+        },
+        {
+          "id": "s14",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Suppose we document a decrease perfectly.",
+            "Would that mean we failed?"
+          ],
+          "show": "反打 Claire，问完保持目光，等他自己发现标准会排除反例。"
+        },
+        {
+          "id": "s15",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "No, report both trends in days per decade.",
+            "I'd look for both entries in the results file, and the units in the analysis."
+          ],
+          "show": "Ethan 先摇头，想清楚后语速加快，重读 both，主动补上怎么查。"
+        },
+        {
+          "id": "s16",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "That's an acceptance criterion.",
+            "You specify what's required and how to check it."
+          ],
+          "show": "Claire 轻轻一笑，肯定刚才的改写，重读 how。"
+        }
+      ]
+    },
+    {
+      "title": "Decide Before Seeing Results",
+      "shots": [
+        {
+          "id": "s17",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Let's count days when the high reaches thirty-five degrees Celsius or more."
+          ],
+          "show": "Ethan 近景，朝画右主动定下本研究的高温日界线，重读 or more。"
+        },
+        {
+          "id": "s18",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "That's our cutoff for this study.",
+            "How will you judge an increase after correction?"
+          ],
+          "show": "反打 Claire，强调这是本研究的选择，问到判断时微微前倾。"
+        },
+        {
+          "id": "s19",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "A positive trend should be enough, shouldn't it?"
+          ],
+          "show": "Ethan 近景，开头信心十足，问到最后几个字时语调上扬。"
+        },
+        {
+          "id": "s20",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Several trends could fit the same data.",
+            "We'll show that range with a ninety-five percent confidence interval.",
+            "Compare the whole interval with zero.",
+            "Entirely above means the increase is supported.",
+            "Entirely below means it's rejected."
+          ],
+          "show": "第1句 (a) 显示本研究的高温日定义、时段和校正后仍增多的假设。第2句在 (b) 标出置信区间图例和横轴，不给估计值。第3句立零线。第4、5句各加一条等长带端帽线段，完全在右、完全在左，旁标对应判定。深底细网格，色盲友好，示意图无实测结果。",
+          "text": [
+            "(a) HY2 · Increase after correction",
+            "1986–2025",
+            "Hot day · Daily maximum ≥ 35.0 °C",
+            "(b) Decision rule",
+            "Illustration",
+            "95% confidence interval",
+            "Trend in annual hot days (days per decade)",
+            "0",
+            "Decrease",
+            "Increase",
+            "supported",
+            "rejected",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s21",
+          "kind": "board",
+          "who": "ethan",
+          "say": [
+            "What if the estimate is positive, but the interval includes zero?",
+            "No change still fits the data.",
+            "That's insufficient evidence."
+          ],
+          "show": "第1句左侧 (a) 保留高温日界线和校正后增多的假设，补上文件名及预设时点。右侧延续 (b) 零线，在下方添加跨零的区间，估计值圆点在零线右侧，说到 estimate 时点亮；第2句只圈出线段与零线的交点。第3句补齐第三种判定，旁注触及零也属此类。三行都是假想位置，无本次计算值。",
+          "text": [
+            "(a) protocol.json · Before seeing results",
+            "Daily maximum ≥ 35.0 °C",
+            "Increase after correction",
+            "(b) HY2 · Decision rule",
+            "Illustration",
+            "95% confidence interval",
+            "Trend in annual hot days (days per decade)",
+            "0",
+            "Decrease",
+            "Increase",
+            "supported",
+            "rejected",
+            "insufficient evidence",
+            "Includes or touches zero",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s22",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Save the measure, cutoff and decision rule before seeing results.",
+            "That's our written protocol."
+          ],
+          "show": "Claire 对画左的 Ethan 说，重读 before，提醒他现在就把约定写下。"
+        }
+      ]
+    },
+    {
+      "title": "Who Can Send It Back?",
+      "shots": [
+        {
+          "id": "s23",
+          "kind": "board",
+          "who": "ethan",
+          "say": [
+            "Here's the planning template on GitHub.",
+            "Our question and hypotheses go here.",
+            "Each acceptance criterion needs a check.",
+            "The protocol gets its own file.",
+            {
+              "pause": 1.5
+            }
+          ],
+          "show": "第1句重绘仓库路径并打开 03_plan.md，保留署名。第2句 (a) 问题卡指向 plan.md 第1、4节，显示目标、方法、范围。第3句 (b) 放大 plan.json 的 how_to_verify，用自拟验收行连到两处证据：results.json 查两个条目，analysis.md 查单位，注明示例，避免伪装成模板原文。第4句 (c) 展示规则单独存档。分图依次展开，底部保留模拟标记。",
+          "text": [
+            "github.com/lofophil/research",
+            "AI_Workflow/06_AI_Paper/templates/03_plan.md",
+            "Example plan",
+            "(a) question_card.md → plan.md",
+            "1 Question · 4 Hypotheses",
+            "Goal · Test for an increase after correction",
+            "Method · Compare trends with and without correction",
+            "Out of scope · Citywide causes",
+            "(b) plan.json",
+            "Criterion · Report both trends in days per decade",
+            "how_to_verify",
+            "Find both entries in results.json · Check that analysis.md states days per decade",
+            "trend_spliced · trend_corrected",
+            "(c) protocol.json",
+            "Measure · Cutoff · Decision rule",
+            "AI Paper by lofophil, https://github.com/lofophil/research",
+            "CC BY 4.0",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s24",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "A person approves or returns the plan with written reasons.",
+            "That's Gate 1."
+          ],
+          "show": "Claire 近景，明确由人来做决定，目光停在画左。"
+        },
+        {
+          "id": "s25",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Does anyone actually send a finished plan back?"
+          ],
+          "show": "Ethan 挑眉，看向画右，仍以为签字只是走过场。"
+        },
+        {
+          "id": "s26",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Case B is a real paper project on GitHub.",
+            "The plan came back twice.",
+            "The focus shifted away from ranking sensors.",
+            "What can continue the record when the old data stop?",
+            "How much would the conclusions change?",
+            "The third version passed."
+          ],
+          "show": "第1句另起一屏，仅重绘记录文件的真实路径、翻译标识与流程，绝不截图。第2句依次点亮两次退回；第3至5句停在退回状态，改题只由旁白解释。第6句亮出第三次批准并说明项目待最终验收、未发表。本屏是真实项目，不放 Port Solvane 和模拟数据标记。无姓名、对话、科研数据或结果。",
+          "text": [
+            "GitHub · github.com/lofophil/research",
+            "projects/05_C_Factor/records/R-20261220-225634.md",
+            "Case B · Gate 1 (H1)",
+            "Translated from Chinese",
+            "Returned",
+            "Returned",
+            "Approved",
+            "Awaiting final human acceptance · Unpublished"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Your Gate 1 Decision",
+      "shots": [
+        {
+          "id": "s27",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "deck",
+          "say": [
+            "My last criterion just says to report uncertainty.",
+            "I'd send it back.",
+            "There's no check."
+          ],
+          "show": "切至夜晚观景台，Ethan 望向画右的 Claire，先皱眉，随后主动叫停。远处气象站虚焦。"
+        },
+        {
+          "id": "s28",
+          "kind": "talk",
+          "who": "claire",
+          "set": "deck",
+          "say": [
+            "Write that down.",
+            "What should I look for when you resubmit?"
+          ],
+          "show": "反打 Claire，温和地追问，等他把退回意见变成可以操作的一句话。"
+        },
+        {
+          "id": "s29",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "deck",
+          "say": [
+            "Check both limits of each trend's confidence interval in the results file."
+          ],
+          "show": "Ethan 朝画右说出修订内容，重读 both limits，不演写字或操作屏幕。"
+        },
+        {
+          "id": "s30",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Now I'd approve it.",
+            "Every criterion has a check.",
+            "We've agreed in advance what would count against our hypothesis."
+          ],
+          "show": "第1句展开 Gate 1 人工审核单，左栏保留退回意见和修改内容，右栏显示修订后签批。第2句核对每条标准的验证方法。第3句逐项亮起其余两项，给出批准理由。未通过的箭头退回 03；无证据只能标未核实。只用逐层展开。",
+          "text": [
+            "Gate 1 (H1) · Human decision",
+            "(a) Return to 03 Plan",
+            "Missing check for uncertainty",
+            "Revision · Check both interval limits in results.json",
+            "(b) Checklist",
+            "A check for each criterion?",
+            "Measure, cutoff and rule fixed in advance?",
+            "Could a result rule out the hypothesis?",
+            "No evidence → not verified",
+            "Approved · Checks and rejection rule specified",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s31",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "deck",
+          "say": [
+            "Try this yourself.",
+            "Write three acceptance criteria for your question.",
+            "Give each a check and add one decision rule."
+          ],
+          "show": "Ethan 面向镜头，像邀请同学互审，末句说慢些。"
+        },
+        {
+          "id": "s32",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "We've set the rules before seeing results.",
+            "Next time, we'll turn this plan into a download list.",
+            {
+              "pause": 1
+            }
+          ],
+          "show": "从第1句起定格论文图版，(a) 方案、(b) 验收、(c) 预设规则，三个假设的界线分两行列出，HY1、HY3 一行只显示不讲。下沿保留人工签批简短理由。第2句只框出方案中的数据需求，指向下集下载清单，停顿读图。",
+          "text": [
+            "Port Solvane · Gate 1 (H1)",
+            "(a) plan.md",
+            "One station · 1986–2025",
+            "Data needed · Both thermometer records",
+            "(b) plan.json",
+            "Each criterion has a check",
+            "(c) protocol.json",
+            "Daily maximum ≥ 35.0 °C",
+            "HY2 · Compare the 95% interval with 0 days per decade",
+            "HY1, HY3 · Compare the 95% interval with 0.2 °C",
+            "Approved · Checks specified and decision rule fixed",
+            "Next · Download list",
+            "Teaching example, simulated data"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "answers": [
+    {
+      "id": "Q1",
+      "answer": "B",
+      "why": "B names the place (the Port Solvane station), the period (1986 to 2025) and the comparison (hot days per year across that period). A has no place, period or comparison. C names a city but no period or comparison. D names a station, but \"recently\" is not a period and \"unusual\" does not say compared with what.",
+      "shot": "s07"
+    },
+    {
+      "id": "Q2",
+      "answer": "Sample answer: The new thermometer might simply read higher than the old one. Then some of the extra hot days would come from the instrument, not from the heat, so its effect must be removed before we compare the years.",
+      "why": "A full answer says two things: the change of instrument could add hot days by itself, and the comparison is only fair after that effect is removed. It should not claim that the new thermometer does read higher. That is still a hypothesis in this episode.",
+      "shot": "s10"
+    },
+    {
+      "id": "Q3",
+      "answer": "C",
+      "why": "A sub-question must help answer the main question. C does: it shows how much of the change in hot days depends on the thermometer. The other three could be interesting, but their answers would not tell us whether hot days increased at this station.",
+      "shot": "s13"
+    },
+    {
+      "id": "Q4",
+      "answer": "False",
+      "why": "\"May have some effect\" fits every possible result: a large effect, a small one or none. No result can prove it wrong. Ethan's new version, \"The new thermometer reads higher than the old one\", can fail.",
+      "shot": "s16"
+    },
+    {
+      "id": "Q5",
+      "answer": "A",
+      "why": "HY2 claims an increase after the correction, so a clear decrease in the corrected record proves it wrong. B is about the gap between the thermometers, not the trend. C means insufficient evidence, which is not the same as wrong. D is about single years, not the change over the whole period.",
+      "shot": "s17"
+    },
+    {
+      "id": "Q6",
+      "answer": "Sample answer: Hypothesis: Students at our university library borrowed fewer printed books per year in 2024 than in 2014. It is wrong if the yearly number in 2024 is the same or higher.",
+      "why": "Your answer passes if someone else could look at a result and say \"this proves it wrong\". Check three things: the hypothesis makes a definite claim, without \"may\" or \"some effect\"; the second sentence describes a result you could really observe; and that result contradicts the claim. The library example is invented to show the form.",
+      "shot": "s15"
+    }
+  ]
+}

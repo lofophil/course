@@ -1,0 +1,679 @@
+{
+  "id": "ep08",
+  "title": "Three Checks, One Signature",
+  "lexicon": {
+    "Solvane": "Sol vane",
+    "AI": "A I",
+    "DOI": "D O I",
+    "GitHub": "Git Hub",
+    "OzAtlas": "Oz Atlas",
+    "Gate 2": "Gate two",
+    "Case B": "Case Bee",
+    "Python": "Pie thon",
+    "PDF": "P D F"
+  },
+  "chapters": [
+    {
+      "title": "Would You Sign It?",
+      "shots": [
+        {
+          "id": "s01",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "hall",
+          "say": [
+            "The rerun matched!",
+            "That means we're right, doesn't it?"
+          ],
+          "show": "观测大厅近景。Ethan 身后是弧屏上的地球，朝右侧画外的 Claire 露出胜券在握的笑，等她同意。"
+        },
+        {
+          "id": "s02",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Here's our weather station in Port Solvane.",
+            "When both thermometers were running, which days did your program pair up?"
+          ],
+          "show": "第 1 句用主题程序从地球视角在 4 秒内推近虚构城市，锁定气象站，保留经纬网、比例尺、指北针、地形色标和示意标。第 2 句换到同站双轨日历示意图，两枚同形标记纵向对齐，目标框圈住待核的一对。只表达应当同日，勿画观测值。",
+          "text": [
+            "(a) Port Solvane",
+            "Weather station",
+            "Elevation (m)",
+            "N",
+            "0",
+            "10 km",
+            "Illustration",
+            "(b) Same station, same day?",
+            "Old thermometer",
+            "New thermometer",
+            "2005–2006",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s03",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "hall",
+          "say": [
+            "The same day, obviously.",
+            "Wait, did you change something?"
+          ],
+          "show": "反打 Ethan，前一句脱口而出，笑容停住，身体稍向前倾。"
+        },
+        {
+          "id": "s04",
+          "kind": "talk",
+          "who": "claire",
+          "set": "hall",
+          "say": [
+            "I made a copy and moved the old dates forward a month.",
+            "I did it on purpose."
+          ],
+          "show": "Claire 看向左侧画外的 Ethan，坦白自己改过副本；说第二句时略带挑战地挑起眉。"
+        },
+        {
+          "id": "s05",
+          "kind": "board",
+          "who": "ethan",
+          "say": [
+            "I paired July readings with August readings.",
+            "Both runs matched.",
+            "That mistake turned insufficient evidence into support for an increase."
+          ],
+          "show": "第 1 句用双轨月份格示意旧表七月被贴上八月标签，错配新表八月，始终标明人为错例。第 2 句框住副本两次重跑一致。第 3 句用同轴点和横线比较原分析与错例，零线清晰，分别标判定。取 S20 的 trend_corrected 与 shift_one_month.trend_corrected，横轴 −2 至 4，标单位和图例。",
+          "text": [
+            "Errors planted on purpose",
+            "(a) Old July → August",
+            "New August",
+            "(b) Shifted copy • identical reruns",
+            "(c) Corrected hot days",
+            "Days per decade",
+            "Estimate and 95% confidence interval",
+            "n = 40 years",
+            "Original   0.60 [−1.02, 2.21]",
+            "HY2 • insufficient evidence",
+            "Shifted   2.29 [0.63, 3.94]",
+            "HY2 • supported",
+            "−2",
+            "−1",
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s06",
+          "kind": "talk",
+          "who": "claire",
+          "set": "hall",
+          "say": [
+            "Reruns check whether the numbers agree.",
+            "Could the same mistake happen twice?"
+          ],
+          "show": "Claire 近景，笑意收住，视线留在对方身上，等他提出第二种检查。"
+        },
+        {
+          "id": "s07",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "hall",
+          "say": [
+            "Absolutely, so I'd have someone else compare those pairs with the originals."
+          ],
+          "show": "Ethan 想起原始记录，语速放缓，最后几个词有把握地说完。"
+        },
+        {
+          "id": "s08",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "That's independent review.",
+            "For AI, start a fresh session with a reviewer who didn't produce the work."
+          ],
+          "show": "Claire 单人中近景，在玻璃隔间实验室，看向左侧画外的 Ethan，肯定他的想法，第二句放慢。"
+        },
+        {
+          "id": "s09",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "I'd ask about the statistics, too.",
+            "Did we leave out inconvenient results?"
+          ],
+          "show": "Ethan 中近景，主动追问自己可能忽略的问题，画外只有 Claire。"
+        },
+        {
+          "id": "s10",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Good question, though even careful reviewers miss things."
+          ],
+          "show": "Claire 赞许地点一下头，后半句稍放慢。"
+        }
+      ]
+    },
+    {
+      "title": "Can a Real Paper Be the Wrong Source?",
+      "shots": [
+        {
+          "id": "s11",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "The second copy looks fine.",
+            "I recognize that Australian study."
+          ],
+          "show": "Ethan 认真端详画外左下方，认出引用后抬头，对 Claire 笑。"
+        },
+        {
+          "id": "s12",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Try our local reference and number check.",
+            "Compare printed and rounded values.",
+            "Check the title and identifier, the DOI, against our saved record."
+          ],
+          "show": "第 1 句展示人为改坏的论文副本，注明本地对照，非仓库程序运行画面。第 2 句逐行框出登记的错数、结果键和原值按两位小数舍入的值。第 3 句换到引文卡，按 S16 的记录核对题名与标识，末尾才露出故意错引的句子。只标两项书目信息相符。",
+          "text": [
+            "Errors planted on purpose",
+            "Reference and number check • local copy",
+            "(a) Corrected trend • days per decade",
+            "numbers.json   0.06",
+            "results.json → trend_corrected.value",
+            "0.5957 → 0.60",
+            "Mismatch",
+            "(b) Saved reference",
+            "A daily homogenized temperature data set for Australia",
+            "DOI 10.1002/joc.3530",
+            "DOI and title match",
+            "“This study confirms the increase at Port Solvane.”",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s13",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "The digits got swapped.",
+            "But the reference matches!"
+          ],
+          "show": "Ethan 有点不好意思，第二句又恢复自信，末尾望向画面右侧。"
+        },
+        {
+          "id": "s14",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Read that claim.",
+            "Where in Australia is Port Solvane?"
+          ],
+          "show": "Claire 近景，第一句认真，追问时带一点笑意。"
+        },
+        {
+          "id": "s15",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "It isn't there.",
+            "Australian data can't confirm a rise at our fictional station."
+          ],
+          "show": "Ethan 一愣，回看画外，转回 Claire 时露出会意的笑。"
+        },
+        {
+          "id": "s16",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Software can flag a nonexistent DOI or a mismatched title.",
+            "An independent reviewer has to judge whether the source supports the claim."
+          ],
+          "show": "Claire 朝画外 Ethan 说明核对的边界，在需要判断的地方放慢。"
+        },
+        {
+          "id": "s17",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "I'll fix both.",
+            "Must we rerun everything?"
+          ],
+          "show": "Ethan 试着提出修改办法，末句试探地看向 Claire。"
+        },
+        {
+          "id": "s18",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Only if we need new calculations.",
+            "The date shift goes back to the experiment.",
+            "These edits belong in the manuscript."
+          ],
+          "show": "Claire 朝桌子对侧回答，两个不同去向各落一个重音。"
+        }
+      ]
+    },
+    {
+      "title": "Which Version Did We Check?",
+      "shots": [
+        {
+          "id": "s19",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "Has anyone caught a real month error?"
+          ],
+          "show": "Ethan 抬起眉，想知道这种人为设错在真实工作里是否遇到过。"
+        },
+        {
+          "id": "s20",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "In Case B, the rerun matched.",
+            "Independent review caught a month error and statistical problems.",
+            "References and numbers matched initially.",
+            "A second check after revision found two issues.",
+            "After correction, everything matched."
+          ],
+          "show": "第 1 句从 research 仓库真实路径进入案例 B 的运行记录，重绘时间线，标明译自中文。第 2 句定位结果审查与两轮实验修改。第 3 至 5 句依次框出首次核对、修稿后复核、改正后的核对。以 S4 为准，不展示姓名、论文数据、原文截图或成果。案例区明确为真实项目流程。",
+          "text": [
+            "github.com/lofophil/research",
+            "projects/05_C_Factor/records/R-20261220-225634.md",
+            "Translated from Chinese",
+            "Case B • real project, process only",
+            "(a) Rerun matched",
+            "Month error and statistical problems",
+            "Two experiment revisions",
+            "(b) References and numbers",
+            "First check • all matched",
+            "After revision • 2 issues",
+            "After correction • all matched"
+          ]
+        },
+        {
+          "id": "s21",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "A clean report can go stale.",
+            "Did they accept it?"
+          ],
+          "show": "Ethan 从画外的记录移开视线，转向 Claire，等她确认验收状态。"
+        },
+        {
+          "id": "s22",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "It's waiting for human acceptance.",
+            "It hasn't been published."
+          ],
+          "show": "Claire 平静回答，目光不离对方。"
+        },
+        {
+          "id": "s23",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "lab",
+          "say": [
+            "What if two rounds of revisions aren't enough?"
+          ],
+          "show": "Ethan 稍稍皱眉，担心修改陷入循环。"
+        },
+        {
+          "id": "s24",
+          "kind": "talk",
+          "who": "claire",
+          "set": "lab",
+          "say": [
+            "Find the cause.",
+            "Still stuck after that?",
+            "Stop and ask a person."
+          ],
+          "show": "Claire 在第二句微微偏头，最后一句表情认真。"
+        },
+        {
+          "id": "s25",
+          "kind": "board",
+          "who": "ethan",
+          "say": [
+            "Open these GitHub templates.",
+            "Review results and rerun the experiment before completing the paper.",
+            "Then review the paper and check references and numbers."
+          ],
+          "show": "第 1 句打开 research 下的工作流根目录，路径常驻。第 2 句打开模板 10，用英文概括核查方法、统计和选择性报告的任务与输出，旁列重跑报告。用完整论文作分隔。第 3 句打开模板 12，列出论文审查报告；引文和数字核对另起一行，指向模板 11 的最后一节，不画在模板 12 之下。用两列分层展开，右列出现时左列静止，保留英文文件名，使用模板署名。模拟标只放在独立的课程示例页脚，与真实仓库或网站内容分开。",
+          "text": [
+            "github.com/lofophil/research",
+            "AI_Workflow/06_AI_Paper/",
+            "(a) Before completion",
+            "templates/10_review_results.md",
+            "Methods • statistics • selective reporting",
+            "Review results → results_review.md",
+            "Rerun within tolerance → reproduction.md",
+            "11 • Complete manuscript.md",
+            "(b) After completion",
+            "templates/12_review_paper.md",
+            "Do key references support the statements?",
+            "Review paper → paper_review.md",
+            "Check references and numbers",
+            "11_manuscript.md, last section → factcheck.md",
+            "AI Paper by lofophil, https://github.com/lofophil/research",
+            "Port Solvane • Teaching example, simulated data"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gate 2 and the Sealed Answer",
+      "shots": [
+        {
+          "id": "s26",
+          "kind": "talk",
+          "who": "claire",
+          "set": "deck",
+          "say": [
+            "At Gate 2, a person accepts or returns the paper.",
+            "Would you sign our original?"
+          ],
+          "show": "夜晚观景台，Claire 在气象站的柔焦轮廓前转向画外的 Ethan，把决定交给他。"
+        },
+        {
+          "id": "s27",
+          "kind": "board",
+          "who": "ethan",
+          "say": [
+            "Check each requirement against the files from all seven episodes.",
+            "Mark it met, unmet, or not verified.",
+            "Missing evidence means sending it back."
+          ],
+          "show": "第 1 句按原方案画出验收表，示意输入覆盖前七集与四份报告。第 2 句依次点亮两行示例：同日配对（已对原始文件核对）和校正趋势，各标证据与状态；其他状态只作可选项，其余要求留省略行，不画具体内容。第 3 句列出退回原因和目的地。下方小字标模板顺序，模板编号与集数分开放。",
+          "text": [
+            "(a) Gate 2 • H2",
+            "After step 13 • Step 14 website optional",
+            "Episodes 1–7 + four reports",
+            "Criterion • Evidence • Status",
+            "Same-day pairs • raw files • Met",
+            "Trace the estimate • results.json → trend_corrected.value • Met",
+            "Met / Unmet / Not verified",
+            "(b) Written decision",
+            "Reason + next step",
+            "Recalculate → 08 Experiment",
+            "Otherwise → 11 Manuscript",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s28",
+          "kind": "talk",
+          "who": "claire",
+          "set": "deck",
+          "say": [
+            "Every requirement is marked met.",
+            "Would you accept it when the interval includes zero?"
+          ],
+          "show": "Claire 先平静交代核对结果，再稍稍靠近，像是在替最挑剔的读者发问。"
+        },
+        {
+          "id": "s29",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "deck",
+          "say": [
+            "I'd accept it.",
+            "Dates pair up, and the estimate matches the file.",
+            "We reported uncertainty and followed our rule.",
+            "Can we open the answer?"
+          ],
+          "show": "Ethan 明确接受，依次说出日期、数值与规则，最后一句忍不住笑了，目光转向气象站。"
+        },
+        {
+          "id": "s30",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Now we can.",
+            "Hot days increased.",
+            "The new thermometer read high and exaggerated the rise.",
+            "The true trend fits our interval."
+          ],
+          "show": "第 1 句先显示教学示例中 Ethan 的接受决定和书面理由，随后才展开封存文件。第 2 至 3 句显示真实趋势、设定的偏高与未校正估计。第 4 句用共轴点线图对比真实斜率、校正估计和区间，零线保留。仅用 S20，符号兼作图例，不把区间当作包含偏差不确定性。",
+          "text": [
+            "(a) Accept • all requirements met",
+            "Dates pair up • estimate matches the file",
+            "Uncertainty reported • decision rule followed",
+            "raw/sealed_answer.json",
+            "true_hot_day_trend_days_per_decade",
+            "True increase + high reading",
+            "Instrument bias   +0.80 °C",
+            "(b) Hot days per decade • 1986–2025",
+            "Uncorrected   3.89",
+            "True trend   0.83",
+            "Corrected   0.60",
+            "95% confidence interval   [−1.02, 2.21]",
+            "n = 40 years • bias held fixed",
+            "−2",
+            "−1",
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s31",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "deck",
+          "say": [
+            "So it was both!",
+            "But forty years at one station still couldn't settle it.",
+            "I'll keep the verdict of insufficient evidence."
+          ],
+          "show": "Ethan 惊喜地看向远处的气象站，再转回 Claire，语气从兴奋落到笃定。"
+        },
+        {
+          "id": "s32",
+          "kind": "talk",
+          "who": "claire",
+          "set": "deck",
+          "say": [
+            "Real studies have no answer key.",
+            "Authors are responsible.",
+            "Follow university and journal rules on AI before release."
+          ],
+          "show": "Claire 望向 Ethan，最后一句自然转向镜头。"
+        }
+      ]
+    },
+    {
+      "title": "Where to Find the Files",
+      "shots": [
+        {
+          "id": "s33",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "deck",
+          "say": [
+            "How do I start on my own laptop?"
+          ],
+          "show": "Ethan 转向画外的 Claire，像是迫不及待要开始自己的项目。"
+        },
+        {
+          "id": "s34",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Open the research repository on GitHub.",
+            "Start with this guide.",
+            "Use English templates on any computer with an AI assistant that reads and writes files and runs Python."
+          ],
+          "show": "第 1 句重绘 research 的目录树，标出工作流和真实项目只读区。第 2 句定位英文指南。第 3 句展开英文模板与共同规则，框出论文审查模板。底栏显示工作流许可及署名，不展示项目内容。模拟标只放在独立的课程示例页脚，与真实仓库或网站内容分开。",
+          "text": [
+            "github.com/lofophil/research",
+            "(a) AI_Workflow/06_AI_Paper/",
+            "GETTING_STARTED.md",
+            "templates/ • 14 tasks + common rules",
+            "templates/12_review_paper.md",
+            "AI_Workflow/ • MIT code • CC BY 4.0 text, figures and templates",
+            "AI Paper by lofophil, https://github.com/lofophil/research",
+            "projects/05_C_Factor/ • all rights reserved • view only",
+            "Raw and processed data excluded",
+            "Port Solvane • Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s35",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "deck",
+          "say": [
+            "I handle downloads, reruns, checks and revisions.",
+            "What about the program?"
+          ],
+          "show": "Ethan 侧身朝向 Claire，先复述模板用法中自己要做的事，再追问安装程序后的分工。"
+        },
+        {
+          "id": "s36",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "It automates those steps on Windows.",
+            "Open this file for reruns and checks.",
+            "Check whole numbers missing from your list.",
+            "Software can miss them."
+          ],
+          "show": "第 1 句展示命令行方案依赖和验证范围，在旁注区标 README 为中文、窗口可选且仓库只有源码，不画窗口，避免暗示一键完成。第 2 句以同一目录为根，将上方的模板路径和下方的 engine 文件并列，框选并打开后者，用自绘功能索引代替源码或运行窗口。第 3、4 句框出核对盲点。仅据 S1、S5 介绍，未演示实际安装。模拟标只放在独立的课程示例页脚，与真实仓库或网站内容分开。",
+          "text": [
+            "(a) Command line • Windows",
+            "Python 3.12+ • Git • LibreOffice",
+            "Claude Code or Codex • signed in with a subscription",
+            "Chinese README",
+            "Optional window in Chinese • source only",
+            "Program • no paper through Gate 2 yet",
+            "(b) AI_Workflow/06_AI_Paper/",
+            "templates/12_review_paper.md",
+            "engine/paper_auto.py",
+            "Reruns • references • numbers",
+            "Printed precision",
+            "Unregistered decimals in abstract and results",
+            "Missing from numbers.json? Check whole numbers by hand.",
+            "Port Solvane • Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s37",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "deck",
+          "say": [
+            "Can I reuse those templates?",
+            "And where's the handout?"
+          ],
+          "show": "Ethan 稍稍偏头，想带走一份可以直接用的材料。"
+        },
+        {
+          "id": "s38",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Yes, with credit.",
+            "The research project is view only.",
+            "For the handout, open courses in the course repository.",
+            "One PDF covers the whole course.",
+            "Videos live elsewhere.",
+            "OzAtlas offers English and Chinese.",
+            "Research lists projects and papers.",
+            "Tools has free downloads.",
+            "Under Courses, choose AI workflows."
+          ],
+          "show": "三页依次替换，不堆在一屏。第 1、2 句沿用工作流许可署名，框出模板可署名重用、项目只供查看的差异。第 3 至 5 句仅重绘 course 仓库文件夹结构，框出每门课一份的讲义 PDF，课程名作查找提示，其他资料种类作旁注；本课文件夹名注明上线后确认，不假定本课已上线。末四句切换到自绘双语站点示意图，三个栏目逐一框出。按 S26 标核对日和数量，不放姓名、论文条目、研究结果或网站截图。模拟标只放在独立的课程示例页脚，与真实仓库或网站内容分开。",
+          "text": [
+            "Workflow templates • CC BY 4.0",
+            "AI Paper by lofophil, https://github.com/lofophil/research",
+            "projects/ • all rights reserved • view only",
+            "(a) github.com/lofophil/course",
+            "courses/<name>/handout.pdf",
+            "One PDF for the whole course",
+            "Look for From Question to Paper",
+            "Exercises • subtitles",
+            "Scripts • storyboards • board code",
+            "This course's folder name • confirm once online",
+            "Videos off GitHub",
+            "(b) ozatlas.github.io",
+            "English / Chinese",
+            "Research • 1 project awaiting acceptance",
+            "Papers • software • code",
+            "Tools • 4 tools • free downloads",
+            "Courses → AI workflows • 1 course",
+            "Course videos • handouts • exercises",
+            "Checked 28 Dec 2026",
+            "YouTube • PL&RS",
+            "Port Solvane • Teaching example, simulated data"
+          ]
+        },
+        {
+          "id": "s39",
+          "kind": "talk",
+          "who": "ethan",
+          "set": "deck",
+          "say": [
+            "Matching runs can't prove the method works.",
+            "Before you celebrate, check your dates."
+          ],
+          "show": "Ethan 先笑着望向气象站，再转向镜头，把自己的教训变成给观众的建议。"
+        },
+        {
+          "id": "s40",
+          "kind": "board",
+          "who": "claire",
+          "say": [
+            "Trace one claim from your draft to its evidence.",
+            "Write your decision and reasons.",
+            "If it goes back, say where."
+          ],
+          "show": "首句展开最终论文图版。(a) 横跨上方，按圆点分成检查、能发现、不能发现三列，三行依次对照程序重跑、独立审查、引文和数字核对。四份报告的文件名在表下排成一行小字。下方 (b) 列出可公开研究包，限有权分享的内容。第 2 句显示作者决定、理由和验收后发布的顺序。末句框出退回栏，留到片尾，观众可以暂停照填。",
+          "text": [
+            "(a) Review checklist",
+            "Check • Can find • Cannot find",
+            "Rerun • whether numbers match • whether the method is sound",
+            "Independent review • method, statistics, argument, source support • may miss errors",
+            "References and numbers • wrong DOI, title or number • whether a source supports a claim",
+            "results_review.md • reproduction.md • paper_review.md • factcheck.md",
+            "(b) Public research package",
+            "Manuscript • evidence • code • review reports",
+            "Share only permitted materials",
+            "(c) Your Gate 2 decision",
+            "Claim → file and key → limit",
+            "Accept → human approval before release",
+            "Return → reason + step",
+            "08 Experiment / 11 Manuscript",
+            "Teaching example, simulated data"
+          ]
+        }
+      ]
+    }
+  ]
+}

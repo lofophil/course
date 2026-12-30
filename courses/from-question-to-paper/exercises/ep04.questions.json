@@ -1,0 +1,46 @@
+{
+  "questions": [
+    {
+      "id": "Q1",
+      "objective": "O8",
+      "type": "short",
+      "question": "You have the two raw files, download_log.json and protocol.json. What instructions would you give the AI writing the script, and how would you check that the originals survived processing unchanged?"
+    },
+    {
+      "id": "Q2",
+      "objective": "O8",
+      "type": "short",
+      "question": "The old file uses 03/07/1998 for a date. Show how to write that date in the common format. Then show how to process two example entries in the old temperature column, 95.0 and -9999.0."
+    },
+    {
+      "id": "Q3",
+      "objective": "O8",
+      "type": "choice",
+      "question": "Two versions of the old record give identical annual trends. Which comparison would best reveal a mix-up between day and month?",
+      "options": [
+        "A. Compare the total number of rows in each file.",
+        "B. Compare the number of missing readings across the full record.",
+        "C. Compare monthly mean daily highs and monthly hot-day counts.",
+        "D. Compare the highest reading in each year."
+      ]
+    },
+    {
+      "id": "Q4",
+      "objective": "O9",
+      "type": "short",
+      "question": "Both thermometers ran together in 2005 and 2006. Which pairs would you use to estimate the bias, and how would you test it? Explain why your split works."
+    },
+    {
+      "id": "Q5",
+      "objective": "O9",
+      "type": "true-false",
+      "question": "Ethan tries several approaches, picks the one that works best on 2006, then uses 2006 to test his choice. This is a fair test because he calculated every estimate using only 2005."
+    },
+    {
+      "id": "Q6",
+      "objective": "O10",
+      "type": "short",
+      "question": "Write a short data card for the Port Solvane files. Include the source, version and publication licence, processing steps, counts, gaps, split and one limit on what you can claim."
+    }
+  ]
+}

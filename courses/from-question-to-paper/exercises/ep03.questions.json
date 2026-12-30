@@ -1,0 +1,65 @@
+{
+  "questions": [
+    {
+      "id": "Q1",
+      "objective": "O6",
+      "type": "short",
+      "question": "A colleague wants the exact GHCN-Daily release shown in the episode. Which source and version should you record, and where did Claire find the version?",
+      "options": []
+    },
+    {
+      "id": "Q2",
+      "objective": "O6",
+      "type": "choice",
+      "question": "Your plan requires daily maximum temperatures from 1986 through 2025. Which entry should you check first?",
+      "options": [
+        "A The date of the latest archive update",
+        "B The first and last years for the station's daily maximum temperature",
+        "C The first and last years for any measurement at the station",
+        "D The date the file was downloaded"
+      ]
+    },
+    {
+      "id": "Q3",
+      "objective": "O6",
+      "type": "short",
+      "question": "You tested one station file, and it downloaded directly without signing in. The only licence you found is listed for a different distribution channel. What should you record for this file's account requirements and licence, and what should you do before sharing it?",
+      "options": []
+    },
+    {
+      "id": "Q4",
+      "objective": "O7",
+      "type": "choice",
+      "question": "A copy of thermometer_old.csv still has 123,044 bytes after a reading changes from 58.7 to 58.1. Which check would reveal the edit?",
+      "options": [
+        "A Compare the filenames",
+        "B Compare the byte counts",
+        "C Compare the full SHA-256 checksums of the original and the copy"
+      ]
+    },
+    {
+      "id": "Q5",
+      "objective": "O7",
+      "type": "short",
+      "question": "You have just downloaded a file and calculated its SHA-256 checksum. What comparison would give you evidence that the entire file arrived?",
+      "options": []
+    },
+    {
+      "id": "Q6",
+      "objective": "O7",
+      "type": "true-false",
+      "question": "A SHA-256 checksum saved locally after download matches a second calculation today. This establishes that the first download was complete.",
+      "options": [
+        "True",
+        "False"
+      ]
+    },
+    {
+      "id": "Q7",
+      "objective": "O7",
+      "type": "short",
+      "question": "The SHA-256 checksum of your download differs from the provider's value for the intended file. What should you do before processing it?",
+      "options": []
+    }
+  ]
+}
