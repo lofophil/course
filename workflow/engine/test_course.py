@@ -123,7 +123,7 @@ class Agent:
         elif name == 'shorts.json':
             J([{'episode': e, 'from': 's02', 'to': 's04', 'title': 'One number for plants'} for e in live])
         elif rel.endswith('publish/posts.json'):
-            J(dict(items=[dict(key=e, youtube=dict(title='Vegetation index ' + e, description='Learn it. AI-generated people and voices.', tags=['NDVI']), **{k: {f: 'AI-generated people and voices'} for k, f in (('x', 'text'), ('facebook', 'text'), ('instagram', 'caption'), ('tiktok', 'caption'))}) for e in live]))
+            J(dict(items=[dict(key=e, youtube=dict(title='Vegetation index ' + e, description='Learn it. AI-generated people and voices.', tags=['NDVI']), shorts=dict(title='One number', text='Full episode on this channel. AI-generated people and voices'), **{k: {f: 'AI-generated people and voices'} for k, f in (('x', 'text'), ('facebook', 'text'), ('instagram', 'caption'), ('tiktok', 'caption'))}) for e in live]))
         elif name == 'manifest.json':
             J({**dict(slug='vegetation-indices', title='植被指数', title_en='Vegetation Indices', title_zh='植被指数', summary_en='Learn the index.', summary_zh='学会植被指数。'), **do.get('man', {})})
         elif name == 'index.html':
@@ -507,6 +507,19 @@ class CourseTest(unittest.TestCase):
         for word in ('index.html 含有不能公开的内容', '链接的文件不存在', '讲义或文案 含有不能公开的内容'):
             self.assertIn(word, text)
 
+    def test_the_name_of_the_channel(self):
+        self.assertEqual(common.registry()['publishing']['course']['youtube_channel'], 'PL&RS')
+        for bad in ('Watch it on the YouTube channel OzAtlas.', 'YouTube channel **OzAtlas**', 'the OzAtlas YouTube channel', '视频在 YouTube 频道 OzAtlas', 'OzAtlas 的 YouTube 频道'):
+            self.assertTrue(course.WRONG_CHANNEL.search(bad), bad)
+        for good in ('Watch it on the YouTube channel PL&RS. Handout on OzAtlas.', 'https://ozatlas.github.io/courses/x/ on YouTube', 'OzAtlas courses · YouTube channel PL&amp;RS'):
+            self.assertIsNone(course.WRONG_CHANNEL.search(good), good)
+        a = Agent(eps=1)
+        a.say['publish', 'make'] = [dict(md='Watch on the YouTube channel OzAtlas.', site='<p>视频在 YouTube 频道 OzAtlas</p>')]
+        rid, a = self.full(a)
+        self.assertEqual(self.made(a).count('publish'), 2)
+        self.assertIn('频道名是 PL&RS', a.prompts['publish', 'make'][1])
+        self.assertIn('频道 PL&RS', a.prompts['publish', 'make'][0])
+
     def test_posts(self):
         a = Agent(eps=1)
         bad = dict(items=[dict(key='ep01', youtube=dict(title='x' * 120, description='nothing said'), x=dict(text='AI ' + 'long ' * 90), facebook={}, instagram=dict(caption='AI'), tiktok=dict(caption='AI'))])
@@ -517,7 +530,7 @@ class CourseTest(unittest.TestCase):
             self.assertIn(word, p)
 
     def social(self, **q):
-        return dict(dict(channels=['youtube', 'x', 'website'], profile='prof', start=(datetime.now(timezone.utc) + timedelta(hours=2)).isoformat(), interval_hours=24, accounts={}), **q)
+        return dict(dict(channels=['youtube', 'x', 'website'], profile='prof', accounts={}), **q)
 
     def test_publishing_rehearsal(self):
         rid, a = self.full()
@@ -526,10 +539,21 @@ class CourseTest(unittest.TestCase):
         self.assertEqual((v['youtube']['posts'][1]['file'].split('/')[-2:], v['x']['posts'][0]['file'].split('/')[-2:]), (['episodes', 'ep02.mp4'], ['shorts', 'ep01.mp4']))
         self.assertEqual((v['github']['repo'], v['github']['prefix'], {'README.md', 'handout.pdf', 'exercises/ep01.questions.json'} <= {f['dest'] for f in v['github']['files']}), ('lofophil/course', 'courses/vegetation-indices/', True))
         self.assertIn('handout.pdf', [f['dest'] for f in v['website']['files']])
-        with self.assertRaises(ValueError):
-            FLOW.approve(rid, 'H2', publish=self.social(start='2020-01-01T00:00:00+00:00'))
         FLOW.approve(rid, 'H2', publish=self.social())
         plan = common.load_run(rid)['publish']
+        both = [p['when'] for p in publisher.selection(common.load_run(rid) | dict(publish=None), self.social(together=True))['channels']['x']['posts']]
+        self.assertEqual(both, [plan['channels']['x']['posts'][0]['when']] * 2)
+        for c in ('youtube', 'x'):
+            t = [datetime.fromisoformat(p['when'].replace('Z', '+00:00')).astimezone().replace(tzinfo=None) for p in plan['channels'][c]['posts']]
+            self.assertEqual([(x.hour, x.minute) for x in t], [(9, 0)] * 2)
+            self.assertEqual((t[1].date() - t[0].date()).days, 1)
+            self.assertTrue(timedelta(minutes=19) < t[0] - datetime.now() < timedelta(hours=25.5))
+        with common.edit_run(rid) as s:  # the first episode missed its morning
+            for c in ('youtube', 'x'):
+                s['publish']['channels'][c]['posts'][0]['when'] = '2020-01-01T00:00:00Z'
+        course_ui.handle(dict(cmd='publishAgain', id=rid))
+        later = common.load_run(rid)['publish']['channels']
+        self.assertEqual([p['when'] for p in later['x']['posts']], [p['when'] for p in plan['channels']['x']['posts']])
         self.assertEqual(({c['state'] for c in plan['channels'].values()}, list(plan['channels'])), ({'PENDING'}, ['youtube', 'website', 'x']))
         self.assertEqual(set(course.publish(rid).values()), {'DRYRUN'})
 
@@ -581,11 +605,140 @@ class CourseTest(unittest.TestCase):
             self.assertIn(b'watch?v=v1', remote.files['ozatlas/ozatlas.github.io']['courses/vegetation-indices/index.html'])
             front = gitsync.build_course()
             self.assertIn(b'courses/vegetation-indices/', front['README.md'])
-            data = gitsync.build_products()[common.registry()['publishing']['sync']['list_script']].decode()
-            self.assertIn('vegetation-indices', data)
+            self.assertIn(b'vegetation-indices', gitsync.build_courses()['courses/index.html'])
+            self.assertNotIn(b'vegetation-indices', b''.join(gitsync.build_products().values()))
         finally:
             os.environ['AIWF_PUBLISH_DRYRUN'] = '1'
             publisher.TRANSPORT, publisher.keys.secret = old, bound
+            youtube.SEND, youtube.WAIT = sent
+
+    def test_publish_now(self):
+        import test_publisher
+        remote, tube = test_publisher.Remote(), Tube()
+        tube.refuse, patched, puts = None, [], []
+
+        def social(method, url, body, data, headers):
+            if method == 'PATCH' and '/posts/' in url:
+                patched.append((url.rsplit('/', 1)[1], body))
+                return 200, json.dumps(dict(id='x', updated=[{}])).encode()
+            return remote(method, url, body, data, headers)
+
+        def google(method, url, headers, data):
+            if method == 'PUT' and url.endswith('/videos?part=status'):
+                b = json.loads(data)
+                puts.append(b)
+                tube.videos[b['id']]['status'] = b['status']
+                return 200, {}, json.dumps(b).encode()
+            return tube(method, url, headers, data)
+        account = dict(id='c', secret='s', refresh='r', channel=dict(id='UC1', title='OzAtlas'))
+        old, sent = (publisher.TRANSPORT, publisher.keys.secret), (youtube.SEND, youtube.WAIT)
+        publisher.TRANSPORT, youtube.SEND, youtube.WAIT = social, google, lambda n: None
+        publisher.keys.secret = lambda k: json.dumps(account) if k == 'youtube' else 'test-' + k
+        os.environ.pop('AIWF_PUBLISH_DRYRUN')
+        try:
+            rid, a = self.full()
+            FLOW.approve(rid, 'H2', publish=self.social())
+            course.publish(rid)
+            page = 'courses/vegetation-indices/index.html'
+            self.assertIn(b'(from ', remote.files['ozatlas/ozatlas.github.io'][page])
+            before = common.load_run(rid)['publish']
+            with self.assertRaisesRegex(ValueError, '重新绑定'):  # signed in before the permission was asked for
+                course_ui.handle(dict(cmd='publishNow', id=rid))
+            self.assertEqual((common.load_run(rid)['publish'], patched, puts), (before, [], []))
+            account['scopes'] = list(youtube.SCOPES)
+            self.assertTrue(course_ui.handle(dict(cmd='publishNow', id=rid))['ok'])
+            course.publish_now(rid)
+            plan, late = common.load_run(rid)['publish'], publisher.soon(6)
+            self.assertEqual([(b['id'], b['status']['privacyStatus'], b['status']['containsSyntheticMedia'], 'publishAt' in b['status']) for b in puts], [('v1', 'public', True, False), ('v2', 'public', True, False)])
+            self.assertEqual((len(tube.videos), len(remote.posts), len(patched)), (2, 2, 2))  # nothing was uploaded twice
+            self.assertTrue(all(set(b) == {'scheduledAt'} and b['scheduledAt'] < late for _, b in patched))
+            self.assertTrue(all(p['now'] and p['when'] < late for c in ('youtube', 'x') for p in plan['channels'][c]['posts']))
+            self.assertNotIn(b'(from ', remote.files['ozatlas/ozatlas.github.io'][page])
+            self.assertEqual((plan['channels']['website']['state'], plan['channels']['website'].get('error')), ('SUBMITTED', None))
+            # YouTube Shorts were forgotten: they go through Socialync, once, also for a course whose texts are older than this channel
+            path = common.ROOT / common.load_run(rid)['project'] / f'09_Documents/{rid}/launch/posts.json'
+            texts = common.read_json(path)
+            for i in texts['items']:
+                i.pop('shorts')
+                i['tiktok']['caption'] = 'Watch it on the YouTube channel OzAtlas. AI-generated people and voices.'
+            common.write_json(path, texts)
+            self.assertIn('shorts', course_ui.handle(dict(cmd='run', id=rid))['missed'])
+            course_ui.handle(dict(cmd='addChannel', id=rid, channel='shorts'))
+            course.publish(rid)
+            sent_ = [p for p in remote.posts.values() if p['platforms'] == ['youtube']]
+            self.assertEqual([(p['title'], p['caption']) for p in sent_], [('One number for plants', 'Watch it on this channel. AI-generated people and voices.')] * 2)
+            self.assertTrue(all(p['scheduledAt'] < publisher.soon(6) for p in sent_))
+            self.assertEqual((common.load_run(rid)['publish']['channels']['shorts']['state'], len(tube.videos)), ('SCHEDULED', 2))
+            self.assertNotIn('shorts', publisher.missed(common.load_run(rid)))
+            with self.assertRaisesRegex(ValueError, '不能补发'):
+                publisher.add_channel(rid, 'shorts')
+            # the time has come: the page shows what the platforms say
+            word = ['pending']
+            publisher.TRANSPORT = lambda method, url, *a: (200, json.dumps(dict(kind='scheduled', status=word[0], error=dict(message='账号需要重连'))).encode()) if method == 'GET' and '/posts/' in url else social(method, url, *a) if '//ozatlas' not in url else (200, b'')
+            self.assertEqual(publisher.due(common.load_run(rid)), ['youtube', 'website'])  # the short videos have some minutes left
+            with common.edit_run(rid) as s:
+                for p in s['publish']['channels']['x']['posts']:
+                    p['when'] = publisher.soon(-1)
+            (course.COURSE_RUNS / f'{rid}.checking').unlink(missing_ok=True)
+            asked, spawn = [], FLOW.spawn
+            FLOW.spawn = lambda *x: asked.append(x)
+            try:
+                for _ in range(3):  # the page asks every few seconds, the platforms are asked once a minute
+                    course_ui.handle(dict(cmd='run', id=rid))
+            finally:
+                FLOW.spawn = spawn
+            self.assertEqual(asked, [('refresh', rid)])
+            import gitsync
+            listed, trigger = [], gitsync.trigger
+            gitsync.trigger = listed.append
+            self.addCleanup(setattr, gitsync, 'trigger', trigger)
+            course.refresh(rid)
+            self.assertEqual(listed, ['lists'])  # the videos went online: the website shows them now
+            course.refresh(rid)
+            self.assertEqual(listed, ['lists'])
+            for w, state, text in (('pending', 'SCHEDULED', '正在发出'), ('failed', 'SCHEDULED', '没有发出'), ('success', 'ONLINE', '已发布')):
+                word[0] = w
+                publisher.refresh(rid, every=0)
+                c = common.load_run(rid)['publish']['channels']
+                self.assertEqual((c['x']['state'], c['x']['posts'][0]['status'], '账号需要重连' in (c['x']['error'] or '')), (state, text, w == 'failed'))
+            self.assertEqual((c['youtube']['state'], c['website']['state'], publisher.due(common.load_run(rid))), ('ONLINE', 'ONLINE', []))
+            with self.assertRaisesRegex(ValueError, '没有等待发布'):
+                course.publish_now(rid)
+        finally:
+            os.environ['AIWF_PUBLISH_DRYRUN'] = '1'
+            publisher.TRANSPORT, publisher.keys.secret = old
+            youtube.SEND, youtube.WAIT = sent
+
+    def test_publish_now_when_youtube_refuses_or_nothing_was_sent(self):
+        import test_publisher
+        remote, tube = test_publisher.Remote(), Tube()
+        google = lambda m, url, h, d: (403, {}, json.dumps(dict(error=dict(errors=[dict(reason='forbidden')]))).encode()) if m == 'PUT' and url.endswith('part=status') else tube(m, url, h, d)
+        account = dict(id='c', secret='s', refresh='r', scopes=list(youtube.SCOPES), channel=dict(id='UC1', title='OzAtlas'))
+        old, sent = (publisher.TRANSPORT, publisher.keys.secret), (youtube.SEND, youtube.WAIT)
+        publisher.TRANSPORT, youtube.SEND, youtube.WAIT = remote, google, lambda n: None
+        publisher.keys.secret = lambda k: json.dumps(account) if k == 'youtube' else 'test-' + k
+        os.environ.pop('AIWF_PUBLISH_DRYRUN')
+        try:
+            rid, a = self.full(Agent(eps=1))
+            FLOW.approve(rid, 'H2', publish=self.social(channels=['youtube', 'x']))
+            course.publish(rid)  # the quota is used up: YouTube failed, the short video waits
+            tube.refuse = None
+            when = common.load_run(rid)['publish']['channels']['x']['posts'][0]['when']
+            course.publish(rid)
+            course.publish_now(rid)
+            c = common.load_run(rid)['publish']['channels']
+            self.assertIn('YouTube 拒绝', c['youtube']['error'])
+            self.assertEqual((c['x']['posts'][0]['when'], '保留原来的时间' in c['x']['error']), (when, True))
+            self.assertFalse(any(m == 'PATCH' and 'socialync' in u for m, u, *_ in remote.log))
+            rid, a = self.full(Agent(eps=1))
+            FLOW.approve(rid, 'H2', publish=self.social(channels=['youtube', 'x']))
+            course.publish_now(rid)  # pressed before anything was uploaded
+            self.assertEqual((tube.meta['status']['privacyStatus'], 'publishAt' in tube.meta['status']), ('public', False))
+            c = common.load_run(rid)['publish']['channels']
+            self.assertEqual((c['youtube']['state'], c['x']['state'], c['x']['posts'][0]['when'] < publisher.soon(6)), ('SCHEDULED', 'SCHEDULED', True))
+        finally:
+            os.environ['AIWF_PUBLISH_DRYRUN'] = '1'
+            publisher.TRANSPORT, publisher.keys.secret = old
             youtube.SEND, youtube.WAIT = sent
 
     def test_quota_changes_platform_and_continues(self):
@@ -618,7 +771,7 @@ class CourseTest(unittest.TestCase):
         FLOW.run(rid, a)
         d = course_ui.handle(dict(cmd='run', id=rid))
         self.assertEqual((len(d['films']), d['films'][0]['short'].startswith('file:'), d['evidence']['count']['pass'], d['can_tune']), (1, True, 2, True))
-        self.assertEqual(set(d['preview']), {'youtube', 'x', 'facebook', 'instagram', 'tiktok', 'website', 'github'})
+        self.assertEqual(set(d['preview']), {'youtube', 'shorts', 'x', 'facebook', 'instagram', 'tiktok', 'website', 'github'})
         json.dumps(d)
         st = course_ui.handle(dict(cmd='state'))
         self.assertEqual((st['runs'][0]['episodes'], len(st['roles'])), (1, 6))
@@ -736,6 +889,76 @@ class CourseTest(unittest.TestCase):
             youtube.SEND = old
         self.assertEqual((a['refresh'], a['channel']['title'], seen['code'], seen['asked']['code_challenge_method']), ('r', 'OzAtlas', ['good'], ['S256']))
         self.assertTrue(len(json.dumps(a)) < 1200)
+
+    def stuck(self, a, sid, **answer):
+        """The work step is sent back by Phil, changes nothing twice and waits for him."""
+        a.say[sid, 'diagnosis'] = [dict(report=dict(needs_phil=True, phil_question='没有变化，怎样继续？'))]
+        a.say[sid, 'answer'] = [dict(report=answer)]
+
+    def test_phil_accepts_a_step_as_it_is(self):
+        rid, a = self.full(Agent(eps=1))
+        self.stuck(a, 'visual-ep01', accept_as_is=True)
+        FLOW.reject(rid, 'H2', '只改时间表，画面保持不变', 'visual-ep01')
+        self.assertEqual(FLOW.run(rid, a), 'BLOCKED')
+        n = self.made(a).count('visual-ep01')
+        FLOW.decide(rid, 'visual-ep01', '按现状接受，直接合成')
+        self.assertEqual(FLOW.run(rid, a), 'WAITING_H2', common.load_run(rid).get('error'))
+        self.assertEqual(self.made(a).count('visual-ep01'), n)  # not made again
+        s = common.load_run(rid)
+        self.assertNotIn('visual-ep01', s['feedback'])
+        self.assertTrue(any(i['step'] == 'visual-ep01' and '完全相同' in i['detail'] for i in s['open_issues']))
+        self.assertIn('accept_as_is', a.prompts['visual-ep01', 'answer'][0])
+        self.assertNotIn('accept_as_is', a.prompts['visual-ep01', 'diagnosis'][0])
+
+    def test_nothing_to_change_needs_a_reason(self):
+        rid, a = self.full(Agent(eps=1))
+        n = self.made(a).count('visual-ep01')
+        a.say['visual-ep01', 'make'] = [{}, dict(report=dict(no_change='只需要改配音步骤的时间表'))]
+        FLOW.reject(rid, 'H2', '改时间表，画面不动', 'visual-ep01')
+        self.assertEqual(FLOW.run(rid, a), 'WAITING_H2', common.load_run(rid).get('error'))
+        self.assertEqual(self.made(a).count('visual-ep01'), n + 2)  # the first one gave no reason and was refused
+        self.assertIn('no_change', a.prompts['visual-ep01', 'make'][-1])
+        self.assertTrue(any('没有改动：只需要改配音' in i['detail'] for i in common.load_run(rid)['open_issues']))
+
+    def test_answer_can_run_a_program_step_again(self):
+        a = Agent(eps=1)
+        rid, a = self.new(a)
+        self.studio.broken = '时间表是旧的'
+        self.assertEqual(FLOW.run(rid, a), 'BLOCKED')
+        sid = next(k for k, v in self.steps(rid).items() if v == 'blocked')
+        self.studio.broken, made = None, self.made(a)
+        a.say[sid, 'answer'] = [dict(report=dict(restart_step='voice-ep01'))]
+        FLOW.decide(rid, sid, '重新执行配音和合成')
+        self.assertEqual(FLOW.run(rid, a), 'WAITING_H2', common.load_run(rid).get('error'))
+        self.assertIn('voice-ep01', a.prompts[sid, 'answer'][0])
+        self.assertEqual(self.made(a).count('visual-ep01'), max(made.count('visual-ep01'), 1))
+
+    def test_kind_of_a_shot_changes_without_new_voices(self):
+        import numpy as np
+        root, spoke = common.ROOT / 'voice_test', []
+        p, voices = media.paths(root, 'E-1', 'ep01'), {c: dict(id=c) for c in IDS}
+        def speak(items, rate, work, stop):
+            spoke.append(len(items))
+            for _, path, _ in items:
+                media.save_wav(path, np.full(media.RATE // 2, 0.3, 'float32'))
+        real, media.speak = media.speak, speak
+        try:
+            data = script('ep01')
+            p['script'].parent.mkdir(parents=True, exist_ok=True)
+            common.write_json(p['script'], data)
+            first = media.make_voice(root, 'E-1', 'ep01', voices, 'normal')
+            sound = p['voice'].read_bytes()
+            shot = media.shots_of(data)[2]
+            self.assertEqual((shot['id'], shot['kind'], first['shots'][2]['kind']), ('s03', 'scene', 'scene'))
+            shot['kind'] = 'board'
+            common.write_json(p['script'], data)
+            media.make_voice(root, 'E-1', 'ep01', voices, 'normal')
+        finally:
+            media.speak = real
+        new = common.read_json(p['timing'])
+        self.assertEqual([x['kind'] for x in new['shots']], [x['kind'] for x in media.shots_of(data)])
+        self.assertEqual((len(spoke), p['voice'].read_bytes() == sound), (1, True))  # nothing was read aloud again
+        self.assertEqual([(x['start'], x['lines']) for x in new['shots']], [(x['start'], x['lines']) for x in first['shots']])
 
     def test_subtitles_and_reading(self):
         parts = media.cues('健康的叶子吸收红光，却把大部分近红外光反射回去，所以两种光的差别越大，植物通常就越茂密。')

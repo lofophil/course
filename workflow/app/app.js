@@ -10,7 +10,7 @@ const STATUS = {QUEUED: '准备开始', RUNNING: '进行中', WAITING_H1: '等�
 const STEP = {pending: '等待中', running: '进行中', done: '完成', revise: '要求修改', blocked: '需要你决定', waiting: '等你', hold: '等额度'};
 const EXEC = {claude: 'Claude Code', codex: 'Codex', local: '本机程序'};
 const PUB = {PENDING: '等待发布', SCHEDULED: '已排期', SENDING: '发布中', SUBMITTED: '已提交，待核对上线', ONLINE: '已上线', FAILED: '失败，可重试', UNKNOWN: '结果未知，请先核对', DRYRUN: '演练'};
-const SOCIAL = ['youtube', 'x', 'facebook', 'instagram', 'tiktok'];
+const SOCIAL = ['youtube', 'shorts', 'x', 'facebook', 'instagram', 'tiktok'];
 const EFFORTS = [['', '默认（xhigh）'], ['high', 'high'], ['xhigh', 'xhigh'], ['max', 'max（最深，最耗额度）']];
 
 const host = window.chrome && window.chrome.webview;
@@ -152,7 +152,7 @@ function runPage() {
   b.push('<button data-act="openProject">打开项目目录</button>');
   const need = steps.filter(x => x.status === 'blocked').map(decideCard).join('');
   return `<div class="card"><div class="row spread"><div style="flex:1;min-width:300px"><span class="st ${s.status}">${statusText(s)}</span>${s.version > 1 ? ` <span class="tag">第 ${s.version} 版${s.revising ? '（修订中，已发布的版本仍在线）' : ''}</span>` : ''}
-    <h1 style="margin-top:8px">${named(s, s.direction.slice(0, 160))}</h1>${s.title ? `<p class="small">${esc(s.direction.slice(0, 200))}${s.direction.length > 200 ? '…' : ''}</p>` : ''}<p class="small muted">${esc(s.id)} · ${esc(s.project_name)}${(s.episodes || []).length ? ` · ${s.episodes.length} 集` : ''} · AI 调用 ${s.usage.calls} 次（上限 ${s.cap}）</p></div><div class="row">${b.join('')}</div></div>
+    <h1 style="margin-top:8px">${named(s, s.direction.slice(0, 160))}</h1>${s.title ? `<p class="small">${esc(s.direction.slice(0, 200))}${s.direction.length > 200 ? '…' : ''}</p>` : ''}<p class="small muted">${esc(s.id)} · ${esc(s.project_name)}${(s.episodes || []).length ? ` · ${s.episodes.length} 集` : ''} · AI 调用 ${s.usage.calls} 次（${s.cap >= 1e6 ? "不限次数" : "上限 " + s.cap}）</p></div><div class="row">${b.join('')}</div></div>
     ${s.status === 'PAUSED' && s.error && !need ? `<p class="small" style="color:var(--warn)">${esc(s.error)}</p>` : ''}
     <p class="small"><b>参考资料</b> ${(s.references || []).map(r => esc(r.name)).join('、') || '<span class="muted">未添加</span>'} ${final ? '' : '<a data-act="addRefs">添加</a>'}</p></div>
     ${need}${s.status === 'WAITING_H1' || steps.some(x => x.id === 'H1' && x.status === 'waiting') ? planCard(s) : ''}${s.status === 'WAITING_H2' ? watchAndAccept(s) : detailData.films.length && !final ? `<div class="card" style="margin-top:14px"><h3>已合成的视频</h3><p class="small muted">可以先看。试学和审查还没做完，内容可能再改。</p>${player(detailData.films)}</div>` : ''}${detailData.can_tune ? soundCard(s) : ''}${s.status === 'ACCEPTED' ? acceptedCard(s) : ''}
@@ -237,7 +237,6 @@ function watchAndAccept(s) {
     <div class="row spread" style="margin-top:10px"><div class="row"><span class="small muted">退回后从这一步修改：</span>${restartList('restart', '请选择')}<button data-act="reject" data-gate="H2">退回修改</button></div>
     <button class="primary" data-act="approve" data-gate="H2">验收通过，归档并发布所选渠道</button></div></div>`;
 }
-const localTime = hours => new Date(Date.now() + hours * 36e5 - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 16);
 function publishChoice() {
   const pv = detailData.preview || {}, social = Object.keys(pv).some(c => SOCIAL.includes(c)), yt = detailData.youtube, profiles = conns && conns.social.profiles || [];
   return `<h3 style="margin-top:14px">发布（勾选即同意公开；不勾选只归档）</h3>${Object.entries(pv).map(([c, v]) => `<div class="card" style="margin-top:6px;padding:8px 12px"><label style="margin:0;color:var(--ink)"><input type="checkbox" class="chan" id="ch-${c}" value="${c}" style="width:auto" ${v.problem ? 'disabled' : ''}> <b>${esc(v.name)}</b>
@@ -245,13 +244,17 @@ function publishChoice() {
       ${v.card ? `<p class="small">列表显示：<b>${esc(v.card.title_zh)}</b> ${esc(v.card.summary_zh)}<br><b>${esc(v.card.title_en)}</b> ${esc(v.card.summary_en)}</p>` : ''}
       ${v.problem ? '' : `<details id="pub-${c}"><summary class="small">查看将公开的内容</summary>${v.posts.map(p => `<p class="small"><b>${esc(p.key)} ${esc(p.title || '')}</b>（${esc(p.file.split('/').slice(-2).join('/'))}）</p><div class="doc" style="max-height:170px">${esc(p.text)}</div>`).join('')}${v.files.map(f => `<p class="small">${esc(f.dest)} <span class="muted">← ${esc(f.path)}</span></p>`).join('')}</details>`}</div>`).join('')}
     ${social ? `<div class="grid g2" style="margin-top:8px"><div><label>Socialync 资料组（短视频） <a data-act="conns">读取账号</a></label><select id="profile">${profiles.length ? profiles.map(p => `<option value="${esc(p.id)}">${esc(p.name || p.id)}：${esc(Object.entries(p.accounts).map(([k, a]) => k + (a.ok ? ' ' + (a.name || '') : '（需重连）')).join('、') || '无账号')}</option>`).join('') : `<option value="">${D.keys.social ? '点上方「读取账号」' : '尚未绑定，请到「设置」绑定'}</option>`}</select></div>
-      <div><label>第一集发布时间（本机时间，整集和短视频相同）</label><input id="start" type="datetime-local" value="${localTime(24)}"></div>
-      <div><label>每集间隔（小时）</label><input id="interval" type="number" min="1" max="720" value="24"></div>
-      <div><label>TikTok 可见范围</label><select id="privacy"><option value="">请选择</option><option value="PUBLIC_TO_EVERYONE">公开</option><option value="MUTUAL_FOLLOW_FRIENDS">互关好友</option><option value="FOLLOWER_OF_CREATOR">粉丝</option><option value="SELF_ONLY">仅自己</option></select></div></div>` : ''}`;
+      <div><label>TikTok 可见范围</label><select id="privacy"><option value="">请选择</option><option value="PUBLIC_TO_EVERYONE">公开</option><option value="MUTUAL_FOLLOW_FRIENDS">互关好友</option><option value="FOLLOWER_OF_CREATOR">粉丝</option><option value="SELF_ONLY">仅自己</option></select></div></div>
+      <label>自动发布方式</label><select id="pace"><option value="">每天早上 9:00 公开一集</option><option value="1">最近的一个早上 9:00 一次公开全部集</option></select>
+      <p class="small muted">从最近的一个 9:00 开始，整集和短视频同时发布。不想等的话，验收后在课程页面点“立刻发布”。</p>` : ''}`;
 }
+const postText = (c, p) => p.status && p.status !== 'scheduled' ? p.status : !p.post ? '' : new Date(p.when) > Date.now() ? '等待发布' : '正在核对';
+const channelText = (k, c) => SOCIAL.includes(k) && c.state === 'SCHEDULED' && c.posts.some(p => new Date(p.when) <= Date.now()) ? (c.posts.some(p => p.seen) ? '部分已上线' : '已到时间，正在核对') : PUB[c.state] || c.state;
+const waitingPosts = s => Object.entries((s.publish || {}).channels || {}).filter(([k, c]) => SOCIAL.includes(k) && ['PENDING', 'FAILED', 'SCHEDULED'].includes(c.state))
+  .flatMap(([k, c]) => c.posts.filter(p => !p.now && (p.post ? new Date(p.when) > Date.now() : c.state !== 'SCHEDULED')).map(p => ({name: c.name, key: p.key})));
 function acceptedCard(s) {
-  const cs = Object.entries((s.publish || {}).channels || {}), open = c => ['PENDING', 'FAILED'].includes(c.state), redo = cs.some(([, c]) => open(c)), timed = cs.some(([k, c]) => SOCIAL.includes(k) && open(c));
-  return `${cs.length ? `<div class="card" style="margin-top:14px"><div class="row spread"><h3>发布</h3><div class="row">${timed ? '<span class="small muted">需要改时间时填写</span><input id="restartAt" type="datetime-local" style="width:auto">' : ''}${redo ? '<button data-act="publishAgain">执行未完成的发布</button>' : ''}</div></div><table>${cs.map(([k, c]) => `<tr><td><b>${esc(c.name)}</b></td><td>${PUB[c.state] || esc(c.state)}${c.error ? `<div class="issue">${esc(c.error)}</div>` : ''}${c.state === 'UNKNOWN' ? `<div class="row"><button data-act="resolve" data-ch="${k}" data-ok="1">平台上已有，标记为已提交</button><button data-act="resolve" data-ch="${k}">平台上没有，允许重试</button></div>` : ''}</td><td class="small">${c.url ? esc(c.url) : c.posts.map(p => (p.url ? `<a data-act="openVideo" data-url="${esc(p.url)}">${esc(p.key)}</a>` : esc(p.key)) + ' ' + esc(new Date(p.when).toLocaleString('zh-CN')) + (p.status ? ' · ' + esc(p.status) : '')).join('<br>')}</td></tr>`).join('')}</table></div>` : ''}
+  const cs = Object.entries((s.publish || {}).channels || {}), open = c => ['PENDING', 'FAILED'].includes(c.state), redo = cs.some(([, c]) => open(c)), busy = cs.some(([, c]) => c.state === 'SENDING'), rest = waitingPosts(s).length;
+  return `${cs.length ? `<div class="card" style="margin-top:14px"><div class="row spread"><h3>发布</h3><div class="row">${redo ? '<button data-act="publishAgain">执行未完成的发布</button>' : ''}${rest ? `<button class="primary" data-act="publishNow" ${busy ? 'disabled title="正在上传，完成后再点"' : ''}>立刻发布</button>` : ''}</div></div>${rest ? '<p class="small muted">到下表的时间自动公开。点“立刻发布”会马上公开全部未发布的集。</p>' : ''}<table>${cs.map(([k, c]) => `<tr><td><b>${esc(c.name)}</b></td><td>${esc(channelText(k, c))}${c.error ? `<div class="issue">${esc(c.error)}</div>` : ''}${c.state === 'UNKNOWN' ? `<div class="row"><button data-act="resolve" data-ch="${k}" data-ok="1">平台上已有，标记为已提交</button><button data-act="resolve" data-ch="${k}">平台上没有，允许重试</button></div>` : ''}</td><td class="small">${c.url ? esc(c.url) : c.posts.map(p => (p.url ? `<a data-act="openVideo" data-url="${esc(p.url)}">${esc(p.key)}</a>` : esc(p.key)) + ' ' + esc(new Date(p.when).toLocaleString('zh-CN')) + (postText(c, p) ? ' · ' + esc(postText(c, p)) : '')).join('<br>')}</td></tr>`).join('')}${Object.entries(detailData.missed || {}).map(([k, v]) => `<tr><td><b>${esc(v.name)}</b></td><td>没有发布${v.problem ? `<div class="issue">${esc(v.problem)}</div>` : ''}</td><td class="small">${v.problem ? '' : `<button data-act="addChannel" data-ch="${k}">补发</button><details id="miss-${k}"><summary>查看将公开的内容</summary>${v.posts.map(p => `<p><b>${esc(p.key)} ${esc(p.title || '')}</b></p><p>${esc(p.text)}</p>`).join('')}</details>`}</td></tr>`).join('')}</table></div>` : ''}
     <div class="card" style="margin-top:14px"><h3>成品</h3>${product()}</div>
     <div class="card" style="margin-top:14px"><details id="reviseBox"><summary><b>修订这门课</b> <span class="small muted">发现错误或需要补充时使用</span></summary>
       <p class="small muted" style="margin-top:8px">这一步和受影响的步骤会重做，然后再请你验收。${s.online.length ? '网站页面会在你验收后替换，之前的版本一直在线。社交平台不支持替换视频，已发布的视频要在平台上处理。' : ''}</p>
@@ -296,15 +299,15 @@ function settingsPage() {
     <label><input type="checkbox" id="set-switch" style="width:auto" ${s.switch ? 'checked' : ''}> 一个平台额度用尽时自动换另一个（“不交叉验证”的角色会等待所选平台恢复）</label>
     <label>推理强度（越高越慢，也越快用完额度）</label><select id="set-effort">${EFFORTS.map(([v, t]) => `<option value="${v}" ${(s.effort || '') === v ? 'selected' : ''}>${t}</option>`).join('')}</select>
     <div class="row end" style="margin-top:8px"><button class="primary" data-act="saveSettings">保存</button></div>
-    <h3 style="margin-top:12px">运行限制</h3><div class="kv"><span class="k">课程</span><span>同时 ${L.runs} 个，其余排队</span><span class="k">AI</span><span>同时最多 ${L.agents} 个</span><span class="k">审查修改</span><span>最多 ${L.rounds} 轮</span><span class="k">每门课程</span><span>最多 ${L.calls_per_run} 次 AI 调用</span></div>
+    <h3 style="margin-top:12px">运行限制</h3><div class="kv"><span class="k">课程</span><span>同时 ${L.runs} 个，其余排队</span><span class="k">AI</span><span>同时最多 ${L.agents} 个</span><span class="k">审查修改</span><span>最多 ${L.rounds} 轮</span><span class="k">每门课程</span><span>${L.calls_per_run >= 1e6 ? "不限 AI 调用次数，只受订阅额度限制" : "最多 " + L.calls_per_run + " 次 AI 调用"}</span></div>
     <p class="small muted">这些设置与 AI Workflow 工作台共用；限制在 08_AI_Course/config/course.json 中调整。</p></div>
     <div class="card"><h3>发布账号</h3><p class="small muted">密钥只保存在本机 Windows 凭据管理器，AI 看不到。</p>
       <div class="row"><span>网站 OzAtlas ${D.keys.github ? '✅ 已绑定' : '⚪ 未绑定'}</span><button data-act="bindKey" data-service="github">${D.keys.github ? '更换' : '绑定'}令牌</button></div>
       <div class="row" style="margin-top:6px"><span>YouTube 整集视频 ${D.youtube ? `✅ ${esc(D.youtube.title)}` : '⚪ 未绑定'}</span><button data-act="bindKey" data-service="youtube">${D.youtube ? '重新' : ''}绑定频道</button></div>
       ${D.youtube ? '' : `<details id="ytHelp"><summary class="small">第一次绑定前要准备什么</summary><ol class="small"><li>打开 console.cloud.google.com，用拥有频道的 Google 账号登录，新建一个项目。</li><li>在“API 和服务 → 库”中启用 YouTube Data API v3。</li><li>在“Google Auth Platform”填写应用名称和邮箱，受众选“外部”，然后点“发布应用”（否则授权 7 天后失效）。</li><li>在“客户端”中新建 OAuth 客户端，类型选“桌面应用”，得到客户端 ID 和密钥。</li><li>回到这里点“绑定频道”，依次粘贴，再在浏览器中登录并同意。</li></ol></details>`}
-      <div class="row" style="margin-top:6px"><span>Socialync 短视频（TikTok、Instagram、Facebook、X）${D.keys.social ? '✅ 已绑定' : '⚪ 未绑定'}</span><button data-act="bindKey" data-service="social">${D.keys.social ? '更换' : '绑定'}密钥</button></div>
+      <div class="row" style="margin-top:6px"><span>Socialync 短视频（YouTube Shorts、TikTok、Instagram、Facebook、X）${D.keys.social ? '✅ 已绑定' : '⚪ 未绑定'}</span><button data-act="bindKey" data-service="social">${D.keys.social ? '更换' : '绑定'}密钥</button></div>
       <button data-act="conns" style="margin-top:8px">检查连接</button>${conns ? `<p class="small">${conns.social.bound ? (conns.social.ok ? `Socialync 套餐 ${esc(conns.social.plan)}，${conns.social.canPost ? '可以发布' : '不可发布：' + esc(conns.social.reason)}` : 'Socialync：' + esc(conns.social.error)) : 'Socialync 未绑定'}</p><p class="small">YouTube ${conns.youtube.bound ? (conns.youtube.ok ? '✅ ' + esc(conns.youtube.channel) : '⚠ ' + esc(conns.youtube.error)) : '未绑定'}</p><p class="small">GitHub ${esc(D.courseRepo)}：${esc(((conns.github || {}).repos || {})[D.courseRepo] || '未绑定令牌')}</p>${(conns.social.profiles || []).map(p => `<p class="small">${esc(p.name || p.id)}：${esc(Object.entries(p.accounts).map(([k, a]) => k + (a.ok ? ' ✅' : ' 需重连')).join('、') || '无账号')}</p>`).join('')}` : ''}
-      <div class="syncbox"><b>网站课程页</b><p class="small">你在 H2 勾选网站后，课程页立即发布到 <a href="#" data-act="openSite">${esc(D.coursesPage.replace('https://', ''))}</a>。</p><p class="small muted">课程列表随 AI App 的每天更新加入：${D.listSync.on && D.listSync.ready ? '下次 ' + when(D.listSync.next) : '每天更新没有打开，请到 AI App 的“设置”打开'}。${D.listSync.error ? '⚠ ' + esc(D.listSync.error) : ''}</p></div>
+      <div class="syncbox"><b>网站课程页</b><p class="small">你在 H2 勾选网站后，课程页立即发布到 <a href="#" data-act="openSite">${esc(D.coursesPage.replace('https://', ''))}</a>。</p><p class="small muted">网站 Courses 栏目由 AI Course 自己更新：视频确认上线后几分钟内加入，每天再核对一次。${D.courseSync.on && D.courseSync.ready && D.keys.github ? '下次 ' + when(D.courseSync.next) : '每天更新没有打开，或令牌未绑定'}。</p></div>
       <div class="syncbox"><b>GitHub course 库</b><p class="small">课程资料在 H2 勾选后发布到 ${esc(D.courseRepo)} 的 courses/；流程代码每天更新到 workflow/。${D.courseSync.on && D.courseSync.ready ? '下次 ' + when(D.courseSync.next) : '每天更新没有打开，或令牌未绑定'}</p>${D.courseSync.error ? `<p class="small">⚠ ${esc(D.courseSync.error)}</p>` : ''}${D.courseSync.last_ok ? '' : `<details id="repoHelp"><summary class="small">如何新建这个库</summary><ol class="small"><li>登录 GitHub，点右上角 ＋ → New repository。</li><li>Owner 选 ${esc(D.courseRepo.split('/')[0])}，名称填 ${esc(D.courseRepo.split('/')[1])}，选 Public。</li><li>勾选 Add a README，再点 Create repository。</li><li>回到这里点“检查连接”，显示“可写入”就完成了。</li><li>如果看不到或没有写入权限：GitHub → Settings → Developer settings → Fine-grained tokens，打开现在绑定的科研令牌，在 Repository access 中加入这个库，Contents 选 Read and write。</li></ol></details>`}</div>
       <h3 style="margin-top:12px">本机制作</h3><p class="small">${D.filmStudio ? '⚪ ' + esc(D.filmStudio) : '✅ 真人画面：模型已就绪'}</p>${D.voices.map(v => `<p class="small">${v.why ? '⚪' : '✅'} 英文 · ${esc(v.name)}${v.why ? ` <span class="muted">${esc(v.why)}</span>` : ''}</p>`).join('')}</div></div>
     <div class="card" style="margin-top:14px"><div class="row spread"><h3>环境检查</h3><div class="row"><button data-act="doctor">检查工具与登录</button><button data-act="doctorLive">实测两个平台（各发一个极小任务）</button></div></div>
@@ -388,9 +391,8 @@ document.addEventListener('click', async e => {
         if (chosen.some(c => SOCIAL.includes(c))) {
           const prof = (conns && conns.social.profiles || []).find(p => p.id === $('#profile').value) || {id: '', accounts: {}};
           if (!prof.id && chosen.some(c => SOCIAL.includes(c) && c !== 'youtube')) return toast('请先点「读取账号」并选择资料组', true);
-          if (!$('#start').value) return toast('请填写第一集发布时间', true);
           if (chosen.includes('tiktok') && !$('#privacy').value) return toast('请选择 TikTok 可见范围', true);
-          Object.assign(q.publish, {profile: prof.id, start: new Date($('#start').value).toISOString(), interval_hours: +$('#interval').value, tiktok_privacy: $('#privacy').value, accounts: Object.fromEntries(Object.entries(prof.accounts).map(([k, a]) => [k, a.id]))});
+          Object.assign(q.publish, {profile: prof.id, together: !!$('#pace').value, tiktok_privacy: $('#privacy').value, accounts: Object.fromEntries(Object.entries(prof.accounts).map(([k, a]) => [k, a.id]))});
         }
         if (!confirm('将公开发布到：' + chosen.map(c => detailData.preview[c].name).join('、') + '。确认？')) return;
       }
@@ -418,7 +420,17 @@ document.addEventListener('click', async e => {
   if (a === 'pauseNow') { if (confirm('立即停止正在工作的 AI？已写好的文件保留，继续时接着做。')) act({cmd: 'pause', id: runId, now: true}); return; }
   if (a === 'cancel') { if (confirm(detailData.run.revising ? '放弃本次修订，恢复为已验收的版本？' : '终止后不再继续（已有文件保留）。确认终止？')) act({cmd: a, id: runId}); return; }
   if (a === 'openProject') return act({cmd: 'open', id: runId, path: ''});
-  if (a === 'publishAgain') { const at = ($('#restartAt') || {}).value; return act({cmd: a, id: runId, ...(at ? {start: new Date(at).toISOString()} : {})}); }
+  if (a === 'addChannel') {
+    const v = detailData.missed[d.ch];
+    if (confirm(`把 ${v.posts.length} 条短视频公开发布到 ${v.name}。已公开的课程约 5 分钟后发出，还在排期的与整集同时公开。确认？`)) return act({cmd: a, id: runId, channel: d.ch});
+    return;
+  }
+  if (a === 'publishNow') {
+    const w = waitingPosts(detailData.run), names = [...new Set(w.map(x => x.name))], eps = [...new Set(w.map(x => x.key))];
+    if (!confirm(`不等排期，现在就公开发布 ${eps.length} 集（${eps.join('、')}）到：${names.join('、')}。\n\n整集马上公开，短视频约 5 分钟后发出。公开后不能退回排期。确认？`)) return;
+    return act({cmd: a, id: runId});
+  }
+  if (a === 'publishAgain') return act({cmd: a, id: runId});
   if (a === 'resolve') return act({cmd: a, id: runId, channel: d.ch, published: !!d.ok});
   if (a === 'conns') { toast('正在检查…'); const r = await request({cmd: 'connections'}).catch(() => null); if (r) { conns = r.connections; if (conns.social.error) toast(conns.social.error, true); render(); } return; }
   if (a === 'bindKey') return act({cmd: a, service: d.service});

@@ -311,8 +311,11 @@ def make_voice(root, run, ep, voices, rate, fps=25, stop=lambda: False, note=lam
     who = [voices[s['who']] for s in shots_of(data)]
     mark = fingerprint([say, lex, who, rate, fps, [c['title'] for c in data['chapters']], [len(c['shots']) for c in data['chapters']], 'v2'])
     old = read_json(p['timing']) or {}
-    if old.get('mark') == mark and p['voice'].is_file() and p['srt'].is_file():
-        return old
+    if old.get('mark') == mark and p['voice'].is_file() and p['srt'].is_file():  # the sound stays, but a shot may have become a teaching board
+        new = dict(old, voices={c: v['id'] for c, v in voices.items()}, shots=[dict(x, id=s['id'], kind=s['kind'], who=s['who']) for x, s in zip(old['shots'], shots_of(data))])
+        if new != old:
+            write_json(p['timing'], new)
+        return new
     note(f'{len({v["id"] for v in who})} 个声音正在朗读 {sum(isinstance(x, str) for s in say for x in s)} 句')
     work = p['work'] / 'voice'
     shutil.rmtree(work, ignore_errors=True)

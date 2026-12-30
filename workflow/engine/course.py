@@ -9,7 +9,7 @@ import sys, os, re, json, time, shutil, argparse, hashlib, threading
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE), str(HERE.parents[1] / '00_Platform/06_Python_Workers')]  # python -I adds no folders
-from common import ROOT, COURSE_RUNS, course as config, course_steps, now, safe, sha, write_json, read_json, load_run, edit_run, path_of, product_dir
+from common import ROOT, COURSE_RUNS, course as config, course_steps, now, safe, sha, write_json, read_json, load_run, edit_run, path_of, product_dir, registry
 import checks
 import flow
 import course_media as media
@@ -19,7 +19,7 @@ from flow import cli, event, label, say, fresh, FINAL  # noqa: F401 (used by the
 
 MEDIA = HERE / 'course_media.py'
 ASKED = ('kind', 'who', 'set', 'people', 'say', 'show', 'text')  # what the director is asked for in a shot
-SOCIAL = ('youtube', 'x', 'facebook', 'instagram', 'tiktok')
+SOCIAL = ('youtube', 'shorts', 'x', 'facebook', 'instagram', 'tiktok')
 RENDER = threading.Semaphore(1)  # one episode at a time uses the graphics card and the rendering processes; the others wait for it
 CRAFT = dict(script=('dialogue-craft',), look=('dialogue-craft', 'sheet-prompt-guide', 'keyframe-craft', 'video-prompt-guide'), visual=('shot-craft', 'keyframe-craft', 'blocking-playbooks', 'video-prompt-guide', 'performance-action-timing'),
              keycheck=('generated-media',), check=('generated-media',))
@@ -173,21 +173,31 @@ def ai_note(text):
     return bool(re.search(r'(?<![A-Za-z])AI(?![A-Za-z])', text))
 
 
+WRONG_CHANNEL = re.compile(r'YouTube\s+channel\W{0,6}OzAtlas|OzAtlas(?:[\'’]s)?\s+(?:YouTube\s+)?channel|(?:YouTube\s*)?频道\W{0,6}OzAtlas|OzAtlas\s*的\s*(?:YouTube\s*)?频道', re.I)
+
+
+def channel_problems(folder):
+    """The videos are on Phil's channel PL&RS. OzAtlas is the website, nobody finds a channel of that name."""
+    name = registry()['publishing']['course']['youtube_channel']
+    return [f'{f.name} 把 OzAtlas 写成了 YouTube 频道名，频道名是 {name}' for f in sorted(folder.rglob('*')) if f.is_file() and f.suffix in ('.md', '.json', '.html') and WRONG_CHANNEL.search(f.read_text(encoding='utf-8', errors='ignore'))]
+
+
 def posts_problems(s):
     items, want = listed(read(s, '09_Documents/{run}/publish/posts.json'), 'items'), [e['id'] for e in s['episodes']]
     if [i.get('key') for i in items] != want:
         return ['posts.json 每集一项，key 依次为 ' + '、'.join(want)]
     out = []
     for i in items:
-        for ch, field, most in (('youtube', 'description', 4000), ('x', 'text', 270), ('facebook', 'text', 3000), ('instagram', 'caption', 2000), ('tiktok', 'caption', 2000)):
+        for ch, field, most in (('youtube', 'description', 4000), ('shorts', 'text', 2000), ('x', 'text', 270), ('facebook', 'text', 3000), ('instagram', 'caption', 2000), ('tiktok', 'caption', 2000)):
             text = str((i.get(ch) or {}).get(field) or '') if isinstance(i.get(ch), dict) else ''
             if not text.strip() or len(text) > most:
                 out.append(f'{i["key"]} 的 {ch}.{field} 要有 1–{most} 字符（现在 {len(text)}）')
             elif not ai_note(text):
                 out.append(f'{i["key"]} 的 {ch}.{field} 没有注明由 AI 制作')
-        title = str((i.get('youtube') or {}).get('title') or '') if isinstance(i.get('youtube'), dict) else ''
-        if not 1 <= len(title) <= 100 or re.search('[<>]', title):
-            out.append(f'{i["key"]} 的 YouTube 标题需 1–100 字符，不含尖括号')
+        for ch, word in (('youtube', 'YouTube'), ('shorts', 'YouTube Shorts')):
+            title = str((i.get(ch) or {}).get('title') or '') if isinstance(i.get(ch), dict) else ''
+            if not 1 <= len(title) <= 100 or re.search('[<>]', title):
+                out.append(f'{i["key"]} 的 {word} 标题需 1–100 字符，不含尖括号')
         tags = (i.get('youtube') or {}).get('tags') if isinstance(i.get('youtube'), dict) else None
         if tags is not None and (not isinstance(tags, list) or not all(isinstance(x, str) and x.strip() and not re.search('[<>,]', x) for x in tags) or sum(len(x) + 3 for x in tags) > 450):
             out.append(f'{i["key"]} 的 YouTube tags 是英文关键词数组，合计不超过 400 字符')
@@ -453,7 +463,7 @@ class Engine(flow.Engine):
         if kind == 'shorts':
             return ['shorts.json：' + x for x in media.short_problems(read_json(path), {e['id']: timing_of(s, e['id']) for e in s['episodes']}, self.cfg['limits']['short_seconds'])]
         if kind == 'posts':
-            return posts_problems(s)
+            return posts_problems(s) + channel_problems(path.parent)
         if kind == 'card':
             import publisher
             m = read_json(path)
@@ -679,6 +689,22 @@ def publish(run_id):
     return publisher.publish_run(run_id)
 
 
+def publish_now(run_id):
+    import publisher
+    return publisher.publish_now(run_id)
+
+
+def refresh(run_id):
+    import publisher, gitsync
+    seen = lambda: [(ch, p['key']) for ch in ('youtube', 'shorts') for p in (((load_run(run_id).get('publish') or {}).get('channels') or {}).get(ch) or {}).get('posts') or [] if p.get('seen')]
+    web = lambda: (((load_run(run_id).get('publish') or {}).get('channels') or {}).get('website') or {}).get('state')
+    before = seen(), web()
+    out = publisher.refresh(run_id)
+    if (seen(), web()) != before:
+        gitsync.trigger('lists')  # the course page of the website shows them now
+    return out
+
+
 def daily():
     import publisher
     out = dict(started=FLOW.kick())
@@ -704,7 +730,7 @@ def main(argv=None):
     a = sub.add_parser('new')
     a.add_argument('direction')
     a.add_argument('--project')
-    for c in ('run', 'answer', 'publish', 'status', 'pause', 'resume'):
+    for c in ('run', 'answer', 'publish', 'publish-now', 'refresh', 'status', 'pause', 'resume'):
         sub.add_parser(c).add_argument('run_id')
     for c in ('kick', 'daily', 'validate'):
         sub.add_parser(c)
@@ -724,7 +750,7 @@ def main(argv=None):
         validate()
         print('course.json OK')
     else:
-        job = dict(publish=publish, daily=daily, kick=FLOW.kick, run=FLOW.run, answer=FLOW.answer)[o.cmd]
+        job = {'publish': publish, 'publish-now': publish_now, 'refresh': refresh, 'daily': daily, 'kick': FLOW.kick, 'run': FLOW.run, 'answer': FLOW.answer}[o.cmd]
         print(json.dumps(job(*([o.run_id] if hasattr(o, 'run_id') else [])), ensure_ascii=False, default=str))
 
 

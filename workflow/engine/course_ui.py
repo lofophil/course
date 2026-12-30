@@ -1,6 +1,7 @@
 """AI Course · backend of the window. The desktop program sends one JSON request on stdin per call.
 Accounts, keys, files, website and platform checks are the shared programs of 00_Platform."""
-import sys, os, json
+import sys, os, json, time
+from datetime import datetime, timedelta
 from pathlib import Path
 sys.path[:0] = [str(Path(__file__).resolve().parent), str(Path(__file__).resolve().parents[2] / '00_Platform/06_Python_Workers')]
 from common import ROOT, CROSS, usage_summary, read_json, registry, projects, add_project, settings, save_settings, load_run, role_choice, cross_policy
@@ -95,12 +96,24 @@ def detail(run_id):
         reports = [(f'{word}：{e["id"]}', f'10_Quality_Control/{run}/{d}/{e["id"]}.md') for e in s['episodes'] for word, d in (('剧本审查', 'proof'), ('首帧审查', 'keys'), ('本集审查', 'check'))]
         out.update(evidence=course.evidence(s), pdf=f'09_Documents/{run}/course/handout.pdf',
                    docs=documents(s, ('讲义', f'09_Documents/{run}/publish/handout.md'), ('方案', f'00_Requirements/{run}/plan.md'), ('资料核实', f'09_Documents/{run}/research/facts.md'), *reports))
+        if s['status'] == 'ACCEPTED':
+            out['missed'] = publisher.missed(s)
         if s['status'] == 'WAITING_H2':
             out['preview'] = publisher.preview(s)
             out['youtube'] = youtube.channel()
     keep = ('id', 'project', 'project_name', 'title', 'direction', 'created', 'status', 'error', 'paused', 'pause', 'resume_at', 'waiting_for', 'usage', 'models', 'references', 'decisions', 'open_issues', 'discussion', 'publish', 'gates', 'episodes', 'voices', 'rate')
     return dict(out, run=dict({k: s.get(k) for k in keep}, history=s['history'][-120:], alive=flow.beating(s), revising=base.revising(s),
                               version=len(s.get('revisions') or []) + 1, online=list(publisher.online(s)), talking=base.talking(s), cap=cfg['limits']['calls_per_run'] * (1 + len(s.get('revisions') or []))))
+
+
+def watch(s):
+    """The page of a published course is open: once a minute ask the platforms about posts whose time has come."""
+    last = (s.get('publish') or {}).get('checked')
+    if publisher.due(s) and not (last and datetime.fromisoformat(last) > datetime.now().astimezone() - timedelta(seconds=60)):
+        mark = course.COURSE_RUNS / f'{s["id"]}.checking'  # the page asks every few seconds, one check at a time is enough
+        if not mark.is_file() or time.time() - mark.stat().st_mtime > 60:
+            mark.touch()
+            FLOW.spawn('refresh', s['id'])
 
 
 def follow_up():
@@ -118,11 +131,15 @@ def state():
             job()
         except Exception:
             pass
+    try:
+        gitsync.kick('course')
+    except Exception:
+        pass
     reg, cfg, st = registry(), course.config(), settings()
     why = media.available(cfg)
     return dict(version=cfg['version'], roles=cfg['roles'], phases=cfg['phases'], limits=cfg['limits'], projects=projects()['E'], settings=st, usage=usage_summary(reg), window=reg['budget']['window_hours'], coursesPage=reg['publishing']['site'] + 'zh/' + reg['publishing']['site_paths']['E'],
                 voices=[dict(name=v['name'], why=why[v['id']]) for v in cfg['voices']], filmStudio=course.gen.ready(), keys={k: keys.bound(k) for k in ('github', 'social', 'youtube', 'research')}, youtube=youtube.channel(), courseRepo=reg['publishing']['course']['repo'],
-                courseSync={k: v for k, v in gitsync.view('course').items() if k in ('on', 'ready', 'next', 'last_ok', 'error')}, listSync={k: v for k, v in gitsync.view('app').items() if k in ('on', 'ready', 'next', 'last_ok', 'error')},
+                courseSync={k: v for k, v in gitsync.view('course').items() if k in ('on', 'ready', 'next', 'last_ok', 'error')},
                 modelOptions=cli.model_options(), roleViews=role_views(cfg, st), models=read_json(cli.MODELS, {}) or {}, runs=[summary(s, cfg) for s in FLOW.all() if s['status'] != 'CANCELLED'])
 
 
@@ -135,6 +152,10 @@ def handle(q):
     if cmd == 'state':
         return state()
     if cmd == 'run':
+        try:
+            watch(load_run(rid))
+        except Exception:
+            pass  # the page must open in any case
         return detail(rid)
     if cmd == 'openSite':
         pub = registry()['publishing']
@@ -201,9 +222,16 @@ def handle(q):
         st = settings()
         save_settings({k: {a: b for a, b in st[k].items() if a not in ids} for k in ('role_provider', 'role_cross')})
         return dict(ok=True, message='6 个角色已恢复默认' + swap(ids))
+    if cmd == 'addChannel':
+        item = publisher.add_channel(rid, q['channel'])
+        FLOW.spawn('publish', rid)
+        return dict(ok=True, message=f'正在补发 {item["name"]}' + ('，约 5 分钟后发出' if item.get('now') else '，与各集同时公开'))
+    if cmd == 'publishNow':
+        publisher.check_now(rid)
+        FLOW.spawn('publish-now', rid)
+        return dict(ok=True, message='正在发布：整集马上公开，短视频几分钟后发出')
     if cmd == 'publishAgain':
-        if q.get('start'):
-            publisher.reschedule(rid, q['start'], q.get('interval_hours'))
+        publisher.next_mornings(rid)
         FLOW.spawn('publish', rid)
         return dict(ok=True, message='已开始发布')
     raise ValueError('未知命令')
