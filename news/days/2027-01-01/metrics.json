@@ -1,0 +1,4776 @@
+{
+ "end": "2026-12-31T21:28:33.883685+00:00",
+ "network": {
+  "nodes": [
+   {
+    "id": "e2",
+    "kind": "event",
+    "name": {
+     "en": "US intelligence reports undercut Trump's case on Cuba",
+     "zh": "美情报评估未支持空袭古巴理由"
+    },
+    "influence": 726,
+    "weight": 1.0,
+    "group": 0
+   },
+   {
+    "id": "e1",
+    "kind": "event",
+    "name": {
+     "en": "Trump weighs new Iran strikes; oil jumps, Tehran defiant",
+     "zh": "特朗普权衡再袭伊朗，油价急升"
+    },
+    "influence": 418,
+    "weight": 0.575,
+    "group": 1
+   },
+   {
+    "id": "a:united states",
+    "kind": "actor",
+    "name": {
+     "en": "United States",
+     "zh": "美国"
+    },
+    "influence": 251,
+    "weight": 0.344,
+    "group": 0
+   },
+   {
+    "id": "a:cuba",
+    "kind": "actor",
+    "name": {
+     "en": "Cuba",
+     "zh": "古巴"
+    },
+    "influence": 247,
+    "weight": 0.338,
+    "group": 0
+   },
+   {
+    "id": "a:donald trump",
+    "kind": "actor",
+    "name": {
+     "en": "Donald Trump",
+     "zh": "特朗普"
+    },
+    "influence": 240,
+    "weight": 0.329,
+    "group": 1
+   },
+   {
+    "id": "e3",
+    "kind": "event",
+    "name": {
+     "en": "Russia and Ukraine swap 700 prisoners in shaky truce",
+     "zh": "俄乌停火中交换700名战俘"
+    },
+    "influence": 236,
+    "weight": 0.323,
+    "group": 2
+   },
+   {
+    "id": "a:iran",
+    "kind": "actor",
+    "name": {
+     "en": "Iran",
+     "zh": "伊朗"
+    },
+    "influence": 122,
+    "weight": 0.166,
+    "group": 1
+   },
+   {
+    "id": "e9",
+    "kind": "event",
+    "name": {
+     "en": "Avalanche buries Kashmir village; minister says 65 dead",
+     "zh": "克什米尔雪崩埋村，部长称65死"
+    },
+    "influence": 113,
+    "weight": 0.153,
+    "group": 3
+   },
+   {
+    "id": "e4",
+    "kind": "event",
+    "name": {
+     "en": "US puts 15% tariff on refined copper, rising to 30% in 2028",
+     "zh": "美国对精炼铜征15%关税"
+    },
+    "influence": 88,
+    "weight": 0.119,
+    "group": 1
+   },
+   {
+    "id": "a:ukraine",
+    "kind": "actor",
+    "name": {
+     "en": "Ukraine",
+     "zh": "乌克兰"
+    },
+    "influence": 84,
+    "weight": 0.113,
+    "group": 2
+   },
+   {
+    "id": "e7",
+    "kind": "event",
+    "name": {
+     "en": "Anthropic says it blocked cyberattack after Google AI theft",
+     "zh": "Anthropic称挫败针对其的网络攻击"
+    },
+    "influence": 83,
+    "weight": 0.112,
+    "group": 4
+   },
+   {
+    "id": "a:russia",
+    "kind": "actor",
+    "name": {
+     "en": "Russia",
+     "zh": "俄罗斯"
+    },
+    "influence": 76,
+    "weight": 0.102,
+    "group": 2
+   },
+   {
+    "id": "a:cia",
+    "kind": "actor",
+    "name": {
+     "en": "CIA",
+     "zh": "中央情报局"
+    },
+    "influence": 67,
+    "weight": 0.09,
+    "group": 0
+   },
+   {
+    "id": "e6",
+    "kind": "event",
+    "name": {
+     "en": "Sudan says drone that hit Gedaref hotel came from Ethiopia",
+     "zh": "苏丹称袭击酒店无人机来自埃塞"
+    },
+    "influence": 59,
+    "weight": 0.079,
+    "group": 5
+   },
+   {
+    "id": "e5",
+    "kind": "event",
+    "name": {
+     "en": "Israel sets April 15 deadline for disarming Hamas",
+     "zh": "以色列限4月15日前解除哈马斯武装"
+    },
+    "influence": 38,
+    "weight": 0.05,
+    "group": 7
+   },
+   {
+    "id": "a:jammu and kashmir",
+    "kind": "actor",
+    "name": {
+     "en": "Jammu and Kashmir",
+     "zh": "查谟和克什米尔"
+    },
+    "influence": 36,
+    "weight": 0.047,
+    "group": 3
+   },
+   {
+    "id": "e10",
+    "kind": "event",
+    "name": {
+     "en": "Guterres leaves UN after a decade, with body in crisis",
+     "zh": "古特雷斯卸任，联合国陷入困境"
+    },
+    "influence": 36,
+    "weight": 0.047,
+    "group": 6
+   },
+   {
+    "id": "a:india",
+    "kind": "actor",
+    "name": {
+     "en": "India",
+     "zh": "印度"
+    },
+    "influence": 27,
+    "weight": 0.035,
+    "group": 3
+   },
+   {
+    "id": "a:israel",
+    "kind": "actor",
+    "name": {
+     "en": "Israel",
+     "zh": "以色列"
+    },
+    "influence": 27,
+    "weight": 0.035,
+    "group": 1
+   },
+   {
+    "id": "a:miguel díaz-canel",
+    "kind": "actor",
+    "name": {
+     "en": "Miguel Díaz-Canel",
+     "zh": "迪亚斯-卡内尔"
+    },
+    "influence": 27,
+    "weight": 0.035,
+    "group": 0
+   },
+   {
+    "id": "e8",
+    "kind": "event",
+    "name": {
+     "en": "Pakistan says 23 soldiers, 45 militants killed in clashes",
+     "zh": "巴基斯坦两省交火，23名士兵死亡"
+    },
+    "influence": 27,
+    "weight": 0.035,
+    "group": 8
+   },
+   {
+    "id": "a:sudan",
+    "kind": "actor",
+    "name": {
+     "en": "Sudan",
+     "zh": "苏丹"
+    },
+    "influence": 19,
+    "weight": 0.023,
+    "group": 5
+   },
+   {
+    "id": "a:al jazeera",
+    "kind": "actor",
+    "name": {
+     "en": "Al Jazeera",
+     "zh": "半岛电视台"
+    },
+    "influence": 18,
+    "weight": 0.022,
+    "group": 5
+   },
+   {
+    "id": "a:anthropic",
+    "kind": "actor",
+    "name": {
+     "en": "Anthropic",
+     "zh": "Anthropic"
+    },
+    "influence": 15,
+    "weight": 0.018,
+    "group": 4
+   },
+   {
+    "id": "a:abbas araghchi",
+    "kind": "actor",
+    "name": {
+     "en": "Abbas Araghchi",
+     "zh": "阿拉格齐"
+    },
+    "influence": 13,
+    "weight": 0.015,
+    "group": 1
+   },
+   {
+    "id": "a:antónio guterres",
+    "kind": "actor",
+    "name": {
+     "en": "António Guterres",
+     "zh": "古特雷斯"
+    },
+    "influence": 13,
+    "weight": 0.015,
+    "group": 6
+   },
+   {
+    "id": "a:united nations",
+    "kind": "actor",
+    "name": {
+     "en": "United Nations",
+     "zh": "联合国"
+    },
+    "influence": 13,
+    "weight": 0.015,
+    "group": 6
+   },
+   {
+    "id": "a:hamas",
+    "kind": "actor",
+    "name": {
+     "en": "Hamas",
+     "zh": "哈马斯"
+    },
+    "influence": 11,
+    "weight": 0.012,
+    "group": 7
+   },
+   {
+    "id": "a:national security agency",
+    "kind": "actor",
+    "name": {
+     "en": "National Security Agency",
+     "zh": "美国国家安全局"
+    },
+    "influence": 11,
+    "weight": 0.012,
+    "group": 4
+   },
+   {
+    "id": "a:google",
+    "kind": "actor",
+    "name": {
+     "en": "Google",
+     "zh": "谷歌"
+    },
+    "influence": 10,
+    "weight": 0.011,
+    "group": 4
+   },
+   {
+    "id": "a:pakistan",
+    "kind": "actor",
+    "name": {
+     "en": "Pakistan",
+     "zh": "巴基斯坦"
+    },
+    "influence": 10,
+    "weight": 0.011,
+    "group": 8
+   },
+   {
+    "id": "a:board of peace",
+    "kind": "actor",
+    "name": {
+     "en": "Board of Peace",
+     "zh": "和平委员会"
+    },
+    "influence": 8,
+    "weight": 0.008,
+    "group": 7
+   },
+   {
+    "id": "a:ethiopia",
+    "kind": "actor",
+    "name": {
+     "en": "Ethiopia",
+     "zh": "埃塞俄比亚"
+    },
+    "influence": 7,
+    "weight": 0.007,
+    "group": 5
+   },
+   {
+    "id": "a:baloch militants",
+    "kind": "actor",
+    "name": {
+     "en": "Baloch militants",
+     "zh": "俾路支武装"
+    },
+    "influence": 6,
+    "weight": 0.006,
+    "group": 8
+   },
+   {
+    "id": "a:dario amodei",
+    "kind": "actor",
+    "name": {
+     "en": "Dario Amodei",
+     "zh": "阿莫代伊"
+    },
+    "influence": 6,
+    "weight": 0.006,
+    "group": 4
+   },
+   {
+    "id": "a:avigdor lieberman",
+    "kind": "actor",
+    "name": {
+     "en": "Avigdor Lieberman",
+     "zh": "利伯曼"
+    },
+    "influence": 5,
+    "weight": 0.004,
+    "group": 7
+   },
+   {
+    "id": "a:omar abdullah",
+    "kind": "actor",
+    "name": {
+     "en": "Omar Abdullah",
+     "zh": "奥马尔·阿卜杜拉"
+    },
+    "influence": 5,
+    "weight": 0.004,
+    "group": 3
+   },
+   {
+    "id": "a:white house",
+    "kind": "actor",
+    "name": {
+     "en": "White House",
+     "zh": "白宫"
+    },
+    "influence": 5,
+    "weight": 0.004,
+    "group": 1
+   },
+   {
+    "id": "a:pakistan army",
+    "kind": "actor",
+    "name": {
+     "en": "Pakistan Army",
+     "zh": "巴基斯坦军方"
+    },
+    "influence": 4,
+    "weight": 0.003,
+    "group": 8
+   },
+   {
+    "id": "a:vladimir putin",
+    "kind": "actor",
+    "name": {
+     "en": "Vladimir Putin",
+     "zh": "普京"
+    },
+    "influence": 2,
+    "weight": 0.0,
+    "group": 2
+   },
+   {
+    "id": "a:volodymyr zelensky",
+    "kind": "actor",
+    "name": {
+     "en": "Volodymyr Zelensky",
+     "zh": "泽连斯基"
+    },
+    "influence": 2,
+    "weight": 0.0,
+    "group": 2
+   }
+  ],
+  "ties": [
+   {
+    "a": "e1",
+    "b": "a:abbas araghchi",
+    "strength": 12
+   },
+   {
+    "a": "e1",
+    "b": "a:donald trump",
+    "strength": 99
+   },
+   {
+    "a": "e1",
+    "b": "a:iran",
+    "strength": 121
+   },
+   {
+    "a": "e1",
+    "b": "a:israel",
+    "strength": 18
+   },
+   {
+    "a": "e1",
+    "b": "a:united states",
+    "strength": 74
+   },
+   {
+    "a": "e10",
+    "b": "a:antónio guterres",
+    "strength": 12
+   },
+   {
+    "a": "e10",
+    "b": "a:united nations",
+    "strength": 12
+   },
+   {
+    "a": "e2",
+    "b": "a:cia",
+    "strength": 66
+   },
+   {
+    "a": "e2",
+    "b": "a:cuba",
+    "strength": 246
+   },
+   {
+    "a": "e2",
+    "b": "a:donald trump",
+    "strength": 107
+   },
+   {
+    "a": "e2",
+    "b": "a:miguel díaz-canel",
+    "strength": 26
+   },
+   {
+    "a": "e2",
+    "b": "a:united states",
+    "strength": 154
+   },
+   {
+    "a": "e3",
+    "b": "a:russia",
+    "strength": 75
+   },
+   {
+    "a": "e3",
+    "b": "a:ukraine",
+    "strength": 83
+   },
+   {
+    "a": "e3",
+    "b": "a:vladimir putin",
+    "strength": 1
+   },
+   {
+    "a": "e3",
+    "b": "a:volodymyr zelensky",
+    "strength": 1
+   },
+   {
+    "a": "e4",
+    "b": "a:donald trump",
+    "strength": 31
+   },
+   {
+    "a": "e4",
+    "b": "a:united states",
+    "strength": 20
+   },
+   {
+    "a": "e4",
+    "b": "a:white house",
+    "strength": 4
+   },
+   {
+    "a": "e5",
+    "b": "a:avigdor lieberman",
+    "strength": 4
+   },
+   {
+    "a": "e5",
+    "b": "a:board of peace",
+    "strength": 7
+   },
+   {
+    "a": "e5",
+    "b": "a:hamas",
+    "strength": 10
+   },
+   {
+    "a": "e5",
+    "b": "a:israel",
+    "strength": 7
+   },
+   {
+    "a": "e6",
+    "b": "a:al jazeera",
+    "strength": 17
+   },
+   {
+    "a": "e6",
+    "b": "a:ethiopia",
+    "strength": 6
+   },
+   {
+    "a": "e6",
+    "b": "a:sudan",
+    "strength": 18
+   },
+   {
+    "a": "e7",
+    "b": "a:anthropic",
+    "strength": 14
+   },
+   {
+    "a": "e7",
+    "b": "a:dario amodei",
+    "strength": 5
+   },
+   {
+    "a": "e7",
+    "b": "a:google",
+    "strength": 9
+   },
+   {
+    "a": "e7",
+    "b": "a:national security agency",
+    "strength": 10
+   },
+   {
+    "a": "e8",
+    "b": "a:baloch militants",
+    "strength": 5
+   },
+   {
+    "a": "e8",
+    "b": "a:pakistan",
+    "strength": 9
+   },
+   {
+    "a": "e8",
+    "b": "a:pakistan army",
+    "strength": 3
+   },
+   {
+    "a": "e9",
+    "b": "a:india",
+    "strength": 26
+   },
+   {
+    "a": "e9",
+    "b": "a:jammu and kashmir",
+    "strength": 35
+   },
+   {
+    "a": "e9",
+    "b": "a:omar abdullah",
+    "strength": 4
+   }
+  ],
+  "groups": [
+   "a:united states",
+   "a:donald trump",
+   "a:ukraine",
+   "a:jammu and kashmir",
+   "a:anthropic",
+   "a:sudan",
+   "a:united nations",
+   "a:hamas",
+   "a:pakistan"
+  ]
+ },
+ "events": [
+  {
+   "id": "e1",
+   "title": {
+    "en": "Trump weighs new Iran strikes; oil jumps, Tehran defiant",
+    "zh": "特朗普权衡再袭伊朗，油价急升"
+   },
+   "actors": [
+    {
+     "en": "Iran",
+     "zh": "伊朗",
+     "also": [
+      "Irán",
+      "Irã",
+      "Иран",
+      "إيران",
+      "Tehran",
+      "德黑兰"
+     ]
+    },
+    {
+     "en": "Donald Trump",
+     "zh": "特朗普",
+     "also": [
+      "Trump",
+      "川普",
+      "Трамп",
+      "ترامب"
+     ]
+    },
+    {
+     "en": "United States",
+     "zh": "美国",
+     "also": [
+      "US",
+      "U.S.",
+      "USA",
+      "EE.UU.",
+      "États-Unis",
+      "США"
+     ]
+    },
+    {
+     "en": "Israel",
+     "zh": "以色列",
+     "also": [
+      "Israël",
+      "Израиль",
+      "إسرائيل"
+     ]
+    },
+    {
+     "en": "Abbas Araghchi",
+     "zh": "阿拉格齐",
+     "also": [
+      "Araghchi",
+      "Araqchi",
+      "Аракчи",
+      "عراقجي"
+     ]
+    }
+   ],
+   "reports": 127,
+   "outlets": 94,
+   "countries": {
+    "US": 10,
+    "RU": 5,
+    "NO": 3,
+    "ES": 3,
+    "AU": 3,
+    "GB": 3,
+    "FR": 3,
+    "IT": 2,
+    "CA": 2,
+    "GT": 2,
+    "PE": 2,
+    "TR": 2,
+    "AE": 2,
+    "PK": 2,
+    "IE": 2,
+    "KR": 2,
+    "IL": 2,
+    "CH": 1,
+    "PS": 1,
+    "MA": 1,
+    "SK": 1,
+    "IN": 1,
+    "YE": 1,
+    "HK": 1,
+    "BD": 1,
+    "LV": 1,
+    "CN": 1,
+    "DO": 1,
+    "MX": 1,
+    "RS": 1,
+    "JP": 1,
+    "KW": 1,
+    "TH": 1,
+    "SI": 1,
+    "PH": 1,
+    "MT": 1,
+    "JO": 1,
+    "SR": 1,
+    "KZ": 1,
+    "SG": 1,
+    "EG": 1,
+    "LU": 1,
+    "SE": 1,
+    "PY": 1,
+    "BY": 1,
+    "HU": 1,
+    "BJ": 1,
+    "MY": 1,
+    "ZA": 1,
+    "VE": 1,
+    "SN": 1,
+    "BR": 1,
+    "KG": 1,
+    "CY": 1,
+    "HN": 1,
+    "CR": 1,
+    "BO": 1,
+    "AZ": 1,
+    "NZ": 1,
+    "OM": 1,
+    "AT": 1
+   },
+   "continents": {
+    "EU": 33,
+    "AS": 27,
+    "NA": 18,
+    "SA": 7,
+    "AF": 5,
+    "OC": 4
+   },
+   "languages": {
+    "en": 51,
+    "es": 14,
+    "ru": 5,
+    "fr": 4,
+    "no": 3,
+    "ar": 2,
+    "de": 2,
+    "it": 2,
+    "lv": 1,
+    "zh": 1,
+    "hu": 1,
+    "th": 1,
+    "sk": 1,
+    "sv": 1,
+    "nl": 1,
+    "pt": 1,
+    "sl": 1,
+    "ko": 1,
+    "ja": 1
+   },
+   "trend": {
+    "hours": [
+     1,
+     1,
+     4,
+     3,
+     4,
+     6,
+     5,
+     3,
+     4,
+     0,
+     2,
+     7,
+     8,
+     6,
+     8,
+     6,
+     6,
+     6,
+     7,
+     5,
+     4,
+     11,
+     6,
+     14
+    ],
+    "peak": 23,
+    "last6": 47,
+    "before6": 40,
+    "state": "steady"
+   },
+   "first": [
+    {
+     "outlet": "Ведомости",
+     "country": "RU",
+     "time": "2026-12-30T21:40:53+00:00",
+     "title": "CBS: Трамп соберет кабинет министров для обсуждения ситуации вокруг Ирана",
+     "url": "https://www.vedomosti.ru/politics/news/2026/12/31/1425364-tramp-soberet-kabinet"
+    },
+    {
+     "outlet": "Proceso Digital",
+     "country": "HN",
+     "time": "2026-12-30T23:25:56+00:00",
+     "title": "Trump prevé analizar con su equipo opciones militares contra Irán, según medios",
+     "url": "https://proceso.hn/trump-preve-analizar-con-su-equipo-opciones-militares-contra-iran-segun-medios/"
+    },
+    {
+     "outlet": "Fox News",
+     "country": "US",
+     "time": "2026-12-30T23:45:09+00:00",
+     "title": "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
+     "url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago"
+    },
+    {
+     "outlet": "Starnieuws",
+     "country": "SR",
+     "time": "2026-12-30T23:46:00+00:00",
+     "title": "Amerikaanse militaire acties leiden tot juridische strijd (1)",
+     "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95566"
+    },
+    {
+     "outlet": "El Nacional",
+     "country": "VE",
+     "time": "2026-12-31T00:19:29+00:00",
+     "title": "Trump evalúa en Mar-a-Lago opciones militares contra Irán para forzar un retorno a la mesa negociadora",
+     "url": "https://www.elnacional.com/2026/12/trump-evalua-opciones-militares-contra-iran-mar-a-lago/"
+    }
+   ],
+   "social": {
+    "微信公众号（搜狗）": 62,
+    "YouTube": 56,
+    "TikTok": 26,
+    "X": 26,
+    "小红书": 20,
+    "Facebook": 12,
+    "Threads": 9,
+    "LinkedIn": 8,
+    "Bluesky": 2,
+    "Mastodon": 2,
+    "Truth Social": 2,
+    "Instagram": 1
+   },
+   "links": [
+    {
+     "outlet": "Fox News",
+     "country": "US",
+     "lang": "en",
+     "title": "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
+     "url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago",
+     "time": "2026-12-30T23:45:09+00:00"
+    },
+    {
+     "outlet": "CBS News",
+     "country": "US",
+     "lang": "en",
+     "title": "Trump meets with advisers on war with Iran's future, days after attacking Cuba",
+     "url": "https://www.cbsnews.com/video/trump-meets-advisers-war-irans-future-days-after-attacking-cuba/",
+     "time": "2026-12-31T00:23:53+00:00"
+    },
+    {
+     "outlet": "News24",
+     "country": "ZA",
+     "lang": "en",
+     "title": "Days after Havana strikes, Trump turns his attention to possible new attacks on Iran",
+     "url": "https://www.news24.com/world/days-after-havana-strikes-trump-turns-his-attention-to-possible-new-attacks-on-iran-20261231/",
+     "time": "2026-12-31T04:43:21+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "country": "JP",
+     "lang": "ja",
+     "title": "イランへの攻撃再開をトランプ政権が検討か、米報道 私邸で協議",
+     "url": "http://www.asahi.com/articles/ASVD01GHNVD0UHBI008M.html?ref=rss",
+     "time": "2026-12-31T04:45:17+00:00"
+    },
+    {
+     "outlet": "华尔街见闻",
+     "country": "CN",
+     "lang": "zh",
+     "title": "布油一度涨3.5%！特朗普被曝考虑再次大规模打击伊朗",
+     "url": "https://wallstreetcn.com/articles/3789298",
+     "time": "2026-12-31T05:31:15+00:00"
+    },
+    {
+     "outlet": "Euronews",
+     "country": "FR",
+     "lang": "en",
+     "title": "Oil prices jump more than 5% as crude heads for biggest annual gain in five years",
+     "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years",
+     "time": "2026-12-31T08:41:54+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+     "url": "https://www.straitstimes.com/world/middle-east/iran-says-new-us-attack-would-threaten-the-whole-region",
+     "time": "2026-12-31T08:53:28+00:00"
+    },
+    {
+     "outlet": "Euronews",
+     "country": "FR",
+     "lang": "en",
+     "title": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
+     "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
+     "time": "2026-12-31T09:38:04+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Trump eyeing new strikes on Iran — CNN",
+     "url": "https://tass.com/world/2243877",
+     "time": "2026-12-31T09:38:57+00:00"
+    },
+    {
+     "outlet": "CBC News",
+     "country": "CA",
+     "lang": "en",
+     "title": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes",
+     "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890?cmp=rss",
+     "time": "2026-12-31T11:46:46+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Iran says ‘loaded, locked’ against threat of renewed US attacks",
+     "url": "https://www.straitstimes.com/world/middle-east/iran-says-loaded-locked-against-threat-of-renewed-us-attacks",
+     "time": "2026-12-31T11:54:00+00:00"
+    },
+    {
+     "outlet": "El País",
+     "country": "ES",
+     "lang": "es",
+     "title": "Irán advierte a Trump de que está “más preparado que nunca” para la guerra",
+     "url": "https://elpais.com/internacional/2026-12-31/iran-advierte-a-trump-de-que-esta-mas-preparado-que-nunca-para-la-guerra.html",
+     "time": "2026-12-31T11:58:28+00:00"
+    },
+    {
+     "outlet": "BBC News",
+     "country": "GB",
+     "lang": "en",
+     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T12:33:17+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "Petróleo dispara com notícia de que Trump avalia novos ataques ao Irã",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/petroleo-dispara-com-noticia-de-que-trump-avalia-novos-ataques-ao-ira.shtml",
+     "time": "2026-12-31T12:46:00+00:00"
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "country": "US",
+     "lang": "en",
+     "title": "Trump Is Considering New Strikes on Iran",
+     "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews",
+     "time": "2026-12-31T12:47:00+00:00"
+    },
+    {
+     "outlet": "News24",
+     "country": "ZA",
+     "lang": "en",
+     "title": "Iran ‘loaded, locked’ as Trump reportedly mulls new strikes",
+     "url": "https://www.news24.com/world/iran-loaded-locked-as-trump-reportedly-mulls-new-strikes-20261231/",
+     "time": "2026-12-31T13:35:59+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "Irã diz estar mais pronto do que nunca para voltar à guerra contra os EUA",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ira-diz-estar-mais-pronto-do-que-nunca-para-voltar-a-guerra-contra-os-eua.shtml",
+     "time": "2026-12-31T13:53:00+00:00"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "country": "HK",
+     "lang": "en",
+     "title": "‘No war, no peace’? Iran braces for status quo even as renewed fighting looms",
+     "url": "https://www.scmp.com/week-asia/politics/article/3379989/no-war-no-peace-iran-braces-status-quo-even-renewed-fighting-looms",
+     "time": "2026-12-31T14:45:56+00:00"
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "country": "IL",
+     "lang": "en",
+     "title": "Are the US and Israel imminently returning to all out war with Iran? - analysis",
+     "url": "https://www.jpost.com/middle-east/article-919969",
+     "time": "2026-12-31T14:47:14+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "country": "FR",
+     "lang": "en",
+     "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
+     "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes",
+     "time": "2026-12-31T14:47:30+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+     "time": "2026-12-31T15:08:32+00:00"
+    },
+    {
+     "outlet": "The Washington Post",
+     "country": "US",
+     "lang": "en",
+     "title": "Iran’s foreign minister says country is primed for more war in 2027",
+     "url": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
+     "time": "2026-12-31T15:30:00+00:00"
+    },
+    {
+     "outlet": "华尔街见闻",
+     "country": "CN",
+     "lang": "zh",
+     "title": "特朗普据报考虑再度大规模打击伊朗，油价飙升6%，美股美债跌幅扩大，纽约铜一度暴涨18%",
+     "url": "https://wallstreetcn.com/articles/3789302",
+     "time": "2026-12-31T15:46:39+00:00"
+    },
+    {
+     "outlet": "Fox News",
+     "country": "US",
+     "lang": "en",
+     "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
+     "url": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
+     "time": "2026-12-31T16:00:50+00:00"
+    },
+    {
+     "outlet": "Bloomberg",
+     "country": "US",
+     "lang": "en",
+     "title": "Mideast War Risk Spikes on Speculation Over New Iran Strikes",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-ris\u006b-spikes-video",
+     "time": "2026-12-31T17:52:32+00:00"
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "country": "IL",
+     "lang": "en",
+     "title": "Trump to 'decide within days' on Iran strikes amid escalation in Hormuz strait, sources tell 'Post'",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-920000",
+     "time": "2026-12-31T18:30:16+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Trump says he has yet to decide whether to resume large-scale strikes on Iran",
+     "url": "https://tass.com/world/2243975",
+     "time": "2026-12-31T18:30:21+00:00"
+    },
+    {
+     "outlet": "Anadolu Agency",
+     "country": "TR",
+     "lang": "en",
+     "title": "Trump says no decision yet on potential resumption of Iran strikes",
+     "url": "https://www.aa.com.tr/en/americas/trump-says-no-decision-yet-on-potential-resumption-of-iran-strikes/4177403",
+     "time": "2026-12-31T18:41:19+00:00"
+    },
+    {
+     "outlet": "ANSA",
+     "country": "IT",
+     "lang": "it",
+     "title": "Trump ad Axios: 'Non abbiamo ancora deciso su nuovi attacchi all'Iran'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/trump-ad-axios-non-abbiamo-ancora-deciso-su-nuovi-attacchi-alliran_0162d42d-82d2-4769-a06f-3cf8317ef622.html",
+     "time": "2026-12-31T18:59:07+00:00"
+    },
+    {
+     "outlet": "ABC News",
+     "country": "AU",
+     "lang": "en",
+     "title": "Iran 'ready for war' as Trump weighs fresh military action",
+     "url": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990",
+     "time": "2026-12-31T19:09:38+00:00"
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "country": "IL",
+     "lang": "en",
+     "title": "‘The final war’: Israeli mystic warns Iran is waiting for US to back away from Israel",
+     "url": "https://www.jpost.com/israel-news/article-920006",
+     "time": "2026-12-31T19:09:41+00:00"
+    },
+    {
+     "outlet": "Bloomberg",
+     "country": "US",
+     "lang": "en",
+     "title": "Trump Weighs Additional Iran Strikes",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
+     "time": "2026-12-31T19:30:40+00:00"
+    },
+    {
+     "outlet": "CNBC",
+     "country": "US",
+     "lang": "en",
+     "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+     "time": "2026-12-31T20:07:56+00:00"
+    },
+    {
+     "outlet": "华尔街见闻",
+     "country": "CN",
+     "lang": "zh",
+     "title": "2026收官日油价狂飙！布油单日飙升7%，美油大涨近6%，双创五年最大年度涨幅",
+     "url": "https://wallstreetcn.com/articles/3789348",
+     "time": "2026-12-31T20:46:04+00:00"
+    },
+    {
+     "outlet": "Financial Times",
+     "country": "GB",
+     "lang": "en",
+     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+     "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+     "time": "2026-12-31T21:09:42+00:00"
+    },
+    {
+     "outlet": "Ведомости",
+     "country": "RU",
+     "lang": "ru",
+     "title": "CBS: Трамп соберет кабинет министров для обсуждения ситуации вокруг Ирана",
+     "url": "https://www.vedomosti.ru/politics/news/2026/12/31/1425364-tramp-soberet-kabinet",
+     "time": "2026-12-30T21:40:53+00:00"
+    },
+    {
+     "outlet": "Proceso Digital",
+     "country": "HN",
+     "lang": "es",
+     "title": "Trump prevé analizar con su equipo opciones militares contra Irán, según medios",
+     "url": "https://proceso.hn/trump-preve-analizar-con-su-equipo-opciones-militares-contra-iran-segun-medios/",
+     "time": "2026-12-30T23:25:56+00:00"
+    },
+    {
+     "outlet": "Starnieuws",
+     "country": "SR",
+     "lang": "nl",
+     "title": "Amerikaanse militaire acties leiden tot juridische strijd (1)",
+     "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95566",
+     "time": "2026-12-30T23:46:00+00:00"
+    },
+    {
+     "outlet": "El Nacional",
+     "country": "VE",
+     "lang": "es",
+     "title": "Trump evalúa en Mar-a-Lago opciones militares contra Irán para forzar un retorno a la mesa negociadora",
+     "url": "https://www.elnacional.com/2026/12/trump-evalua-opciones-militares-contra-iran-mar-a-lago/",
+     "time": "2026-12-31T00:19:29+00:00"
+    },
+    {
+     "outlet": "Prensa Libre",
+     "country": "GT",
+     "lang": "es",
+     "title": "¿Trump evalúa nuevos ataques contra Irán? qué detalles revelan medios de EE. UU.",
+     "url": "https://www.prensalibre.com/internacional/trump-evalua-nuevos-ataques-contra-iran-que-detalles-revelan-medios-de-ee-uu/",
+     "time": "2026-12-31T01:00:01+00:00"
+    }
+   ],
+   "influence": 418,
+   "group": 1
+  },
+  {
+   "id": "e2",
+   "title": {
+    "en": "US intelligence reports undercut Trump's case on Cuba",
+    "zh": "美情报评估未支持空袭古巴理由"
+   },
+   "actors": [
+    {
+     "en": "Cuba",
+     "zh": "古巴",
+     "also": [
+      "Kuba",
+      "Куба",
+      "كوبا",
+      "Havana",
+      "La Habana",
+      "哈瓦那"
+     ]
+    },
+    {
+     "en": "Donald Trump",
+     "zh": "特朗普",
+     "also": [
+      "Trump",
+      "川普",
+      "Трамп",
+      "ترامب"
+     ]
+    },
+    {
+     "en": "United States",
+     "zh": "美国",
+     "also": [
+      "US",
+      "U.S.",
+      "USA",
+      "EE.UU.",
+      "États-Unis",
+      "США"
+     ]
+    },
+    {
+     "en": "Miguel Díaz-Canel",
+     "zh": "迪亚斯-卡内尔",
+     "also": [
+      "Díaz-Canel",
+      "Diaz-Canel",
+      "Диас-Канель"
+     ]
+    },
+    {
+     "en": "CIA",
+     "zh": "中央情报局",
+     "also": [
+      "Central Intelligence Agency",
+      "中情局",
+      "ЦРУ"
+     ]
+    }
+   ],
+   "reports": 262,
+   "outlets": 127,
+   "countries": {
+    "US": 8,
+    "DE": 5,
+    "RU": 4,
+    "CA": 4,
+    "GB": 4,
+    "FR": 4,
+    "ES": 4,
+    "IT": 3,
+    "MX": 3,
+    "PE": 3,
+    "BR": 3,
+    "MA": 2,
+    "IN": 2,
+    "JM": 2,
+    "PT": 2,
+    "NO": 2,
+    "CN": 2,
+    "JP": 2,
+    "SI": 2,
+    "TR": 2,
+    "SR": 2,
+    "SV": 2,
+    "AT": 2,
+    "CL": 2,
+    "ZA": 2,
+    "CU": 2,
+    "KR": 2,
+    "IL": 2,
+    "CH": 1,
+    "SK": 1,
+    "HK": 1,
+    "BD": 1,
+    "CZ": 1,
+    "RO": 1,
+    "NI": 1,
+    "EC": 1,
+    "MN": 1,
+    "TZ": 1,
+    "GQ": 1,
+    "AO": 1,
+    "DO": 1,
+    "AG": 1,
+    "GT": 1,
+    "BF": 1,
+    "PH": 1,
+    "BG": 1,
+    "JO": 1,
+    "SG": 1,
+    "EG": 1,
+    "GR": 1,
+    "LU": 1,
+    "SE": 1,
+    "BY": 1,
+    "BE": 1,
+    "HU": 1,
+    "NG": 1,
+    "BJ": 1,
+    "PL": 1,
+    "AR": 1,
+    "GW": 1,
+    "ME": 1,
+    "VE": 1,
+    "PK": 1,
+    "ZM": 1,
+    "GY": 1,
+    "AF": 1,
+    "IE": 1,
+    "CY": 1,
+    "QA": 1,
+    "PR": 1,
+    "HN": 1,
+    "CR": 1,
+    "CD": 1,
+    "AZ": 1,
+    "XK": 1,
+    "PY": 1
+   },
+   "continents": {
+    "EU": 48,
+    "NA": 28,
+    "AS": 22,
+    "SA": 15,
+    "AF": 14
+   },
+   "languages": {
+    "en": 50,
+    "es": 27,
+    "fr": 8,
+    "pt": 7,
+    "de": 6,
+    "zh": 5,
+    "ru": 3,
+    "it": 3,
+    "nl": 2,
+    "sl": 2,
+    "no": 2,
+    "hu": 1,
+    "sk": 1,
+    "ar": 1,
+    "mn": 1,
+    "sv": 1,
+    "pl": 1,
+    "sr": 1,
+    "bg": 1,
+    "el": 1,
+    "ja": 1,
+    "sq": 1,
+    "ro": 1
+   },
+   "trend": {
+    "hours": [
+     10,
+     13,
+     5,
+     4,
+     1,
+     7,
+     3,
+     12,
+     18,
+     6,
+     5,
+     7,
+     14,
+     11,
+     9,
+     8,
+     12,
+     16,
+     12,
+     14,
+     14,
+     18,
+     21,
+     21
+    ],
+    "peak": 22,
+    "last6": 100,
+    "before6": 70,
+    "state": "rising"
+   },
+   "first": [
+    {
+     "outlet": "Daily Maverick",
+     "country": "ZA",
+     "time": "2026-12-30T21:42:41+00:00",
+     "title": "HANDS OFF: ‘Let Cuba live’: South Africans demand action after US strikes",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-30-let-cuba-live-south-africans-demand-action-after-us-strikes/"
+    },
+    {
+     "outlet": "Proceso Digital",
+     "country": "HN",
+     "time": "2026-12-30T21:53:43+00:00",
+     "title": "Exembajador Pavón advierte que ataque de EEUU a Cuba abre nuevo capítulo de tensión y pone en debate el derecho internacional",
+     "url": "https://proceso.hn/exembajador-pavon-advierte-que-ataque-de-eeuu-a-cuba-abre-nuevo-capitulo-de-tension-y-pone-en-debate-el-derecho-internacional/"
+    },
+    {
+     "outlet": "Prensa Libre",
+     "country": "GT",
+     "time": "2026-12-30T21:54:40+00:00",
+     "title": "Trump dice al Congreso que ordenó el ataque contra Cuba para “proteger el territorio de Estados Unidos”",
+     "url": "https://www.prensalibre.com/internacional/estados-unidos/trump-dice-al-congreso-que-ordeno-el-ataque-contra-cuba-para-proteger-el-territorio-de-estados-unidos/"
+    },
+    {
+     "outlet": "Lefaso.net",
+     "country": "BF",
+     "time": "2026-12-30T21:55:00+00:00",
+     "title": "Cuba : Le MBDHP, section France, condamne l'agression militaire américaine et appelle à la solidarité avec le peuple cubain ‎",
+     "url": "https://lefaso.net/Cuba-Le-MBDHP-section-France-condamne-l-agression-militaire-americaine-et"
+    },
+    {
+     "outlet": "El Nacional",
+     "country": "VE",
+     "time": "2026-12-30T21:57:11+00:00",
+     "title": "Aliados latinoamericanos de Trump reconocen las \"preocupaciones de seguridad\" que suscita Cuba",
+     "url": "https://www.elnacional.com/2026/12/aliados-latinoamericanos-de-trump-reconocen-las-preocupaciones-de-seguridad-que-suscita-cuba/"
+    }
+   ],
+   "social": {
+    "微信公众号（搜狗）": 68,
+    "YouTube": 60,
+    "小红书": 44,
+    "LinkedIn": 33,
+    "TikTok": 25,
+    "X": 17,
+    "Threads": 9,
+    "Facebook": 6,
+    "Truth Social": 3,
+    "Bluesky": 1,
+    "Mastodon": 1,
+    "Google Trends": 1,
+    "Instagram": 1
+   },
+   "links": [
+    {
+     "outlet": "Fox News",
+     "country": "US",
+     "lang": "en",
+     "title": "'Surrender? Never': Defiant Cuban dictator mocks Trump, claims US bombed 'pots and pans'",
+     "url": "https://www.foxnews.com/world/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans",
+     "time": "2026-12-30T22:21:33+00:00"
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "country": "US",
+     "lang": "en",
+     "title": "Opinion | What Do We Do When Cuba Is Free?",
+     "url": "https://www.wsj.com/opinion/what-do-we-do-when-cuba-is-free-036631c5?mod=rss_worldnews",
+     "time": "2026-12-30T22:25:00+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "country": "CN",
+     "lang": "en",
+     "title": "Mexicans protest US action in Cuba",
+     "url": "https://newsus.cgtn.com/news/2026-12-31/Mexicans-protest-US-action-in-Cuba-1TjmlYa56Ni/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "time": "2026-12-30T22:49:49+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "country": "CN",
+     "lang": "en",
+     "title": "Latin America reacts to U.S. airstrikes on Cuba",
+     "url": "https://newsus.cgtn.com/news/2026-12-31/Latin-America-reacts-to-U-S-airstrikes-on-Cuba-1TjmnGSYpUc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "time": "2026-12-30T22:49:54+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "country": "CN",
+     "lang": "en",
+     "title": "Peruvians protest US action in Cuba",
+     "url": "https://newsus.cgtn.com/news/2026-12-31/Peruvians-protest-US-action-in-Cuba-1TjmoE3cDQY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "time": "2026-12-30T22:49:58+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "country": "CN",
+     "lang": "en",
+     "title": "History of US-Cuba relations, tensions",
+     "url": "https://newsus.cgtn.com/news/2026-12-31/History-of-US-Cuba-relations-tensions-1Tjmpzosw00/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "time": "2026-12-30T22:50:05+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "country": "CN",
+     "lang": "en",
+     "title": "Over 100 international law experts say attack on Cuba is unlawful",
+     "url": "https://newsus.cgtn.com/news/2026-12-31/Over-100-international-law-experts-say-attack-on-Cuba-is-unlawful-1TjrPBgCul2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "time": "2026-12-30T22:50:51+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "country": "CN",
+     "lang": "en",
+     "title": "Caribbean nations worry over US military action in Cuba",
+     "url": "https://newsus.cgtn.com/news/2026-12-31/Caribbean-nations-worry-over-US-military-action-in-Cuba-1Tjmih2X9qE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "time": "2026-12-30T22:50:56+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "country": "CN",
+     "lang": "en",
+     "title": "Cubans recall the predawn US airstrike on the port area in Havana",
+     "url": "https://newsus.cgtn.com/news/2026-12-31/Cubans-recall-the-predawn-US-airstrike-on-the-port-area-in-Havana-1Tjmho6r5pm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "time": "2026-12-30T22:51:01+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "country": "CN",
+     "lang": "en",
+     "title": "Tensions between Washington and Havana are escalating",
+     "url": "https://newsus.cgtn.com/news/2026-12-31/Tensions-between-Washington-and-Havana-are-escalating-1TjmgtL3LBm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "time": "2026-12-30T22:51:05+00:00"
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "country": "US",
+     "lang": "en",
+     "title": "U.S. Attack Threatens the Fragile Lifeline From America to Cuba",
+     "url": "https://www.wsj.com/world/americas/u-s-attack-threatens-the-fragile-lifeline-from-america-to-cuba-649bc797?mod=rss_worldnews",
+     "time": "2026-12-30T23:00:00+00:00"
+    },
+    {
+     "outlet": "NBC News",
+     "country": "US",
+     "lang": "en",
+     "title": "Tensions high in Cuba with some Americans unsure when they’ll get home",
+     "url": "https://www.nbcnews.com/nightly-news/video/tensions-high-in-cuba-with-some-americans-unsure-when-they-ll-get-home-276118085559",
+     "time": "2026-12-30T23:57:36+00:00"
+    },
+    {
+     "outlet": "The Japan Times",
+     "country": "JP",
+     "lang": "en",
+     "title": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
+     "url": "https://www.japantimes.co.jp/news/2026/12/31/world/cuba-us-airstrike/",
+     "time": "2026-12-31T01:21:00+00:00"
+    },
+    {
+     "outlet": "Fox News",
+     "country": "US",
+     "lang": "en",
+     "title": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
+     "url": "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard",
+     "time": "2026-12-31T01:26:12+00:00"
+    },
+    {
+     "outlet": "NBC News",
+     "country": "US",
+     "lang": "en",
+     "title": "American couple stuck in Cuba says Cubans have hope for 'better tomorrow'",
+     "url": "https://www.nbcnews.com/video/american-couple-stuck-in-cuba-after-u-s-strikes-276125765721",
+     "time": "2026-12-31T02:45:53+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "country": "JP",
+     "lang": "ja",
+     "title": "キューバ大統領「降伏など論外」 ドローンの脅威、CIAは否定か",
+     "url": "http://www.asahi.com/articles/ASVD00PVMVD0UHBI005M.html?ref=rss",
+     "time": "2026-12-31T03:00:00+00:00"
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "country": "US",
+     "lang": "en",
+     "title": "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba",
+     "url": "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_worldnews",
+     "time": "2026-12-31T03:03:00+00:00"
+    },
+    {
+     "outlet": "CBS News",
+     "country": "US",
+     "lang": "en",
+     "title": "Cuban leader says country will not \"surrender and kneel\" to U.S.",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+     "time": "2026-12-31T04:03:00+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "US embassy says Americans in Cuba should consider departing the island",
+     "url": "https://www.straitstimes.com/world/us-embassy-says-americans-in-cuba-should-consider-departing-the-island",
+     "time": "2026-12-31T04:33:28+00:00"
+    },
+    {
+     "outlet": "中国新闻网 国际",
+     "country": "CN",
+     "lang": "zh",
+     "title": "美国民主党拟下周着手阻止政府继续对古巴动武",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757829.shtml",
+     "time": "2026-12-31T04:34:14+00:00"
+    },
+    {
+     "outlet": "CBS News",
+     "country": "US",
+     "lang": "en",
+     "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
+     "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
+     "time": "2026-12-31T04:44:31+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Trump formally informs Congress of Cuba strikes day after operation — newspaper",
+     "url": "https://tass.com/world/2243805",
+     "time": "2026-12-31T04:59:01+00:00"
+    },
+    {
+     "outlet": "Financial Times",
+     "country": "GB",
+     "lang": "en",
+     "title": "Cuba isolated as traditional Latin allies shift to the right",
+     "url": "https://www.ft.com/content/b5eccd91-de6c-4454-9084-1755a6db3487?syn-25a6b1a6=1",
+     "time": "2026-12-31T05:00:36+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
+     "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
+     "time": "2026-12-31T05:01:20+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "CIA came to conclusion that Cuban drones unable to reach US territory — CNN",
+     "url": "https://tass.com/world/2243807",
+     "time": "2026-12-31T05:16:51+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+     "url": "https://www.straitstimes.com/world/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say",
+     "time": "2026-12-31T05:35:20+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Reaction to strike on Cuba showed limits of US influence in Latin America",
+     "url": "https://tass.com/world/2243813",
+     "time": "2026-12-31T05:55:33+00:00"
+    },
+    {
+     "outlet": "BBC 中文",
+     "country": "GB",
+     "lang": "zh",
+     "title": "美國領導層如何解釋對古巴的空襲？",
+     "url": "https://www.bbc.com/zhongwen/articles/ckreeq9wlpe4o/trad?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T06:02:32+00:00"
+    },
+    {
+     "outlet": "中国新闻网 国际",
+     "country": "CN",
+     "lang": "zh",
+     "title": "纽约举行抗议活动 反对美政府对古巴滥用武力",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757886.shtml",
+     "time": "2026-12-31T06:05:08+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Trump's Cuba strikes open new chapter with no clear endgame",
+     "url": "https://www.straitstimes.com/world/trumps-cuba-strikes-open-new-chapter-with-no-clear-endgame",
+     "time": "2026-12-31T06:08:16+00:00"
+    },
+    {
+     "outlet": "The Japan Times",
+     "country": "JP",
+     "lang": "en",
+     "title": "U.S. intelligence has not found Cuba is developing missiles cited by Trump, sources say",
+     "url": "https://www.japantimes.co.jp/news/2026/12/31/world/us-intelligence-no-cuba-missiles/",
+     "time": "2026-12-31T08:10:00+00:00"
+    },
+    {
+     "outlet": "RFI 法国国际广播电台",
+     "country": "FR",
+     "lang": "zh",
+     "title": "专家警告特朗普空袭古巴恐被北京用来合理化对台施压",
+     "url": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261231-%E4%B8%93%E5%AE%B6%E8%AD%A6%E5%91%8A%E7%89%B9%E6%9C%97%E6%99%AE%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E6%81%90%E8%A2%AB%E5%8C%97%E4%BA%AC%E7%94%A8%E6%9D%A5%E5%90%88%E7%90%86%E5%8C%96%E5%AF%B9%E5%8F%B0%E6%96%BD%E5%8E%8B",
+     "time": "2026-12-31T08:34:28+00:00"
+    },
+    {
+     "outlet": "CBC News",
+     "country": "CA",
+     "lang": "en",
+     "title": "Canada's Cuba conundrum: Join Havana and call out U.S. aggression — or hold back to avoid 'triggering' Trump?",
+     "url": "https://www.cbc.ca/news/canada/canada-cuba-us-relations-9.7477717?cmp=rss",
+     "time": "2026-12-31T09:00:00+00:00"
+    },
+    {
+     "outlet": "News24",
+     "country": "ZA",
+     "lang": "en",
+     "title": "ANC’s Mokonyane calls on Trump to account for Cuba airstrikes",
+     "url": "https://www.news24.com/politics/ancs-mokonyane-calls-on-trump-to-account-for-cuba-airstrikes-20261231/",
+     "time": "2026-12-31T09:02:09+00:00"
+    },
+    {
+     "outlet": "Fox News",
+     "country": "US",
+     "lang": "en",
+     "title": "Inside Cuba: Residents describe life under communist rule, see hope after Trump’s airstrikes",
+     "url": "https://www.foxnews.com/world/cuba-residents-describe-life-communist-rule-see-hope-trumps-airstrikes",
+     "time": "2026-12-31T10:03:00+00:00"
+    },
+    {
+     "outlet": "德国之声中文",
+     "country": "DE",
+     "lang": "zh",
+     "title": "美情报未证实古巴研发威胁美国的导弹，特朗普空袭理由再遭质疑",
+     "url": "https://www.dw.com/zh/美情报未证实古巴研发威胁美国的导弹，特朗普空袭理由再遭质疑/a-80325259?maca=chi-rss-chi-all-1127-rdf",
+     "time": "2026-12-31T12:07:00+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "country": "FR",
+     "lang": "en",
+     "title": "'I escaped': Americans arrive in Miami on charter flights from Cuba",
+     "url": "https://www.france24.com/en/video/20261231-i-escaped-americans-arrive-in-miami-on-charter-flights-from-cuba",
+     "time": "2026-12-31T12:29:47+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "country": "FR",
+     "lang": "en",
+     "title": "US strikes on Cuba: Trump sets his sights on regime change",
+     "url": "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change",
+     "time": "2026-12-31T12:30:54+00:00"
+    },
+    {
+     "outlet": "The Times of India",
+     "country": "IN",
+     "lang": "en",
+     "title": "‘Surrender? Never’: Cuba president defies Trump after US strikes",
+     "url": "https://timesofindia.indiatimes.com/world/us/surrender-never-cuba-president-defies-trump-after-us-strikes-claims-pots-and-pans-factory-hit/articleshow/137201853.cms",
+     "time": "2026-12-31T13:30:04+00:00"
+    },
+    {
+     "outlet": "Le Monde",
+     "country": "FR",
+     "lang": "fr",
+     "title": "Chez les Cubains de Miami, l’espoir tenace d’une chute du castrisme : « J’ai voté pour Trump parce qu’il combat les communistes »",
+     "url": "https://www.lemonde.fr/international/article/2026/12/31/chez-les-cubains-de-miami-l-espoir-tenace-d-une-chute-du-castrisme-j-ai-vote-pour-trump-parce-qu-il-combat-les-communistes_6826989_3210.html",
+     "time": "2026-12-31T14:00:06+00:00"
+    }
+   ],
+   "influence": 726,
+   "group": 0
+  },
+  {
+   "id": "e3",
+   "title": {
+    "en": "Russia and Ukraine swap 700 prisoners in shaky truce",
+    "zh": "俄乌停火中交换700名战俘"
+   },
+   "actors": [
+    {
+     "en": "Ukraine",
+     "zh": "乌克兰",
+     "also": [
+      "Ucrania",
+      "Ucrânia",
+      "Украина",
+      "Україна",
+      "أوكرانيا",
+      "Kyiv",
+      "基辅"
+     ]
+    },
+    {
+     "en": "Russia",
+     "zh": "俄罗斯",
+     "also": [
+      "Rusia",
+      "Rússia",
+      "Russie",
+      "Россия",
+      "روسيا",
+      "Moscow",
+      "莫斯科"
+     ]
+    },
+    {
+     "en": "Volodymyr Zelensky",
+     "zh": "泽连斯基",
+     "also": [
+      "Zelensky",
+      "Zelenskyy",
+      "Zelenski",
+      "Зеленский"
+     ]
+    },
+    {
+     "en": "Vladimir Putin",
+     "zh": "普京",
+     "also": [
+      "Putin",
+      "Poutine",
+      "Путин",
+      "بوتين"
+     ]
+    }
+   ],
+   "reports": 110,
+   "outlets": 76,
+   "countries": {
+    "RU": 6,
+    "US": 5,
+    "FR": 5,
+    "MX": 3,
+    "GB": 3,
+    "CH": 2,
+    "IT": 2,
+    "RS": 2,
+    "MD": 2,
+    "DE": 2,
+    "UA": 2,
+    "IE": 2,
+    "HU": 2,
+    "GH": 1,
+    "SK": 1,
+    "IN": 1,
+    "CZ": 1,
+    "PT": 1,
+    "RO": 1,
+    "LV": 1,
+    "CN": 1,
+    "TJ": 1,
+    "CA": 1,
+    "JP": 1,
+    "ES": 1,
+    "SI": 1,
+    "PH": 1,
+    "TR": 1,
+    "MT": 1,
+    "BG": 1,
+    "SV": 1,
+    "SG": 1,
+    "AT": 1,
+    "GR": 1,
+    "NL": 1,
+    "SE": 1,
+    "BY": 1,
+    "BE": 1,
+    "MK": 1,
+    "BJ": 1,
+    "MY": 1,
+    "ME": 1,
+    "VE": 1,
+    "BR": 1,
+    "QA": 1,
+    "KR": 1,
+    "PR": 1,
+    "HN": 1,
+    "CR": 1,
+    "NZ": 1,
+    "PY": 1
+   },
+   "continents": {
+    "EU": 47,
+    "NA": 13,
+    "AS": 10,
+    "SA": 3,
+    "AF": 2,
+    "OC": 1
+   },
+   "languages": {
+    "en": 30,
+    "es": 10,
+    "de": 5,
+    "fr": 5,
+    "ru": 4,
+    "sr": 3,
+    "ro": 3,
+    "hu": 2,
+    "pt": 2,
+    "it": 2,
+    "cs": 1,
+    "lv": 1,
+    "mk": 1,
+    "zh": 1,
+    "sk": 1,
+    "sv": 1,
+    "nl": 1,
+    "sl": 1,
+    "bg": 1,
+    "el": 1
+   },
+   "trend": {
+    "hours": [
+     5,
+     0,
+     1,
+     4,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     3,
+     3,
+     15,
+     8,
+     7,
+     4,
+     5,
+     9,
+     11,
+     6,
+     3,
+     6,
+     8,
+     8
+    ],
+    "peak": 12,
+    "last6": 42,
+    "before6": 48,
+    "state": "steady"
+   },
+   "first": [
+    {
+     "outlet": "Digi24",
+     "country": "RO",
+     "time": "2026-12-30T21:37:22+00:00",
+     "title": "Armistițiul de Anul Nou între Rusia și Ucraina a intrat în vigoare. Încetarea focului se aplică și în Marea Neagră",
+     "url": "https://www.digi24.ro/stiri/externe/armistitiul-de-anul-nou-intre-rusia-si-ucraina-a-intrat-in-vigoare-incetarea-focului-se-aplica-si-in-marea-neagra-4100983"
+    },
+    {
+     "outlet": "Meduza",
+     "country": "RU",
+     "time": "2026-12-30T21:43:56+00:00",
+     "title": "New Year’s ceasefire between Russia and Ukraine takes effect",
+     "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect"
+    },
+    {
+     "outlet": "Euronews",
+     "country": "FR",
+     "time": "2026-12-30T21:47:42+00:00",
+     "title": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
+     "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect"
+    },
+    {
+     "outlet": "El Nacional",
+     "country": "VE",
+     "time": "2026-12-30T21:49:32+00:00",
+     "title": "Entra en vigor alto el fuego por Año Nuevo entre Ucrania y Rusia",
+     "url": "https://www.elnacional.com/2026/12/entra-en-vigor-alto-el-fuego-por-ano-nuevo-entre-ucrania-y-rusia/"
+    },
+    {
+     "outlet": "RFI 法国国际广播电台",
+     "country": "FR",
+     "time": "2026-12-30T22:16:35+00:00",
+     "title": "乌克兰与俄罗斯新年停火协议生效前，互相发动致命袭击",
+     "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261230-%E4%B9%8C%E5%85%8B%E5%85%B0%E4%B8%8E%E4%BF%84%E7%BD%97%E6%96%AF%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE%E7%94%9F%E6%95%88%E5%89%8D%EF%BC%8C%E4%BA%92%E7%9B%B8%E5%8F%91%E5%8A%A8%E8%87%B4%E5%91%BD%E8%A2%AD%E5%87%BB"
+    }
+   ],
+   "social": {
+    "YouTube": 43,
+    "微信公众号（搜狗）": 24,
+    "TikTok": 23,
+    "X": 16,
+    "LinkedIn": 15,
+    "小红书": 9,
+    "Facebook": 5,
+    "Threads": 5,
+    "Truth Social": 2,
+    "Bluesky": 1,
+    "Instagram": 1
+   },
+   "links": [
+    {
+     "outlet": "Euronews",
+     "country": "FR",
+     "lang": "en",
+     "title": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
+     "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
+     "time": "2026-12-30T21:47:42+00:00"
+    },
+    {
+     "outlet": "RFI 法国国际广播电台",
+     "country": "FR",
+     "lang": "zh",
+     "title": "乌克兰与俄罗斯新年停火协议生效前，互相发动致命袭击",
+     "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261230-%E4%B9%8C%E5%85%8B%E5%85%B0%E4%B8%8E%E4%BF%84%E7%BD%97%E6%96%AF%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE%E7%94%9F%E6%95%88%E5%89%8D%EF%BC%8C%E4%BA%92%E7%9B%B8%E5%8F%91%E5%8A%A8%E8%87%B4%E5%91%BD%E8%A2%AD%E5%87%BB",
+     "time": "2026-12-30T22:16:35+00:00"
+    },
+    {
+     "outlet": "CBS News",
+     "country": "US",
+     "lang": "en",
+     "title": "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
+     "url": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/",
+     "time": "2026-12-31T00:36:15+00:00"
+    },
+    {
+     "outlet": "CBS News",
+     "country": "US",
+     "lang": "en",
+     "title": "Ukraine, Russia begin New Year's ceasefire after deadly strikes",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+     "time": "2026-12-31T00:56:00+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "country": "CN",
+     "lang": "en",
+     "title": "Russia announces New Year truce along Ukraine conflict frontline",
+     "url": "https://news.cgtn.com/news/2026-12-31/Russia-announces-New-Year-truce-along-Ukraine-conflict-frontline-1TjwuOITtlK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "time": "2026-12-31T00:58:45+00:00"
+    },
+    {
+     "outlet": "The Japan Times",
+     "country": "JP",
+     "lang": "en",
+     "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
+     "url": "https://www.japantimes.co.jp/news/2026/12/31/world/politics/new-year-ceasefire-russia-ukraine/",
+     "time": "2026-12-31T01:26:00+00:00"
+    },
+    {
+     "outlet": "RFI 法国国际广播电台",
+     "country": "FR",
+     "lang": "zh",
+     "title": "俄乌进入新年停火 战俘交换持续推进",
+     "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261231-%E4%BF%84%E4%B9%8C%E8%BF%9B%E5%85%A5%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB-%E6%88%98%E4%BF%98%E4%BA%A4%E6%8D%A2%E6%8C%81%E7%BB%AD%E6%8E%A8%E8%BF%9B",
+     "time": "2026-12-31T08:49:01+00:00"
+    },
+    {
+     "outlet": "NPR",
+     "country": "US",
+     "lang": "en",
+     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+     "time": "2026-12-31T09:56:52+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Russian battlegroups observe ceasefire in Special Military Operation zone",
+     "url": "https://tass.com/defense/2243883",
+     "time": "2026-12-31T10:05:51+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Russian air defenses downed four missiles, 521 drones before ceasefire",
+     "url": "https://tass.com/defense/2243887",
+     "time": "2026-12-31T10:06:08+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Russia, Ukraine completed prisoner swap",
+     "url": "https://tass.com/defense/2243891",
+     "time": "2026-12-31T10:21:18+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+     "url": "https://www.straitstimes.com/world/europe/russia-accuses-ukraine-of-violating-new-year-truce-as-700-pows-are-exchanged",
+     "time": "2026-12-31T10:37:55+00:00"
+    },
+    {
+     "outlet": "Euronews",
+     "country": "FR",
+     "lang": "en",
+     "title": "Ukraine and Russia swap 350 POWs each in latest exchange as New Year truce appears to hold",
+     "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold",
+     "time": "2026-12-31T11:53:18+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "country": "FR",
+     "lang": "en",
+     "title": "Ukrainians welcome 48-hour New Year truce but fear what comes next",
+     "url": "https://www.france24.com/en/video/20261231-ukrainians-welcome-48-hour-new-year-truce-but-fear-what-comes-next",
+     "time": "2026-12-31T12:03:23+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Russia returns nearly 6,000 servicemen from Ukrainian captivity in 18 months — envoy",
+     "url": "https://tass.com/politics/2243905",
+     "time": "2026-12-31T12:08:55+00:00"
+    },
+    {
+     "outlet": "ABC News",
+     "country": "US",
+     "lang": "en",
+     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
+     "time": "2026-12-31T13:06:15+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "Rússia acusa Ucrânia de violar trégua de Ano-Novo durante troca de 700 prisioneiros de guerra",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/russia-acusa-ucrania-de-violar-tregua-de-ano-novo-durante-troca-de-700-prisioneiros-de-guerra.shtml",
+     "time": "2026-12-31T13:38:00+00:00"
+    },
+    {
+     "outlet": "CBS News",
+     "country": "US",
+     "lang": "en",
+     "title": "Russia and Ukraine swap more prisoners as New Year's ceasefire starts",
+     "url": "https://www.cbsnews.com/video/russia-and-ukraine-swap-more-prisoners-as-new-years-ceasefire-starts/",
+     "time": "2026-12-31T14:34:13+00:00"
+    },
+    {
+     "outlet": "CBS News",
+     "country": "US",
+     "lang": "en",
+     "title": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
+     "time": "2026-12-31T15:02:57+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "country": "QA",
+     "lang": "en",
+     "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
+     "time": "2026-12-31T16:03:24+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "country": "QA",
+     "lang": "en",
+     "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+     "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+     "time": "2026-12-31T16:05:31+00:00"
+    },
+    {
+     "outlet": "Der Spiegel",
+     "country": "DE",
+     "lang": "de",
+     "title": "Charkiw: Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
+     "url": "https://www.spiegel.de/wirtschaft/charkiw-russischer-drohnenangriff-inmitten-von-waffenruhe-ein-kind-getoetet-a-1c0d2241-9b1b-46d2-96cf-cf0e79043e6c#ref=rss",
+     "time": "2026-12-31T17:00:00+00:00"
+    },
+    {
+     "outlet": "NBC News",
+     "country": "US",
+     "lang": "en",
+     "title": "Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire",
+     "url": "https://www.nbcnews.com/video/russia-and-ukraine-exchange-prisoners-but-accuse-each-other-of-violating-ceasefire-276148805625",
+     "time": "2026-12-31T17:08:05+00:00"
+    },
+    {
+     "outlet": "RFI 法国国际广播电台",
+     "country": "FR",
+     "lang": "zh",
+     "title": "俄乌新年停火协议总体得到遵守，乌克兰称2026年收复失地创四年新高",
+     "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261231-%E4%BF%84%E4%B9%8C%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE%E6%80%BB%E4%BD%93%E5%BE%97%E5%88%B0%E9%81%B5%E5%AE%88%EF%BC%8C%E4%B9%8C%E5%85%8B%E5%85%B0%E7%A7%B02026%E5%B9%B4%E6%94%B6%E5%A4%8D%E5%A4%B1%E5%9C%B0%E5%88%9B%E5%9B%9B%E5%B9%B4%E6%96%B0%E9%AB%98",
+     "time": "2026-12-31T18:38:09+00:00"
+    },
+    {
+     "outlet": "Der Spiegel",
+     "country": "DE",
+     "lang": "de",
+     "title": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
+     "url": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss",
+     "time": "2026-12-31T20:14:00+00:00"
+    },
+    {
+     "outlet": "BBC News",
+     "country": "GB",
+     "lang": "en",
+     "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T20:15:31+00:00"
+    },
+    {
+     "outlet": "ANSA",
+     "country": "IT",
+     "lang": "it",
+     "title": "Kiev, tre morti e 11 feriti in violazioni della tregua da parte dei russi",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/kiev-3-morti-e-11-feriti-in-violazioni-della-tregua-da-parte-dei-russi_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
+     "time": "2026-12-31T20:30:35+00:00"
+    },
+    {
+     "outlet": "Digi24",
+     "country": "RO",
+     "lang": "ro",
+     "title": "Armistițiul de Anul Nou între Rusia și Ucraina a intrat în vigoare. Încetarea focului se aplică și în Marea Neagră",
+     "url": "https://www.digi24.ro/stiri/externe/armistitiul-de-anul-nou-intre-rusia-si-ucraina-a-intrat-in-vigoare-incetarea-focului-se-aplica-si-in-marea-neagra-4100983",
+     "time": "2026-12-30T21:37:22+00:00"
+    },
+    {
+     "outlet": "Meduza",
+     "country": "RU",
+     "lang": "en",
+     "title": "New Year’s ceasefire between Russia and Ukraine takes effect",
+     "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect",
+     "time": "2026-12-30T21:43:56+00:00"
+    },
+    {
+     "outlet": "El Nacional",
+     "country": "VE",
+     "lang": "es",
+     "title": "Entra en vigor alto el fuego por Año Nuevo entre Ucrania y Rusia",
+     "url": "https://www.elnacional.com/2026/12/entra-en-vigor-alto-el-fuego-por-ano-nuevo-entre-ucrania-y-rusia/",
+     "time": "2026-12-30T21:49:32+00:00"
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "country": "US",
+     "lang": "en",
+     "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+     "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
+     "time": "2026-12-30T23:40:09+00:00"
+    },
+    {
+     "outlet": "Sky News",
+     "country": "GB",
+     "lang": "en",
+     "title": "New Year ceasefire between Russia and Ukraine takes effect - but violations reported",
+     "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
+     "time": "2026-12-31T02:02:00+00:00"
+    },
+    {
+     "outlet": "Коммерсантъ",
+     "country": "RU",
+     "lang": "ru",
+     "title": "Главные новости к утру 31 декабря // Между Россией и Украиной началось новогоднее перемирие",
+     "url": "https://www.kommersant.ru/doc/9227482",
+     "time": "2026-12-31T04:05:48+00:00"
+    },
+    {
+     "outlet": "El Financiero",
+     "country": "MX",
+     "lang": "es",
+     "title": "Tregua de Año Nuevo: Rusia y Ucrania inician alto el fuego por 48 horas tras llamada entre Putin y Trump",
+     "url": "https://www.elfinanciero.com.mx/mundo/2026/12/30/tregua-de-ano-nuevo-rusia-y-ucrania-acuerdan-alto-el-fuego-por-48-horas-tras-llamada-entre-putin-y-trump/",
+     "time": "2026-12-31T05:39:41+00:00"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "country": "UA",
+     "lang": "en",
+     "title": "General Staff: Russia has lost 1,715,077 troops in Ukraine since Feb. 24, 2022",
+     "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-715-077-troops-in-ukraine-since-feb-24-2022/",
+     "time": "2026-12-31T07:23:41+00:00"
+    },
+    {
+     "outlet": "Telex",
+     "country": "HU",
+     "lang": "hu",
+     "title": "Életbe lépett a második ünnepi tűzszünet Oroszország és Ukrajna között, és egyelőre kitart",
+     "url": "https://telex.hu/kulfold/2026/12/31/masodik-unnepi-tuzszunet-oroszorszag-ukrajna",
+     "time": "2026-12-31T07:43:30+00:00"
+    },
+    {
+     "outlet": "Unimedia",
+     "country": "MD",
+     "lang": "ro",
+     "title": "Armistițiul de Anul Nou între Rusia și Ucraina a intrat în vigoare: Încetarea focului se aplică și în Marea Neagră",
+     "url": "https://unimedia.info/ro/news/2d82443ddd35e80d/armistitiul-de-anul-nou-intre-rusia-si-ucraina-a-intrat-in-vigoare-incetarea-focului-se-aplica-si-in-marea-neagra.html?utm_source=rss&utm_medium=rss&utm_campaign=rss",
+     "time": "2026-12-31T08:15:00+00:00"
+    },
+    {
+     "outlet": "Meduza",
+     "country": "RU",
+     "lang": "en",
+     "title": "Russia began 2026 advancing on the battlefield and expecting a peace deal to hand it Donbas. Ukraine ended the year counterattacking and bringing the war deeper into Russia.",
+     "url": "https://meduza.io/en/feature/2026/12/31/russia-began-2026-advancing-on-the-battlefield-and-expecting-a-peace-deal-to-hand-it-donbas-ukraine-ended-the-year-counterattacking-and-bringing-the-war-deeper-into-russia",
+     "time": "2026-12-31T08:23:14+00:00"
+    },
+    {
+     "outlet": "La Repubblica",
+     "country": "IT",
+     "lang": "it",
+     "title": "Mosca intensifica il reclutamento di soldati stranieri. Oltre 16mila si sono arruolati nel 2026",
+     "url": "https://www.repubblica.it/esteri/2026/12/31/news/mosca_intensifica_reclutamento_soldati_stranieri_16mila_nel_2026-425837536/",
+     "time": "2026-12-31T08:48:55+00:00"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "country": "UA",
+     "lang": "en",
+     "title": "Russian attacks kill at least 2, injure 37 across Ukraine over past day as US-monitored New Year's ceasefire begins",
+     "url": "https://kyivindependent.com/russian-attacks-kill-at-least-2-injure-37-across-ukraine-as-us-monitored-new-years-ceasefire-begins/",
+     "time": "2026-12-31T09:06:44+00:00"
+    }
+   ],
+   "influence": 236,
+   "group": 2
+  },
+  {
+   "id": "e4",
+   "title": {
+    "en": "US puts 15% tariff on refined copper, rising to 30% in 2028",
+    "zh": "美国对精炼铜征15%关税"
+   },
+   "actors": [
+    {
+     "en": "Donald Trump",
+     "zh": "特朗普",
+     "also": [
+      "Trump",
+      "川普",
+      "Трамп",
+      "ترامب"
+     ]
+    },
+    {
+     "en": "United States",
+     "zh": "美国",
+     "also": [
+      "US",
+      "U.S.",
+      "USA",
+      "EE.UU.",
+      "États-Unis",
+      "США"
+     ]
+    },
+    {
+     "en": "White House",
+     "zh": "白宫",
+     "also": [
+      "Casa Blanca",
+      "Casa Branca",
+      "Maison Blanche",
+      "Белый дом"
+     ]
+    }
+   ],
+   "reports": 35,
+   "outlets": 33,
+   "countries": {
+    "MX": 2,
+    "AT": 2,
+    "GB": 2,
+    "DE": 2,
+    "US": 2,
+    "KR": 2,
+    "CY": 2,
+    "FR": 2,
+    "CR": 2,
+    "ES": 2,
+    "CH": 1,
+    "IN": 1,
+    "HK": 1,
+    "PT": 1,
+    "CN": 1,
+    "JP": 1,
+    "AE": 1,
+    "SG": 1,
+    "TN": 1,
+    "CL": 1,
+    "NG": 1,
+    "PL": 1,
+    "QA": 1
+   },
+   "continents": {
+    "EU": 15,
+    "AS": 9,
+    "NA": 6,
+    "AF": 2,
+    "SA": 1
+   },
+   "languages": {
+    "en": 15,
+    "es": 7,
+    "de": 5,
+    "zh": 2,
+    "pt": 1,
+    "ko": 1,
+    "fr": 1,
+    "pl": 1
+   },
+   "trend": {
+    "hours": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     1,
+     2,
+     2,
+     2,
+     4,
+     0,
+     2,
+     1,
+     2,
+     1,
+     3,
+     3,
+     5,
+     0,
+     4
+    ],
+    "peak": 21,
+    "last6": 16,
+    "before6": 11,
+    "state": "rising"
+   },
+   "first": [
+    {
+     "outlet": "华尔街见闻",
+     "country": "CN",
+     "time": "2026-12-31T03:25:05+00:00",
+     "title": "LME铜价大涨5%，COMEX铜价飙升18%！美国对精炼铜开征15%进口税",
+     "url": "https://wallstreetcn.com/articles/3789292"
+    },
+    {
+     "outlet": "El Financiero",
+     "country": "MX",
+     "time": "2026-12-31T05:35:51+00:00",
+     "title": "Trump impondrá aranceles de 15% al cobre refinado en 2027 y los duplicará en 2028",
+     "url": "https://www.elfinanciero.com.mx/mundo/2026/12/30/trump-impondra-aranceles-de-15-al-cobre-refinado-en-2027-y-los-duplicara-en-2028/"
+    },
+    {
+     "outlet": "The National",
+     "country": "AE",
+     "time": "2026-12-31T06:00:44+00:00",
+     "title": "Copper surges as Trump imposes 15% tariff and signs Chinese car ban into law",
+     "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
+    },
+    {
+     "outlet": "Handelsblatt",
+     "country": "DE",
+     "time": "2026-12-31T07:19:53+00:00",
+     "title": "Zölle: Trump verhängt Zölle auf Kupfer – Preise schnellen hoch",
+     "url": "https://www.handelsblatt.com/politik/international/zoelle-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch/100281231.html"
+    },
+    {
+     "outlet": "The Independent",
+     "country": "GB",
+     "time": "2026-12-31T08:15:38+00:00",
+     "title": "Trump slaps 15% tariff on refined copper starting tomorrow in ‘New Year’s Eve ambush’",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-refined-copper-import-tariffs-b3110514.html"
+    }
+   ],
+   "social": {
+    "Bluesky": 1,
+    "YouTube": 1
+   },
+   "links": [
+    {
+     "outlet": "华尔街见闻",
+     "country": "CN",
+     "lang": "zh",
+     "title": "LME铜价大涨5%，COMEX铜价飙升18%！美国对精炼铜开征15%进口税",
+     "url": "https://wallstreetcn.com/articles/3789292",
+     "time": "2026-12-31T03:25:05+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Trump hits refined copper imports with 15% import tariff",
+     "url": "https://www.straitstimes.com/world/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
+     "time": "2026-12-31T08:58:48+00:00"
+    },
+    {
+     "outlet": "The Japan Times",
+     "country": "JP",
+     "lang": "en",
+     "title": "Trump hits refined copper imports with 15% import tariff",
+     "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+     "time": "2026-12-31T10:13:00+00:00"
+    },
+    {
+     "outlet": "Euronews",
+     "country": "FR",
+     "lang": "en",
+     "title": "Copper prices surge worldwide as Trump imposes 15% import tariff, raising fears of supply shortages",
+     "url": "https://www.euronews.com/2026/12/31/copper-prices-surge-worldwide-as-trump-imposes-15-import-tariff-raising-fears-of-supply-sh",
+     "time": "2026-12-31T10:30:36+00:00"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "country": "HK",
+     "lang": "en",
+     "title": "Trump slaps 15% tariff on copper imports",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
+     "time": "2026-12-31T10:31:51+00:00"
+    },
+    {
+     "outlet": "El País",
+     "country": "ES",
+     "lang": "es",
+     "title": "Estados Unidos impone aranceles del 15% al cobre y sacude el mercado mundial del metal",
+     "url": "https://elpais.com/economia/2026-12-31/trump-impone-aranceles-del-15-al-cobre-y-sacude-el-mercado-mundial-del-metal.html",
+     "time": "2026-12-31T11:09:22+00:00"
+    },
+    {
+     "outlet": "Der Spiegel",
+     "country": "DE",
+     "lang": "de",
+     "title": "Zölle: Donald Trump treibt die Kupferpreise nach oben",
+     "url": "https://www.spiegel.de/wirtschaft/zoelle-us-praesident-donald-trump-treibt-die-kupferpreise-nach-oben-a-a87bf54f-5c11-4868-a2bd-b016dc049cec#ref=rss",
+     "time": "2026-12-31T13:31:00+00:00"
+    },
+    {
+     "outlet": "Bloomberg",
+     "country": "US",
+     "lang": "en",
+     "title": "Mining Veteran Discusses Fallout From Trump's Copper Tariffs",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video",
+     "time": "2026-12-31T17:22:01+00:00"
+    },
+    {
+     "outlet": "RFI 法国国际广播电台",
+     "country": "FR",
+     "lang": "zh",
+     "title": "特朗普宣布对进口精炼铜征收15%关税，国际铜价一度飙升超9%，AI产业成本恐将继续上涨",
+     "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261231-%E7%89%B9%E6%9C%97%E6%99%AE%E5%AE%A3%E5%B8%83%E5%AF%B9%E8%BF%9B%E5%8F%A3%E7%B2%BE%E7%82%BC%E9%93%9C%E5%BE%81%E6%94%B615-%E5%85%B3%E7%A8%8E%EF%BC%8C%E5%9B%BD%E9%99%85%E9%93%9C%E4%BB%B7%E4%B8%80%E5%BA%A6%E9%A3%99%E5%8D%87%E8%B6%859-%EF%BC%8Cai%E4%BA%A7%E4%B8%9A%E6%88%90%E6%9C%AC%E6%81%90%E5%B0%86%E7%BB%A7%E7%BB%AD%E4%B8%8A%E6%B6%A8",
+     "time": "2026-12-31T18:15:23+00:00"
+    },
+    {
+     "outlet": "Financial Times",
+     "country": "GB",
+     "lang": "en",
+     "title": "Copper surges after Trump imposes new tariff",
+     "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+     "time": "2026-12-31T20:31:21+00:00"
+    },
+    {
+     "outlet": "El Financiero",
+     "country": "MX",
+     "lang": "es",
+     "title": "Trump impondrá aranceles de 15% al cobre refinado en 2027 y los duplicará en 2028",
+     "url": "https://www.elfinanciero.com.mx/mundo/2026/12/30/trump-impondra-aranceles-de-15-al-cobre-refinado-en-2027-y-los-duplicara-en-2028/",
+     "time": "2026-12-31T05:35:51+00:00"
+    },
+    {
+     "outlet": "The National",
+     "country": "AE",
+     "lang": "en",
+     "title": "Copper surges as Trump imposes 15% tariff and signs Chinese car ban into law",
+     "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+     "time": "2026-12-31T06:00:44+00:00"
+    },
+    {
+     "outlet": "Handelsblatt",
+     "country": "DE",
+     "lang": "de",
+     "title": "Zölle: Trump verhängt Zölle auf Kupfer – Preise schnellen hoch",
+     "url": "https://www.handelsblatt.com/politik/international/zoelle-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch/100281231.html",
+     "time": "2026-12-31T07:19:53+00:00"
+    },
+    {
+     "outlet": "The Independent",
+     "country": "GB",
+     "lang": "en",
+     "title": "Trump slaps 15% tariff on refined copper starting tomorrow in ‘New Year’s Eve ambush’",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-refined-copper-import-tariffs-b3110514.html",
+     "time": "2026-12-31T08:15:38+00:00"
+    },
+    {
+     "outlet": "Die Presse",
+     "country": "AT",
+     "lang": "de",
+     "title": "Trump verhängt neuen Zoll",
+     "url": "https://www.diepresse.com/41587832/trump-verhaengt-neuen-zoll",
+     "time": "2026-12-31T08:25:26+00:00"
+    },
+    {
+     "outlet": "Neue Zürcher Zeitung",
+     "country": "CH",
+     "lang": "de",
+     "title": "DIE NEUESTEN ENTWICKLUNGEN - Handelsstreit: Trump verhängt Zoll auf raffiniertes Kupfer",
+     "url": "https://www.nzz.ch/wirtschaft/trump-und-zoelle-aktuelle-news-und-hintergruende-ld.1869433",
+     "time": "2026-12-31T08:50:18+00:00"
+    },
+    {
+     "outlet": "Der Standard",
+     "country": "AT",
+     "lang": "de",
+     "title": "Trump verhängt Zölle auf Kupfer, Preise schnellen hoch",
+     "url": "https://www.derstandard.at/story/3000000356474/trump-verh228ngt-z246lle-auf-kupfer-preise-schnellen-hoch?ref=rss",
+     "time": "2026-12-31T09:36:21+00:00"
+    },
+    {
+     "outlet": "La Tercera",
+     "country": "CL",
+     "lang": "es",
+     "title": "Trump firma arancel de 15% al cobre refinado, una medida sensible para Chile, y el precio se dispara",
+     "url": "https://www.latercera.com/pulso/noticia/trump-firma-arancel-de-15-al-cobre-refinado-una-medida-sensible-para-chile/",
+     "time": "2026-12-31T10:39:25+00:00"
+    },
+    {
+     "outlet": "TVN24",
+     "country": "PL",
+     "lang": "pl",
+     "title": "Gwałtowna reakcja rynków. Miedź drożeje po zapowiedzi USA",
+     "url": "https://tvn24.pl/biznes/rynki/cena-miedzi-gwaltowna-reakcja-rynkow-na-zapowiedz-nowego-cla-prezydenta-usa-donalda-trumpa-st9412249",
+     "time": "2026-12-31T13:11:37+00:00"
+    },
+    {
+     "outlet": "in-cyprus",
+     "country": "CY",
+     "lang": "en",
+     "title": "Trump puts 15% tariff on refined copper, sending prices surging",
+     "url": "https://en.philenews.com/international/trump-copper-tariff-15-per-cent-prices-surge/",
+     "time": "2026-12-31T13:20:14+00:00"
+    },
+    {
+     "outlet": "The Indian Express",
+     "country": "IN",
+     "lang": "en",
+     "title": "US to raise tariffs on refined copper imports from 2027: What it means for India",
+     "url": "https://indianexpress.com/article/business/us-tariffs-refined-copper-imports-rise-15-percent-2027-30-percent-2028-trump-11028623/",
+     "time": "2026-12-31T14:40:21+00:00"
+    },
+    {
+     "outlet": "La Tercera",
+     "country": "CL",
+     "lang": "es",
+     "title": "Precio récord y la menor producción en 23 años: la paradoja del cobre que cierra 2026 con el sobresalto de los aranceles de Trump",
+     "url": "https://www.latercera.com/pulso/noticia/precio-record-y-la-menor-produccion-en-23-anos-la-paradoja-del-cobre-que-cierra-2026-con-el-sobresalto-de-los-aranceles-de-trump/",
+     "time": "2026-12-31T15:08:03+00:00"
+    },
+    {
+     "outlet": "The Hill",
+     "country": "US",
+     "lang": "en",
+     "title": "Trump levels 15 percent tariffs on refined copper imports",
+     "url": "https://thehill.com/homenews/administration/6309784-us-imposes-refined-copper-tariffs/",
+     "time": "2026-12-31T15:37:32+00:00"
+    },
+    {
+     "outlet": "Cyprus Mail",
+     "country": "CY",
+     "lang": "en",
+     "title": "Trump hits refined copper imports with 15% tariff",
+     "url": "https://cyprus-mail.com/2026/12/31/trump-hits-refined-copper-imports-with-15-tariff",
+     "time": "2026-12-31T16:54:33+00:00"
+    },
+    {
+     "outlet": "Gulf Times",
+     "country": "QA",
+     "lang": "en",
+     "title": "Trump hits refined copper imports with 15% tariff",
+     "url": "https://www.gulf-times.com/article/741248/business/trump-hits-refined-copper-imports-with-15-tariff",
+     "time": "2026-12-31T17:10:00+00:00"
+    },
+    {
+     "outlet": "Público",
+     "country": "PT",
+     "lang": "pt",
+     "title": "Nova tarifa de Trump sobre o cobre faz subir preços deste metal",
+     "url": "https://www.publico.pt/2026/12/31/economia/noticia/nova-tarifa-trump-cobre-faz-subir-precos-metal-2199926",
+     "time": "2026-12-31T17:33:10+00:00"
+    },
+    {
+     "outlet": "La Vanguardia",
+     "country": "ES",
+     "lang": "es",
+     "title": "Trump anuncia un arancel del 15% al cobre refinado a partir del 1 de enero de 2027",
+     "url": "https://www.lavanguardia.com/economia/20261231/11720406/trump-anuncia-arancel-15-cobre-refinado-partir-1-enero-2027.html",
+     "time": "2026-12-31T18:18:02+00:00"
+    },
+    {
+     "outlet": "El Universal",
+     "country": "MX",
+     "lang": "es",
+     "title": "Trump impone arancel de 15% a las importaciones de cobre refinado; se disparan los precios del metal",
+     "url": "https://www.eluniversal.com.mx/mundo/trump-impone-arancel-de-15-a-las-importaciones-de-cobre-refinado-se-disparan-los-precios-del-metal/",
+     "time": "2026-12-31T19:01:05+00:00"
+    },
+    {
+     "outlet": "매일경제",
+     "country": "KR",
+     "lang": "ko",
+     "title": "美, 정제구리도 15% 관세 … 구리값 18% 폭등",
+     "url": "https://www.mk.co.kr/news/world/12247360",
+     "time": "2026-12-31T19:14:11+00:00"
+    },
+    {
+     "outlet": "El Observador",
+     "country": "CR",
+     "lang": "es",
+     "title": "Trump anuncia un arancel del 15% a las importaciones de cobre",
+     "url": "https://observador.cr/trump-anuncia-un-arancel-del-15-a-las-importaciones-de-cobre/",
+     "time": "2026-12-31T19:17:38+00:00"
+    },
+    {
+     "outlet": "Business News",
+     "country": "TN",
+     "lang": "fr",
+     "title": "Trump taxe le cuivre importé, les cours s’envolent",
+     "url": "https://businessnews.com.tn/2026/12/31/trump-taxe-le-cuivre-importe-les-cours-senvolent/1436144/",
+     "time": "2026-12-31T19:22:04+00:00"
+    },
+    {
+     "outlet": "La Tercera",
+     "country": "CL",
+     "lang": "es",
+     "title": "¿Puede el alza del cobre compensar el golpe del arancel de Donald Trump a los cátodos chilenos?",
+     "url": "https://www.latercera.com/pulso/noticia/puede-el-alza-del-cobre-compensar-el-golpe-del-arancel-de-donald-trump-a-los-catodos-chilenos/",
+     "time": "2026-12-31T19:25:22+00:00"
+    },
+    {
+     "outlet": "La Nación",
+     "country": "CR",
+     "lang": "es",
+     "title": "Trump anuncia un arancel del 15% a las importaciones de cobre",
+     "url": "https://www.nacion.com/economia/trump-anuncia-un-arancel-del-15-a-las/IX43P633ZNHL3EMHRXE5FY7FAI/story/",
+     "time": "2026-12-31T21:00:00+00:00"
+    },
+    {
+     "outlet": "The Korea Times",
+     "country": "KR",
+     "lang": "en",
+     "title": "Trump hits refined copper imports with 15% tariff",
+     "url": "https://www.koreatimes.co.kr/world/20270101/trump-hits-refined-copper-imports-with-15-tariff?utm_source=rss",
+     "time": "2026-12-31T21:27:02+00:00"
+    },
+    {
+     "outlet": "Punch",
+     "country": "NG",
+     "lang": "en",
+     "title": "Trump unveils 15 per cent tariff on copper imports",
+     "url": "https://punchng.com/trump-unveils-15-per-cent-tariff-on-copper-imports/?utm_source=rss.punchng.com&utm_medium=web",
+     "time": "2026-12-31T21:27:33+00:00"
+    }
+   ],
+   "influence": 88,
+   "group": 1
+  },
+  {
+   "id": "e5",
+   "title": {
+    "en": "Israel sets April 15 deadline for disarming Hamas",
+    "zh": "以色列限4月15日前解除哈马斯武装"
+   },
+   "actors": [
+    {
+     "en": "Israel",
+     "zh": "以色列",
+     "also": [
+      "Israël",
+      "Израиль",
+      "إسرائيل"
+     ]
+    },
+    {
+     "en": "Hamas",
+     "zh": "哈马斯",
+     "also": [
+      "Hamás",
+      "ХАМАС",
+      "حماس"
+     ]
+    },
+    {
+     "en": "Avigdor Lieberman",
+     "zh": "利伯曼",
+     "also": [
+      "Liberman",
+      "Lieberman",
+      "Либерман",
+      "ليبرمان"
+     ]
+    },
+    {
+     "en": "Board of Peace",
+     "zh": "和平委员会",
+     "also": [
+      "Conseil de paix",
+      "Consejo de la Paz",
+      "Consejo de Paz",
+      "Friedensrat",
+      "مجلس السلام"
+     ]
+    }
+   ],
+   "reports": 10,
+   "outlets": 10,
+   "countries": {
+    "SG": 1,
+    "SN": 1,
+    "LU": 1,
+    "IL": 1,
+    "MX": 1,
+    "TR": 1,
+    "DE": 1,
+    "XK": 1,
+    "JO": 1,
+    "AT": 1
+   },
+   "continents": {
+    "AS": 4,
+    "EU": 4,
+    "AF": 1,
+    "NA": 1
+   },
+   "languages": {
+    "en": 4,
+    "de": 2,
+    "fr": 2,
+    "es": 1,
+    "sq": 1
+   },
+   "trend": {
+    "hours": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
+     4,
+     2,
+     0
+    ],
+    "peak": 21,
+    "last6": 10,
+    "before6": 0,
+    "state": "rising"
+   },
+   "first": [
+    {
+     "outlet": "Seneweb",
+     "country": "SN",
+     "time": "2026-12-31T16:16:16+00:00",
+     "title": "Gaza : Israël donne au Conseil de paix jusqu'à mi-avril pour désarmer le Hamas",
+     "url": "https://www.seneweb.com/fr/news/International/gaza-israel-donne-au-conseil-de-paix-jusqua-mi-avril-pour-desarmer-le-hamas_n_999007915.html"
+    },
+    {
+     "outlet": "L'essentiel",
+     "country": "LU",
+     "time": "2026-12-31T16:23:42.753000+00:00",
+     "title": "Conflit en Palestine: Israël fixe mi-avril comme limite pour désarmer le Hamas",
+     "url": "https://www.lessentiel.lu/fr/story/conflit-en-palestine-israel-fixe-mi-avril-comme-limite-pour-desarmer-le-hamas-832644009510"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "country": "TR",
+     "time": "2026-12-31T17:09:00+00:00",
+     "title": "Israel sets April 15 deadline for Hamas disarmament, threatens escalation",
+     "url": "https://www.dailysabah.com/world/mid-east/israel-sets-april-15-deadline-for-hamas-disarmament-threatens-escalation"
+    },
+    {
+     "outlet": "Haaretz",
+     "country": "IL",
+     "time": "2026-12-31T17:26:04+00:00",
+     "title": "Mansour Abbas tells Italian newspaper Hamas is 'absolutely a terrorist organization'",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-31/ty-article/.premium/mansour-abbas-tells-italian-paper-hamas-is-absolutely-a-terrorist-organization/000001a2-cc98-de77-a7e7-feb928050000"
+    },
+    {
+     "outlet": "Roya News",
+     "country": "JO",
+     "time": "2026-12-31T18:33:27+00:00",
+     "title": "ليبرمان يمهل مجلس السلام حتى 15 نيسان لنزع سلاح حماس ويلوح بالتدخل العسكري",
+     "url": "https://royanews.tv/news/405070"
+    }
+   ],
+   "social": {
+    "X": 2,
+    "Facebook": 1,
+    "LinkedIn": 1,
+    "TikTok": 1,
+    "小红书": 1
+   },
+   "links": [
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Israel gives Board of Peace until April to disarm Hamas in Gaza",
+     "url": "https://www.straitstimes.com/world/middle-east/israel-gives-board-of-peace-until-april-to-disarm-hamas-in-gaza",
+     "time": "2026-12-31T19:17:00+00:00"
+    },
+    {
+     "outlet": "Seneweb",
+     "country": "SN",
+     "lang": "fr",
+     "title": "Gaza : Israël donne au Conseil de paix jusqu'à mi-avril pour désarmer le Hamas",
+     "url": "https://www.seneweb.com/fr/news/International/gaza-israel-donne-au-conseil-de-paix-jusqua-mi-avril-pour-desarmer-le-hamas_n_999007915.html",
+     "time": "2026-12-31T16:16:16+00:00"
+    },
+    {
+     "outlet": "L'essentiel",
+     "country": "LU",
+     "lang": "fr",
+     "title": "Conflit en Palestine: Israël fixe mi-avril comme limite pour désarmer le Hamas",
+     "url": "https://www.lessentiel.lu/fr/story/conflit-en-palestine-israel-fixe-mi-avril-comme-limite-pour-desarmer-le-hamas-832644009510",
+     "time": "2026-12-31T16:23:42.753000+00:00"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "country": "TR",
+     "lang": "en",
+     "title": "Israel sets April 15 deadline for Hamas disarmament, threatens escalation",
+     "url": "https://www.dailysabah.com/world/mid-east/israel-sets-april-15-deadline-for-hamas-disarmament-threatens-escalation",
+     "time": "2026-12-31T17:09:00+00:00"
+    },
+    {
+     "outlet": "Haaretz",
+     "country": "IL",
+     "lang": "en",
+     "title": "Mansour Abbas tells Italian newspaper Hamas is 'absolutely a terrorist organization'",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-31/ty-article/.premium/mansour-abbas-tells-italian-paper-hamas-is-absolutely-a-terrorist-organization/000001a2-cc98-de77-a7e7-feb928050000",
+     "time": "2026-12-31T17:26:04+00:00"
+    },
+    {
+     "outlet": "Roya News",
+     "country": "JO",
+     "lang": "en",
+     "title": "ليبرمان يمهل مجلس السلام حتى 15 نيسان لنزع سلاح حماس ويلوح بالتدخل العسكري",
+     "url": "https://royanews.tv/news/405070",
+     "time": "2026-12-31T18:33:27+00:00"
+    },
+    {
+     "outlet": "ORF",
+     "country": "AT",
+     "lang": "de",
+     "title": "Israel: Frist für US-„Friedensrat“ zur Entwaffnung der Hamas",
+     "url": "https://orf.at/stories/3452510/",
+     "time": "2026-12-31T18:48:53+00:00"
+    },
+    {
+     "outlet": "El Universal",
+     "country": "MX",
+     "lang": "es",
+     "title": "Israel da plazo hasta abril para desarmar a Hamas; amenaza con intervenir militarmente",
+     "url": "https://www.eluniversal.com.mx/mundo/israel-da-plazo-hasta-abril-para-desarmar-a-hamas-amenaza-con-intervenir-militarmente/",
+     "time": "2026-12-31T19:13:03+00:00"
+    },
+    {
+     "outlet": "Die Zeit",
+     "country": "DE",
+     "lang": "de",
+     "title": "Nahost: Israel setzt Trumps »Friedensrat« Frist zur Entwaffnung der Hamas",
+     "url": "https://www.zeit.de/politik/ausland/2026-12/israel-avigdor-liberman-gazastreifen-friedensrat-usa-hamas",
+     "time": "2026-12-31T20:16:38+00:00"
+    },
+    {
+     "outlet": "Telegrafi",
+     "country": "XK",
+     "lang": "sq",
+     "title": "Lideri i partisë arabe në Izrael: Hamasi është organizatë terroriste",
+     "url": "https://telegrafi.com/lideri-i-partise-arabe-ne-izrael-hamasi-eshte-organizate-terroriste/",
+     "time": "2026-12-31T20:24:14+00:00"
+    }
+   ],
+   "influence": 38,
+   "group": 7
+  },
+  {
+   "id": "e6",
+   "title": {
+    "en": "Sudan says drone that hit Gedaref hotel came from Ethiopia",
+    "zh": "苏丹称袭击酒店无人机来自埃塞"
+   },
+   "actors": [
+    {
+     "en": "Sudan",
+     "zh": "苏丹",
+     "also": [
+      "Sudán",
+      "Soudan",
+      "Sudão",
+      "Судан",
+      "السودان",
+      "Khartoum",
+      "Jartum"
+     ]
+    },
+    {
+     "en": "Ethiopia",
+     "zh": "埃塞俄比亚",
+     "also": [
+      "Etiopía",
+      "Éthiopie",
+      "Etiópia",
+      "Эфиопия",
+      "إثيوبيا"
+     ]
+    },
+    {
+     "en": "Al Jazeera",
+     "zh": "半岛电视台",
+     "also": [
+      "Al-Jazeera",
+      "Aljazeera",
+      "الجزيرة"
+     ]
+    }
+   ],
+   "reports": 19,
+   "outlets": 18,
+   "countries": {
+    "SS": 3,
+    "RS": 2,
+    "QA": 2,
+    "GH": 1,
+    "AF": 1,
+    "US": 1,
+    "NO": 1,
+    "HN": 1,
+    "NG": 1,
+    "GB": 1,
+    "BJ": 1,
+    "AE": 1,
+    "OM": 1,
+    "ES": 1
+   },
+   "continents": {
+    "AF": 6,
+    "AS": 5,
+    "EU": 5,
+    "NA": 2
+   },
+   "languages": {
+    "en": 12,
+    "es": 2,
+    "sr": 1,
+    "ar": 1,
+    "fr": 1,
+    "no": 1
+   },
+   "trend": {
+    "hours": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     2,
+     4,
+     1,
+     1,
+     2,
+     1,
+     1,
+     3,
+     0,
+     0
+    ],
+    "peak": 15,
+    "last6": 7,
+    "before6": 9,
+    "state": "steady"
+   },
+   "first": [
+    {
+     "outlet": "NRK",
+     "country": "NO",
+     "time": "2026-12-31T01:45:15+00:00",
+     "title": "Al Jazeera: TV-fotograf drept i Sudan",
+     "url": "https://www.nrk.no/nyheter/al-jazeera_-tv-fotograf-drept-i-sudan-1.18099100"
+    },
+    {
+     "outlet": "The National",
+     "country": "AE",
+     "time": "2026-12-31T04:30:09+00:00",
+     "title": "Al Jazeera cameraman killed in drone attack on hotel in Sudan",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/al-jazeera-cameraman-killed-in-drone-attack-on-hotel-in-sudan/"
+    },
+    {
+     "outlet": "Radio Tamazuj",
+     "country": "SS",
+     "time": "2026-12-31T07:21:49+00:00",
+     "title": "Al Jazeera cameraman among three killed in RSF drone strike in Gedaref",
+     "url": "https://www.radiotamazuj.org/en/news/article/al-jazeera-cameraman-among-three-killed-in-rsf-drone-strike-in-gedaref"
+    },
+    {
+     "outlet": "BBC News",
+     "country": "GB",
+     "time": "2026-12-31T10:52:37+00:00",
+     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "Gulf Times",
+     "country": "QA",
+     "time": "2026-12-31T11:38:00+00:00",
+     "title": "Sudan says drone launched from Ethiopia killed Al Jazeera cameraman",
+     "url": "https://www.gulf-times.com/article/741230/international/africa/sudan-says-drone-launched-from-ethiopia-killed-al-jazeera-cameraman"
+    }
+   ],
+   "social": {
+    "Mastodon": 1
+   },
+   "links": [
+    {
+     "outlet": "BBC News",
+     "country": "GB",
+     "lang": "en",
+     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T10:52:37+00:00"
+    },
+    {
+     "outlet": "El País",
+     "country": "ES",
+     "lang": "es",
+     "title": "Un cámara de Al Jazeera muere en un ataque con dron en el este de Sudán",
+     "url": "https://elpais.com/internacional/2026-12-31/un-camara-de-al-jazeera-muere-en-un-ataque-con-dron-en-el-este-de-sudan.html",
+     "time": "2026-12-31T12:39:40+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "country": "QA",
+     "lang": "en",
+     "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+     "time": "2026-12-31T16:12:15+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+     "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+     "time": "2026-12-31T19:18:08+00:00"
+    },
+    {
+     "outlet": "NRK",
+     "country": "NO",
+     "lang": "no",
+     "title": "Al Jazeera: TV-fotograf drept i Sudan",
+     "url": "https://www.nrk.no/nyheter/al-jazeera_-tv-fotograf-drept-i-sudan-1.18099100",
+     "time": "2026-12-31T01:45:15+00:00"
+    },
+    {
+     "outlet": "The National",
+     "country": "AE",
+     "lang": "en",
+     "title": "Al Jazeera cameraman killed in drone attack on hotel in Sudan",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/al-jazeera-cameraman-killed-in-drone-attack-on-hotel-in-sudan/",
+     "time": "2026-12-31T04:30:09+00:00"
+    },
+    {
+     "outlet": "Radio Tamazuj",
+     "country": "SS",
+     "lang": "en",
+     "title": "Al Jazeera cameraman among three killed in RSF drone strike in Gedaref",
+     "url": "https://www.radiotamazuj.org/en/news/article/al-jazeera-cameraman-among-three-killed-in-rsf-drone-strike-in-gedaref",
+     "time": "2026-12-31T07:21:49+00:00"
+    },
+    {
+     "outlet": "Gulf Times",
+     "country": "QA",
+     "lang": "en",
+     "title": "Sudan says drone launched from Ethiopia killed Al Jazeera cameraman",
+     "url": "https://www.gulf-times.com/article/741230/international/africa/sudan-says-drone-launched-from-ethiopia-killed-al-jazeera-cameraman",
+     "time": "2026-12-31T11:38:00+00:00"
+    },
+    {
+     "outlet": "Eye Radio",
+     "country": "SS",
+     "lang": "en",
+     "title": "Al Jazeera cameraman killed in drone attack on hotel in eastern Sudan",
+     "url": "https://eyeradio.org/al-jazeera-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan/?utm_source=rss&utm_medium=rss&utm_campaign=al-jazeera-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan",
+     "time": "2026-12-31T12:04:12+00:00"
+    },
+    {
+     "outlet": "الرؤية",
+     "country": "OM",
+     "lang": "ar",
+     "title": "مقتل مصور \"الجزيرة\" في السودان.. والخرطوم تتهم إثيوبيا",
+     "url": "https://alroya.om/post/401116/%D9%85%D9%82%D8%AA%D9%84-%D9%85%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%AE%D8%B1%D8%B7%D9%88%D9%85-%D8%AA%D8%AA%D9%87%D9%85-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7",
+     "time": "2026-12-31T12:58:00+00:00"
+    },
+    {
+     "outlet": "Eye Radio",
+     "country": "SS",
+     "lang": "en",
+     "title": "Al Jazeera’s Hiba Morgan breaks down live on air while remembering cameraman killed in Sudan",
+     "url": "https://eyeradio.org/al-jazeeras-hiba-morgan-breaks-down-live-on-air-while-remembering-cameraman-killed-in-sudan/?utm_source=rss&utm_medium=rss&utm_campaign=al-jazeeras-hiba-morgan-breaks-down-live-on-air-while-remembering-cameraman-killed-in-sudan",
+     "time": "2026-12-31T13:04:55+00:00"
+    },
+    {
+     "outlet": "Proceso Digital",
+     "country": "HN",
+     "lang": "es",
+     "title": "Tres muertos, incluido un periodista de Al Jazeera, en ataque de las FAR en este de Sudán",
+     "url": "https://proceso.hn/tres-muertos-incluido-un-periodista-de-al-jazeera-en-ataque-de-las-far-en-este-de-sudan/",
+     "time": "2026-12-31T13:26:44+00:00"
+    },
+    {
+     "outlet": "Sudans Post",
+     "country": "SS",
+     "lang": "en",
+     "title": "Al Jazeera cameraman killed in drone attack in Sudan’s Gedaref",
+     "url": "https://www.sudanspost.com/al-jazeera-cameraman-killed-in-drone-attack-in-sudans-gedaref/?utm_source=rss&utm_medium=rss&utm_campaign=al-jazeera-cameraman-killed-in-drone-attack-in-sudans-gedaref",
+     "time": "2026-12-31T13:38:07+00:00"
+    },
+    {
+     "outlet": "MyJoyOnline",
+     "country": "GH",
+     "lang": "en",
+     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+     "url": "https://www.myjoyonline.com/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-sudan/",
+     "time": "2026-12-31T15:03:55+00:00"
+    },
+    {
+     "outlet": "Bénin Web TV",
+     "country": "BJ",
+     "lang": "fr",
+     "title": "Soudan : un caméraman d’Al Jazeera tué à Gedaref, l’ONU réclame une enquête",
+     "url": "https://beninwebtv.com/soudan-un-cameraman-dal-jazeera-tue-a-gedaref-lonu-reclame-une-enquete/",
+     "time": "2026-12-31T15:53:56+00:00"
+    },
+    {
+     "outlet": "Khaama Press",
+     "country": "AF",
+     "lang": "en",
+     "title": "Al Jazeera Cameraman Killed in Drone Strike on Hotel in Eastern Sudan",
+     "url": "https://www.khaama.com/al-jazeera-cameraman-eltayib-hassan-killed-sudan/",
+     "time": "2026-12-31T17:14:22+00:00"
+    },
+    {
+     "outlet": "N1 Serbia",
+     "country": "RS",
+     "lang": "en",
+     "title": "U napadu dronom u Sudanu ubijen snimatelj Al Džazire",
+     "url": "https://n1info.rs/svet/u-napadu-dronom-u-sudanu-ubijen-snimatelj-al-dzazire/",
+     "time": "2026-12-31T17:40:18+00:00"
+    },
+    {
+     "outlet": "Politika",
+     "country": "RS",
+     "lang": "sr",
+     "title": "Сниматељ Ал Џазире погинуо у нападу дроном у Судану",
+     "url": "https://www.politika.rs/scc/clanak/815989/snimatelj-al-dzazire-poginuo-u-napadu-dronom-u-sudanu",
+     "time": "2026-12-31T18:31:00+00:00"
+    },
+    {
+     "outlet": "Punch",
+     "country": "NG",
+     "lang": "en",
+     "title": "Al Jazeera reporter breaks down on air over cameraman’s killing in Sudan",
+     "url": "https://punchng.com/al-jazeera-reporter-breaks-down-on-air-over-cameramans-killing-in-sudan/?utm_source=rss.punchng.com&utm_medium=web",
+     "time": "2026-12-31T19:21:10+00:00"
+    }
+   ],
+   "influence": 59,
+   "group": 5
+  },
+  {
+   "id": "e7",
+   "title": {
+    "en": "Anthropic says it blocked cyberattack after Google AI theft",
+    "zh": "Anthropic称挫败针对其的网络攻击"
+   },
+   "actors": [
+    {
+     "en": "Anthropic",
+     "zh": "Anthropic",
+     "also": [
+      "Claude"
+     ]
+    },
+    {
+     "en": "National Security Agency",
+     "zh": "美国国家安全局",
+     "also": [
+      "NSA",
+      "国安局",
+      "АНБ"
+     ]
+    },
+    {
+     "en": "Google",
+     "zh": "谷歌",
+     "also": [
+      "Alphabet",
+      "Гугл",
+      "جوجل"
+     ]
+    },
+    {
+     "en": "Dario Amodei",
+     "zh": "阿莫代伊",
+     "also": [
+      "Amodei",
+      "阿莫迪"
+     ]
+    }
+   ],
+   "reports": 56,
+   "outlets": 45,
+   "countries": {
+    "MX": 3,
+    "DE": 3,
+    "CN": 2,
+    "IT": 2,
+    "JP": 2,
+    "PE": 2,
+    "ES": 2,
+    "US": 2,
+    "IN": 1,
+    "HK": 1,
+    "PT": 1,
+    "NO": 1,
+    "RU": 1,
+    "CA": 1,
+    "PH": 1,
+    "TR": 1,
+    "TM": 1,
+    "SG": 1,
+    "EG": 1,
+    "GR": 1,
+    "LU": 1,
+    "SE": 1,
+    "BY": 1,
+    "HU": 1,
+    "GB": 1,
+    "PL": 1,
+    "VE": 1,
+    "PR": 1,
+    "KR": 1,
+    "HN": 1,
+    "FR": 1,
+    "HR": 1,
+    "NZ": 1,
+    "XK": 1,
+    "AT": 1
+   },
+   "continents": {
+    "EU": 21,
+    "AS": 11,
+    "NA": 8,
+    "SA": 3,
+    "AF": 1,
+    "OC": 1
+   },
+   "languages": {
+    "en": 14,
+    "es": 10,
+    "de": 4,
+    "zh": 3,
+    "it": 2,
+    "pt": 1,
+    "hu": 1,
+    "el": 1,
+    "ko": 1,
+    "ja": 1,
+    "sq": 1,
+    "hr": 1,
+    "sv": 1,
+    "fr": 1,
+    "no": 1,
+    "ru": 1,
+    "pl": 1
+   },
+   "trend": {
+    "hours": [
+     0,
+     2,
+     0,
+     3,
+     4,
+     2,
+     1,
+     2,
+     0,
+     2,
+     1,
+     5,
+     3,
+     3,
+     2,
+     2,
+     4,
+     3,
+     3,
+     1,
+     1,
+     5,
+     2,
+     5
+    ],
+    "peak": 11,
+    "last6": 17,
+    "before6": 17,
+    "state": "steady"
+   },
+   "first": [
+    {
+     "outlet": "La Vanguardia",
+     "country": "ES",
+     "time": "2026-12-30T23:05:00+00:00",
+     "title": "El gran desafío ya está aquí",
+     "url": "https://www.lavanguardia.com/opinion/20261231/11719808/gran-desafio-esta.html"
+    },
+    {
+     "outlet": "RT",
+     "country": "RU",
+     "time": "2026-12-30T23:12:43+00:00",
+     "title": "Humanity risks losing control of AI in 2027 – Microsoft AI chief",
+     "url": "https://rt-english.com/news/650844-microsoft-warning-ai-control/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+    },
+    {
+     "outlet": "华尔街见闻",
+     "country": "CN",
+     "time": "2026-12-31T00:34:26+00:00",
+     "title": "美国NSA点名广泛使用的P-256加密算法“太脆弱”，敦促公司尽快转向“后量子”加密",
+     "url": "https://wallstreetcn.com/articles/3789273"
+    },
+    {
+     "outlet": "Proceso Digital",
+     "country": "HN",
+     "time": "2026-12-31T00:59:21+00:00",
+     "title": "EEUU pide acelerar el remplazo de algunos sistemas de cifrado ante los avances de la IA",
+     "url": "https://proceso.hn/ee-uu-pide-acelerar-el-remplazo-de-algunos-sistemas-de-cifrado-ante-los-avances-de-la-ia/"
+    },
+    {
+     "outlet": "L'essentiel",
+     "country": "LU",
+     "time": "2026-12-31T01:00:40.691000+00:00",
+     "title": "Intelligence artificielle: Anthropic a aussi été visée par une attaque, mais l’a déjouée",
+     "url": "https://www.lessentiel.lu/fr/story/intelligence-artificielle-anthropic-a-aussi-ete-vise-par-une-attaque-mais-l-a-dejoue-103694589"
+    }
+   ],
+   "social": {
+    "LinkedIn": 4,
+    "Mastodon": 1,
+    "微信公众号（搜狗）": 1,
+    "小红书": 1
+   },
+   "links": [
+    {
+     "outlet": "华尔街见闻",
+     "country": "CN",
+     "lang": "zh",
+     "title": "美国NSA点名广泛使用的P-256加密算法“太脆弱”，敦促公司尽快转向“后量子”加密",
+     "url": "https://wallstreetcn.com/articles/3789273",
+     "time": "2026-12-31T00:34:26+00:00"
+    },
+    {
+     "outlet": "The Japan Times",
+     "country": "JP",
+     "lang": "en",
+     "title": "AI warnings trigger a push to replace world’s cryptography",
+     "url": "https://www.japantimes.co.jp/business/2026/12/31/tech/ai-warnings-world-cryptography/",
+     "time": "2026-12-31T01:33:00+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "AI threatens encryption standards in wide use by businesses, US’ National Security Agency warns",
+     "url": "https://www.straitstimes.com/world/united-states/ai-threatens-encryption-standards-in-wide-use-by-businesses-us-national-security-agency-warns",
+     "time": "2026-12-31T01:49:00+00:00"
+    },
+    {
+     "outlet": "华尔街见闻",
+     "country": "CN",
+     "lang": "zh",
+     "title": "花旗2027网安七大预测：企业被迫交“AI税”，小众软件迎商业化爆发，高估值只是开始",
+     "url": "https://wallstreetcn.com/articles/3789288",
+     "time": "2026-12-31T03:16:24+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+     "url": "https://www.straitstimes.com/world/after-weeks-of-speculation-nsa-identifies-vulnerable-cryptographic-algorithms",
+     "time": "2026-12-31T03:32:06+00:00"
+    },
+    {
+     "outlet": "Euronews",
+     "country": "FR",
+     "lang": "en",
+     "title": "Anthropic blocks attempted cyberattack following Google AI code theft",
+     "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
+     "time": "2026-12-31T08:58:53+00:00"
+    },
+    {
+     "outlet": "中国新闻网 国际",
+     "country": "CN",
+     "lang": "zh",
+     "title": "全球媒体聚焦|外媒热议中国AI发展路径与竞争优势",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758007.shtml",
+     "time": "2026-12-31T09:04:23+00:00"
+    },
+    {
+     "outlet": "Der Spiegel",
+     "country": "DE",
+     "lang": "de",
+     "title": "NSA präzisiert, welche Verschlüsselungstechniken im KI-Zeitalter gefährdet sind",
+     "url": "https://www.spiegel.de/netzwelt/web/internetsicherheit-nsa-praezisiert-welche-verschluesselungstechniken-im-ki-zeitalter-gefaehrdet-sind-a-1350e8d6-eeba-43db-bf99-f9852d108dd0#ref=rss",
+     "time": "2026-12-31T10:52:00+00:00"
+    },
+    {
+     "outlet": "El País",
+     "country": "ES",
+     "lang": "es",
+     "title": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
+     "url": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
+     "time": "2026-12-31T12:00:56+00:00"
+    },
+    {
+     "outlet": "中国新闻网 国际",
+     "country": "CN",
+     "lang": "zh",
+     "title": "打着安全旗号筑技术壁垒 美国AI巨头霸权行径遭遇开源浪潮抵制",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758249.shtml",
+     "time": "2026-12-31T14:04:16+00:00"
+    },
+    {
+     "outlet": "CBC News",
+     "country": "CA",
+     "lang": "en",
+     "title": "Anthropic's New Year's resolution: Slow down AI if needed to stop hackers",
+     "url": "https://www.cbc.ca/news/business/anthropic-dario-amodei-9.7478194?cmp=rss",
+     "time": "2026-12-31T17:26:18+00:00"
+    },
+    {
+     "outlet": "La Vanguardia",
+     "country": "ES",
+     "lang": "es",
+     "title": "El gran desafío ya está aquí",
+     "url": "https://www.lavanguardia.com/opinion/20261231/11719808/gran-desafio-esta.html",
+     "time": "2026-12-30T23:05:00+00:00"
+    },
+    {
+     "outlet": "RT",
+     "country": "RU",
+     "lang": "en",
+     "title": "Humanity risks losing control of AI in 2027 – Microsoft AI chief",
+     "url": "https://rt-english.com/news/650844-microsoft-warning-ai-control/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+     "time": "2026-12-30T23:12:43+00:00"
+    },
+    {
+     "outlet": "Proceso Digital",
+     "country": "HN",
+     "lang": "es",
+     "title": "EEUU pide acelerar el remplazo de algunos sistemas de cifrado ante los avances de la IA",
+     "url": "https://proceso.hn/ee-uu-pide-acelerar-el-remplazo-de-algunos-sistemas-de-cifrado-ante-los-avances-de-la-ia/",
+     "time": "2026-12-31T00:59:21+00:00"
+    },
+    {
+     "outlet": "L'essentiel",
+     "country": "LU",
+     "lang": "fr",
+     "title": "Intelligence artificielle: Anthropic a aussi été visée par une attaque, mais l’a déjouée",
+     "url": "https://www.lessentiel.lu/fr/story/intelligence-artificielle-anthropic-a-aussi-ete-vise-par-une-attaque-mais-l-a-dejoue-103694589",
+     "time": "2026-12-31T01:00:40.691000+00:00"
+    },
+    {
+     "outlet": "News Central Asia",
+     "country": "TM",
+     "lang": "en",
+     "title": "What We Expect in 2027: Identity – Who Are We When Machines Can Imitate Us?",
+     "url": "https://www.newscentralasia.net/2026/12/31/what-we-expect-in-2027-identity-who-are-we-when-machines-can-imitate-us/",
+     "time": "2026-12-31T02:20:16+00:00"
+    },
+    {
+     "outlet": "News Central Asia",
+     "country": "TM",
+     "lang": "en",
+     "title": "Чего мы ожидаем в 2027 году: Идентичность – кто мы, когда машины способны нас имитировать?",
+     "url": "https://www.newscentralasia.net/2026/12/31/chego-my-ozhidayem-v-2027-godu-identichnost-kto-my-kogda-mashiny-sposobny-nas-imitirovat/",
+     "time": "2026-12-31T02:21:26+00:00"
+    },
+    {
+     "outlet": "Sky News",
+     "country": "GB",
+     "lang": "en",
+     "title": "Microsoft boss reveals his 15 AI predictions for next year",
+     "url": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
+     "time": "2026-12-31T03:14:00+00:00"
+    },
+    {
+     "outlet": "La Vanguardia",
+     "country": "ES",
+     "lang": "es",
+     "title": "Las herramientas de IA que explotan incluso atacantes con conocimientos limitados",
+     "url": "https://www.lavanguardia.com/vida/20261231/11719729/ciberataques-herramientas-ia-explotan-atacantes-conocimientos-limitados.html",
+     "time": "2026-12-31T05:00:00+00:00"
+    },
+    {
+     "outlet": "La Vanguardia",
+     "country": "ES",
+     "lang": "es",
+     "title": "Entre la IA desatada y los cambios sociales en España",
+     "url": "https://www.lavanguardia.com/vida/20261231/11719733/ia-desatada-cambios-sociales-espana.html",
+     "time": "2026-12-31T05:00:00+00:00"
+    },
+    {
+     "outlet": "Der Standard",
+     "country": "AT",
+     "lang": "de",
+     "title": "NSA benennt anfällige Verschlüsselungen: Sorge vor KI-Angriffen",
+     "url": "https://www.derstandard.at/story/3000000356459/nsa-benennt-anf228llige-verschl252sselungen-sorge-vor-ki-angriffen?ref=rss",
+     "time": "2026-12-31T06:49:04+00:00"
+    },
+    {
+     "outlet": "NRK",
+     "country": "NO",
+     "lang": "no",
+     "title": "Storbylegevaktene blir nedringt – KI får skylda",
+     "url": "https://www.nrk.no/artikkel/storbylegevaktene-blir-nedringt-ki-far-skylda-1536137",
+     "time": "2026-12-31T07:19:05+00:00"
+    },
+    {
+     "outlet": "El Financiero",
+     "country": "MX",
+     "lang": "es",
+     "title": "Nuestro particular ‘doomsday’ y la omnipresencia social de la IA en 2026",
+     "url": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/31/nuestro-particular-doomsday-y-la-omnipresencia-social-de-la-ia-en-2026/",
+     "time": "2026-12-31T08:05:00+00:00"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "country": "TR",
+     "lang": "en",
+     "title": "Anthropic says hack thwarted, pledges to improve security",
+     "url": "https://www.dailysabah.com/business/tech/anthropic-says-hack-thwarted-pledges-to-improve-security",
+     "time": "2026-12-31T08:31:00+00:00"
+    },
+    {
+     "outlet": "The Indian Express",
+     "country": "IN",
+     "lang": "en",
+     "title": "Google, Anthropic targeted in cyber attacks: Why AI models and trade secrets are at risk",
+     "url": "https://indianexpress.com/article/technology/artificial-intelligence/google-gemini-4-breach-anthropic-cyberattack-ai-espionage-11028178/",
+     "time": "2026-12-31T09:08:07+00:00"
+    },
+    {
+     "outlet": "Rappler",
+     "country": "PH",
+     "lang": "en",
+     "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+     "url": "https://www.rappler.com/technology/nsa-identifies-vulnerable-cryptographic-algorithms/",
+     "time": "2026-12-31T09:09:54+00:00"
+    },
+    {
+     "outlet": "La Jornada",
+     "country": "MX",
+     "lang": "es",
+     "title": "El auge de la IA incrementa los incidentes de ciberseguridad: académica de la UNAM",
+     "url": "https://www.jornada.com.mx/2026/12/31/ciencias/a07n1cie?partner=rss",
+     "time": "2026-12-31T09:44:51+00:00"
+    },
+    {
+     "outlet": "La Jornada",
+     "country": "MX",
+     "lang": "es",
+     "title": "Enrique Galván Ochoa: Dinero",
+     "url": "https://www.jornada.com.mx/2026/12/31/opinion/006o1eco?partner=rss",
+     "time": "2026-12-31T09:44:51+00:00"
+    },
+    {
+     "outlet": "明報",
+     "country": "HK",
+     "lang": "zh",
+     "title": "一文看微軟AI主管列2027年15項預測 料AI能力將遠超人類",
+     "url": "https://news.mingpao.com/ins/%e7%86%b1%e9%bb%9e/article/20261231/s00024/1798700946384/%e4%b8%80%e6%96%87%e7%9c%8b%e5%be%ae%e8%bb%9fai%e4%b8%bb%e7%ae%a1%e5%88%972027%e5%b9%b415%e9%a0%85%e9%a0%90%e6%b8%ac-%e6%96%99ai%e8%83%bd%e5%8a%9b%e5%b0%87%e9%81%a0%e8%b6%85%e4%ba%ba%e9%a1%9e",
+     "time": "2026-12-31T09:52:20+00:00"
+    },
+    {
+     "outlet": "La Vanguardia",
+     "country": "ES",
+     "lang": "es",
+     "title": "Amodei explica que Anthropic también ha resistido ciberataques esta semana",
+     "url": "https://www.lavanguardia.com/vida/20261231/11720180/amodei-explica-anthropic-resistido-ciberataques-semana.html",
+     "time": "2026-12-31T10:54:15+00:00"
+    },
+    {
+     "outlet": "Der Standard",
+     "country": "AT",
+     "lang": "de",
+     "title": "Was die KI der Forschung 2027 bescheren könnte",
+     "url": "https://www.derstandard.at/story/3000000356111/was-die-ki-der-forschung-2027-bescheren-koennte?ref=rss",
+     "time": "2026-12-31T11:00:00+00:00"
+    },
+    {
+     "outlet": "Зеркало",
+     "country": "BY",
+     "lang": "ru",
+     "title": "После кражи кода у Google хакеры попытались взломать еще одного крупного разработчика ИИ - Anthropic",
+     "url": "https://news.zerkalo.io/world/143862.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+     "time": "2026-12-31T11:34:00+00:00"
+    },
+    {
+     "outlet": "TVN24",
+     "country": "PL",
+     "lang": "pl",
+     "title": "Nie tylko slopaganda. Co napędzało dezinformację w 2026 roku",
+     "url": "https://konkret24.tvn24.pl/polska/nie-tylko-slopaganda-co-napedzalo-dezinformacje-w-2026-roku-st9410499",
+     "time": "2026-12-31T12:32:53+00:00"
+    },
+    {
+     "outlet": "Telex",
+     "country": "HU",
+     "lang": "hu",
+     "title": "Megnevezte a mesterséges intelligencia miatt veszélybe került titkosítási algoritmusokat az amerikai NSA",
+     "url": "https://telex.hu/techtud/2026/12/31/mesterseges-intelligencia-veszelybe-kerult-titkositas-algoritmus-nsa",
+     "time": "2026-12-31T12:52:48+00:00"
+    },
+    {
+     "outlet": "Egypt Independent",
+     "country": "EG",
+     "lang": "en",
+     "title": "AI advances could weaken internet encryption, US agencies warn",
+     "url": "https://www.egyptindependent.com/ai-advances-could-weaken-internet-encryption-us-agencies-warn/",
+     "time": "2026-12-31T13:37:40+00:00"
+    },
+    {
+     "outlet": "Corriere della Sera",
+     "country": "IT",
+     "lang": "it",
+     "title": "Intelligenza artificiale, il 2027 sarà l’anno degli agenti AI e dei robot: come cambieranno la nostra vita e il lavoro",
+     "url": "https://www.corriere.it/economia/finanza/26_dicembre_31/intelligenza-artificiale-il-2027-sara-l-anno-degli-agenti-ai-e-dei-robot-come-cambieranno-la-nostra-vita-e-il-lavoro-fd979bb0-09c0-4a53-8cb2-c0e6a7591xlk.shtml",
+     "time": "2026-12-31T13:44:27+00:00"
+    },
+    {
+     "outlet": "El Universal",
+     "country": "MX",
+     "lang": "es",
+     "title": "Dots, Muse, Grok Bot y Claude Duet; ¿qué pueden hacer por ti estos agentes personales de IA?",
+     "url": "https://www.eluniversal.com.mx/techbit/dots-muse-grok-bot-y-claude-duet-que-pueden-hacer-por-ti-estos-agentes-personales-de-ia/",
+     "time": "2026-12-31T14:00:00+00:00"
+    },
+    {
+     "outlet": "Handelsblatt",
+     "country": "DE",
+     "lang": "de",
+     "title": "Künstliche Intelligenz: Wie uns KI das Denken abtrainiert – und wir uns dagegen stemmen können",
+     "url": "https://www.handelsblatt.com/meinung/kommentare/kuenstliche-intelligenz-technologiesprung-in-ein-neues-mittelalter/100278733.html",
+     "time": "2026-12-31T14:28:49+00:00"
+    },
+    {
+     "outlet": "The Hill",
+     "country": "US",
+     "lang": "en",
+     "title": "NSA identifies vulnerable cryptographic algorithms",
+     "url": "https://thehill.com/policy/technology/6309727-nsa-warns-ai-encryption-risks/",
+     "time": "2026-12-31T15:00:02+00:00"
+    },
+    {
+     "outlet": "Dagens Nyheter",
+     "country": "SE",
+     "lang": "sv",
+     "title": "USA skärper varningen för AI: Kan knäcka kryptering",
+     "url": "https://www.dn.se/ekonomi/usa-skarper-varningen-for-ai-kan-knacka-kryptering/",
+     "time": "2026-12-31T15:02:47+00:00"
+    }
+   ],
+   "influence": 83,
+   "group": 4
+  },
+  {
+   "id": "e8",
+   "title": {
+    "en": "Pakistan says 23 soldiers, 45 militants killed in clashes",
+    "zh": "巴基斯坦两省交火，23名士兵死亡"
+   },
+   "actors": [
+    {
+     "en": "Pakistan",
+     "zh": "巴基斯坦",
+     "also": [
+      "Pakistán",
+      "Paquistão",
+      "Пакистан",
+      "باكستان",
+      "Πακιστάν"
+     ]
+    },
+    {
+     "en": "Pakistan Army",
+     "zh": "巴基斯坦军方",
+     "also": [
+      "Pakistani military",
+      "Pakistan's military",
+      "Pak soldiers"
+     ]
+    },
+    {
+     "en": "Baloch militants",
+     "zh": "俾路支武装",
+     "also": [
+      "Baloch rebels",
+      "Baloch insurgents",
+      "Balochistan",
+      "Baluchistán",
+      "俾路支"
+     ]
+    }
+   ],
+   "reports": 10,
+   "outlets": 10,
+   "countries": {
+    "IN": 2,
+    "QA": 2,
+    "SK": 1,
+    "AF": 1,
+    "GR": 1,
+    "BR": 1,
+    "CZ": 1,
+    "DE": 1
+   },
+   "continents": {
+    "AS": 5,
+    "EU": 4,
+    "SA": 1
+   },
+   "languages": {
+    "en": 6,
+    "pt": 1,
+    "cs": 1,
+    "el": 1,
+    "sk": 1
+   },
+   "trend": {
+    "hours": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     1,
+     4
+    ],
+    "peak": 19,
+    "last6": 9,
+    "before6": 1,
+    "state": "rising"
+   },
+   "first": [
+    {
+     "outlet": "Gulf Times",
+     "country": "QA",
+     "time": "2026-12-31T11:22:00+00:00",
+     "title": "Pakistan says five soldiers, 22 militants killed in clashes",
+     "url": "https://www.gulf-times.com/article/741228/international/pakistan/pakistan-says-five-soldiers-22-militants-killed-in-clashes"
+    },
+    {
+     "outlet": "The Times of India",
+     "country": "IN",
+     "time": "2026-12-31T16:33:16+00:00",
+     "title": "45 militants, 23 Pak soldiers killed in clashes in Balochistan and Khyber Pakhtunkhwa",
+     "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-army-says-18-soldiers-killed-in-militant-attack-in-balochistan/articleshow/137205661.cms"
+    },
+    {
+     "outlet": "Khaama Press",
+     "country": "AF",
+     "time": "2026-12-31T16:51:07+00:00",
+     "title": "More Than 150 Miners, Mostly Afghans, Killed in Pakistan’s Balochistan in 2026",
+     "url": "https://www.khaama.com/afghan-miners-killed-balochistan-pakistan-2026/"
+    },
+    {
+     "outlet": "Η Ναυτεμπορική",
+     "country": "GR",
+     "time": "2026-12-31T16:53:21+00:00",
+     "title": "Πακιστάν: 41 νεκροί σε συγκρούσεις στρατού με ενόπλους στο Μπαλουχιστάν",
+     "url": "https://www.naftemporiki.gr/kosmos/2210484/pakistan-41-nekroi-se-sygkroyseis-stratoy-me-enoploys-sto-mpaloychistan/?utm_source=rss&utm_medium=rss&utm_campaign=pakistan-41-nekroi-se-sygkroyseis-stratoy-me-enoploys-sto-mpaloychistan"
+    },
+    {
+     "outlet": "iROZHLAS",
+     "country": "CZ",
+     "time": "2026-12-31T17:26:00+00:00",
+     "title": "Při střetech zahynulo 23 pákistánských vojáků a 45 ozbrojenců. Jednalo se o tři vojenské operace",
+     "url": "https://www.irozhlas.cz/zpravy-svet/pri-stretech-zahynulo-23-pakistanskych-vojaku-a-45-ozbrojencu-jednalo-se-o-tri_2612311826_aru"
+    }
+   ],
+   "social": {},
+   "links": [
+    {
+     "outlet": "The Times of India",
+     "country": "IN",
+     "lang": "en",
+     "title": "45 militants, 23 Pak soldiers killed in clashes in Balochistan and Khyber Pakhtunkhwa",
+     "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-army-says-18-soldiers-killed-in-militant-attack-in-balochistan/articleshow/137205661.cms",
+     "time": "2026-12-31T16:33:16+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "country": "QA",
+     "lang": "en",
+     "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+     "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+     "time": "2026-12-31T20:46:16+00:00"
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "country": "DE",
+     "lang": "en",
+     "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+     "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf",
+     "time": "2026-12-31T21:01:00+00:00"
+    },
+    {
+     "outlet": "Gulf Times",
+     "country": "QA",
+     "lang": "en",
+     "title": "Pakistan says five soldiers, 22 militants killed in clashes",
+     "url": "https://www.gulf-times.com/article/741228/international/pakistan/pakistan-says-five-soldiers-22-militants-killed-in-clashes",
+     "time": "2026-12-31T11:22:00+00:00"
+    },
+    {
+     "outlet": "Khaama Press",
+     "country": "AF",
+     "lang": "en",
+     "title": "More Than 150 Miners, Mostly Afghans, Killed in Pakistan’s Balochistan in 2026",
+     "url": "https://www.khaama.com/afghan-miners-killed-balochistan-pakistan-2026/",
+     "time": "2026-12-31T16:51:07+00:00"
+    },
+    {
+     "outlet": "Η Ναυτεμπορική",
+     "country": "GR",
+     "lang": "el",
+     "title": "Πακιστάν: 41 νεκροί σε συγκρούσεις στρατού με ενόπλους στο Μπαλουχιστάν",
+     "url": "https://www.naftemporiki.gr/kosmos/2210484/pakistan-41-nekroi-se-sygkroyseis-stratoy-me-enoploys-sto-mpaloychistan/?utm_source=rss&utm_medium=rss&utm_campaign=pakistan-41-nekroi-se-sygkroyseis-stratoy-me-enoploys-sto-mpaloychistan",
+     "time": "2026-12-31T16:53:21+00:00"
+    },
+    {
+     "outlet": "iROZHLAS",
+     "country": "CZ",
+     "lang": "cs",
+     "title": "Při střetech zahynulo 23 pákistánských vojáků a 45 ozbrojenců. Jednalo se o tři vojenské operace",
+     "url": "https://www.irozhlas.cz/zpravy-svet/pri-stretech-zahynulo-23-pakistanskych-vojaku-a-45-ozbrojencu-jednalo-se-o-tri_2612311826_aru",
+     "time": "2026-12-31T17:26:00+00:00"
+    },
+    {
+     "outlet": "NDTV",
+     "country": "IN",
+     "lang": "en",
+     "title": "Pakistan Says 45 Militants, 23 Soldiers Killed In Two Separate Clashes",
+     "url": "https://www.ndtv.com/india-news/pakistan-says-45-militants-23-soldiers-killed-in-two-separate-clashes-12536366#publisher=newsstand",
+     "time": "2026-12-31T19:52:33+00:00"
+    },
+    {
+     "outlet": "Aktuality",
+     "country": "SK",
+     "lang": "sk",
+     "title": "Krvavé boje na hranici s Afganistanom. V Balúčistane zomrelo pri zrážkach armády a militantov 41 ľudí",
+     "url": "https://www.aktuality.sk/clanok/Y4ikJlz/krvave-boje-na-hranici-s-afganistanom-v-balucistane-zomrelo-pri-zrazkach-armady-a-militantov-41-ludi/",
+     "time": "2026-12-31T20:32:28+00:00"
+    },
+    {
+     "outlet": "G1",
+     "country": "BR",
+     "lang": "pt",
+     "title": "Paquistão diz que 45 militantes e 23 soldados foram mortos em dois confrontos",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/31/paquistao-diz-que-45-militantes-e-23-soldados-foram-mortos-em-dois-confrontos.ghtml",
+     "time": "2026-12-31T21:15:47+00:00"
+    }
+   ],
+   "influence": 27,
+   "group": 8
+  },
+  {
+   "id": "e9",
+   "title": {
+    "en": "Avalanche buries Kashmir village; minister says 65 dead",
+    "zh": "克什米尔雪崩埋村，部长称65死"
+   },
+   "actors": [
+    {
+     "en": "India",
+     "zh": "印度",
+     "also": [
+      "Inde",
+      "Indien",
+      "Índia",
+      "Индия",
+      "الهند"
+     ]
+    },
+    {
+     "en": "Jammu and Kashmir",
+     "zh": "查谟和克什米尔",
+     "also": [
+      "Kashmir",
+      "J&K",
+      "Cachemira",
+      "Cachemire",
+      "Caxemira",
+      "Кашмир",
+      "克什米尔"
+     ]
+    },
+    {
+     "en": "Omar Abdullah",
+     "zh": "奥马尔·阿卜杜拉",
+     "also": [
+      "CM Omar",
+      "Abdullah"
+     ]
+    }
+   ],
+   "reports": 51,
+   "outlets": 48,
+   "countries": {
+    "IN": 5,
+    "US": 3,
+    "CH": 2,
+    "MX": 2,
+    "CA": 2,
+    "ES": 2,
+    "AE": 2,
+    "IE": 2,
+    "FR": 2,
+    "AT": 2,
+    "GH": 1,
+    "HR": 1,
+    "BD": 1,
+    "NO": 1,
+    "EC": 1,
+    "LV": 1,
+    "RU": 1,
+    "IT": 1,
+    "RS": 1,
+    "RE": 1,
+    "TH": 1,
+    "PH": 1,
+    "TR": 1,
+    "BG": 1,
+    "BY": 1,
+    "HU": 1,
+    "MK": 1,
+    "GB": 1,
+    "BJ": 1,
+    "DE": 1,
+    "AF": 1,
+    "PK": 1,
+    "AZ": 1,
+    "PY": 1
+   },
+   "continents": {
+    "EU": 22,
+    "AS": 14,
+    "NA": 7,
+    "AF": 3,
+    "SA": 2
+   },
+   "languages": {
+    "en": 23,
+    "es": 6,
+    "de": 5,
+    "fr": 4,
+    "it": 1,
+    "hu": 1,
+    "lv": 1,
+    "th": 1,
+    "sr": 1,
+    "hr": 1,
+    "mk": 1,
+    "ru": 1,
+    "no": 1,
+    "bg": 1
+   },
+   "trend": {
+    "hours": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     3,
+     4,
+     3,
+     6,
+     5,
+     8,
+     5,
+     3,
+     0,
+     2,
+     3,
+     5,
+     1,
+     1
+    ],
+    "peak": 15,
+    "last6": 12,
+    "before6": 30,
+    "state": "falling"
+   },
+   "first": [
+    {
+     "outlet": "The Express Tribune",
+     "country": "PK",
+     "time": "2026-12-31T05:09:38+00:00",
+     "title": "At least 65 dead in avalanche in IIOJK amid worst snowfall in decades",
+     "url": "https://tribune.com.pk/story/2648284/at-least-60-feared-dead-as-massive-avalanche-hits-iiojk"
+    },
+    {
+     "outlet": "The Indian Express",
+     "country": "IN",
+     "time": "2026-12-31T07:26:42+00:00",
+     "title": "65 killed by avalanche in Kashmir’s Gurez, says Minister Jitendra Singh",
+     "url": "https://indianexpress.com/article/india/kashmir-ladakh-snowfall-death-toll-minamarg-avalanche-imd-forecast-11027905/"
+    },
+    {
+     "outlet": "Hindustan Times",
+     "country": "IN",
+     "time": "2026-12-31T07:45:38+00:00",
+     "title": "Massive avalanche hits Jammu and Kashmir’s Gurez, CM Omar Abdullah says toll could be near 60",
+     "url": "https://www.hindustantimes.com/india-news/massive-avalanche-hits-jammu-and-kashmir-gurez-rescue-and-relief-ops-cm-omar-abdullah-casualties-death-toll-101798703056797.html"
+    },
+    {
+     "outlet": "The Economic Times",
+     "country": "IN",
+     "time": "2026-12-31T08:14:24+00:00",
+     "title": "Jammu-Kashmir avalanche claims at least 65 lives",
+     "url": "https://economictimes.indiatimes.com/news/india/jammu-kashmir-avalanche-28-killed-over-60-people-missing-in-gurez-rescue-efforts-underway/articleshow/137192458.cms"
+    },
+    {
+     "outlet": "Khaleej Times",
+     "country": "AE",
+     "time": "2026-12-31T08:19:48+00:00",
+     "title": "At least 65 dead after avalanche hits Indian Kashmir amid worst snowfall in decades",
+     "url": "https://www.khaleejtimes.com/world/asia/indian-kashmir-deadly-avalanche"
+    }
+   ],
+   "social": {},
+   "links": [
+    {
+     "outlet": "Euronews",
+     "country": "FR",
+     "lang": "en",
+     "title": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
+     "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
+     "time": "2026-12-31T08:37:20+00:00"
+    },
+    {
+     "outlet": "CBC News",
+     "country": "CA",
+     "lang": "en",
+     "title": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
+     "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
+     "time": "2026-12-31T10:43:02+00:00"
+    },
+    {
+     "outlet": "El País",
+     "country": "ES",
+     "lang": "es",
+     "title": "Al menos 65 muertos en una avalancha de nieve en Cachemira",
+     "url": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
+     "time": "2026-12-31T10:45:05+00:00"
+    },
+    {
+     "outlet": "NPR",
+     "country": "US",
+     "lang": "en",
+     "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+     "time": "2026-12-31T11:13:35+00:00"
+    },
+    {
+     "outlet": "CBS News",
+     "country": "US",
+     "lang": "en",
+     "title": "Avalanche kills at least 65 people in India's Kashmir region",
+     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+     "time": "2026-12-31T11:28:51+00:00"
+    },
+    {
+     "outlet": "Le Monde",
+     "country": "FR",
+     "lang": "fr",
+     "title": "Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html",
+     "time": "2026-12-31T11:46:59+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Avalanche death toll in North India climbs to 28 — authorities",
+     "url": "https://tass.com/emergencies/2243903",
+     "time": "2026-12-31T11:59:38+00:00"
+    },
+    {
+     "outlet": "ANSA",
+     "country": "IT",
+     "lang": "it",
+     "title": "Valanga su un villaggio nel Kashmir in India, 28 morti e 60 dispersi",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/valanga-su-villaggio-nel-kashmir-in-india-il-governatore-temiamo-60-morti_e571c537-f8ff-43b4-a269-de975e5003c4.html",
+     "time": "2026-12-31T16:55:24+00:00"
+    },
+    {
+     "outlet": "The Hindu",
+     "country": "IN",
+     "lang": "en",
+     "title": "At least 31 dead as avalanches hit Gund Gul Sheikh village in Kashmir’s Bandipora",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece",
+     "time": "2026-12-31T17:33:22+00:00"
+    },
+    {
+     "outlet": "BBC News",
+     "country": "GB",
+     "lang": "en",
+     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T17:53:40+00:00"
+    },
+    {
+     "outlet": "The Times of India",
+     "country": "IN",
+     "lang": "en",
+     "title": "Avalanche buries J&K village along LoC, 31 bodies recovered, 25 still missing",
+     "url": "https://timesofindia.indiatimes.com/india/31-dead-as-december-27-avalanche-buries-gurez-village-along-loc-jk-ladakh-snow-toll-60/articleshow/137209517.cms",
+     "time": "2026-12-31T19:09:24+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+     "time": "2026-12-31T20:02:29+00:00"
+    },
+    {
+     "outlet": "The Express Tribune",
+     "country": "PK",
+     "lang": "en",
+     "title": "At least 65 dead in avalanche in IIOJK amid worst snowfall in decades",
+     "url": "https://tribune.com.pk/story/2648284/at-least-60-feared-dead-as-massive-avalanche-hits-iiojk",
+     "time": "2026-12-31T05:09:38+00:00"
+    },
+    {
+     "outlet": "The Indian Express",
+     "country": "IN",
+     "lang": "en",
+     "title": "65 killed by avalanche in Kashmir’s Gurez, says Minister Jitendra Singh",
+     "url": "https://indianexpress.com/article/india/kashmir-ladakh-snowfall-death-toll-minamarg-avalanche-imd-forecast-11027905/",
+     "time": "2026-12-31T07:26:42+00:00"
+    },
+    {
+     "outlet": "Hindustan Times",
+     "country": "IN",
+     "lang": "en",
+     "title": "Massive avalanche hits Jammu and Kashmir’s Gurez, CM Omar Abdullah says toll could be near 60",
+     "url": "https://www.hindustantimes.com/india-news/massive-avalanche-hits-jammu-and-kashmir-gurez-rescue-and-relief-ops-cm-omar-abdullah-casualties-death-toll-101798703056797.html",
+     "time": "2026-12-31T07:45:38+00:00"
+    },
+    {
+     "outlet": "The Economic Times",
+     "country": "IN",
+     "lang": "en",
+     "title": "Jammu-Kashmir avalanche claims at least 65 lives",
+     "url": "https://economictimes.indiatimes.com/news/india/jammu-kashmir-avalanche-28-killed-over-60-people-missing-in-gurez-rescue-efforts-underway/articleshow/137192458.cms",
+     "time": "2026-12-31T08:14:24+00:00"
+    },
+    {
+     "outlet": "Khaleej Times",
+     "country": "AE",
+     "lang": "en",
+     "title": "At least 65 dead after avalanche hits Indian Kashmir amid worst snowfall in decades",
+     "url": "https://www.khaleejtimes.com/world/asia/indian-kashmir-deadly-avalanche",
+     "time": "2026-12-31T08:19:48+00:00"
+    },
+    {
+     "outlet": "La Vanguardia",
+     "country": "ES",
+     "lang": "es",
+     "title": "Al menos 65 muertos en una avalancha en Cachemira",
+     "url": "https://www.lavanguardia.com/internacional/20261231/11720081/avalancha-cachemira-entierra-personas-mueren.html",
+     "time": "2026-12-31T08:30:53+00:00"
+    },
+    {
+     "outlet": "Дневник",
+     "country": "BG",
+     "lang": "bg",
+     "title": "Лавина погреба село в Хималаите с десетки жители",
+     "url": "https://www.dnevnik.bg/burzi-novini/2026/12/31/4996864_lavina_pogreba_selo_v_himalaite_s_desetki_jiteli/?ref=rss",
+     "time": "2026-12-31T08:55:00+00:00"
+    },
+    {
+     "outlet": "Thairath",
+     "country": "TH",
+     "lang": "th",
+     "title": "หิมะถล่มฝังหมู่บ้านในแคชเมียร์ คาดเสียชีวิตราว 60 คน",
+     "url": "https://www.thairath.co.th/news/foreign/2981329",
+     "time": "2026-12-31T09:09:55+00:00"
+    },
+    {
+     "outlet": "Der Standard",
+     "country": "AT",
+     "lang": "de",
+     "title": "Lawinenunglück im indischen Teil Kaschmirs mit vielen Toten",
+     "url": "https://www.derstandard.at/story/3000000356475/lawinenungl252ck-im-indischen-teil-kaschmirs-mit-vielen-toten?ref=rss",
+     "time": "2026-12-31T09:37:52+00:00"
+    },
+    {
+     "outlet": "The National",
+     "country": "AE",
+     "lang": "en",
+     "title": "At least 65 killed by avalanche in Indian Kashmir as heavy snowfall hampers rescue",
+     "url": "https://www.thenationalnews.com/news/2026/12/31/dozens-feared-dead-after-avalanche-hits-indian-administered-kashmir/",
+     "time": "2026-12-31T09:40:40+00:00"
+    },
+    {
+     "outlet": "Hindustan Times",
+     "country": "IN",
+     "lang": "en",
+     "title": "Heavy snowfall, difficult terrain hamper rescue after Gurez avalanche",
+     "url": "https://www.hindustantimes.com/india-news/heavy-snowfall-difficult-terrain-hamper-rescue-after-gurez-avalanche-101798710587265.html",
+     "time": "2026-12-31T09:56:23+00:00"
+    },
+    {
+     "outlet": "Aftenposten",
+     "country": "NO",
+     "lang": "no",
+     "title": "Dødstallet etter snøskredet i Kashmir har steget til 65",
+     "url": "https://www.aftenposten.no/verden/i/wd8w8M/doedstallet-etter-snoeskredet-i-kashmir-har-steget-til-65?utm_medium=rss",
+     "time": "2026-12-31T10:31:41+00:00"
+    },
+    {
+     "outlet": "Neue Zürcher Zeitung",
+     "country": "CH",
+     "lang": "de",
+     "title": "Mindestens 28 Tote nach Lawine in Kaschmir",
+     "url": "https://www.nzz.ch/panorama/in-kaschmir-sind-mindestens-sechzig-menschen-von-einer-lawine-verschuettet-worden-ld.10105121",
+     "time": "2026-12-31T10:50:23+00:00"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "country": "TR",
+     "lang": "en",
+     "title": "Avalanche in Kashmir's remote Himalayan village kills at least 65",
+     "url": "https://www.dailysabah.com/world/asia-pacific/avalanche-in-kashmirs-remote-himalayan-village-kills-at-least-65",
+     "time": "2026-12-31T11:00:00+00:00"
+    },
+    {
+     "outlet": "Die Presse",
+     "country": "AT",
+     "lang": "de",
+     "title": "„Große Tragödie“: Mindestens 31 Tote durch Lawine in Kaschmir",
+     "url": "https://www.diepresse.com/41588592/grosse-tragoedie-mindestens-31-tote-durch-lawine-in-kaschmir",
+     "time": "2026-12-31T11:41:38+00:00"
+    },
+    {
+     "outlet": "МИА",
+     "country": "MK",
+     "lang": "mk",
+     "title": "Најмалку 28 загинати и 63 исчезнати кога лавина затрупа село во индиската сојузна територија Џаму и Кашмир",
+     "url": "https://mia.mk/story/%D0%BD%D0%B0%D1%98%D0%BC%D0%B0%D0%BB%D0%BA%D1%83-28-%D0%B7%D0%B0%D0%B3%D0%B8%D0%BD%D0%B0%D1%82%D0%B8-%D0%B8-63-%D0%B8%D1%81%D1%87%D0%B5%D0%B7%D0%BD%D0%B0%D1%82%D0%B8-%D0%BE%D1%82%D0%BA%D0%B0%D0%BA%D0%BE-%D0%BB%D0%B0%D0%B2%D0%B8%D0%BD%D0%B0-%D0%B7%D0%B0%D1%82%D1%80%D1%83%D0%BF%D0%B0-%D1%81%D0%B5%D0%BB%D0%BE-%D0%B2%D0%BE-%D0%B8%D0%BD%D0%B4%D0%B8%D1%81%D0%BA%D0%B0%D1%82%D0%B0-%D1%81%D0%BE%D1%98%D1%83%D0%B7%D0%BD%D0%B0-%D1%82%D0%B5%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%98%D0%B0-%D1%9F%D0%B0%D0%BC%D1%83-%D0%B8-%D0%BA%D0%B0%D1%88%D0%BC%D0%B8%D1%80",
+     "time": "2026-12-31T11:45:11+00:00"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "country": "CA",
+     "lang": "fr",
+     "title": "Au moins 28 personnes auraient péri dans une avalanche au Cachemire indien",
+     "url": "https://ici.radio-canada.ca/article/info/2310564/cachemire-inde-avalanche-tempete",
+     "time": "2026-12-31T12:40:43+00:00"
+    },
+    {
+     "outlet": "La Nación",
+     "country": "PY",
+     "lang": "es",
+     "title": "Tragedia: 30 muertos y 60 desaparecidos es el saldo de la avalancha en Cachemira india",
+     "url": "http://www.lanacion.com.py/mundo/2026/12/31/tragedia-30-muertos-y-60-desaparecidos-es-el-saldo-de-la-avalancha-en-cachemira-india/",
+     "time": "2026-12-31T12:47:11+00:00"
+    },
+    {
+     "outlet": "RTÉ",
+     "country": "IE",
+     "lang": "en",
+     "title": "At least 28 dead and 60 missing in Kashmir avalanche",
+     "url": "https://www.rte.ie/news/world/2026/1231/1604415-avalanche-village-buried-kashmir/",
+     "time": "2026-12-31T12:51:21+00:00"
+    },
+    {
+     "outlet": "MyJoyOnline",
+     "country": "GH",
+     "lang": "en",
+     "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+     "url": "https://www.myjoyonline.com/at-least-28-dead-and-dozens-missing-after-avalanche-buries-kashmir-village/",
+     "time": "2026-12-31T12:53:10+00:00"
+    },
+    {
+     "outlet": "Telex",
+     "country": "HU",
+     "lang": "hu",
+     "title": "Lavina temetett maga alá egy falut Kasmírban, legalább 65-en meghaltak",
+     "url": "https://telex.hu/kulfold/2026/12/31/tobben-meghaltak-miutan-lavina-zudult-egy-falura-kasmirban",
+     "time": "2026-12-31T12:54:00+00:00"
+    },
+    {
+     "outlet": "Report",
+     "country": "AZ",
+     "lang": "en",
+     "title": "Death toll from Kashmir avalanche rises to 65 - Updated",
+     "url": "https://report.az/en/other-countries/at-least-60-people-feared-trapped-under-avalanche-in-kashmir",
+     "time": "2026-12-31T13:10:05+00:00"
+    },
+    {
+     "outlet": "TheJournal.ie",
+     "country": "IE",
+     "lang": "en",
+     "title": "At least 65 killed as avalanche hits remote mountain village in Indian-controlled Kashmir",
+     "url": "https://www.thejournal.ie/at-least-65-killed-as-avalanche-hits-remote-mountain-village-in-indian-controlled-kashmir-7272006-Dec2026/",
+     "time": "2026-12-31T13:13:06+00:00"
+    },
+    {
+     "outlet": "GMA News",
+     "country": "PH",
+     "lang": "en",
+     "title": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+     "url": "https://www.gmanetwork.com/news/topstories/world/1014244/at-least-65-dead-in-avalanche-in-indian-kashmir-amid-worst-snowfall-in-decades/story/",
+     "time": "2026-12-31T13:18:53+00:00"
+    },
+    {
+     "outlet": "Bénin Web TV",
+     "country": "BJ",
+     "lang": "fr",
+     "title": "Avalanche au Cachemire : un village isolé n’a pu donner l’alerte que plusieurs jours après le drame",
+     "url": "https://beninwebtv.com/avalanche-au-cachemire-un-village-isole-na-pu-donner-lalerte-que-plusieurs-jours-apres-le-drame/",
+     "time": "2026-12-31T13:34:24+00:00"
+    },
+    {
+     "outlet": "Зеркало",
+     "country": "BY",
+     "lang": "ru",
+     "title": "Лавина накрыла целую деревню в Индии. Погибли десятки людей, о трагедии узнали только спустя несколько дней",
+     "url": "https://news.zerkalo.io/world/143877.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+     "time": "2026-12-31T13:45:00+00:00"
+    },
+    {
+     "outlet": "Khaama Press",
+     "country": "AF",
+     "lang": "en",
+     "title": "At Least 65 Killed in Avalanche in Indian-Administered Kashmir",
+     "url": "https://www.khaama.com/kashmir-avalanche-65-feared-dead/",
+     "time": "2026-12-31T13:54:38+00:00"
+    },
+    {
+     "outlet": "El Universo",
+     "country": "EC",
+     "lang": "es",
+     "title": "Una avalancha en la Cachemira india causa al menos 28 muertos y varios desaparecidos",
+     "url": "https://eluniverso.com/internacional/asia/una-avalancha-en-la-cachemira-india-causa-al-menos-28-muertos-y-varios-desaparecidos-nota/",
+     "time": "2026-12-31T14:00:00+00:00"
+    }
+   ],
+   "influence": 113,
+   "group": 3
+  },
+  {
+   "id": "e10",
+   "title": {
+    "en": "Guterres leaves UN after a decade, with body in crisis",
+    "zh": "古特雷斯卸任，联合国陷入困境"
+   },
+   "actors": [
+    {
+     "en": "António Guterres",
+     "zh": "古特雷斯",
+     "also": [
+      "Guterres",
+      "Antonio Guterres",
+      "Гутерриш",
+      "غوتيريش"
+     ]
+    },
+    {
+     "en": "United Nations",
+     "zh": "联合国",
+     "also": [
+      "UN",
+      "U.N.",
+      "ONU",
+      "Uno",
+      "Vereinte Nationen",
+      "ООН",
+      "الأمم المتحدة"
+     ]
+    }
+   ],
+   "reports": 12,
+   "outlets": 12,
+   "countries": {
+    "RO": 2,
+    "US": 1,
+    "PT": 1,
+    "EC": 1,
+    "FR": 1,
+    "HN": 1,
+    "NG": 1,
+    "CV": 1,
+    "XK": 1,
+    "DE": 1,
+    "DO": 1
+   },
+   "continents": {
+    "EU": 6,
+    "NA": 3,
+    "AF": 2,
+    "SA": 1
+   },
+   "languages": {
+    "es": 3,
+    "en": 3,
+    "pt": 2,
+    "ro": 2,
+    "de": 1,
+    "sq": 1
+   },
+   "trend": {
+    "hours": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     3,
+     1
+    ],
+    "peak": 22,
+    "last6": 7,
+    "before6": 3,
+    "state": "rising"
+   },
+   "first": [
+    {
+     "outlet": "PBS NewsHour",
+     "country": "US",
+     "time": "2026-12-30T23:35:57+00:00",
+     "title": "António Guterres reflects on decade leading UN and global challenges that remain",
+     "url": "https://www.pbs.org/newshour/show/antonio-guterres-reflects-on-decade-leading-un-and-global-challenges-that-remain"
+    },
+    {
+     "outlet": "RFI English",
+     "country": "FR",
+     "time": "2026-12-31T07:05:24+00:00",
+     "title": "Guterres bows out after a decade, as United Nations enters 2027 in crisis",
+     "url": "https://www.rfi.fr/en/international/20261231-guterres-bows-out-after-a-decade-as-un-enters-2027-in-crisis"
+    },
+    {
+     "outlet": "Expresso das Ilhas",
+     "country": "CV",
+     "time": "2026-12-31T12:47:00+00:00",
+     "title": "António Guterres encerra década no comando das Nações Unidas",
+     "url": "https://expressodasilhas.cv/mundo/2026/12/31/antonio-guterres-encerra-decada-no-comando-das-nacoes-unidas/106193"
+    },
+    {
+     "outlet": "Proceso Digital",
+     "country": "HN",
+     "time": "2026-12-31T13:31:34+00:00",
+     "title": "Guterres despide una «década de extremos» al frente de una ONU en crisis y sin relevo",
+     "url": "https://proceso.hn/guterres-despide-una-decada-de-extremos-al-frente-de-una-onu-en-crisis-y-sin-relevo/"
+    },
+    {
+     "outlet": "Diario Libre",
+     "country": "DO",
+     "time": "2026-12-31T15:04:00+00:00",
+     "title": "António Guterres se despide de la ONU",
+     "url": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/31/antonio-guterres-se-despide-de-la-onu/3763239"
+    }
+   ],
+   "social": {
+    "LinkedIn": 1
+   },
+   "links": [
+    {
+     "outlet": "Der Spiegel",
+     "country": "DE",
+     "lang": "de",
+     "title": "António Guterres verlässt Uno »ohne Illusionen über den Zustand unserer Welt«",
+     "url": "https://www.spiegel.de/ausland/antonio-guterres-verlaesst-uno-ohne-illusionen-ueber-den-zustand-unserer-welt-a-f0945ef5-60dc-46cc-8160-fe3a58216f47#ref=rss",
+     "time": "2026-12-31T18:36:00+00:00"
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "country": "US",
+     "lang": "en",
+     "title": "António Guterres reflects on decade leading UN and global challenges that remain",
+     "url": "https://www.pbs.org/newshour/show/antonio-guterres-reflects-on-decade-leading-un-and-global-challenges-that-remain",
+     "time": "2026-12-30T23:35:57+00:00"
+    },
+    {
+     "outlet": "RFI English",
+     "country": "FR",
+     "lang": "en",
+     "title": "Guterres bows out after a decade, as United Nations enters 2027 in crisis",
+     "url": "https://www.rfi.fr/en/international/20261231-guterres-bows-out-after-a-decade-as-un-enters-2027-in-crisis",
+     "time": "2026-12-31T07:05:24+00:00"
+    },
+    {
+     "outlet": "Expresso das Ilhas",
+     "country": "CV",
+     "lang": "pt",
+     "title": "António Guterres encerra década no comando das Nações Unidas",
+     "url": "https://expressodasilhas.cv/mundo/2026/12/31/antonio-guterres-encerra-decada-no-comando-das-nacoes-unidas/106193",
+     "time": "2026-12-31T12:47:00+00:00"
+    },
+    {
+     "outlet": "Proceso Digital",
+     "country": "HN",
+     "lang": "es",
+     "title": "Guterres despide una «década de extremos» al frente de una ONU en crisis y sin relevo",
+     "url": "https://proceso.hn/guterres-despide-una-decada-de-extremos-al-frente-de-una-onu-en-crisis-y-sin-relevo/",
+     "time": "2026-12-31T13:31:34+00:00"
+    },
+    {
+     "outlet": "Diario Libre",
+     "country": "DO",
+     "lang": "es",
+     "title": "António Guterres se despide de la ONU",
+     "url": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/31/antonio-guterres-se-despide-de-la-onu/3763239",
+     "time": "2026-12-31T15:04:00+00:00"
+    },
+    {
+     "outlet": "El Universo",
+     "country": "EC",
+     "lang": "es",
+     "title": "António Guterres se despide de la ONU con una advertencia sobre el futuro del mundo",
+     "url": "https://eluniverso.com/internacional/europa/antonio-guterres-se-despide-de-la-onu-con-una-advertencia-sobre-el-futuro-del-mundo-nota/",
+     "time": "2026-12-31T16:45:31+00:00"
+    },
+    {
+     "outlet": "Telegrafi",
+     "country": "XK",
+     "lang": "sq",
+     "title": "Guterres i jep lamtumirën OKB-së: Largohem pa iluzione për gjendjen në botë",
+     "url": "https://telegrafi.com/guterres-i-jep-lamtumiren-okb-se-largohem-pa-iluzione-per-gjendjen-ne-bote/",
+     "time": "2026-12-31T18:24:10+00:00"
+    },
+    {
+     "outlet": "RTP Notícias",
+     "country": "PT",
+     "lang": "pt",
+     "title": "Guterres despede-se da ONU sem \"ilusões sobre o estado do mundo\"",
+     "url": "https://www.rtp.pt/noticias/mundo/guterres-despede-se-da-onu-sem-ilusoes-sobre-o-estado-do-mundo_n1788804",
+     "time": "2026-12-31T19:30:56+00:00"
+    },
+    {
+     "outlet": "Premium Times",
+     "country": "NG",
+     "lang": "en",
+     "title": "Antonio Guterres bids farewell as UN chief",
+     "url": "https://www.premiumtimesng.com/foreign/936140-antonio-guterres-bids-farewell-as-un-chief.html",
+     "time": "2026-12-31T20:06:41+00:00"
+    },
+    {
+     "outlet": "Digi24",
+     "country": "RO",
+     "lang": "ro",
+     "title": "Antonio Guterres își încheie mandatul de 10 ani la conducerea ONU cu un mesaj sumbru: „Plec fără iluzii în privința stării lumii”",
+     "url": "https://www.digi24.ro/stiri/externe/antonio-guterres-isi-incheie-mandatul-de-10-ani-la-conducerea-onu-cu-un-mesaj-sumbru-plec-fara-iluzii-in-privinta-starii-lumii-4101775",
+     "time": "2026-12-31T20:09:51+00:00"
+    },
+    {
+     "outlet": "HotNews",
+     "country": "RO",
+     "lang": "ro",
+     "title": "„Fără iluzii despre lumea în care trăim”. Antonio Guterres își încheie mandatul de secretar general al ONU, după un deceniu marcat de crize și conflicte",
+     "url": "https://hotnews.ro/fara-iluzii-despre-lumea-in-care-traim-antonio-guterres-isi-incheie-mandatul-de-secretar-general-al-onu-dupa-un-deceniu-marcat-de-crize-si-conflicte-2446843",
+     "time": "2026-12-31T21:27:12+00:00"
+    }
+   ],
+   "influence": 36,
+   "group": 6
+  }
+ ]
+}

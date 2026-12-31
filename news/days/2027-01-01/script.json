@@ -1,0 +1,3099 @@
+{
+ "full": [
+  {
+   "head": {
+    "en": "Trump weighs new Iran strikes; oil jumps",
+    "zh": "特朗普权衡再袭伊朗，油价上涨"
+   },
+   "en": [
+    "President Trump is weighing new strikes on Iran but says nothing is decided; Brent crude is back above 90 dollars a barrel.",
+    "That leads today's ten big stories."
+   ],
+   "zh": [
+    "美国总统特朗普正权衡再次打击伊朗，但称尚未决定；布伦特原油重回每桶90美元上方。",
+    "这是今天10件大事中的第一件。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e1"
+    }
+   ],
+   "id": "open",
+   "event": null,
+   "part": "open"
+  },
+  {
+   "id": "e1f1",
+   "event": "e1",
+   "part": "news",
+   "head": {
+    "en": "Trump weighs new strikes on Iran",
+    "zh": "特朗普权衡再次打击伊朗"
+   },
+   "en": [
+    "Iran says it is “ready for war” as US President Donald Trump weighs new strikes.",
+    "“No decisions yet,” he told news site Axios on December 31."
+   ],
+   "zh": [
+    "美国总统特朗普正在权衡对伊朗再次动武，伊朗则称“已做好战争准备”。",
+    "他12月31日对新闻网站Axios说：“目前没有任何决定。”"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e1"
+    },
+    {
+     "type": "clip",
+     "asset": "e1a04",
+     "from": 248.5
+    }
+   ]
+  },
+  {
+   "id": "e1f2",
+   "event": "e1",
+   "part": "news",
+   "head": {
+    "en": "Oil jumps on the reports",
+    "zh": "消息传出，油价急升"
+   },
+   "en": [
+    "Brent crude settled at $90.33, up about 7%, or 3.8% against the expiring contract."
+   ],
+   "zh": [
+    "布伦特原油结算价为每桶90.33美元，上涨约7%，若与到期合约相比则约为3.8%。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Brent crude, December 31",
+      "zh": "布伦特原油，12月31日"
+     },
+     "lines": [
+      {
+       "en": "Settled at $90.33 a barrel",
+       "zh": "结算价每桶90.33美元"
+      },
+      {
+       "en": "Up about 7% on the day (widely reported)",
+       "zh": "当日涨约7%（多家媒体）"
+      },
+      {
+       "en": "Up about 3.8% vs expiring contract (Clash Report)",
+       "zh": "比到期合约涨约3.8%（Clash Report）"
+      },
+      {
+       "en": "Up 48% over 2026",
+       "zh": "2026年全年上涨48%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e1f3",
+   "event": "e1",
+   "part": "sources",
+   "head": {
+    "en": "127 reports from 94 outlets",
+    "zh": "94家媒体，127篇报道"
+   },
+   "en": [
+    "We counted 127 reports from 94 outlets, mostly European and Asian."
+   ],
+   "zh": [
+    "我们统计到94家媒体的127篇报道，多在欧洲和亚洲。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e1",
+     "chart": "sources"
+    }
+   ]
+  },
+  {
+   "id": "e1f4",
+   "event": "e1",
+   "part": "causes",
+   "head": {
+    "en": "Ship attacks and stalled talks",
+    "zh": "船只遇袭，谈判停滞"
+   },
+   "en": [
+    "Ship attacks continue in the Strait of Hormuz; Iran wants sanctions and a US blockade lifted before talks.",
+    "A US official told Axios strikes would aim to restart talks."
+   ],
+   "zh": [
+    "霍尔木兹海峡仍有船只遇袭，伊朗则要求先解除制裁和美国封锁再谈。",
+    "一名美国官员对Axios说，动武是为了让伊朗重回谈判。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Strait of Hormuz, December 2026",
+      "zh": "霍尔木兹海峡，2026年12月"
+     },
+     "lines": [
+      {
+       "en": "At least 22 ships attacked since early December",
+       "zh": "12月初以来至少22艘船只遇袭"
+      },
+      {
+       "en": "December 27–30: 39 US-assisted transits a day on average",
+       "zh": "12月27日至30日：美国协助通过的船日均39艘"
+      },
+      {
+       "en": "Traffic still far below 2025 levels",
+       "zh": "总通行量仍远低于2025年"
+      },
+      {
+       "en": "As reported by Turkish daily Yeni Şafak",
+       "zh": "据土耳其《新曙光报》报道"
+      }
+     ]
+    },
+    {
+     "type": "clip",
+     "asset": "e1a07",
+     "from": 13.5
+    }
+   ]
+  },
+  {
+   "id": "e1f5",
+   "event": "e1",
+   "part": "view",
+   "head": {
+    "en": "Our view: bombs won't settle the blockade",
+    "zh": "观点：炸弹解不开封锁"
+   },
+   "en": [
+    "Our view: bombs would probably fail, because the quarrel is now about the blockade.",
+    "Last July, after ship attacks, the US bombed for 13 straight nights.",
+    "It bought days of quiet, not talks."
+   ],
+   "zh": [
+    "我们认为，炸弹很可能办不到，因为双方争的是封锁。",
+    "去年7月船只遇袭后，美国连续轰炸13晚。",
+    "只换来几天平静，没换来谈判。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Two sides, one blockade",
+      "zh": "争执的核心：封锁"
+     },
+     "lines": [
+      {
+       "en": "Iran: no talks until blockade and sanctions end",
+       "zh": "伊朗：不解除封锁和制裁就不谈"
+      },
+      {
+       "en": "Iran says the US offer left both out",
+       "zh": "伊朗称美方提议不含这两项"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "What happened in July 2026",
+      "zh": "2026年7月的经过"
+     },
+     "lines": [
+      {
+       "en": "July 11–23: 13 straight nights of US bombing",
+       "zh": "7月11日至23日：连续轰炸13晚"
+      },
+      {
+       "en": "July 28–29: Iran and the US strike again",
+       "zh": "7月28日至29日：双方再度交火"
+      },
+      {
+       "en": "August 3: Iran denies any talks",
+       "zh": "8月3日：伊朗否认有会谈"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e1f6",
+   "event": "e1",
+   "part": "view",
+   "head": {
+    "en": "What is different this time",
+    "zh": "这次有什么不同"
+   },
+   "en": [
+    "The Jerusalem Post describes a shorter plan this time, possibly including a nuclear site.",
+    "Because bombing cannot settle the blockade, Iran would probably still refuse."
+   ],
+   "zh": [
+    "据《耶路撒冷邮报》分析，这次方案更短，但可能打击核设施。",
+    "因为轰炸解决不了封锁，所以伊朗很可能还是不谈。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "July 2026 and now",
+      "zh": "去年7月与这次"
+     },
+     "lines": [
+      {
+       "en": "July: 13 straight nights",
+       "zh": "7月：连续13晚"
+      },
+      {
+       "en": "Now: a few days to a week (Jerusalem Post)",
+       "zh": "这次：数日至一周（耶路撒冷邮报）"
+      },
+      {
+       "en": "New: Pickaxe Mountain nuclear site a possible target",
+       "zh": "新变化：镐山核设施可能成目标"
+      },
+      {
+       "en": "Unchanged: the US blockade",
+       "zh": "没变的：美国海上封锁"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e1f7",
+   "event": "e1",
+   "part": "view",
+   "head": {
+    "en": "The strongest objection",
+    "zh": "最有力的反对意见"
+   },
+   "en": [
+    "The best objection: last April, over five weeks of bombing won a truce.",
+    "But that was all-out war, which Washington could offer to stop."
+   ],
+   "zh": [
+    "最有力的反对意见是：去年4月，五个多星期的轰炸确实换来了停火。",
+    "但那是全面战争，美国能拿停战作筹码。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e1a01",
+     "from": 0.0
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Does force work?",
+      "zh": "武力管用吗？"
+     },
+     "lines": [
+      {
+       "en": "Objection: the US keeps stopping too soon",
+       "zh": "反对意见：美国每次停得太早"
+      },
+      {
+       "en": "Our answer: a short strike leaves less to trade",
+       "zh": "我们的回应：短期打击筹码更少"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e1f8",
+   "event": "e1",
+   "part": "forecast",
+   "head": {
+    "en": "Our forecast: what to watch",
+    "zh": "我们的预测与看点"
+   },
+   "en": [
+    "Ship attacks triggered strikes before, but Trump has often pulled back.",
+    "So we put a large January strike at about 35%.",
+    "Watch whether Washington agrees to discuss the blockade."
+   ],
+   "zh": [
+    "袭船以前引发过打击，但特朗普也屡次收手。",
+    "因此我们估计，1月发生大规模打击的概率约为35%。",
+    "接下来看华盛顿是否愿谈封锁。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e1a04",
+     "from": 253.0
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Our estimates",
+      "zh": "我们的估计"
+     },
+     "lines": [
+      {
+       "en": "Large US strike on Iran by January 31",
+       "zh": "1月31日前美国大规模打击伊朗",
+       "value": 35
+      },
+      {
+       "en": "Brent settles at $100 or more by March 31",
+       "zh": "3月31日前布伦特结算价达100美元",
+       "value": 47
+      },
+      {
+       "en": "US lifts or suspends blockade by June 30",
+       "zh": "6月30日前美国解除或暂停封锁",
+       "value": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e2f1",
+   "event": "e2",
+   "part": "news",
+   "head": {
+    "en": "No US finding of Cuban missiles, sources say",
+    "zh": "美情报未认定古巴造导弹"
+   },
+   "en": [
+    "Reuters, citing anonymous sources, reports US agencies have not found Cuba making missiles able to hit America, contradicting President Trump.",
+    "On 28 December, US jets bombed a military site in Havana's port."
+   ],
+   "zh": [
+    "路透社援引匿名人士报道，美国情报机构未认定古巴在造能打到美国的导弹，与特朗普所说不符。",
+    "12月28日，美军轰炸了哈瓦那港内一处军事设施。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e2"
+    },
+    {
+     "type": "clip",
+     "asset": "e2a02",
+     "from": 28.0
+    }
+   ]
+  },
+  {
+   "id": "e2f2",
+   "event": "e2",
+   "part": "news",
+   "head": {
+    "en": "Can Cuban drones reach the US?",
+    "zh": "古巴无人机能否飞到美国"
+   },
+   "en": [
+    "The Central Intelligence Agency reportedly judged Cuban-made drones unable to reach the mainland."
+   ],
+   "zh": [
+    "美国媒体称，中央情报局认为古巴自制无人机飞不到美国本土。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Drone range: who says what",
+      "zh": "无人机航程：各方说法"
+     },
+     "lines": [
+      {
+       "en": "Trump: US shores \"in a matter of minutes\"",
+       "zh": "特朗普：“几分钟内”可到美国海岸"
+      },
+      {
+       "en": "Reported CIA view: cannot reach mainland",
+       "zh": "据报中情局评估：飞不到本土"
+      },
+      {
+       "en": "US officials: could be launched from boats",
+       "zh": "美国官员：可以从船上发射"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e2f3",
+   "event": "e2",
+   "part": "sources",
+   "head": {
+    "en": "127 outlets, led by Europe",
+    "zh": "127家媒体，欧洲最多"
+   },
+   "en": [
+    "We counted 262 reports from 127 outlets, 48 European."
+   ],
+   "zh": [
+    "127家媒体发了262篇报道，欧洲48家。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e2",
+     "chart": "sources"
+    }
+   ]
+  },
+  {
+   "id": "e2f4",
+   "event": "e2",
+   "part": "causes",
+   "head": {
+    "en": "Stalled talks, then bombs",
+    "zh": "会谈停滞，随后动武"
+   },
+   "en": [
+    "Talks had stalled over US demands, reportedly including selling state industries.",
+    "Washington says it warned Cuba about drones in May; newer evidence is unpublished."
+   ],
+   "zh": [
+    "此前会谈因美方要价停滞，据报道包括出售国有产业。",
+    "华盛顿称5月已就无人机警告古巴，新证据未公开。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e2a03",
+     "from": 166.3
+    },
+    {
+     "type": "clip",
+     "asset": "e2a03",
+     "from": 40.8
+    }
+   ]
+  },
+  {
+   "id": "e2f5",
+   "event": "e2",
+   "part": "view",
+   "head": {
+    "en": "Our view: the target was political terms",
+    "zh": "观点：意在政治条件"
+   },
+   "en": [
+    "Our view: weapons were the occasion; the main purpose was forcing political terms on Havana.",
+    "Trump said they were destroyed, yet if talks disappoint, \"we're not finished.\""
+   ],
+   "zh": [
+    "我们认为，武器只是由头，主要目的是逼哈瓦那接受政治条件。",
+    "特朗普说武器已全毁，却又说谈得不满意“就没完”。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e2a02",
+     "from": 17.0
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Trump on 28 December",
+      "zh": "特朗普12月28日的表态"
+     },
+     "lines": [
+      {
+       "en": "On the weapons: \"everything was destroyed\"",
+       "zh": "谈武器：“全部被摧毁了”"
+      },
+      {
+       "en": "On talks with Cuba: \"we're not finished\"",
+       "zh": "谈对话：不满意“就没完”"
+      },
+      {
+       "en": "On more strikes: \"not looking for\" them",
+       "zh": "谈再次打击：“并不打算”"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e2f6",
+   "event": "e2",
+   "part": "view",
+   "head": {
+    "en": "The Iran precedent, February 2026",
+    "zh": "2026年2月的伊朗先例"
+   },
+   "en": [
+    "In February 2026, Reuters said US intelligence did not back Trump's Iranian missile claim; two days later, war began.",
+    "Now no ally is fighting and Congress changes hands, so full war is less likely."
+   ],
+   "zh": [
+    "2026年2月，路透社称美国情报不支持特朗普的伊朗导弹之说，两天后对伊开战。",
+    "这次没有盟友参战，国会又将易手，所以全面开战可能性更低。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Same doubt, different setting",
+      "zh": "同样的质疑，不同的处境"
+     },
+     "lines": [
+      {
+       "en": "26 Feb 2026: Iran missile claim questioned",
+       "zh": "2026年2月26日：伊朗导弹说受疑"
+      },
+      {
+       "en": "28 Feb 2026: US and Israel attack Iran",
+       "zh": "2026年2月28日：美以对伊朗开战"
+      },
+      {
+       "en": "3 Jan 2027: Democrats control both chambers",
+       "zh": "2027年1月3日：民主党掌控两院"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e2f7",
+   "event": "e2",
+   "part": "view",
+   "head": {
+    "en": "The strongest objection",
+    "zh": "最有力的反对意见"
+   },
+   "en": [
+    "Strongest objection: Iran may have sent Cuba attack drones, so waiting would be negligent.",
+    "But Reuters' sources call delivery unconfirmed; nor do drones explain tying force to talks."
+   ],
+   "zh": [
+    "最强的反对意见：伊朗可能已交付攻击无人机，再等就是失职。",
+    "但路透社消息人士称交付未证实，无人机也解释不了动武为何取决于谈判。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Did Iran deliver drones to Cuba?",
+      "zh": "伊朗是否向古巴交付无人机？"
+     },
+     "lines": [
+      {
+       "en": "State Department, July 2026: reports suggest so",
+       "zh": "美国国务院2026年7月：有情报提示"
+      },
+      {
+       "en": "Reuters' sources: delivery not confirmed",
+       "zh": "路透社消息人士：交付未获证实"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e2f8",
+   "event": "e2",
+   "part": "forecast",
+   "head": {
+    "en": "Standoff likelier than a second strike",
+    "zh": "僵持比再次打击更可能"
+   },
+   "en": [
+    "Because the demands remain and US opponents probably cannot override a veto, expect a standoff.",
+    "Another strike by 31 March: 35 percent; watch for a US deadline."
+   ],
+   "zh": [
+    "因为要价还在，美国反对者又多半推翻不了总统否决，所以很可能僵持。",
+    "3月31日前再打的概率约35%，关键看美方设不设期限。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e2a09"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Our forecast to 31 March 2027",
+      "zh": "我们的预测：到2027年3月31日"
+     },
+     "lines": [
+      {
+       "en": "Another open US strike on Cuban territory",
+       "zh": "美国再次公开打击古巴领土",
+       "value": 35
+      },
+      {
+       "en": "Congress passes limits that don't become law",
+       "zh": "国会通过限制决议但未成法律",
+       "value": 78
+      },
+      {
+       "en": "Watch: a deadline; House vote on 5 January",
+       "zh": "看点：最后期限、1月5日众院表决"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e3f1",
+   "event": "e3",
+   "part": "news",
+   "head": {
+    "en": "350 prisoners freed by each side",
+    "zh": "俄乌各释放350名战俘"
+   },
+   "en": [
+    "On Thursday in Belarus, Russia and Ukraine each freed 350 prisoners of war, during a 48-hour truce.",
+    "Ukraine alleges 3,940 Russian breaches; Russia alleges 420 by Ukraine."
+   ],
+   "zh": [
+    "周四，俄乌在48小时停火期间，于白俄罗斯各释放350名战俘。",
+    "乌方指称俄军违反停火3940次，俄方指称乌军违反420次。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Prisoner swap, 31 December",
+      "zh": "12月31日换俘"
+     },
+     "lines": [
+      {
+       "en": "Russia freed 350",
+       "zh": "俄方释放350人"
+      },
+      {
+       "en": "Ukraine freed 350",
+       "zh": "乌方释放350人"
+      },
+      {
+       "en": "Place: Belarus",
+       "zh": "地点：白俄罗斯"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Truce breaches: what each side claims",
+      "zh": "违反停火：双方各执一词"
+     },
+     "lines": [
+      {
+       "en": "Ukraine: 3,940 breaches by Russia",
+       "zh": "乌方：俄军违反3940次"
+      },
+      {
+       "en": "Russia: 420 breaches by Ukraine",
+       "zh": "俄方：乌军违反420次"
+      },
+      {
+       "en": "Each side counts only the other's actions",
+       "zh": "双方都只统计对方的行为"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e3f2",
+   "event": "e3",
+   "part": "sources",
+   "head": {
+    "en": "Coverage: mostly European outlets",
+    "zh": "欧洲媒体报道最多"
+   },
+   "en": [
+    "We counted 110 reports from 76 outlets, 47 of them European."
+   ],
+   "zh": [
+    "我们统计到76家媒体的110篇报道，47家来自欧洲。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e3",
+     "chart": "sources"
+    }
+   ]
+  },
+  {
+   "id": "e3f3",
+   "event": "e3",
+   "part": "causes",
+   "head": {
+    "en": "A deal on prisoners, not on land",
+    "zh": "换俘谈成，领土谈不拢"
+   },
+   "en": [
+    "US-mediated talks in November agreed on the swap.",
+    "They stalled over the eastern Donbas region, which Moscow wants in full, and both sides kept striking."
+   ],
+   "zh": [
+    "去年11月，美国斡旋的会谈谈成了换俘。",
+    "但莫斯科要求得到整个顿巴斯，领土谈不拢，双方打击也没停。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e3a13"
+    },
+    {
+     "type": "clip",
+     "asset": "e3a01",
+     "from": 5.2
+    }
+   ]
+  },
+  {
+   "id": "e3f4",
+   "event": "e3",
+   "part": "view",
+   "head": {
+    "en": "Our view: a substitute for a ceasefire",
+    "zh": "观点：以短停代替真停火"
+   },
+   "en": [
+    "Our view: Moscow offers Washington truces and swaps instead of a real ceasefire.",
+    "Kyiv says it proposed one unbroken truce; Reuters reports the Kremlin refused, but Putin says no proposal arrived."
+   ],
+   "zh": [
+    "我们认为，莫斯科交给华盛顿的是短停和换俘，不是真正的停火。",
+    "基辅说曾提议连续停火；据路透社报道，俄方拒绝了，普京则说没收到提议。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e3a04",
+     "from": 219.0
+    },
+    {
+     "type": "image",
+     "asset": "e3a10"
+    }
+   ]
+  },
+  {
+   "id": "e3f5",
+   "event": "e3",
+   "part": "view",
+   "head": {
+    "en": "What happened in April 2026",
+    "zh": "2026年4月的先例"
+   },
+   "en": [
+    "In April 2026, an Easter truce came with a swap; Moscow refused an extension and it lapsed.",
+    "Now Washington is the broker, so refusal costs more.",
+    "Because Moscow can pause heavy strikes yet let earlier truces lapse, this one will probably lapse too."
+   ],
+   "zh": [
+    "2026年4月，复活节停火也伴随换俘，莫斯科不肯延长，停火失效。",
+    "这次由华盛顿斡旋，拒绝的代价更大。",
+    "因为莫斯科停得下重型打击，却任由前几次停火到期，所以这次很可能一样。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e3a13"
+    },
+    {
+     "type": "clip",
+     "asset": "e3a04",
+     "from": 225.0
+    }
+   ]
+  },
+  {
+   "id": "e3f6",
+   "event": "e3",
+   "part": "view",
+   "head": {
+    "en": "The strongest objection",
+    "zh": "最有力的反对意见"
+   },
+   "en": [
+    "The strongest objection: trust must start somewhere, and 3,404 people are home.",
+    "True, but if Moscow wants a settlement, staying quiet costs little."
+   ],
+   "zh": [
+    "最有力的反对意见：信任总要有起点，3404人已经回家。",
+    "有道理，但莫斯科若真想和解，边谈边停火损失不大。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e3a15"
+    }
+   ]
+  },
+  {
+   "id": "e3f7",
+   "event": "e3",
+   "part": "forecast",
+   "head": {
+    "en": "More swaps, no lasting ceasefire yet",
+    "zh": "换俘会继续，停火仍远"
+   },
+   "en": [
+    "Because equal swaps threaten neither side's war aims, another big exchange by 20 January is 80 percent likely.",
+    "An open-ended ceasefire by 30 June: 13 percent; watch positions on Donbas."
+   ],
+   "zh": [
+    "因为对等换俘不损害双方战争目标，所以1月20日前再次大规模换俘概率约80%。",
+    "6月30日前无限期停火概率约13%，看顿巴斯立场是否松动。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Our forecast",
+      "zh": "我们的预测"
+     },
+     "lines": [
+      {
+       "en": "Swap of 300+ per side by 20 January",
+       "zh": "1月20日前每方再换回至少300人",
+       "value": 80
+      },
+      {
+       "en": "Open-ended ceasefire in force by 30 June",
+       "zh": "6月30日前无限期停火生效",
+       "value": 13
+      },
+      {
+       "en": "Watch: any change in positions on Donbas",
+       "zh": "看点：顿巴斯立场是否松动"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e4f1",
+   "event": "e4",
+   "part": "news",
+   "head": {
+    "en": "US puts 15% tariff on refined copper",
+    "zh": "美国对精炼铜征15%关税"
+   },
+   "en": [
+    "The United States now charges a 15% tariff on refined copper imports.",
+    "President Donald Trump's order raises it to 30% in 2028.",
+    "New York copper closed about 10% higher Thursday."
+   ],
+   "zh": [
+    "美国开始对进口精炼铜征收15%的关税。",
+    "总统特朗普签署公告，2028年升至30%。",
+    "周四纽约铜价收盘涨约10%。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e4"
+    },
+    {
+     "type": "image",
+     "asset": "e4a07"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Copper prices, December 31",
+      "zh": "12月31日铜价"
+     },
+     "lines": [
+      {
+       "en": "New York close: up about 10%",
+       "zh": "纽约收盘：涨约10%"
+      },
+      {
+       "en": "New York price: $6.031 a pound",
+       "zh": "纽约报价：每磅6.031美元"
+      },
+      {
+       "en": "London, Shanghai: up as much as 9%, then eased",
+       "zh": "伦敦、上海：最多涨约9%后回落"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e4f2",
+   "event": "e4",
+   "part": "causes",
+   "head": {
+    "en": "Traders stockpiled ahead of the tariff",
+    "zh": "关税未到，囤货先行"
+   },
+   "en": [
+    "Trump floated this timetable in July 2025, so traders rushed copper in.",
+    "Research firm CRU estimates US stocks equal about a year's use."
+   ],
+   "zh": [
+    "特朗普2025年7月曾公布备选时间表，贸易商抢运铜入境。",
+    "研究机构CRU估计，美国存铜约够用一年。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e4a05"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Refined copper in the US",
+      "zh": "美国的精炼铜"
+     },
+     "lines": [
+      {
+       "en": "Stocks now: about 1.7m tonnes (CRU)",
+       "zh": "现有库存：约170万吨（CRU）"
+      },
+      {
+       "en": "Made at home in 2025: about 850,000 tonnes",
+       "zh": "2025年本土产量：约85万吨"
+      },
+      {
+       "en": "Imported Jan–Oct 2026: record 1.79m tonnes",
+       "zh": "2026年前10月进口：创纪录的179万吨"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e4f3",
+   "event": "e4",
+   "part": "view",
+   "head": {
+    "en": "Our view: a lock, not a builder",
+    "zh": "观点：锁得住铜，建不起厂"
+   },
+   "en": [
+    "Our view: this year the tariff will lock in hoarded copper, not build refineries.",
+    "The March 2018 aluminum tariff restarted idle plants, but output fell back by 2023.",
+    "Copper has few idle plants."
+   ],
+   "zh": [
+    "我们认为，今年这项关税只会锁住囤下的铜，建不起精炼厂。",
+    "2018年3月美国对铝加税，闲置工厂一度复产，2023年产量又几乎跌回原点。",
+    "铜业几乎没有闲置工厂。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e4a03"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "US aluminum output after the 2018 tariff",
+      "zh": "2018年关税后的美国铝产量"
+     },
+     "lines": [
+      {
+       "en": "2017: 741,000 tonnes",
+       "zh": "2017年：74.1万吨"
+      },
+      {
+       "en": "2019: about 1.09m tonnes",
+       "zh": "2019年：约109万吨"
+      },
+      {
+       "en": "2023: about 750,000 tonnes",
+       "zh": "2023年：约75万吨"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e4f4",
+   "event": "e4",
+   "part": "view",
+   "head": {
+    "en": "Why hoarding beats building",
+    "zh": "为什么囤铜比建厂划算"
+   },
+   "en": [
+    "Because smelters take six to ten years and Trump's tariff doubles in one, hoarding beats building."
+   ],
+   "zh": [
+    "因为建冶炼厂要6到10年，特朗普的税率一年后翻倍，所以囤铜比建厂划算。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e4a06"
+    }
+   ]
+  },
+  {
+   "id": "e4f5",
+   "event": "e4",
+   "part": "view",
+   "head": {
+    "en": "The strongest objection",
+    "zh": "最有力的反对意见"
+   },
+   "en": [
+    "Supporters say lasting tariffs bring investment.",
+    "But Oklahoma's planned aluminum smelter targets first metal in late 2029."
+   ],
+   "zh": [
+    "支持者说，长期高关税能引来投资。",
+    "但俄克拉何马州拟建的铝厂，2029年底才计划出铝。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Can tariffs build smelters?",
+      "zh": "关税能建起冶炼厂吗？"
+     },
+     "lines": [
+      {
+       "en": "For: South Carolina aluminum plant at full output",
+       "zh": "支持：南卡罗来纳铝厂已恢复满产"
+      },
+      {
+       "en": "For: metal held at home adds security",
+       "zh": "支持：铜留在国内更安全"
+      },
+      {
+       "en": "Our reply: new plants come after the 30% rate",
+       "zh": "回应：新厂赶不上30%税率生效"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e4f6",
+   "event": "e4",
+   "part": "forecast",
+   "head": {
+    "en": "Watch the New York–London gap",
+    "zh": "盯住纽约与伦敦的价差"
+   },
+   "en": [
+    "Factories can use stocks first, so we see an 80% chance New York's premium over London is under 15% on March 31.",
+    "At 15%, they pay the full tax."
+   ],
+   "zh": [
+    "工厂可先用库存，所以3月31日纽约铜价比伦敦高出不到15%的概率约80%。",
+    "溢价到15%，关税全由工厂承担。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Our forecast",
+      "zh": "我们的预测"
+     },
+     "lines": [
+      {
+       "en": "New York premium under 15% on March 31",
+       "zh": "3月31日纽约溢价低于15%",
+       "value": 80
+      },
+      {
+       "en": "Relief for Chile, Peru, Canada or Mexico in 2027",
+       "zh": "年内智利、秘鲁、加拿大、墨西哥至少一国获减免",
+       "value": 45
+      },
+      {
+       "en": "Firm restart of Arizona's Hayden smelter in 2027",
+       "zh": "年内确定重启海登铜冶炼厂",
+       "value": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e5f1",
+   "event": "e5",
+   "part": "news",
+   "head": {
+    "en": "Israel's April 15 deadline on Hamas",
+    "zh": "以色列限期解除哈马斯武装"
+   },
+   "en": [
+    "Israel has given the US-led Board of Peace until April 15 to disarm Hamas.",
+    "Defence Minister Avigdor Liberman says Israel then has \"a free hand\", without promising immediate invasion."
+   ],
+   "zh": [
+    "以色列限美国主导的和平委员会4月15日前解除哈马斯武装。",
+    "防长利伯曼说，此后“可以放手行动”，但不等于立即进攻。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e5"
+    },
+    {
+     "type": "clip",
+     "asset": "e5a08",
+     "from": 53.0
+    }
+   ]
+  },
+  {
+   "id": "e5f2",
+   "event": "e5",
+   "part": "causes",
+   "head": {
+    "en": "Neither side will move first",
+    "zh": "双方都不肯先走一步"
+   },
+   "en": [
+    "Hamas's 2023 attack started the war; a truce followed in 2025.",
+    "Hamas wants withdrawal alongside disarmament; Israel wants weapons first."
+   ],
+   "zh": [
+    "2023年哈马斯袭击引发战争，2025年停火。",
+    "哈马斯要求边撤军边缴械，以色列要求先缴械。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e5a10"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Who moves first?",
+      "zh": "谁先走一步？"
+     },
+     "lines": [
+      {
+       "en": "Hamas: disarm as Israel withdraws",
+       "zh": "哈马斯：边撤军边缴械"
+      },
+      {
+       "en": "Israel: weapons first, then withdrawal",
+       "zh": "以色列：先缴械，再谈撤军"
+      },
+      {
+       "en": "Roadmap: linked in phases, timetable not set",
+       "zh": "路线图：分阶段挂钩，时间表未定"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e5f3",
+   "event": "e5",
+   "part": "view",
+   "head": {
+    "en": "Our view: a permit, not D-Day",
+    "zh": "观点：是许可证，不是开战日"
+   },
+   "en": [
+    "Our view: April 15 is a permit, not D-Day.",
+    "In April 2026, Hamas missed a deadline just to accept a plan.",
+    "Israel launched no full offensive, but kept expanding its zone.",
+    "Now Hamas must actually disarm."
+   ],
+   "zh": [
+    "我们认为，4月15日是许可证，不是开战日。",
+    "2026年4月的期限只要求接受方案，哈马斯拒绝了。",
+    "以色列没有全面进攻，而是继续扩大控制区。",
+    "这次要真缴械，难得多。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e5a03",
+     "from": 0.0
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "The April 2026 deadline",
+      "zh": "2026年4月那次期限"
+     },
+     "lines": [
+      {
+       "en": "April 14: date to accept a plan; Hamas refused",
+       "zh": "4月14日：接受方案的期限，哈马斯拒绝"
+      },
+      {
+       "en": "No full Israeli offensive followed",
+       "zh": "以色列没有发动全面进攻"
+      },
+      {
+       "en": "Israeli zone: 53% at truce; Netanyahu: 60% in May, goal 70%",
+       "zh": "停火时占53%；内塔尼亚胡5月称60%，令扩至70%"
+      },
+      {
+       "en": "This time: actual disarmament, not just a yes",
+       "zh": "这次：要真缴械，不只是点头"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e5f4",
+   "event": "e5",
+   "part": "view",
+   "head": {
+    "en": "Why the date will probably slip",
+    "zh": "期限为什么多半会落空"
+   },
+   "en": [
+    "Because the Palestinian committee storing weapons still awaits Israel's entry permit, the deadline will probably fail, freeing Israel to act.",
+    "The strongest objection: only pressure moves Hamas.",
+    "But threats work only if compliance is possible."
+   ],
+   "zh": [
+    "因为保管武器的巴勒斯坦委员会还在等以色列放行，所以期限多半落空，以方就能放手。",
+    "最强的反对意见：只有压力能推动哈马斯。",
+    "但威胁要奏效，对方得来得及照办。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Our view: the timing does not add up",
+      "zh": "观点：时间算不过来"
+     },
+     "lines": [
+      {
+       "en": "Board's spring 2026 plan: eight months",
+       "zh": "委员会2026年春方案：八个月"
+      },
+      {
+       "en": "December 31 to April 15: 105 days",
+       "zh": "12月31日到4月15日：105天"
+      },
+      {
+       "en": "Weapons committee: not let in as of late December",
+       "zh": "保管武器的委员会：12月下旬仍未获准进入"
+      }
+     ]
+    },
+    {
+     "type": "clip",
+     "asset": "e5a03",
+     "from": 8.5
+    }
+   ]
+  },
+  {
+   "id": "e5f5",
+   "event": "e5",
+   "part": "forecast",
+   "head": {
+    "en": "Forecast: step by step, not all-out war",
+    "zh": "预测：步步推进多于全面开战"
+   },
+   "en": [
+    "Ynet reports an Israeli troop shortage, so we expect gradual advances.",
+    "We put a major offensive by May 31 at 30%.",
+    "Watch whether foreign troops arrive in February."
+   ],
+   "zh": [
+    "据以媒Ynet报道，以军缺兵，更可能步步推进。",
+    "我们估计，5月底前大举进攻的概率约30%。",
+    "接下来看外国部队2月能否进驻。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Our forecast",
+      "zh": "我们的预测"
+     },
+     "lines": [
+      {
+       "en": "Confirmed Hamas arms handover by April 15",
+       "zh": "4月15日前确认有武器移交",
+       "value": 15
+      },
+      {
+       "en": "Large Israeli ground offensive by May 31",
+       "zh": "5月31日前以军大规模地面攻势",
+       "value": 30
+      },
+      {
+       "en": "Watch: foreign troops in Rafah in February",
+       "zh": "关注：外国部队2月能否到拉法"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "asset": "e5a10"
+    }
+   ]
+  },
+  {
+   "id": "e6f1",
+   "event": "e6",
+   "part": "news",
+   "head": {
+    "en": "Drones hit a hotel in eastern Sudan",
+    "zh": "苏丹东部酒店遭无人机袭击"
+   },
+   "en": [
+    "Drones hit a hotel in Gedaref, Sudan, killing three civilians, including an Al Jazeera cameraman, the Sudan Doctors Network says.",
+    "Sudan says they came from Ethiopia, an unverified claim."
+   ],
+   "zh": [
+    "苏丹医生网络称，无人机袭击加达里夫市一酒店，三名平民死亡，含半岛电视台摄像师。",
+    "苏丹称其来自埃塞俄比亚，未获证实。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e6"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Where did the drones take off?",
+      "zh": "无人机从哪里起飞？"
+     },
+     "lines": [
+      {
+       "en": "Sudan: from Ethiopian territory",
+       "zh": "苏丹：从埃塞俄比亚境内"
+      },
+      {
+       "en": "Ethiopia: has denied such use of its land",
+       "zh": "埃塞：此前否认领土被利用"
+      },
+      {
+       "en": "Independent finding: none so far",
+       "zh": "独立调查结论：目前没有"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e6f2",
+   "event": "e6",
+   "part": "causes",
+   "head": {
+    "en": "Sudan's government · Khartoum, 2012",
+    "zh": "苏丹政府表态·喀土穆，2012年"
+   },
+   "en": [
+    "Sudan's government, fighting the paramilitary Rapid Support Forces since 2023, says Ethiopia hosts them.",
+    "On December 27 it branded Ethiopia an \"aggressor state\"."
+   ],
+   "zh": [
+    "苏丹政府2023年起与准军事组织“快速支援部队”交战，称埃塞收留对方。",
+    "12月27日，它把埃塞定为“侵略国”。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e6a02",
+     "from": 36.0
+    }
+   ]
+  },
+  {
+   "id": "e6f3",
+   "event": "e6",
+   "part": "causes",
+   "head": {
+    "en": "Ethiopia's past denials · Addis Ababa, archive",
+    "zh": "埃塞曾否认·亚的斯亚贝巴旧影"
+   },
+   "en": [
+    "Ethiopia has denied letting attackers use its land."
+   ],
+   "zh": [
+    "埃塞多次否认领土被用来发动袭击。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e6a04",
+     "from": 18.0
+    }
+   ]
+  },
+  {
+   "id": "e6f4",
+   "event": "e6",
+   "part": "view",
+   "head": {
+    "en": "Our view: doubt keeps this war cheap",
+    "zh": "观点：查不清，代价就低"
+   },
+   "en": [
+    "Our view: the unproven launch site keeps this war cheap.",
+    "Condemnation without proof costs little; civilians pay."
+   ],
+   "zh": [
+    "我们认为，起飞地点查不清，仗才打得便宜。",
+    "没有实证，谴责代价小，苦的是平民。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Enough to suspect, not enough to prove",
+      "zh": "足以怀疑，不足以定论"
+     },
+     "lines": [
+      {
+       "en": "Yale lab, April: base images consistent with RSF aid",
+       "zh": "耶鲁实验室4月：基地卫星图与援助相符"
+      },
+      {
+       "en": "UN mission, Sept: no finding that Ethiopia armed RSF",
+       "zh": "联合国调查团9月：未认定埃塞提供武器"
+      },
+      {
+       "en": "Condemned, but no sanctions in reports we read",
+       "zh": "已遭谴责，我们查到的报道未提制裁"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e6f5",
+   "event": "e6",
+   "part": "view",
+   "head": {
+    "en": "Same label in May 2025: ties cut, no war",
+    "zh": "2025年5月：断交未开战"
+   },
+   "en": [
+    "In May 2025, drones hit Port Sudan; Sudan branded the United Arab Emirates an aggressor, but no war followed.",
+    "Ethiopia shares a border, so escalation is easier.",
+    "Because both armies are overstretched, deniable strikes will probably continue."
+   ],
+   "zh": [
+    "2025年5月苏丹港遭无人机袭击，苏丹称阿联酋“侵略国”，未开战。",
+    "埃塞与苏丹接壤，更易升级。",
+    "因为两军困于内战，所以可否认的袭击很可能继续。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "May 2025: the same label",
+      "zh": "2025年5月：同样的定性"
+     },
+     "lines": [
+      {
+       "en": "Port Sudan: three days of drone strikes",
+       "zh": "苏丹港：连续三天遭无人机袭击"
+      },
+      {
+       "en": "Sudan: calls UAE an aggressor state, cuts ties",
+       "zh": "苏丹：称阿联酋“侵略国”并断交"
+      },
+      {
+       "en": "UAE: denies backing the Rapid Support Forces",
+       "zh": "阿联酋：否认支持“快速支援部队”"
+      },
+      {
+       "en": "Result: no war between the two states",
+       "zh": "结果：两国没有开战"
+      }
+     ]
+    },
+    {
+     "type": "map",
+     "event": "e6"
+    }
+   ]
+  },
+  {
+   "id": "e6f6",
+   "event": "e6",
+   "part": "view",
+   "head": {
+    "en": "The strongest objection",
+    "zh": "最有力的反对意见"
+   },
+   "en": [
+    "Critics say doubt shields Ethiopia, which the Arab League condemned.",
+    "But condemnation isn't investigation."
+   ],
+   "zh": [
+    "反对者说，阿拉伯国家联盟已谴责埃塞，存疑是袒护。",
+    "但谴责不等于调查。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Is the case already clear?",
+      "zh": "事实已经够清楚了吗？"
+     },
+     "lines": [
+      {
+       "en": "Arab League: condemned Ethiopia unanimously",
+       "zh": "阿盟：一致谴责埃塞俄比亚"
+      },
+      {
+       "en": "Britain: offensive comes from Ethiopian soil",
+       "zh": "英国：攻势来自埃塞境内"
+      },
+      {
+       "en": "Still missing: who launched these drones, and where",
+       "zh": "仍缺：这几架由谁、从哪里放飞"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e6f7",
+   "event": "e6",
+   "part": "forecast",
+   "head": {
+    "en": "Most likely: an undeclared war",
+    "zh": "最可能：不宣而战"
+   },
+   "en": [
+    "Open war is costly, so no declaration or admitted invasion by June 30 is 75 percent likely.",
+    "Watch whether the leaders meet."
+   ],
+   "zh": [
+    "因为公开战争代价太高，所以6月底前不宣战、不认入侵的概率约75%。",
+    "看两国领导人是否会面。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "What we expect",
+      "zh": "我们的预测"
+     },
+     "lines": [
+      {
+       "en": "No declared war or admitted invasion by June 30",
+       "zh": "6月30日前不宣战、不认入侵",
+       "value": 75
+      },
+      {
+       "en": "Gallabat-Metema crossing still shut on Feb 28",
+       "zh": "2月28日边境口岸仍关闭",
+       "value": 78
+      },
+      {
+       "en": "20,000+ newly displaced in Gedaref by Feb 28",
+       "zh": "2月底前加达里夫新增流离者超2万",
+       "value": 85
+      },
+      {
+       "en": "UN Security Council names Ethiopian soil by Mar 31",
+       "zh": "3月底前安理会认定袭击来自埃塞",
+       "value": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e7f1",
+   "event": "e7",
+   "part": "news",
+   "head": {
+    "en": "Anthropic says attacks failed to breach it",
+    "zh": "Anthropic称未被攻破"
+   },
+   "en": [
+    "AI company Anthropic says this week's cyberattacks did not breach it, though its chief executive admits luck can matter.",
+    "No code, models or customer data appear affected, Reuters reports, citing one unnamed source."
+   ],
+   "zh": [
+    "AI公司Anthropic称未被本周网络攻击攻破，但首席执行官承认运气重要。",
+    "路透社援引一名匿名人士称，代码、模型和客户数据未见受影响。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e7"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "What is known, and what is not",
+      "zh": "已知和未知"
+     },
+     "lines": [
+      {
+       "en": "Anthropic: not compromised by this week's attacks",
+       "zh": "Anthropic：本周攻击中未被攻破"
+      },
+      {
+       "en": "Reuters, one source: no sign data or models affected",
+       "zh": "路透社单一信源：无数据受影响迹象"
+      },
+      {
+       "en": "Not disclosed: number, dates, targets, suspect",
+       "zh": "未公布：次数、日期、目标、嫌疑人"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e7f2",
+   "event": "e7",
+   "part": "causes",
+   "head": {
+    "en": "It follows a code theft at Google",
+    "zh": "此前谷歌模型代码被盗"
+   },
+   "en": [
+    "On December 29, Google disclosed that an intruder had copied code from two Gemini models.",
+    "Anthropic promises to put security first, even if that slows its models."
+   ],
+   "zh": [
+    "12月29日，谷歌称两个Gemini模型的代码遭入侵者复制。",
+    "Anthropic承诺安全优先，哪怕放慢研发。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "The Google break-in",
+      "zh": "谷歌遭入侵事件"
+     },
+     "lines": [
+      {
+       "en": "Dec 24–25: intruder enters a cloud test environment",
+       "zh": "12月24至25日：云测试环境被侵入"
+      },
+      {
+       "en": "Copied: code from Gemini 4 Hydrogen and Carbon",
+       "zh": "被复制：两个Gemini 4模型的代码"
+      },
+      {
+       "en": "Google has not said if model weights were taken",
+       "zh": "谷歌未说明模型权重是否被盗"
+      },
+      {
+       "en": "Same attacker? Reuters could not establish it",
+       "zh": "是否同一攻击者：路透社未能确定"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Anthropic's promise for 2027",
+      "zh": "Anthropic的2027年承诺"
+     },
+     "lines": [
+      {
+       "en": "Security first, \"even if it slows down model development\"",
+       "zh": "安全第一，“即使这会放慢模型研发”"
+      },
+      {
+       "en": "Wants the whole industry to act \"in tandem\"",
+       "zh": "呼吁整个行业“同步”行动"
+      },
+      {
+       "en": "Next main training run: January 2027 at the earliest",
+       "zh": "下一代预训练：最早2027年1月"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e7f3",
+   "event": "e7",
+   "part": "view",
+   "head": {
+    "en": "Our view: weeks, not a lasting slowdown",
+    "zh": "观点：只能慢几周"
+   },
+   "en": [
+    "Our view: that promise will buy weeks, not a lasting slowdown.",
+    "In early 2002, Microsoft paused Windows development for about two months over security; its customers had few alternatives.",
+    "Because Anthropic's rivals are close, it will probably start its next big training run within months."
+   ],
+   "zh": [
+    "我们认为，这只能换来几周推迟，而非持久减速。",
+    "2002年初，微软为安全暂停Windows开发约两个月，当时客户少有选择。",
+    "因为对手紧追，所以Anthropic很可能几个月内启动下次大训练。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Our view: slowing down alone does not pay",
+      "zh": "观点：单独放慢会吃亏"
+     },
+     "lines": [
+      {
+       "en": "Customers can see a late product",
+       "zh": "客户看得见产品迟到"
+      },
+      {
+       "en": "They cannot see good security",
+       "zh": "却看不见好的安全措施"
+      },
+      {
+       "en": "Feb 2026: Anthropic dropped an earlier safety pledge",
+       "zh": "2026年2月：它放弃过一项安全承诺"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Security first: then and now",
+      "zh": "安全优先：当年与现在"
+     },
+     "lines": [
+      {
+       "en": "Microsoft, 2002: dominant in desktop software",
+       "zh": "2002年微软：主导桌面软件市场"
+      },
+      {
+       "en": "Analyst: drive caused most of a 16–18 month delay",
+       "zh": "分析师：产品推迟16至18个月主要因此"
+      },
+      {
+       "en": "Anthropic now: Google and OpenAI close behind",
+       "zh": "如今Anthropic：谷歌、OpenAI紧跟"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e7f4",
+   "event": "e7",
+   "part": "view",
+   "head": {
+    "en": "Our view: self-interest is not enough",
+    "zh": "观点：光靠自身利益不够"
+   },
+   "en": [
+    "The strongest objection: self-interest will keep the company secure.",
+    "Perhaps, but it cannot restrain rivals.",
+    "Disclosure: an Anthropic AI wrote this commentary."
+   ],
+   "zh": [
+    "最有力的反对意见：公司出于自利会守好安全。",
+    "也许，但约束不了对手。",
+    "利益说明：评论由Anthropic的AI写成。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "The objection, and our answer",
+      "zh": "反对意见与我们的回应"
+     },
+     "lines": [
+      {
+       "en": "Objection: theft would destroy the value of its work",
+       "zh": "反对：模型被盗会毁掉自身价值"
+      },
+      {
+       "en": "Objection: EU law already requires incident reports",
+       "zh": "反对：欧盟已要求报告严重事件"
+      },
+      {
+       "en": "Answer: those reports do not reach the public",
+       "zh": "回应：这些报告公众看不到"
+      },
+      {
+       "en": "Disclosure: written by an AI made by Anthropic",
+       "zh": "利益说明：由Anthropic的AI撰写"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e7f5",
+   "event": "e7",
+   "part": "forecast",
+   "head": {
+    "en": "Forecast: a binding US law is unlikely in 2027",
+    "zh": "预测：2027年难以立法"
+   },
+   "en": [
+    "Congress moves slowly, so we give a binding US AI security law by end-2027 a 20% chance.",
+    "Watch the February 9 House hearing."
+   ],
+   "zh": [
+    "国会行动慢，所以2027年底前美国通过AI安全法的概率约20%。",
+    "请看2月9日听证会。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Our forecasts",
+      "zh": "我们的预测"
+     },
+     "lines": [
+      {
+       "en": "US AI security or theft-report law by end-2027",
+       "zh": "2027年底前美国出台AI安全法律",
+       "value": 20
+      },
+      {
+       "en": "Another major AI firm confirms theft by June 30",
+       "zh": "6月底前又有主要AI公司承认失窃",
+       "value": 35
+      },
+      {
+       "en": "Google says by March 31 if weights were copied",
+       "zh": "3月底前谷歌说明权重是否被复制",
+       "value": 40
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e8f1",
+   "event": "e8",
+   "part": "news",
+   "head": {
+    "en": "Pakistan: 23 soldiers killed in two provinces",
+    "zh": "巴基斯坦两省交火23名士兵死亡"
+   },
+   "en": [
+    "Pakistan's military says clashes in two provinces killed 23 soldiers and 45 militants.",
+    "Eighteen soldiers died at a border post near Noshki, Balochistan, attacked with armed drones."
+   ],
+   "zh": [
+    "巴基斯坦军方称，两省交火致23名士兵、45名武装人员死亡。",
+    "俾路支省努什基附近哨所遭武装无人机袭击，18名士兵死亡。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e8"
+    }
+   ]
+  },
+  {
+   "id": "e8f2",
+   "event": "e8",
+   "part": "causes",
+   "head": {
+    "en": "Two provinces, two different conflicts",
+    "zh": "两省，两场不同的冲突"
+   },
+   "en": [
+    "Baloch armed groups want autonomy or independence, and more mineral revenue.",
+    "In the other province, Khyber Pakhtunkhwa, the main militants are the Pakistani Taliban."
+   ],
+   "zh": [
+    "俾路支武装要自治或独立，也要矿产收益。",
+    "另一省开伯尔-普赫图赫瓦则以巴基斯坦塔利班为主。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "What each side says",
+      "zh": "各方说法"
+     },
+     "lines": [
+      {
+       "en": "Military's death tolls: not independently verified",
+       "zh": "军方公布的死亡人数：未获独立核实"
+      },
+      {
+       "en": "Army: 5 soldiers, 22 militants died in Khyber Pakhtunkhwa",
+       "zh": "军方：5名士兵、22名武装人员死于开伯尔-普赫图赫瓦"
+      },
+      {
+       "en": "Baloch Liberation Army: hit two army positions (AFP)",
+       "zh": "“俾路支解放军”：袭击两处阵地（法新社）"
+      },
+      {
+       "en": "Islamabad blames India and Kabul; both deny it",
+       "zh": "巴方指责印度和喀布尔，两者均否认"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e8f3",
+   "event": "e8",
+   "part": "view",
+   "head": {
+    "en": "Our view: the wrong scorecard",
+    "zh": "观点：巴基斯坦记错了分"
+   },
+   "en": [
+    "Our view: kill counts mislead.",
+    "In February 2022, Noshki's army camp was attacked; the military soon declared operations complete.",
+    "Yet the Pakistan Institute for Conflict and Security Studies counted 293 Balochistan attacks in 2024, 755 in 2026."
+   ],
+   "zh": [
+    "我们认为，击毙人数会误导人。",
+    "2022年2月努什基军营遇袭，三天后军方宣布行动结束。",
+    "但巴基斯坦冲突与安全研究所称，该省袭击2024年293起，2026年755起。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e8"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Militant attacks in Balochistan per year",
+      "zh": "俾路支省每年武装袭击"
+     },
+     "lines": [
+      {
+       "en": "2023: 170",
+       "zh": "2023年：170起"
+      },
+      {
+       "en": "2024: 293",
+       "zh": "2024年：293起"
+      },
+      {
+       "en": "2025: 310",
+       "zh": "2025年：310起"
+      },
+      {
+       "en": "2026: 755, up 144% (government says up 52%)",
+       "zh": "2026年：755起，增144%（政府称52%）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e8f4",
+   "event": "e8",
+   "part": "view",
+   "head": {
+    "en": "Our view: losses are being replaced",
+    "zh": "观点：损失很可能补上了"
+   },
+   "en": [
+    "Attackers now have cheap drones.",
+    "Because militant deaths and attacks both rose, losses are probably being replaced.",
+    "The strongest objection: pressure works; attacks fell from September's 132 to November's 47.",
+    "Still, that outpaces 2025."
+   ],
+   "zh": [
+    "如今袭击者有廉价无人机。",
+    "因为打死更多、袭击也更多，所以兵源很可能没断。",
+    "最有力的反对意见：施压有效，9月132起，11月47起。",
+    "但仍快于2025年。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e8a06",
+     "from": 28.4
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Our view: more killed, yet more attacks",
+      "zh": "观点：打死更多，袭击也更多"
+     },
+     "lines": [
+      {
+       "en": "Militant deaths there, 2025 to 2026: 415 to 1,499",
+       "zh": "该省武装人员死亡：415人增至1499人"
+      },
+      {
+       "en": "Attacks there, 2025 to 2026: 310 to 755",
+       "zh": "该省袭击：310起增至755起"
+      },
+      {
+       "en": "November's pace over a full year: about 564",
+       "zh": "按11月速度推算全年：约564起"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "asset": "e8a12"
+    }
+   ]
+  },
+  {
+   "id": "e8f5",
+   "event": "e8",
+   "part": "forecast",
+   "head": {
+    "en": "Forecast: attacks stay high",
+    "zh": "预测：袭击仍将居高不下"
+   },
+   "en": [
+    "Without legal guarantees and talks, recruitment will probably continue.",
+    "We see a 68% chance attacks reach 2025's total, 310, by July.",
+    "Watch whether surrender offers gain legal force."
+   ],
+   "zh": [
+    "没有法律保障和谈判，兵源恐怕难断。",
+    "上半年袭击追平2025全年310起的概率约68%。",
+    "关键看缴械承诺有无法律效力。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Our forecast",
+      "zh": "我们的预测"
+     },
+     "lines": [
+      {
+       "en": "310+ attacks in Balochistan, January–June 2027",
+       "zh": "2027年上半年俾路支省袭击至少310起",
+       "value": 68
+      },
+      {
+       "en": "Another deadly drone attack on forces there by March 31",
+       "zh": "3月底前该省再有军警死于无人机袭击",
+       "value": 75
+      },
+      {
+       "en": "New Pakistani strike in Afghanistan by February 15",
+       "zh": "2月15日前巴方再打击阿富汗境内",
+       "value": 88
+      },
+      {
+       "en": "Watch: legal force for surrender offers",
+       "zh": "关注：缴械承诺能否有法律效力"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e9f1",
+   "event": "e9",
+   "part": "news",
+   "head": {
+    "en": "Avalanche buries a village in Kashmir",
+    "zh": "克什米尔一村庄被雪崩掩埋"
+   },
+   "en": [
+    "An avalanche buried Gund Gul Sheikh, a village in Indian-administered Kashmir.",
+    "Police count 31 bodies and 25 missing; a federal minister estimates over 65 dead.",
+    "It probably struck December 27, but word took days."
+   ],
+   "zh": [
+    "印控克什米尔的贡德古尔谢赫村被雪崩掩埋。",
+    "警方称找到31具遗体，25人失踪；一名联邦部长估计死者超65人。",
+    "很可能发生在12月27日，数日后外界才知。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e9"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "The toll: accounts differ",
+      "zh": "死亡人数：说法不一"
+     },
+     "lines": [
+      {
+       "en": "Police: 31 bodies found, 25 missing",
+       "zh": "警方：找到31具遗体，25人失踪"
+      },
+      {
+       "en": "Minister Jitendra Singh: over 65 dead (estimate)",
+       "zh": "部长吉滕德拉·辛格：超过65人（估计）"
+      },
+      {
+       "en": "Chief Minister Omar Abdullah: around 60 (estimate)",
+       "zh": "首席部长阿卜杜拉：约60人（估计）"
+      },
+      {
+       "en": "One child rescued alive",
+       "zh": "一名儿童获救生还"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e9f2",
+   "event": "e9",
+   "part": "causes",
+   "head": {
+    "en": "Heavy snow, and a slope without barriers",
+    "zh": "大雪，和没有屏障的山坡"
+   },
+   "en": [
+    "Heavy snow loaded slopes, cutting roads and phones.",
+    "World Today Journal, citing Kashmir Times, reports villagers saying forest rules blocked avalanche barriers."
+   ],
+   "zh": [
+    "大雪压满山坡，切断道路和通信。",
+    "《今日世界杂志》转述《克什米尔时报》：村民称屏障因林地规定无法修建。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e9a01"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Why was there no barrier?",
+      "zh": "为什么没有屏障？"
+     },
+     "lines": [
+      {
+       "en": "Former village head: money sanctioned two or three times",
+       "zh": "前村长：经费曾两三次获批"
+      },
+      {
+       "en": "Former village head: work blocked, slope is forest land",
+       "zh": "前村长：山坡属林地，无法动工"
+      },
+      {
+       "en": "Forest Department: we found no reply",
+       "zh": "林业部门：未查到回应"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e9f3",
+   "event": "e9",
+   "part": "view",
+   "head": {
+    "en": "Our view: it failed before the snow slid",
+    "zh": "观点：失误在雪崩之前"
+   },
+   "en": [
+    "Our view: the main failure came before the avalanche.",
+    "Because villagers had reportedly flagged the slope a month earlier, the danger was foreseeable."
+   ],
+   "zh": [
+    "我们认为，主要失误在雪崩之前。",
+    "因为村民据称一个月前就指出险坡，所以危险可预见。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Our view: the danger was foreseeable",
+      "zh": "观点：危险可以预见"
+     },
+     "lines": [
+      {
+       "en": "A month before: villagers reportedly flagged the slope",
+       "zh": "约一个月前：村民据称指出险坡"
+      },
+      {
+       "en": "Dec 26: people moved from two other Gurez danger spots",
+       "zh": "12月26日：古雷兹另两处居民撤离"
+      },
+      {
+       "en": "This village: we found no report of an evacuation",
+       "zh": "这个村：未查到组织撤离的报道"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e9f4",
+   "event": "e9",
+   "part": "view",
+   "head": {
+    "en": "2005: another Kashmir village destroyed",
+    "zh": "2005年：另一个被毁的村庄"
+   },
+   "en": [
+    "In February 2005, an avalanche destroyed Kashmir's Waltengu Nar; 44 families still awaited homes in 2024.",
+    "This village is smaller, but snowbound half the year."
+   ],
+   "zh": [
+    "2005年2月，克什米尔瓦尔滕古纳尔村毁于雪崩，2024年仍有44户等新房。",
+    "这次村子更小，但约半年封雪。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e9a02",
+     "from": 266.0
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Waltengu Nar: some waited nearly 20 years",
+      "zh": "瓦尔滕古纳尔：近20年后仍有人等"
+     },
+     "lines": [
+      {
+       "en": "Families affected: 120",
+       "zh": "受灾家庭：120户"
+      },
+      {
+       "en": "Building of new homes began: 2014",
+       "zh": "新住房动工：2014年"
+      },
+      {
+       "en": "Housed in phase one: 76 (another report says 70)",
+       "zh": "第一期分到房：76户（另一说70户）"
+      },
+      {
+       "en": "Still waiting in November 2024: 44",
+       "zh": "2024年11月仍在等：44户"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e9f5",
+   "event": "e9",
+   "part": "view",
+   "head": {
+    "en": "The strongest objection: too much snow",
+    "zh": "最有力的反对意见：雪太大"
+   },
+   "en": [
+    "The strongest objection: decades' heaviest snow might have beaten any barrier.",
+    "But then families needed moving before winter."
+   ],
+   "zh": [
+    "最有力的反对意见：数十年最大的雪，屏障未必挡得住。",
+    "那就更该入冬前迁走居民。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e9a01"
+    }
+   ]
+  },
+  {
+   "id": "e9f6",
+   "event": "e9",
+   "part": "forecast",
+   "head": {
+    "en": "Forecast: promises fast, homes slow",
+    "zh": "预测：承诺快，新房慢"
+   },
+   "en": [
+    "Because land and permits are slow, expect promises before homes.",
+    "More snow is due: another deadly avalanche by January 10 is 55% likely.",
+    "Watch the forest permit file."
+   ],
+   "zh": [
+    "因为土地和审批慢，所以承诺先到，新房很晚。",
+    "又要下雪，1月10日前再有致命雪崩的概率约55%。",
+    "接下来看林地许可档案。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Our forecast",
+      "zh": "我们的预测"
+     },
+     "lines": [
+      {
+       "en": "New deadly avalanche in J&K or Ladakh, January 2–10",
+       "zh": "1月2日至10日当地再有致命雪崩",
+       "value": 55
+      },
+      {
+       "en": "Relocation, survey or slope money announced by March 31",
+       "zh": "3月底前宣布搬迁、勘查或防护资金",
+       "value": 75
+      },
+      {
+       "en": "Survivors in new permanent homes by end of 2027",
+       "zh": "2027年底前幸存者住进永久新房",
+       "value": 8
+      },
+      {
+       "en": "Watch: is the forest permit file published?",
+       "zh": "关注：林地许可档案是否公开"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e10f1",
+   "event": "e10",
+   "part": "news",
+   "head": {
+    "en": "UN enters 2027 without a permanent leader",
+    "zh": "联合国没有正式秘书长"
+   },
+   "en": [
+    "The United Nations starts 2027 without a permanent leader.",
+    "António Guterres left on 31 December after ten years as secretary-general.",
+    "Guyana's Catherine Pollard is caretaker until 28 February."
+   ],
+   "zh": [
+    "进入2027年，联合国没有正式秘书长。",
+    "古特雷斯做满十年，12月31日卸任。",
+    "圭亚那籍的波拉德任看守秘书长，到2月28日。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e10"
+    },
+    {
+     "type": "clip",
+     "asset": "e10a08",
+     "from": 40.1
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "The caretaker: Catherine Pollard",
+      "zh": "看守秘书长：波拉德"
+     },
+     "lines": [
+      {
+       "en": "In charge from 1 January to 28 February 2027",
+       "zh": "任期：2027年1月1日至2月28日"
+      },
+      {
+       "en": "A UN management chief from Guyana",
+       "zh": "圭亚那籍，联合国管理事务主管"
+      },
+      {
+       "en": "Council: not to be considered for the permanent job",
+       "zh": "安理会：不应考虑由她正式接任"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e10f2",
+   "event": "e10",
+   "part": "causes",
+   "head": {
+    "en": "Blocked candidates, unpaid dues",
+    "zh": "人选被挡，会费被欠"
+   },
+   "en": [
+    "Some veto-holding Security Council members blocked front-runners Rebeca Grynspan and Lana Nusseibeh.",
+    "The Associated Press says Washington owes the UN over four billion dollars."
+   ],
+   "zh": [
+    "联合国安全理事会部分握有否决权的国家，挡住了两名领先者：格林斯潘和努赛贝。",
+    "美联社报道，美国拖欠联合国40多亿美元。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Security Council straw poll, 16 December",
+      "zh": "安理会意向投票，12月16日"
+     },
+     "lines": [
+      {
+       "en": "Grynspan: 10 for, 5 against (2 permanent members)",
+       "zh": "格林斯潘：10票支持，5票反对（常任理事国2票）"
+      },
+      {
+       "en": "Nusseibeh: 8 for, 5 against (1 permanent member)",
+       "zh": "努赛贝：8票支持，5票反对（常任理事国1票）"
+      },
+      {
+       "en": "Reported objectors: US, Russia to Grynspan; UK to Nusseibeh",
+       "zh": "据报道：美俄反对格林斯潘，英国反对努赛贝"
+      },
+      {
+       "en": "Ballots are secret; one report says China, not the UK",
+       "zh": "投票不公开；另一说反对努赛贝的是中国"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "What the United States owes the UN (AP)",
+      "zh": "美国拖欠联合国的钱（美联社）"
+     },
+     "lines": [
+      {
+       "en": "Regular budget: more than $1.3 billion",
+       "zh": "经常预算：13亿多美元"
+      },
+      {
+       "en": "Peacekeeping: $2.9 billion",
+       "zh": "维和费用：29亿美元"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e10f3",
+   "event": "e10",
+   "part": "view",
+   "head": {
+    "en": "Our view: the gap will last longer",
+    "zh": "观点：空缺会拖得更长"
+   },
+   "en": [
+    "Our view: the caretaker deal will prolong the gap Guterres leaves.",
+    "In December 1981, two deadlocked candidates withdrew before the deadline, and Javier Pérez de Cuéllar was chosen within days.",
+    "Now the deadline has passed, and neither front-runner has withdrawn."
+   ],
+   "zh": [
+    "我们认为，看守安排填不上古特雷斯留下的空缺，只会拖长它。",
+    "1981年12月，两名僵持的领先者在期限前退出，几天内选定了佩雷斯·德奎利亚尔。",
+    "这次期限已过，领先者都没退出。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e10a06",
+     "from": 27.6
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "1981 and now",
+      "zh": "1981年与这一次"
+     },
+     "lines": [
+      {
+       "en": "1981: front-runners quit on 3 and 8 December",
+       "zh": "1981年：领先者12月3日、8日退出"
+      },
+      {
+       "en": "1981: compromise candidate chosen on 11 December",
+       "zh": "1981年：12月11日选定折中人选"
+      },
+      {
+       "en": "Now: term over, both front-runners still in",
+       "zh": "这次：任期已满，两人都没退"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e10f4",
+   "event": "e10",
+   "part": "view",
+   "head": {
+    "en": "Our view: waiting costs the blockers little",
+    "zh": "观点：反对的国家等得起"
+   },
+   "en": [
+    "Because a caretaker keeps the office running, blockers lose little by waiting, so they probably will.",
+    "The strongest objection: powers can shift; in November, two stopped opposing Nusseibeh.",
+    "But she remained one vote short."
+   ],
+   "zh": [
+    "因为有人看守，机构照常运转，反对的国家等得起，所以很可能再等。",
+    "最有力的反对意见：大国也会松口，11月有两国不再反对努赛贝。",
+    "但到12月中旬，她仍差一票。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Why waiting costs the blockers little",
+      "zh": "反对的国家为什么等得起"
+     },
+     "lines": [
+      {
+       "en": "Caretaker in charge until 28 February",
+       "zh": "看守秘书长任期到2月28日"
+      },
+      {
+       "en": "2027 regular budget approved on 30 December",
+       "zh": "2027年经常预算12月30日已获批"
+      },
+      {
+       "en": "Field staff down about 25% (International Peace Institute)",
+       "zh": "特派团人员减约25%（国际和平研究所）"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Nusseibeh: movement, but not enough",
+      "zh": "努赛贝：有松动，但还不够"
+     },
+     "lines": [
+      {
+       "en": "20 November: three permanent members opposed",
+       "zh": "11月20日：三个常任理事国反对"
+      },
+      {
+       "en": "30 November: one opposed",
+       "zh": "11月30日：一个反对"
+      },
+      {
+       "en": "16 December: one opposed; 8 votes, 9 needed",
+       "zh": "12月16日：一个反对；得8票，须9票"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e10f5",
+   "event": "e10",
+   "part": "forecast",
+   "head": {
+    "en": "Forecast: the vacancy outlasts February",
+    "zh": "预测：2月底仍无正式人选"
+   },
+   "en": [
+    "So we put the odds of no permanent appointment by 28 February at 80 percent.",
+    "Watch for a front-runner withdrawing."
+   ],
+   "zh": [
+    "所以我们估计，到2月28日仍无正式秘书长的概率是80%。",
+    "接下来看谁先退选。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Our forecast",
+      "zh": "我们的预测"
+     },
+     "lines": [
+      {
+       "en": "No permanent chief appointed by 28 February",
+       "zh": "到2月28日仍未任命正式秘书长",
+       "value": 80
+      },
+      {
+       "en": "By end of 2027: a third person is appointed",
+       "zh": "到2027年底：第三人获正式任命",
+       "value": 50
+      },
+      {
+       "en": "Watch: does Grynspan or Nusseibeh withdraw?",
+       "zh": "关注：格林斯潘或努赛贝是否退选"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": {
+    "en": "How the stories connect",
+    "zh": "几件大事怎样相连"
+   },
+   "en": [
+    "The United States and President Trump sit at the centre: both connect the Iran, Cuba and copper tariff stories.",
+    "Where a line crosses another dot, that is no link.",
+    "Israel links Iran to Gaza; in our data the other six share no main actor with these, although Washington also brokered the Ukraine truce.",
+    "Links mean being named in the coverage, not cause and effect."
+   ],
+   "zh": [
+    "处在中心的是美国和特朗普：伊朗、古巴和铜关税三件大事都与两者相连。",
+    "线条穿过别的圆点，不表示两者有关。",
+    "以色列连起伊朗和加沙；数据中另外六件与它们没有共同的主要角色，不过俄乌停火也由美国斡旋。",
+    "相连只表示报道提到了谁，不表示因果关系。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "chart": "network"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Which stories share main actors",
+      "zh": "哪些大事有共同的主要角色"
+     },
+     "lines": [
+      {
+       "en": "US and Trump: Iran, Cuba, copper tariff",
+       "zh": "美国和特朗普：伊朗、古巴、铜关税"
+      },
+      {
+       "en": "Israel: Iran, Gaza deadline",
+       "zh": "以色列：伊朗、加沙缴械期限"
+      },
+      {
+       "en": "None shared: Ukraine truce, Sudan drone, AI security",
+       "zh": "无共同角色：俄乌停火、苏丹、AI安全"
+      },
+      {
+       "en": "None shared: Pakistan clashes, Kashmir avalanche, UN",
+       "zh": "无共同角色：巴基斯坦、雪崩、联合国"
+      }
+     ]
+    }
+   ],
+   "id": "links",
+   "event": null,
+   "part": "links"
+  },
+  {
+   "head": {
+    "en": "What to watch next",
+    "zh": "接下来看什么"
+   },
+   "en": [
+    "Watch first whether Trump orders new strikes on Iran.",
+    "Then watch Ukraine after the truce expires, and the House vote on Cuba planned for 5 January.",
+    "The commentary is this channel's opinion; our forecasts are probabilities, not certainties."
+   ],
+   "zh": [
+    "接下来，首先要看特朗普会不会下令再次打击伊朗。",
+    "还要看俄乌停火到期后会怎样，以及美国众议院计划1月5日就古巴决议举行的表决。",
+    "片中评论是本频道的观点，预测是概率，不是定论。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Dates and odds to watch",
+      "zh": "要看的日期和概率"
+     },
+     "lines": [
+      {
+       "en": "Iran: large US strike by 31 January, about 35%",
+       "zh": "1月底前美国大规模打击伊朗：约35%"
+      },
+      {
+       "en": "Ukraine: truce due to end 1 January, 21:01 GMT",
+       "zh": "俄乌停火：格林尼治1月1日21:01到期"
+      },
+      {
+       "en": "Cuba: US House vote planned for 5 January",
+       "zh": "古巴：美国众议院计划1月5日表决"
+      },
+      {
+       "en": "Commentary is our opinion; forecasts are odds",
+       "zh": "评论是本频道观点，预测只是概率"
+      }
+     ]
+    }
+   ],
+   "id": "close",
+   "event": null,
+   "part": "close"
+  }
+ ],
+ "short": [
+  {
+   "id": "e1s1",
+   "event": "e1",
+   "part": "news",
+   "head": {
+    "en": "Trump weighs new strikes on Iran",
+    "zh": "特朗普权衡再次打击伊朗"
+   },
+   "en": [
+    "US President Donald Trump is weighing new strikes on Iran but says he has made no decision yet.",
+    "Brent crude jumped to $90.33, and Iran says it is ready for war."
+   ],
+   "zh": [
+    "美国总统特朗普正在权衡再次打击伊朗，但说还没有作出决定。",
+    "布伦特原油升至每桶90.33美元，伊朗称已做好战争准备。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e1a04",
+     "from": 248.5
+    },
+    {
+     "type": "map",
+     "event": "e1"
+    }
+   ]
+  },
+  {
+   "id": "e2s1",
+   "event": "e2",
+   "part": "news",
+   "head": {
+    "en": "No US finding of Cuban missiles, sources say",
+    "zh": "美情报未认定古巴造导弹"
+   },
+   "en": [
+    "Reuters, citing anonymous sources, reports US agencies have not found Cuba making missiles able to hit America, contradicting President Trump.",
+    "On 28 December, US jets bombed a military site in Havana's port."
+   ],
+   "zh": [
+    "匿名人士告诉路透社，美国情报机构未认定古巴在造能打到美国的导弹，特朗普说有。",
+    "美军12月28日轰炸哈瓦那港内一处军事设施。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e2"
+    },
+    {
+     "type": "clip",
+     "asset": "e2a02",
+     "from": 28.0
+    }
+   ]
+  },
+  {
+   "id": "e3s1",
+   "event": "e3",
+   "part": "news",
+   "head": {
+    "en": "Russia and Ukraine swap 700 prisoners",
+    "zh": "俄乌交换700名战俘"
+   },
+   "en": [
+    "Russia and Ukraine swapped 700 prisoners of war on Thursday, while accusing each other of breaking their New Year truce.",
+    "December's exchanges are the largest series since the 2022 invasion, media report."
+   ],
+   "zh": [
+    "周四，俄罗斯与乌克兰交换700名战俘，互相指责违反新年停火。",
+    "媒体称，12月的换俘是2022年全面战争以来规模最大的一组。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e3a04",
+     "from": 219.0
+    },
+    {
+     "type": "image",
+     "asset": "e3a10"
+    },
+    {
+     "type": "image",
+     "asset": "e3a15"
+    }
+   ]
+  },
+  {
+   "id": "e4s1",
+   "event": "e4",
+   "part": "news",
+   "head": {
+    "en": "US puts 15% tariff on refined copper",
+    "zh": "美国对精炼铜征15%关税"
+   },
+   "en": [
+    "The United States now charges a 15% tariff on refined copper imports.",
+    "President Donald Trump's order raises it to 30% in 2028.",
+    "Copper ore and scrap are exempt."
+   ],
+   "zh": [
+    "美国开始对进口精炼铜征收15%的关税。",
+    "总统特朗普签署的公告规定，2028年税率升至30%。",
+    "铜矿石和废铜不在征税之列。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e4"
+    },
+    {
+     "type": "image",
+     "asset": "e4a07"
+    }
+   ]
+  },
+  {
+   "id": "e5s1",
+   "event": "e5",
+   "part": "news",
+   "head": {
+    "en": "Israel's April 15 deadline on Hamas",
+    "zh": "以色列限期解除哈马斯武装"
+   },
+   "en": [
+    "Israel has given the US-led Board of Peace until April 15 to disarm Hamas in Gaza.",
+    "Defence Minister Avigdor Liberman says Israel will then have \"a free hand\" to act."
+   ],
+   "zh": [
+    "以色列限美国主导的和平委员会在4月15日前解除哈马斯武装。",
+    "国防部长利伯曼说，此后以色列“可以放手行动”。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e5"
+    },
+    {
+     "type": "clip",
+     "asset": "e5a08",
+     "from": 53.0
+    }
+   ]
+  },
+  {
+   "id": "e6s1",
+   "event": "e6",
+   "part": "news",
+   "head": {
+    "en": "Sudan: hotel drones came from Ethiopia",
+    "zh": "苏丹称袭击无人机来自埃塞"
+   },
+   "en": [
+    "Drones hit a hotel in Gedaref, Sudan, killing three civilians, including an Al Jazeera cameraman, the Sudan Doctors Network says.",
+    "Sudan's unverified claim: they came from Ethiopia."
+   ],
+   "zh": [
+    "苏丹医生网络：无人机袭击加达里夫酒店，半岛电视台摄像师等三名平民死亡。",
+    "苏丹称来自埃塞俄比亚，未证实。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e6"
+    }
+   ]
+  },
+  {
+   "id": "e6s2",
+   "event": "e6",
+   "part": "news",
+   "head": {
+    "en": "Ethiopia · Addis Ababa, satellite archive",
+    "zh": "埃塞首都亚的斯亚贝巴，卫星旧影"
+   },
+   "en": [
+    "Ethiopia has repeatedly denied hosting such attacks."
+   ],
+   "zh": [
+    "埃塞曾否认类似指控。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e6a04",
+     "from": 18.0
+    }
+   ]
+  },
+  {
+   "id": "e7s1",
+   "event": "e7",
+   "part": "news",
+   "head": {
+    "en": "Anthropic says attacks failed to breach it",
+    "zh": "Anthropic称未被攻破"
+   },
+   "en": [
+    "AI company Anthropic says this week's cyberattacks did not breach it.",
+    "On December 29, Google disclosed that an intruder had copied code from two of its Gemini AI models."
+   ],
+   "zh": [
+    "AI公司Anthropic称，本周的网络攻击没有攻破它。",
+    "12月29日，谷歌披露两个Gemini模型的代码被入侵者复制。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e7"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Two AI companies targeted",
+      "zh": "两家AI公司遭攻击"
+     },
+     "lines": [
+      {
+       "en": "Anthropic: says it was not compromised",
+       "zh": "Anthropic：称未被攻破"
+      },
+      {
+       "en": "Google: code from two models copied",
+       "zh": "谷歌：两个模型的代码被复制"
+      },
+      {
+       "en": "Same attacker? Not established",
+       "zh": "是否同一攻击者：尚未确定"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e8s1",
+   "event": "e8",
+   "part": "news",
+   "head": {
+    "en": "Pakistan: 23 soldiers killed in two provinces",
+    "zh": "巴基斯坦两省交火23名士兵死亡"
+   },
+   "en": [
+    "Pakistan's military says clashes in two provinces killed 23 soldiers and 45 militants.",
+    "Eighteen soldiers died at a Balochistan border post attacked with armed drones."
+   ],
+   "zh": [
+    "巴基斯坦军方称，两省交火致23名士兵、45名武装人员死亡。",
+    "俾路支哨所遭无人机袭击，18名士兵死亡。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e8"
+    }
+   ]
+  },
+  {
+   "id": "e8s2",
+   "event": "e8",
+   "part": "news",
+   "head": {
+    "en": "Drone attacks rising (civilian model shown)",
+    "zh": "无人机袭击增多（图为民用机型）"
+   },
+   "en": [
+    "A think tank reports growing militant drone use."
+   ],
+   "zh": [
+    "智库称此类袭击增多。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e8a06",
+     "from": 28.4
+    }
+   ]
+  },
+  {
+   "id": "e9s1",
+   "event": "e9",
+   "part": "news",
+   "head": {
+    "en": "Avalanche buries a village in Kashmir",
+    "zh": "克什米尔一村庄被雪崩掩埋"
+   },
+   "en": [
+    "An avalanche has buried Gund Gul Sheikh, a village in Indian-administered Kashmir.",
+    "Police count 31 bodies and 25 people missing; a federal minister estimates more than 65 died."
+   ],
+   "zh": [
+    "印控克什米尔的贡德古尔谢赫村被雪崩掩埋。",
+    "警方称找到31具遗体，25人失踪；一名联邦部长估计超过65人死亡。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e9"
+    },
+    {
+     "type": "image",
+     "asset": "e9a01"
+    }
+   ]
+  },
+  {
+   "id": "e10s1",
+   "event": "e10",
+   "part": "news",
+   "head": {
+    "en": "Guterres leaves UN with no successor chosen",
+    "zh": "古特雷斯卸任，继任者未定"
+   },
+   "en": [
+    "António Guterres has left office as United Nations secretary-general after ten years, with no permanent successor chosen.",
+    "Catherine Pollard of Guyana is caretaker until 28 February."
+   ],
+   "zh": [
+    "联合国秘书长古特雷斯任满十年卸任，正式继任者还没有选出。",
+    "圭亚那籍的波拉德任看守秘书长，到2月28日为止。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e10a08",
+     "from": 40.1
+    },
+    {
+     "type": "map",
+     "event": "e10"
+    }
+   ]
+  }
+ ],
+ "posts": {
+  "full": {
+   "en": {
+    "title": "Trump weighs new Iran strikes, oil back above $90 | 10 big stories, January 1, 2027",
+    "text": "President Trump is weighing new strikes on Iran but says nothing is decided, and Brent crude is back above $90 a barrel. Also today: Reuters reports that US intelligence has not found Cuba to be developing the missiles Trump cited, Russia and Ukraine swap 700 prisoners, the US puts a 15% tariff on refined copper, and six more stories. This PL&RS programme includes commentary, which is marked and is our own opinion; forecasts are probabilities, not certainties.",
+    "tags": [
+     "Iran",
+     "Trump",
+     "oil prices",
+     "Cuba",
+     "Ukraine",
+     "copper tariff",
+     "Gaza",
+     "world news"
+    ]
+   },
+   "zh": {
+    "title": "特朗普权衡再次打击伊朗，油价重回90美元上方｜2027年1月1日10件大事",
+    "text": "特朗普正权衡再次打击伊朗，但称尚未决定；布伦特原油重回每桶90美元上方。今天还有：据路透社报道，美国情报未认定古巴在研发特朗普所说的导弹；俄乌交换700名战俘；美国对精炼铜征收15%关税；以及另外六件大事。本期PL&RS节目含评论，评论均已标明，是本频道的观点；预测是概率，不是定论。",
+    "tags": [
+     "伊朗",
+     "特朗普",
+     "油价",
+     "古巴",
+     "俄乌停火",
+     "铜关税",
+     "加沙",
+     "国际新闻"
+    ]
+   }
+  },
+  "short": {
+   "en": {
+    "title": "Trump weighs new Iran strikes; oil back above $90",
+    "text": "President Trump is weighing new strikes on Iran but says nothing is decided; Brent crude is back above $90 a barrel. Ten big stories for January 1, 2027, from PL&RS. #Iran #OilPrices #WorldNews",
+    "tags": [
+     "Iran",
+     "Trump",
+     "oil prices",
+     "world news"
+    ]
+   },
+   "zh": {
+    "title": "特朗普权衡再次打击伊朗，油价重回90美元上方",
+    "text": "特朗普正权衡再次打击伊朗，但称尚未决定；布伦特原油重回每桶90美元上方。PL&RS带你看2027年1月1日的10件大事。#伊朗 #油价 #国际新闻",
+    "tags": [
+     "伊朗",
+     "特朗普",
+     "油价",
+     "国际新闻"
+    ]
+   }
+  }
+ }
+}

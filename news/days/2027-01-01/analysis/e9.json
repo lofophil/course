@@ -1,0 +1,426 @@
+{
+ "id": "e9",
+ "facts": [
+  {
+   "en": "As of the evening of 31 December 2026, police said 31 bodies had been recovered from Gund Gul Sheikh, a village in the Tulail area of Gurez, with 25 people missing and one child rescued alive.",
+   "zh": "截至2026年12月31日晚，警方称已在古雷兹图莱尔地区的贡德古尔谢赫村找到31具遗体，另有25人失踪，一名儿童获救生还。",
+   "sources": [
+    "https://www.uniindia.com/north-india/at-least-31-dead-25-missing-after-massive-avalanche-hits-gurez/295536",
+    "https://www.etvbharat.com/en/bharat/massive-snow-avalanche-hits-gurez-in-jammu-kashmir-dozens-dead-missing-enn26123103313",
+    "https://www.downtoearth.org.in/natural-disasters/kashmir-avalanche-leaves-gurez-village-buried-dozens-feared-dead"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The figure of 65 or more dead comes from Union minister Jitendra Singh on 31 December, and it is an estimate, not a body count: he wrote that over 65 villagers were 'anticipated' to have died. Chief Minister Omar Abdullah put the likely toll at around 60.",
+   "zh": "“至少65人死亡”出自联邦部长吉滕德拉·辛格12月31日的说法。这是估计，不是遗体清点数：他的原话是“预计”有超过65名村民遇难。首席部长奥马尔·阿卜杜拉估计约为60人。",
+   "sources": [
+    "https://theglobalkashmir.com/gurez-avalanche-over-65-feared-dead-villagers-to-be-shifted-to-safer-locations/",
+    "https://www.rte.ie/news/world/2026/1231/1604415-avalanche-village-buried-kashmir/",
+    "https://www.etvbharat.com/en/bharat/massive-snow-avalanche-hits-gurez-in-jammu-kashmir-dozens-dead-missing-enn26123103313"
+   ],
+   "status": "disputed"
+  },
+  {
+   "en": "The slide most likely hit on 27 December, but the authorities learned of it only on 30 or 31 December. Officials say they are still verifying the time.",
+   "zh": "雪崩很可能发生在12月27日，但当局直到30日或31日才得知。官方称仍在核实具体时间。",
+   "sources": [
+    "https://tribuneindia.com/news/india/31-dead-30-feared-missing-as-massive-avalanche-buries-remote-gurez-village",
+    "https://www.uniindia.com/north-india/at-least-31-dead-25-missing-after-massive-avalanche-hits-gurez/295536",
+    "https://www.rte.ie/news/world/2026/1231/1604415-avalanche-village-buried-kashmir/"
+   ],
+   "status": "disputed"
+  },
+  {
+   "en": "About 15 feet (4.5 m) of snow cut the roads and the mobile network. The Tribune, citing an unnamed official, reports that soldiers stationed 6 km away could not get through.",
+   "zh": "约15英尺（4.5米）厚的积雪切断了道路和手机信号。据《论坛报》援引一名未具名官员的话，驻扎在6公里外的军人也无法抵达。",
+   "sources": [
+    "https://tribuneindia.com/news/india/31-dead-30-feared-missing-as-massive-avalanche-buries-remote-gurez-village"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "Residents had reportedly asked for avalanche barriers weeks earlier. Kashmir Times, as relayed by World Today Journal, says a former village head filmed about a month before said money had been sanctioned two or three times but work was blocked because the slope is classed as forest land. Deccan Herald separately reports a video stamped 26 November 2026 about the missing forest clearance; we could read that report only in search excerpts. Both rest on villagers' claims, and we found no Forest Department reply.",
+   "zh": "据报道，村民数周前就要求修建防雪崩屏障。《今日世界杂志》转述《克什米尔时报》称，一名前村长在约一个月前拍摄的视频中说，经费曾两三次获批，但因山坡被划为林地而无法动工。《德干先驱报》另报道了一段标注为2026年11月26日的视频，内容同样是缺少林业部门许可；该报道我们只读到搜索摘录。两者都以村民的说法为依据，我们没有找到林业部门的回应。",
+   "sources": [
+    "https://world-today-journal.com/avalanche-buries-gurez-village-kills-least-31-delayed-alert/",
+    "https://www.deccanherald.com/india/jammu-and-kashmir/in-kashmirs-gurez-villagers-had-sought-avalanche-protection-weeks-before-tragedy-4273871"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "The high-danger avalanche warning reported on 26 December listed seven districts and did not name Bandipora, where the village lies. On 28 December the defence avalanche agency DGRE put Bandipora at level 5, the highest.",
+   "zh": "12月26日见诸报道的“高度危险”雪崩预警列出七个县，其中没有该村所在的班迪波拉。12月28日，国防系统的雪崩预报机构DGRE把班迪波拉列为最高的5级。",
+   "sources": [
+    "https://thefederal.com/category/states/north/jammu-and-kashmir/jk-avalanches-gurez-deaths-seven-districts-high-danger-warning-267585",
+    "https://indianopinion.org/j-k-issues-high-danger-avalanche-warning-for-seven-districts",
+    "https://www.uniindia.com/north-india/avalanche-jk-warning/292358"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Other avalanches had already killed 11 people in the same Tulail area from 25 December, in Badugam, Angaikote and Manzgund; all the bodies were recovered by 29 December.",
+   "zh": "从12月25日起，同属图莱尔地区的巴杜加姆、安盖科特和曼兹贡德已有11人死于其他雪崩，遗体到12月29日全部找到。",
+   "sources": [
+    "https://www.downtoearth.org.in/natural-disasters/kashmir-avalanche-leaves-gurez-village-buried-dozens-feared-dead",
+    "https://kashmirreader.com/2026/12/30/avalanche-relief-operations-underway-across-kashmirs-snowbound-areas/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "More snow is forecast for 3-4 January 2027, with moderate to heavy falls on some higher reaches of Kashmir.",
+   "zh": "预报称2027年1月3日至4日还将降雪，克什米尔部分高海拔地区有中到大雪。",
+   "sources": [
+    "https://thekashmirimages.com/2027/01/01/imd-warns-of-snowfall-across-jk-from-jan-1-to-8-advises-against-unnecessary-travel/",
+    "https://www.downtoearth.org.in/natural-disasters/kashmir-avalanche-leaves-gurez-village-buried-dozens-feared-dead"
+   ],
+   "status": "confirmed"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "Toll: police count 31 bodies and 25 missing, 56 in all. Deputy Chief Minister Surinder Choudhary earlier gave 28 dead and 60 missing. Minister Jitendra Singh says more than 65 died, and Chief Minister Omar Abdullah says around 60. Nobody has published a reconciled list.",
+   "zh": "死亡人数：警方统计为31具遗体、25人失踪，合计56人；副首席部长苏林德·乔杜里早前称28死60失踪；部长吉滕德拉·辛格称超过65人遇难；首席部长奥马尔·阿卜杜拉称约60人。目前没有任何一方公布核对一致的名单。"
+  },
+  {
+   "en": "Date: The Tribune and a neighbouring villager say the morning of 27 December; officials quoted by UNI say possibly that night; many first reports said 31 December, which is when the news spread.",
+   "zh": "发生时间：《论坛报》和一名邻村村民说是12月27日早晨；印度联合新闻社援引官员的话说可能是当天夜里；许多最早的报道写成12月31日，而那是消息传开的日子。"
+  },
+  {
+   "en": "Could it have been evacuated? BJP leader Sunil Sharma says timely evacuation was possible and asks why families in Dawar were moved but not this village. The ruling National Conference says the BJP is politicising a tragedy. The party's local legislator, Nazir Ahmad Khan (Gurezi), told The Tribune that when the snow began he asked some locals to move somewhere safer and they said they were fine. The report does not say which village they came from, and it is only his word; The Hawk dates such a talk to the evening of 26 December, but we could read that only in a search excerpt. Kashmir Observer cites unnamed officials saying some residents were reluctant to leave, but about the Gurez subdivision as a whole, not this village. Against that, Raja Aijaz Khan, a former district council member for Tulail and a critic of the legislator, told ETV Bharat he had written to officials, including the Chief Minister's office, asking for people to be moved out of avalanche-prone areas, and that the authorities began with Gurez instead of Tulail. The report gives no date for the letters, and that too is one man's account. A neighbouring villager says 15 feet of snow made escape impossible.",
+   "zh": "能否提前撤离：印度人民党的苏尼尔·夏尔马称本可及时撤离，并质问为何达瓦尔的家庭被转移，而这个村没有。执政的国民会议党称对方把悲剧政治化。该党当地议员纳齐尔·艾哈迈德·汗（古雷兹）对《论坛报》说，刚下雪时他曾请一些村民转移到安全处，对方说没事。报道没有说明这些人来自哪个村，也只是他的一面之词；The Hawk 把这类谈话的时间写为12月26日晚，但我们只读到搜索摘录。《克什米尔观察家》援引未具名官员的话说，部分居民不愿离家，但说的是整个古雷兹分区，不是专指这个村。相反的说法来自图莱尔前县发展委员会成员拉贾·艾贾兹·汗，他公开批评过这名议员。他对 ETV Bharat 说，自己曾致信包括首席部长办公室在内的官员，要求把居民迁出雪崩危险区，当局却先转移古雷兹，而不是图莱尔。报道没有写明写信日期，这同样是个人说法。一名邻村村民则说，15英尺厚的积雪让人无法逃离。"
+  }
+ ],
+ "background": {
+  "en": "Gurez is a high valley in Bandipora district, close to the Line of Control that divides Indian- and Pakistani-administered Kashmir. Snow normally cuts its only road, over Razdan Pass, from about November to May. Avalanches killed 24 people there in January 2017, 20 of them soldiers. From 24-25 December 2026 the region had its heaviest snowfall in decades, and at least 25 people had died across Jammu and Kashmir before this village's fate was known.",
+  "zh": "古雷兹是班迪波拉县的一处高山谷地，紧邻分隔印控与巴控克什米尔的实际控制线。唯一的公路要翻越拉兹丹山口，通常从11月到次年5月被雪封断。2017年1月，当地雪崩造成24人死亡，其中20人是军人。2026年12月24日至25日起，该地区遭遇数十年来最大降雪，在外界得知这个村庄的遭遇之前，查谟和克什米尔已有至少25人死亡。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "Continuous snow from the morning of 25 December to the morning of 29 December loaded the slopes above Tulail; one weather watcher put snow depth above 10 feet by the night of 27 December.",
+    "zh": "图莱尔从12月25日早晨到29日早晨降雪不断，山坡积雪过重。一名气象观察者称，到27日夜间积雪已超过10英尺。",
+    "sources": [
+     "https://www.downtoearth.org.in/natural-disasters/kashmir-avalanche-leaves-gurez-village-buried-dozens-feared-dead"
+    ]
+   },
+   {
+    "en": "Roads and phones failed together, so nobody outside knew for about three days. This delayed rescue; it did not cause the slide.",
+    "zh": "道路和通信同时中断，外界约三天无人知情。这拖延了救援，但不是雪崩的起因。",
+    "sources": [
+     "https://tribuneindia.com/news/india/31-dead-30-feared-missing-as-massive-avalanche-buries-remote-gurez-village",
+     "https://www.rte.ie/news/world/2026/1231/1604415-avalanche-village-buried-kashmir/"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "The village stood in a zone of very high avalanche risk: forest shielded one side of the slope, but the adjoining section was exposed. Barriers were reportedly wanted there and never built.",
+    "zh": "该村处在雪崩风险极高的地带：山坡一侧有森林遮挡，相邻的一段却没有遮拦。据报道，村民希望在那里修建屏障，但始终没有建成。",
+    "sources": [
+     "https://www.downtoearth.org.in/natural-disasters/kashmir-avalanche-leaves-gurez-village-buried-dozens-feared-dead",
+     "https://world-today-journal.com/avalanche-buries-gurez-village-kills-least-31-delayed-alert/"
+    ]
+   },
+   {
+    "en": "Mountain safety policy possibly works mainly after the event. The Kashmir chambers of industry federation, FCIK, describes a recurring cycle of tragedy, rescue and compensation, and asks for hazard mapping and funded relocation.",
+    "zh": "山区安全政策可能主要在事后才起作用。克什米尔工业商会联合会（FCIK）称之为“悲剧、救援、赔偿”的反复循环，并要求绘制危险区地图、为搬迁提供资金。",
+    "sources": [
+     "https://risingkashmir.com/jammu-and-kashmir-news/kashmir/gurez-avalanche-calls-grow-for-rescue-rehabilitation-12973112"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "politics",
+   "en": "A blame fight has begun. Gurez residents protested in Srinagar against both the elected government and the centrally appointed Lieutenant Governor, and the BJP attacked the chief minister over the delay.",
+   "zh": "追责之争已经开始。古雷兹居民在斯利那加抗议，矛头同时指向民选政府和中央任命的副总督；印度人民党则就延误问题抨击首席部长。"
+  },
+  {
+   "field": "society",
+   "en": "Police have moved 224 people from 76 families in the Gurez area, but only 13 of those families were in Tulail, where the deaths are concentrated. More moves are promised once the weather allows.",
+   "zh": "警方已在古雷兹一带转移76户共224人，但死亡集中的图莱尔只占13户。当局承诺天气允许后继续转移。"
+  },
+  {
+   "field": "economy",
+   "en": "The prime minister announced 200,000 rupees for each death and 50,000 for each injured person. Kashmir cancelled its New Year celebrations in the middle of the winter tourist season.",
+   "zh": "总理宣布向每名遇难者家属发放20万卢比，每名伤者5万卢比。正值冬季旅游旺季，克什米尔取消了新年庆祝活动。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "nature",
+   "until": "2027-01-10",
+   "probability": 55,
+   "en": "Between 2 and 10 January 2027, at least one new avalanche in Jammu and Kashmir or Ladakh will kill someone (bodies found from December slides do not count).",
+   "zh": "2027年1月2日至10日，查谟和克什米尔或拉达克至少再发生一起致人死亡的雪崩（找到12月雪崩遇难者的遗体不算）。",
+   "basis": {
+    "en": "In the week from 25 December there were at least three separate deadly slides, in Tulail and Drass. New snow is due on 3-4 January on slopes already carrying metres of it. We hold the number down because this spell looks shorter, people are being moved and traffic is restricted.",
+    "zh": "12月25日起的一周内，图莱尔和德拉斯至少发生了三起致命雪崩。1月3日至4日，已积雪数米的山坡还将再添新雪。概率没有定得更高，是因为这轮降雪看来较短，居民正在转移，交通也受到限制。"
+   },
+   "signals": {
+    "en": "Whether DGRE raises Bandipora or Ganderbal back to level 5, and whether Tulail's remaining families are flown out before 3 January.",
+    "zh": "DGRE是否把班迪波拉或甘德尔巴尔重新升至5级；图莱尔剩余家庭能否在1月3日前空运撤出。"
+   },
+   "against": {
+    "en": "The storm weakens or passes north, or exposed hamlets are emptied in time.",
+    "zh": "降雪减弱或偏北经过，或者危险村落及时清空。"
+   },
+   "from": [
+    "S5"
+   ]
+  },
+  {
+   "field": "economy",
+   "until": "2027-03-31",
+   "probability": 75,
+   "en": "By 31 March 2027 the Jammu and Kashmir government or the central government will publicly announce a relocation plan, a hazard survey or dedicated money for slope protection covering Gurez or Tulail.",
+   "zh": "到2027年3月31日，查谟和克什米尔政府或中央政府将公开宣布一项涉及古雷兹或图莱尔的搬迁计划、危险区勘查或山坡防护专项资金。",
+   "basis": {
+    "en": "In both rehabilitation precedents, Waltengu Nar and Wayanad, governments did commit to rehousing. Here both rival parties are under pressure and an announcement is cheap. Two cases are few, so we stay below 80.",
+    "zh": "瓦尔滕古纳尔和瓦亚纳德这两个安置先例中，政府都承诺了重新安置。这次相互竞争的政党都承受压力，而宣布计划的成本很低。先例只有两个，所以概率不超过80%。"
+   },
+   "signals": {
+    "en": "The next Jammu and Kashmir budget and assembly session, and any statement from the Forest Department on the clearance.",
+    "zh": "查谟和克什米尔的下一份预算和议会会期；林业部门是否就许可问题表态。"
+   },
+   "against": {
+    "en": "The elected government and the Lieutenant Governor spend the winter blaming each other, or limit themselves to compensation.",
+    "zh": "民选政府和副总督整个冬天互相指责，或者只发放赔偿。"
+   },
+   "from": [
+    "S5"
+   ]
+  },
+  {
+   "field": "politics",
+   "until": "2027-06-30",
+   "probability": 12,
+   "en": "By 30 June 2027 the full report of an official inquiry into the Gund Gul Sheikh disaster will have been published.",
+   "zh": "到2027年6月30日，官方对贡德古尔谢赫村灾难的完整调查报告已经公开发布。",
+   "basis": {
+    "en": "Two comparable inquiries were ordered within days in 2025, into the Mana avalanche and the Vaishno Devi landslide. We could find no published findings from either. Here we have not yet found even an order. The larger toll and the public anger lift the odds a little.",
+    "zh": "2025年有两起可比的调查，即马纳雪崩和毗湿诺女神庙山体滑坡，都在几天内下令，但我们没有找到任何一份公开的结论。这一次，我们连调查命令都还没有查到。死亡人数更多、民愤更大，使概率略有提高。"
+   },
+   "signals": {
+    "en": "Who orders the inquiry, whether its terms name the forest clearance, and whether a court takes up the case.",
+    "zh": "由谁下令调查；调查范围是否写明林地许可；法院是否受理。"
+   },
+   "against": {
+    "en": "A court or the national human rights body sets a deadline and orders publication.",
+    "zh": "法院或国家人权机构规定期限并要求公开。"
+   },
+   "from": [
+    "S6"
+   ]
+  },
+  {
+   "field": "society",
+   "until": "2027-12-31",
+   "probability": 8,
+   "en": "By 31 December 2027 the surviving families of Gund Gul Sheikh will be living in newly built permanent homes at a safer site.",
+   "zh": "到2027年12月31日，贡德古尔谢赫村的幸存家庭已住进安全地点新建的永久住房。",
+   "basis": {
+    "en": "Neither precedent managed it in a year. Wayanad, with a strong state and a site it could buy, needed 19 months for its first 178 homes; at Waltengu Nar building began only after about nine years, for reasons the source does not give, and the last 44 homes were then held up by land and approvals. The small number of families helps, but Gurez has a short building season.",
+    "zh": "两个先例都没能在一年内做到。瓦亚纳德有执行力较强的邦政府，也有可以购买的地块，首批178套住房仍用了19个月；瓦尔滕古纳尔约九年后才动工，来源没有说明原因，最后44套又被土地和审批拖住。这次户数少是有利条件，但古雷兹一年中能施工的时间很短。"
+   },
+   "signals": {
+    "en": "Whether a named site with cleared land title exists before the road reopens in spring.",
+    "zh": "春季公路重开之前，是否已有地点明确、土地手续齐全的安置点。"
+   },
+   "against": {
+    "en": "The army or a charity puts up prefabricated houses on land that needs no clearance.",
+    "zh": "军队或慈善机构在无需审批的土地上搭建装配式住房。"
+   },
+   "from": [
+    "S6"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "law",
+  "claim": {
+   "en": "The main failure came before the avalanche, not after it: a slope known to be dangerous had no barrier, reportedly for want of a forest clearance, which left the village depending on a last-minute evacuation in a snowstorm, the least reliable protection of all; the phone blackout explains why rescue was late, not why the village was lost.",
+   "zh": "主要的失误发生在雪崩之前，而不是之后：一处已知危险的山坡没有修建屏障，据报道是因为缺一张林地许可，村庄的安全于是只能指望暴雪中的临时撤离，而这是最靠不住的一种保护；通信中断能解释救援为什么来迟，却不能解释村庄为什么被毁。"
+  },
+  "evidence": [
+   {
+    "en": "Villagers named the hazard, the remedy and the obstacle about a month before. If their account holds, money was not the problem: funds were reportedly sanctioned two or three times. What was missing was permission, and that is a decision someone in an office could have taken.",
+    "zh": "约一个月前，村民就说清了危险在哪里、怎样防护、卡在何处。如果他们所说属实，问题不在钱：经费据称获批过两三次。缺的是许可，而这是办公室里有人可以作出的决定。",
+    "sources": [
+     "https://world-today-journal.com/avalanche-buries-gurez-village-kills-least-31-delayed-alert/",
+     "https://www.deccanherald.com/india/jammu-and-kashmir/in-kashmirs-gurez-villagers-had-sought-avalanche-protection-weeks-before-tragedy-4273871"
+    ]
+   },
+   {
+    "en": "The 2023 change to India's forest law shows that the rule can bend. According to a summary of the bill by the think tank PRS, it waives central approval for strategic roads and railways within 100 km of the Line of Control and for up to 10 hectares of security infrastructure. Civilians get some exceptions too: forest land along government roads that lead to settlements (roadside amenities up to 0.10 hectare), and public utility projects of up to 5 hectares, but only in areas affected by left-wing extremism. The central government may also add 'any other purpose' to the list of permitted activities. We saw no waiver in the summary written specifically for works that shield a village. That does not mean a barrier was banned: it could still be approved in the ordinary way, or the government could have named it a permitted purpose. We read a summary of the bill, not the full law in force.",
+    "zh": "印度2023年修改森林法，说明这条规则可以变通。据智库PRS对该法案的摘要，实际控制线100公里以内的战略公路和铁路，以及10公顷以内的安全设施，不必再经中央批准。民用工程也有一些例外：通往居民点的政府公路沿线林地可以豁免（路边设施上限0.10公顷）；5公顷以内的公用事业项目也可豁免，但只限受左翼极端主义影响的地区。中央政府还可以把“任何其他用途”列入允许的活动。摘要中没有看到专为护村工程设立的豁免。这不等于禁止修屏障：仍可走普通审批，政府也可以把它指定为允许的用途。我们依据的是法案摘要，不是现行法律全文。",
+    "sources": [
+     "https://prsindia.org/billtrack/the-forest-conservation-amendment-bill-2023"
+    ]
+   },
+   {
+    "en": "Faster phones would probably have saved some people, but not most. Studies of people fully buried in open snow put survival at roughly 30% after 35 minutes. Soldiers 6 km away could not get through. The boy found alive after about four days shows that pockets inside houses can last longer, so the delay did matter, but only for a minority.",
+    "zh": "通信更快，可能会多救出一些人，但救不了大多数。针对野外被雪完全掩埋者的研究显示，35分钟后的存活率约为30%；而6公里外的军人都无法抵达。一名男孩约四天后仍被救出，说明屋内空隙能让人支撑更久，所以延误确实有代价，但影响的是少数人。",
+    "sources": [
+     "https://boris-portal.unibe.ch/server/api/core/bitstreams/c7e163cb-22d9-49e0-b191-257b9fe3f25e/content",
+     "https://tribuneindia.com/news/india/31-dead-30-feared-missing-as-massive-avalanche-buries-remote-gurez-village",
+     "https://www.tribuneindia.com/news/j-k/gurez-avalanche-buried-under-snow-for-4-days-kashmir-boy-pulled-out-alive-in-miraculous-rescue/"
+    ]
+   },
+   {
+    "en": "Evacuation during the storm was tried nearby, and its limits show why it could not be the main defence. On 26 December, with snow already falling, the district authorities moved residents out of vulnerable parts of Kanzalwan and Koragbal in Gurez. A slide then hit Koragbal and damaged two cattle sheds; no deaths were reported there. So officials saw the danger and could act in some places. But the same source cautions that this does not prove lives would otherwise have been lost, that conditions at Gund Gul Sheikh may have been very different, and that the evidence does not establish that the village could have been reached and evacuated safely. A neighbouring villager told The News Now that nearly 15 feet of snow made evacuation impossible.",
+    "zh": "降雪期间的撤离在附近试过，它的局限正好说明为什么不能把它当作主要防线。12月26日，雪已经在下，县当局组织居民撤出古雷兹的坎扎尔万和科拉格巴尔的危险区域。随后雪崩击中科拉格巴尔，损坏两间牛棚，没有死亡报告。可见官员看到了危险，在部分地方也有能力行动。但同一来源提醒：这不能证明不撤离就一定会死人；贡德古尔谢赫村的条件可能大不相同；现有证据也不能证明当时能够到达该村并让村民安全撤离。一名邻村村民对 The News Now 说，近15英尺厚的积雪让撤离无法进行。",
+    "sources": [
+     "https://www.diplomacyandlaw.com/post/kashmir-avalanche",
+     "https://www.thenewsnow.co.in/gurez-avalanche-tragedy-villagers-allege-delayed-rescue-poor-communication-protests-erupt-in-sgr/"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2005-02",
+    "en": "A snowstorm and avalanche destroyed Waltengu Nar in Kulgam, south Kashmir. Counts of the dead differ: Kashmir Life writes more than 180 in one place and around 200 in another, and Down To Earth says more than 100. Building of new homes began in 2014; the source does not explain the wait of about nine years. Most families were eventually rehoused: of 120 affected, 76 got homes in the first phase (a November 2024 report says 70). The second phase, 44 homes, was held up because land was hard to find and cabinet approval for apartment blocks took time. In November 2024, 44 families were still waiting.",
+    "zh": "暴风雪和雪崩摧毁了南克什米尔库尔加姆的瓦尔滕古纳尔村。死亡人数说法不一：Kashmir Life 一处写超过180人，另一处写约200人；Down To Earth 写超过100人。新住房2014年动工，之前约九年为何没有动工，来源没有说明。多数家庭最终得到安置：120户受灾家庭中，第一期有76户分到新房（2024年11月的报道写70户）。第二期44套住房则因难以找到土地、公寓楼方案的内阁审批耗时而拖延，到2024年11月仍有44户在等待。",
+    "alike": {
+     "en": "Same territory, a remote mountain village, and survivors who need new land. Finding that land was the bottleneck in the second phase.",
+     "zh": "同一地区、同样是偏远的山村，幸存者同样需要新的土地；而找地正是当年第二期的瓶颈。"
+    },
+    "differs": {
+     "en": "This village is far smaller, with about 30 houses according to one resident, so rehousing is cheaper. But it is on the frontier and snowbound for about half the year, which shortens the building season.",
+     "zh": "这次的村庄小得多，据一名居民说约有30栋房屋，安置成本更低；但它地处边境，一年约有半年被雪封住，施工期更短。"
+    },
+    "sources": [
+     "https://kashmirlife.net/waltengu-nar-vol-13-issue-48-287203/",
+     "https://kashmirlife.net/20-years-after-snowstorm-erased-kashmir-village-44-waltengoo-families-still-await-rehabilitation-372157/",
+     "https://www.downtoearth.org.in/natural-disasters/kashmir-avalanche-leaves-gurez-village-buried-dozens-feared-dead",
+     "https://tribuneindia.com/news/india/31-dead-30-feared-missing-as-massive-avalanche-buries-remote-gurez-village"
+    ]
+   },
+   {
+    "when": "2025-08-26",
+    "en": "A landslide on the Vaishno Devi pilgrim route in Jammu killed 34 people after rain alerts. Three days later the Lieutenant Governor ordered an inquiry due in two weeks. The deadline passed and on 17 September the report was still not public. We found no later publication.",
+    "zh": "查谟的毗湿诺女神庙朝圣路线在降雨预警之后发生山体滑坡，34人死亡。三天后，副总督下令调查，限两周内提交报告。期限过后，到9月17日报告仍未公开，此后我们也没有查到公开发布的消息。",
+    "alike": {
+     "en": "Same divided government, the same argument over ignored warnings, and the same instant blame between the two camps.",
+     "zh": "同样是权力分属两方的政府，同样争论预警被忽视，两个阵营同样立即互相指责。"
+    },
+    "differs": {
+     "en": "Pilgrims came from all over India and the shrine board was one clear target. Here responsibility is spread over forest, district and disaster offices, which makes a clear finding even less likely.",
+     "zh": "那次的朝圣者来自印度各地，神庙管理委员会是明确的追责对象。这次责任分散在林业、县政府和救灾部门，更难得出清楚的结论。"
+    },
+    "sources": [
+     "https://kashmirreader.com/2025/08/30/lg-orders-time-bound-inquire-into-landslide-on-vaishno-devi-route/",
+     "https://www.tribuneindia.com/news/j-k/deadline-over-vaishno-devi-landslip-probe-report-not-out-yet"
+    ]
+   },
+   {
+    "when": "2018-01",
+    "en": "The opposite result: Switzerland had over 3 m of new snow in places and two days at the top danger level in January 2018. About 150 damaging avalanches fell, but nobody died in settlements or protected areas. In the winter of 1999, 17 people had died there.",
+    "zh": "相反的结果：2018年1月，瑞士部分地区新雪超过3米，最高危险等级持续约两天，约150起雪崩造成损失，但居民点和受保护区域无人死亡。而在1999年冬天，这类地方有17人死亡。",
+    "alike": {
+     "en": "Extreme snow above inhabited valleys, with barriers, forests and warnings as the available tools.",
+     "zh": "同样是有人居住的山谷遭遇极端降雪，可用的手段同样是屏障、森林和预警。"
+    },
+    "differs": {
+     "en": "Switzerland is rich and has built defences since 1951, and 2018 was milder than 1999. So it shows that such deaths can be cut, not that one barrier would have saved this village.",
+     "zh": "瑞士富裕，从1951年起就持续修建防护，而且2018年的雪情比1999年轻。因此它证明这类死亡可以减少，并不证明一道屏障就能救下这个村。"
+    },
+    "sources": [
+     "https://news.save.ch/en/bewaehrter-lawinenschutz-eine-analyse/",
+     "https://www.slf.ch/en/news/25-years-since-the-avalanche-winter-of-1999/"
+    ]
+   },
+   {
+    "when": "2024-07-30",
+    "en": "Landslides in Wayanad, Kerala, killed 298 people. The state paid 443 million rupees into court to take over an estate for a new township and opened 178 homes on 1 March 2026. Families moved in only in June, and a second phase of 149 homes was due at the end of 2026.",
+    "zh": "喀拉拉邦瓦亚纳德发生山体滑坡，298人死亡。邦政府向法院缴存4.43亿卢比，接管一座种植园建设新镇，2026年3月1日启用178套住房；居民到6月才入住，第二期149套定于2026年底完工。",
+    "alike": {
+     "en": "An Indian hill settlement wiped out, with survivors who cannot safely return.",
+     "zh": "同样是印度山区的聚落被摧毁，幸存者无法安全返回。"
+    },
+    "differs": {
+     "en": "Kerala found buildable land outside the danger zone and forced the title through. Gurez has less flat land and more forest and military land, so even this good case suggests about two years, not one.",
+     "zh": "喀拉拉邦在危险区外找到了可以建房的土地，并强行解决了产权问题。古雷兹平地更少，林地和军事用地更多，所以即使照这个较好的先例，也需要约两年，而不是一年。"
+    },
+    "sources": [
+     "https://www.onmanorama.com/news/kerala/2026/12/28/wayanad-township-housing-phase-two-completion.html",
+     "https://www.onmanorama.com/news/kerala/2026/03/01/wayanad-model-township-project-first-phase-inauguration.html"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "Because villagers had reportedly identified the slope, the remedy and the missing permit a month earlier, and the district authorities moved people out of two other danger spots in Gurez on 26 December, the danger was foreseeable. So 'nobody could have known' does not hold.",
+    "zh": "因为村民据称在一个月前就指出了危险山坡、防护办法和缺少的许可，县当局12月26日也从古雷兹另外两处危险地带撤出了居民，所以危险可以预见，“谁也想不到”的说法站不住。",
+    "rests_on": [
+     "F5",
+     "E1",
+     "E4"
+    ]
+   },
+   {
+    "en": "Because most people buried in snow die within the first hour, and even soldiers 6 km away were blocked, a working phone could have saved only a minority. So the main cause of the deaths lies before the slide. This step alone does not say whether it lies before the snow or in the two days of snowfall.",
+    "zh": "因为被雪掩埋的人大多在第一个小时内死亡，而且连6公里外的军人都被阻断，所以即使电话畅通，也只能多救少数人。死亡的主因因此在雪崩之前。但单凭这一步，还分不清是在下雪之前，还是在降雪的那两天。",
+    "rests_on": [
+     "F4",
+     "E3",
+     "S1"
+    ]
+   },
+   {
+    "en": "Because snow began on 25 December and the slide probably came on 27 December, there were about two days in which to move people. That was a second chance, and we found no report of an organised evacuation of this village. But it was a weak one: snow was closing the way out, and no source shows that a safe route existed. A barrier, or a move before winter, does not depend on an open road. So both chances were missed, and the earlier one probably mattered more. Proof that the village could have been reached safely on 25 or 26 December would shift more of the blame to those two days.",
+    "zh": "因为12月25日开始下雪，雪崩很可能发生在27日，所以中间约有两天可以转移居民。这是第二次机会，而我们没有查到有人组织该村撤离的报道。但这次机会并不牢靠：积雪正在封死出路，也没有来源证明存在安全的撤离路线。屏障或入冬前搬迁则不依赖道路是否畅通。因此两次机会都错过了，而较早的那一次很可能更关键。如果有证据表明25日或26日能够安全到达该村，更多责任就应落在这两天。",
+    "rests_on": [
+     "F3",
+     "F4",
+     "E4",
+     "S2"
+    ]
+   },
+   {
+    "en": "Because the PRS summary of the bill shows no waiver written specifically for village protection, a barrier on forest land very probably had to go through ordinary approval (we read the summary, not the full law in force). A permit left pending costs an official nothing until disaster strikes, while signing one on forest land probably carries legal risk (our inference), so the safe choice for each office is to wait. So exposed hamlets can stay exposed even when money exists.",
+    "zh": "因为PRS的法案摘要中没有看到专为护村工程设立的豁免，所以在林地上修屏障很可能要走普通审批（我们依据的是摘要，不是现行法律全文）。在灾难发生前，搁置许可对官员没有任何代价，而在林地上签字很可能有法律风险（这是我们的推断），所以各部门最稳妥的做法都是拖。因此即使有钱，危险的村落也可能一直没有保护。",
+    "rests_on": [
+     "E1",
+     "E2",
+     "S3"
+    ]
+   },
+   {
+    "en": "Because more snow is due on 3-4 January and those hamlets are still exposed, another deadly slide is slightly more likely than not. And because both political camps are being blamed, each gains from promising relocation or protection quickly.",
+    "zh": "因为1月3日至4日还要下雪，而这些村落仍然暴露在危险中，再次发生致命雪崩的可能性略大于一半。又因为两个政治阵营都在挨批，尽快承诺搬迁或防护对双方都有利。",
+    "rests_on": [
+     "F8",
+     "F7",
+     "S4"
+    ]
+   },
+   {
+    "en": "Because promises then need land and approvals, they slow down. At Waltengu Nar the second phase was held up by land and cabinet approval, and 44 families were still waiting almost 20 years on; Wayanad, where the state forced the land question through, still took 19 months. The nine years before building began at Waltengu Nar show only how long it can take, since the reason is not recorded, and the 76 families housed there show that such promises can be kept, but late. An inquiry that named the permit would implicate several departments at once, and a comparable one in this territory in 2025 passed its deadline without publication. So expect quick announcements, no published account by mid-2027 and no new village within a year.",
+    "zh": "因为承诺要落地就需要土地和审批，所以会慢下来。瓦尔滕古纳尔的第二期被土地和内阁审批拖住，近20年后仍有44户在等；瓦亚纳德由邦政府强行解决了土地问题，也用了19个月。瓦尔滕古纳尔动工前的约九年原因不明，只能说明耗时可以有多长；而已经分到房的76户说明，这类承诺能够兑现，只是来得很晚。调查一旦点名许可问题，会同时牵连几个部门，而当地2025年一次可比的调查过了期限也没有公开。因此走向很可能是：很快有承诺，到2027年年中没有公开的交代，一年内建不成新村。",
+    "rests_on": [
+     "P1",
+     "P2",
+     "P4",
+     "S4",
+     "S5"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "The strongest objection: people were warned and some did not go. The local legislator says he asked villagers to move when the snow began and they said they were fine, and officials say some residents in the area were reluctant to leave. On this view the last safeguard failed through a choice made at home, not in a forest office. Besides, this was the heaviest snow in decades, no small village barrier is designed for that, and the slide was big enough to reach buildings beyond its usual path. Forest rules are also part of the defence, because the trees on one side of this slope reduced the danger, and loosening them could expose other villages. And the permit story rests on villagers' videos, with no reply yet from the Forest Department.",
+   "zh": "最有力的反对意见：有人劝过，部分居民没有走。当地议员说，刚下雪时他请村民转移，对方说没事；官员也说，当地部分居民不愿离家。照这种看法，最后一道保险失效，是因为居民自己的选择，而不是林业部门的一张纸。况且，这是数十年来最大的降雪，任何一道小型护村屏障都不是为这种规模设计的，这次雪崩也大到波及了平常路径以外的房屋。林业规定本身也是防护的一部分：这处山坡一侧的树木就降低了风险，放松管制可能让别的村庄失去遮挡。“缺许可”的说法又只来自村民视频，林业部门尚未回应。"
+  },
+  "answer": {
+   "en": "If the legislator's account is confirmed for this village, part of the responsibility does shift to the two days of snowfall, and our claim weakens. But the report does not name the village, we found no one who confirms his words, and a former council member says he asked officials to move people and Tulail was not put first. Even if both are right, informal advice to leave home in a storm, with no proven safe route, is not a protection plan; that people hesitate is a reason to act before winter. The size of the slide is also a fair discount: we do not claim a barrier would have saved everyone. If a barrier was too weak, the remedy was to move the families before winter, and we found no report that the authorities offered or organised that. The forest argument supports a fast safety exception for a few exposed slopes, not open season on trees. If records show that no money was ever sanctioned or no clearance was ever sought, our claim fails.",
+   "zh": "如果议员的说法得到证实，而且说的就是这个村，那么一部分责任确实要转到降雪的那两天，我们的观点也会减弱。但报道没有写明是哪个村，我们也没有找到证实他这番话的人；一名前县发展委员会成员则说，他曾要求官员转移居民，图莱尔却没有被排在前面。即使两人说的都对，在暴雪中口头劝人离家，又没有证据表明有安全路线，也算不上一套保护方案；居民会犹豫，恰恰说明应该在入冬前行动。雪崩规模之大，也要让我们的观点打折扣：我们并不认为一道屏障能救下所有人。如果屏障不够，就应该在入冬前把居民迁走，而我们没有查到当局提出或组织过这样的搬迁。保护森林的理由，支持的是为少数危险山坡设立快速的安全例外，而不是放开砍伐。如果档案显示经费从未获批，或者从来没有人申请过许可，我们的观点就不成立。"
+  },
+  "outlook": {
+   "en": "Expect promises within weeks and little on the ground within a year, with a slightly better than even risk of another deadly slide by 10 January. The turning point is whether the government publishes the file on the forest clearance: that would show who held the permit, and for how long.",
+   "zh": "预计几周内会有承诺，一年内落地的很少；1月10日前再次发生致命雪崩的风险略高于一半。转折点在于政府是否公开林地许可的档案：那将说明许可卡在谁手里、卡了多久。"
+  },
+  "confidence": "medium"
+ }
+}

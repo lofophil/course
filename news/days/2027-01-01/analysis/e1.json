@@ -1,0 +1,425 @@
+{
+ "id": "e1",
+ "facts": [
+  {
+   "en": "President Trump met his national security team at Mar-a-Lago on December 30, 2026 to discuss options on Iran. On December 31 he told Axios: \"We haven't made a decision. No decisions yet.\"",
+   "zh": "2026年12月30日，特朗普在海湖庄园召集国家安全团队，讨论对伊朗的选项。12月31日他对Axios表示：“我们还没有作出决定，目前没有任何决定。”",
+   "sources": [
+    "https://www.aa.com.tr/en/americas/trump-says-no-decision-yet-on-potential-resumption-of-iran-strikes/4177403",
+    "https://jns.org/news/u-s-news/trump-no-decisions-yet-on-renewed-iran-strikes",
+    "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Brent crude settled at $90.33 a barrel on December 31, up about 7% on the day and 48% for 2026. US crude settled at $80.87, up 5.9% on the day and nearly 41% for the year, its largest annual gain since 2021. It had closed at $117.64 on October 30, in a month when Trump had ruled out attacking Iran before the November 3 midterms.",
+   "zh": "12月31日，布伦特原油结算价为每桶90.33美元，当日上涨约7%，2026年全年上涨48%；美国原油结算价为80.87美元，当日上涨5.9%，全年上涨近41%，为2021年以来最大年度涨幅。此前的10月30日，布伦特收于117.64美元，而当月特朗普已表示11月3日中期选举前不会攻击伊朗。",
+   "sources": [
+    "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "https://clashreport.com/focus/articles/brent-s-war-year-iran-conflict-drives-oil-to-a-118-35-closing-high-in-2026-g6qzx4a2ssa",
+    "https://uk.finance.yahoo.com/news/oil-prices-surge-over-2-011808218.html"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Iranian Foreign Minister Abbas Araghchi said on December 31 that Iran is \"ready for war, more ready than any time before\" and warned that \"the whole region should be careful.\"",
+   "zh": "伊朗外长阿拉格齐12月31日表示，伊朗“已做好战争准备，比以往任何时候都更有准备”，并警告“整个地区都应当小心”。",
+   "sources": [
+    "https://gvwire.com/2026/12/31/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes/",
+    "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "On December 28 Iran's Foreign Ministry said it would not negotiate unless sanctions are lifted and the US naval blockade ends. It said a US offer of direct talks had excluded both subjects.",
+   "zh": "12月28日，伊朗外交部表示，除非解除制裁并结束美国海上封锁，否则不会谈判，并称美方提出的直接会谈把这两个议题都排除在外。",
+   "sources": [
+    "https://www.yahoo.com/news/articles/iran-says-no-talks-us-102211908.html",
+    "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "According to Yeni Şafak, a Joint Maritime Information Center report released on December 31 counted at least 22 vessels attacked in the Strait of Hormuz since early December. An average of 39 ships a day crossed on December 27–30, against about 138 a day in 2025.",
+   "zh": "据土耳其《新曙光报》报道，联合海事信息中心12月31日发布的报告显示，12月初以来霍尔木兹海峡至少有22艘船只遇袭。12月27日至30日平均每天有39艘船通过，2025年约为每天138艘。",
+   "sources": [
+    "https://en.yenisafak.com/world/at-least-22-vessels-attacked-in-strait-of-hormuz-in-december-report-says-3727384"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "Israel raised its military alert level, and its Security Cabinet met on the evening of December 31.",
+   "zh": "以色列提高了军队戒备级别，安全内阁于12月31日晚间开会。",
+   "sources": [
+    "https://www.jpost.com/middle-east/iran-news/article-920000",
+    "https://www.iranintl.com/en/202612311624",
+    "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Democrats take control of both chambers of the US Congress on January 3, 2027 and have vowed to limit the president's ability to wage war.",
+   "zh": "民主党将于2027年1月3日接掌美国国会两院，并誓言限制总统发动战争的权力。",
+   "sources": [
+    "https://www.jpost.com/middle-east/article-919969",
+    "https://gvwire.com/2026/12/31/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "A Jerusalem Post analysis says the option under discussion is a few days to a week of strikes, including on the Pickaxe Mountain nuclear site, rather than a long war. Trump said on December 28 that no activity had been detected at that site.",
+   "zh": "据《耶路撒冷邮报》分析，讨论中的方案是持续数日至一周的打击，目标包括镐山核设施，而不是长期战争。特朗普12月28日说，没有发现该地点有活动。",
+   "sources": [
+    "https://www.jpost.com/middle-east/article-919969",
+    "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes"
+   ],
+   "status": "single"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "How big was the oil jump? The widely reported 7% compares Brent's new front-month contract with its own previous close of $84.32. Clash Report notes that against the expiring contract's last price of $87.03, the rise was about 3.8%.",
+   "zh": "油价究竟涨了多少？广泛报道的7%，是布伦特新主力合约与其自身前一日结算价84.32美元相比。Clash Report指出，若与到期合约的最后价格87.03美元相比，涨幅约为3.8%。"
+  },
+  {
+   "en": "Was December the worst month for ship attacks? CNBC says it was, for Hormuz and the wider Middle East. Other tallies had October highest: Sounding Maps counted 34 attacks in October and 29 in November, but its December data stop on the 13th. Each count covers a different area.",
+   "zh": "12月是否是船只遇袭最多的月份？CNBC称，就霍尔木兹及更大范围的中东而言，确实如此。另一些统计则显示10月最多：Sounding Maps统计10月34起、11月29起，但其12月数据只到13日。各家统计的海域范围不同。"
+  },
+  {
+   "en": "Who is blocking talks? The Jerusalem Post says Tehran ignored a US letter. Iran's Foreign Ministry says it received a message, not a letter, and that its own written proposal still stands. Iranian state TV, citing a security official, said Tehran replied with seven conditions.",
+   "zh": "是谁在阻碍谈判？《耶路撒冷邮报》称德黑兰对美方信函不予理会。伊朗外交部则说收到的是口信而非信函，伊方的书面方案依然有效。伊朗国家电视台援引一名安全官员称，德黑兰已回复并提出七项条件。"
+  },
+  {
+   "en": "Who controls the strait? Trump said on December 28 that the US has \"total control\" of Hormuz. Iran also claims control, and said on December 31 that several tankers had hit mines and caught fire; reports gave seven or nine. Reuters could not verify this, and US Central Command has disputed similar claims.",
+   "zh": "谁控制着海峡？特朗普12月28日称美国“完全控制”霍尔木兹海峡。伊朗也宣称掌控海峡，并在12月31日称多艘油轮触雷起火，报道中的数字有七艘和九艘两种。路透社无法核实，美军中央司令部此前曾否认类似说法。"
+  }
+ ],
+ "background": {
+  "en": "The war began on February 28, 2026 with US and Israeli strikes that killed Supreme Leader Ali Khamenei; a truce in early April was followed by a US naval blockade of Iranian ports from April 13. A memorandum signed on June 17 lifted the blockade, but Iranian attacks on ships brought new US strikes on July 7–8, then 13 straight nights of bombing from July 11 to 23, and the blockade returned on July 14. The US struck again on July 29, Trump cancelled a further attack on August 1, and about 100 targets were hit on September 1. Since mid-September US strikes on Iran have been small and rare, while attacks on shipping rose sharply in October and the US escorts tankers through Hormuz.",
+  "zh": "战争始于2026年2月28日，美国和以色列的打击导致伊朗最高领袖哈梅内伊身亡；4月初双方停火，但美国从4月13日起对伊朗港口实施海上封锁。6月17日签署的备忘录解除了封锁，但伊朗袭击船只后，美国于7月7日至8日再度动武，又在7月11日至23日连续轰炸13晚，封锁也于7月14日恢复。7月29日美国再次打击，8月1日特朗普取消了下一轮攻击，9月1日又有约100个目标遭到打击。9月中旬以来，美国对伊朗的打击规模小、次数少，而船只遇袭在10月大幅增加，美国则护送油轮通过霍尔木兹海峡。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "Iran stepped up its attacks on ships. A US official told the Jerusalem Post that Iran had increased missile and drone attacks in Hormuz in recent days, and that this is one reason strikes are being considered.",
+    "zh": "伊朗加大了对船只的袭击。一名美国官员对《耶路撒冷邮报》说，伊朗近日在霍尔木兹海峡增加了导弹和无人机袭击，这是考虑动武的原因之一。",
+    "sources": [
+     "https://www.jpost.com/middle-east/iran-news/article-920000",
+     "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+    ]
+   },
+   {
+    "en": "Talks stalled. A US official told Axios that Trump is weighing strikes \"to try and get the Iranians back to the negotiating table,\" days after Tehran publicly refused direct talks on US terms.",
+    "zh": "谈判停滞。一名美国官员对Axios说，特朗普权衡动武，是为了“设法让伊朗人回到谈判桌前”；几天前，德黑兰刚公开拒绝按美方条件直接会谈。",
+    "sources": [
+     "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
+     "https://www.yahoo.com/news/articles/iran-says-no-talks-us-102211908.html"
+    ]
+   },
+   {
+    "en": "Timing may matter too. The Wall Street Journal, cited by Iran International, reported that Trump's interest grew after the December 28 strikes on Cuba. A Jerusalem Post analyst argues he might act before Democrats take over Congress. The second point is an inference, not an established motive.",
+    "zh": "时机可能也有影响。伊朗国际电视台援引《华尔街日报》报道，12月28日打击古巴之后，特朗普对动武的兴趣上升。《耶路撒冷邮报》分析人士认为，他可能想赶在民主党接掌国会之前行动。后一点只是推断，并非已证实的动机。",
+    "sources": [
+     "https://www.iranintl.com/en/202612311624",
+     "https://www.jpost.com/middle-east/article-919969"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "Two blockades face each other. The US stops Iranian oil exports, and Iran makes Hormuz dangerous for everyone else. Each side wants the other to stop first.",
+    "zh": "两道封锁相互对峙：美国阻断伊朗石油出口，伊朗则让其他国家的船只难以安全通过霍尔木兹。双方都要求对方先停手。",
+    "sources": [
+     "https://www.yahoo.com/news/articles/iran-says-no-talks-us-102211908.html",
+     "https://www.pbs.org/newshour/world/u-s-launches-new-attacks-on-iranian-targets-days-after-netanyahu-pressed-trump-for-more-strikes"
+    ]
+   },
+   {
+    "en": "The June memorandum stopped the fighting without settling the hardest issues: the enriched uranium, control of the strait, sanctions and the war in Lebanon.",
+    "zh": "6月的备忘录停下了战火，却没有解决最难的问题：浓缩铀、海峡控制权、制裁以及黎巴嫩战事。",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Islamabad_Memorandum"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "economy",
+   "en": "Oil has already moved: Brent passed $90 on reports alone. If strikes happen, fuel and shipping costs would very likely rise first for importing countries.",
+   "zh": "油价已经有反应：仅凭报道，布伦特原油就突破了90美元。一旦动武，进口国的燃料和航运成本很可能最先上升。"
+  },
+  {
+   "field": "security",
+   "en": "Israel is on higher alert. Iran would probably answer new strikes against US bases, Gulf states and shipping, as it did in July and September.",
+   "zh": "以色列已提高戒备。如果再遭打击，伊朗很可能像7月和9月那样，报复美军基地、海湾国家和航运。"
+  },
+  {
+   "field": "politics",
+   "en": "A war-powers fight in Washington is very likely in January. Incoming House Foreign Affairs chair Gregory Meeks has said he will introduce a war powers resolution and back a funding cutoff.",
+   "zh": "1月华盛顿很可能围绕战争权力展开交锋。即将出任众议院外交委员会主席的米克斯表示，将提出战争权力决议，并支持切断战争拨款。"
+  },
+  {
+   "field": "society",
+   "en": "Reuters reports worsening living standards in Iran, with power cuts and gas shortages. Merchant crews also bear the risk: a sailor hurt on the bulk carrier Ocean Freedom died after an attack in late December.",
+   "zh": "路透社报道，伊朗民众生活水平下降，出现停电和天然气短缺。商船船员同样承担风险：12月下旬，散货船“海洋自由”号遇袭，一名受伤船员不治身亡。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "security",
+   "until": "2027-01-31",
+   "probability": 35,
+   "en": "By January 31, 2027, the US government confirms a new wave of strikes that hits at least 50 targets inside Iran within seven days, or hits an Iranian nuclear site.",
+   "zh": "到2027年1月31日，美国政府确认发动新一轮打击，七天内击中伊朗境内至少50个目标，或击中伊朗核设施。",
+   "basis": {
+    "en": "We listed every case we could find since the April 7 truce. Large strike in play but not carried out (7): April 21 (truce extended), May 18 (planned strike shelved), June 11 (third round cancelled), August 1 (cancelled), September 17 (\"big decision\", no large strike followed), October 8 (ruled out until after the midterms), November 19 (put off to the new year). Carried out and over our bar (2): July 7–23 (more than 300 targets in the first three nights of strikes alone) and September 1 (about 100, according to a US official cited by Axios). Carried out, but published counts do not show whether the bar was met (2): June 9–10 (nearly 20 targets on the first night, no count for the second) and July 29 (\"dozens\"). Smaller strikes, with no sign of reaching the bar: May 7, May 25, June 26–27, November 2 and November 17. So 2 of 11 cases clearly pass, or 4 of 11 at most: 18–36%. By calendar month, 2 of the 8 full months from May to December pass, or 3 if June counts: 25–38%. We therefore cut our estimate from 40% to 35%, near the top of that range. Ship attacks, the trigger in both July and September, are frequent again, Israel is on alert, and the Jerusalem Post says a decision is days away. Against that, he held back in all seven cases above. Before the truce it went the other way: on February 27 he said he had not decided, then gave the order about three hours later.",
+    "zh": "我们逐一列出4月7日停火以来能查到的每一次。大规模打击已摆上台面但没有实施的有7次：4月21日（延长停火）、5月18日（搁置原定打击）、6月11日（取消第三轮）、8月1日（取消）、9月17日（称面临“重大决定”，其后没有大规模打击）、10月8日（称中期选举前不打）、11月19日（推到新年以后）。已实施且达到本预测门槛的有2次：7月7日至23日（仅前三个打击之夜就超过300个目标）和9月1日（Axios援引美国官员称约100个目标）。已实施、但公布的数字看不出是否达标的有2次：6月9日至10日（首晚近20个目标，次晚没有公布数字）和7月29日（“数十个”目标）。另有几次较小的打击，没有迹象显示达标：5月7日、5月25日、6月26日至27日、11月2日和11月17日。因此11次中明确达标的有2次，最多4次，即18%至36%。按月份算，5月至12月这8个整月中有2个月达标，若计入6月则为3个月，即25%至38%。据此我们把概率从40%下调到35%，接近区间上端：船只遇袭是7月和9月两次动武的导火索，如今又频繁发生；以色列已提高戒备；《耶路撒冷邮报》称数日内就会作出决定。另一方面，上述7次他都收了手。停火之前则有相反的例子：2月27日他说还没有决定，约三小时后就下达了命令。"
+   },
+   "signals": {
+    "en": "Evacuations or warnings at US embassies in the Gulf, bomber and tanker aircraft movements, a deadly attack on US forces, and any reply through Qatar or Oman.",
+    "zh": "美国驻海湾使馆的撤离或警告、轰炸机和加油机的调动、造成美军死亡的袭击，以及经卡塔尔或阿曼转达的任何答复。"
+   },
+   "against": {
+    "en": "Trump again announces a pause at the request of Gulf states, or keeps to small \"defensive\" strikes on boats and launchers.",
+    "zh": "特朗普再次应海湾国家请求宣布暂停，或只对快艇和发射装置进行小规模“防御性”打击。"
+   },
+   "from": [
+    "S4"
+   ]
+  },
+  {
+   "field": "economy",
+   "until": "2027-03-31",
+   "probability": 47,
+   "en": "Front-month Brent crude settles at $100 a barrel or higher on at least one trading day between January 2 and March 31, 2027.",
+   "zh": "2027年1月2日至3月31日期间，布伦特原油主力合约至少有一个交易日的结算价达到或超过每桶100美元。",
+   "basis": {
+    "en": "There are two routes to $100. With a large strike: Brent closed at $100.69 on July 23, the last of 13 nights of bombing, and passed $100 again about a week after the September 1 strikes. We put this route near 60%. Without one: October is the clearest case. On October 8 Trump ruled out an attack before the midterms, yet Brent settled at about $104 that day, $113.17 on October 22 and $117.64 on October 30, before falling to $104.77 on November 2. Reports pointed mainly to attacks on tankers and mine claims, along with Houthi attacks on Saudi Arabia and fear of strikes after the vote. In April, too, Brent rose from $90.38 to $118.03 in 12 days under the blockade, during the truce. But in two other stretches without a large strike, none of the closes we found reached $100: August, and November 4 to December 31, despite 29 ship attacks in November. October also began above $100, while Brent now needs an 11% rise. Supply is looser as well: the US Energy Information Administration expects world stocks to grow by 3.4 million barrels a day in the first half of 2027. So we raise this route from 15–20% to about 33%. We put the chance of a large strike by the end of March at about half, which gives roughly 47%, up from 35%. As a cross-check, our own rough calculation from recent price volatility gives 40–60%.",
+    "zh": "油价升到100美元有两条路径。第一条是发生大规模打击：7月23日，即连续13晚轰炸的最后一晚，布伦特收于100.69美元；9月1日打击后约一周，又突破100美元。这条路径我们估计接近60%。第二条是没有大规模打击，10月就是最清楚的例子：10月8日特朗普表示中期选举前不会动武，当天布伦特仍收于约104美元，10月22日收于113.17美元，10月30日收于117.64美元，11月2日才回落到104.77美元。报道主要归因于油轮遇袭和触雷的说法，此外还有胡塞武装袭击沙特，以及市场担心选后动武。4月也是如此：停火期间，布伦特在封锁之下12天内从90.38美元升至118.03美元。但另外两段没有大规模打击的时期，我们查到的收盘价都没有到100美元：一段是8月，一段是11月4日至12月31日，尽管11月有29起袭船。而且10月初油价已在100美元以上，现在则还要再涨约11%。供应也更宽松：美国能源信息署预计，2027年上半年全球库存每天增加340万桶。因此我们把第二条路径的概率从15%至20%上调到约33%。3月底前发生大规模打击的可能性约为一半，合计约47%，高于原来的35%。作为对照，我们按近期油价波动幅度粗略计算，结果为40%至60%。"
+   },
+   "signals": {
+    "en": "Daily ship crossings in Hormuz, whether ship attacks return to October's pace, attacks on Saudi ports and pipelines, and whether US escorts continue at the same pace.",
+    "zh": "霍尔木兹每日通行船只数、袭船是否回到10月的频率、沙特港口和管道是否遇袭，以及美国护航能否保持原有规模。"
+   },
+   "against": {
+    "en": "Exports keep flowing under escort, or talks through Qatar and Oman make visible progress.",
+    "zh": "出口在护航下保持畅通，或经卡塔尔和阿曼的谈判取得明显进展。"
+   },
+   "from": [
+    "S5"
+   ]
+  },
+  {
+   "field": "politics",
+   "until": "2027-06-30",
+   "probability": 30,
+   "en": "By June 30, 2027, the US government announces that it is lifting or suspending the naval blockade of Iranian ports.",
+   "zh": "到2027年6月30日，美国政府宣布解除或暂停对伊朗港口的海上封锁。",
+   "basis": {
+    "en": "There is one direct precedent: the first blockade was lifted after about two months, in exchange for reopening the strait. The second has already lasted more than five months, and each side thinks time favours it. A failed August announcement and rejected proposals in autumn lower the odds. A Democratic Congress and public weariness with the war raise the odds slightly.",
+    "zh": "直接先例只有一个：第一次封锁持续约两个月后解除，换取海峡重新开放。第二次封锁已超过五个月，双方都认为时间对自己有利。8月宣布的协议落空、秋季的方案遭拒，压低了概率；民主党掌握国会、美国国内对战争的厌倦，则略微提高了概率。"
+   },
+   "signals": {
+    "en": "Whether Washington agrees to put the blockade on the agenda, even as a phased step.",
+    "zh": "华盛顿是否同意把封锁列入议程，哪怕只是分阶段解除。"
+   },
+   "against": {
+    "en": "Iran drops the demand under economic pressure, or a large strike kills Americans and closes the door to a trade.",
+    "zh": "伊朗在经济压力下放弃这一要求，或大规模交火造成美国人死亡，使交换的大门关闭。"
+   },
+   "from": [
+    "S6"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "geopolitics",
+  "claim": {
+   "en": "New strikes would probably fail at the job US officials give them, bringing Iran back to talks, because the quarrel is now about the US blockade, and bombs cannot settle that.",
+   "zh": "新一轮打击很可能完不成美国官员赋予它的任务，也就是让伊朗回到谈判桌前。因为争执的核心已是美国的海上封锁，而炸弹解决不了这个问题。"
+  },
+  "evidence": [
+   {
+    "en": "Iran has named its price, and Washington has left it off the agenda. Tehran says it will talk if the blockade and sanctions end. It says the US offer of direct talks excluded both. A strike makes refusal costlier, but it gives Iran nothing to accept.",
+    "zh": "伊朗已经开出价码，华盛顿却没有把它放进议程。德黑兰说，封锁和制裁解除就谈；又说美方提出的直接会谈把两者都排除在外。打击会抬高拒绝的代价，却没有给伊朗任何可以接受的东西。",
+    "sources": [
+     "https://www.yahoo.com/news/articles/iran-says-no-talks-us-102211908.html",
+     "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+    ]
+   },
+   {
+    "en": "Neither short nor sustained bombing switched the ship attacks off. Sounding Maps counts 4 in June, when the blockade was lifted. It counts 11 in July, when the US bombed for about two weeks, then 13 in August, 13 in September when the US struck hard again, and 34 in October. April and May were also low (7 and 6) with the first blockade in place, so this is timing, not proof that the blockade causes the attacks. But if bombing worked as intended, August should have been calmer than July. It was not.",
+    "zh": "无论是短促打击还是持续轰炸，都没有让袭船停下来。Sounding Maps统计，6月解除封锁，当月4起；7月美国轰炸了约两周，当月11起；8月13起；9月美国再次重拳打击，当月13起；10月升至34起。4月和5月处在第一次封锁期间，数字也不高（7起和6起），所以这只是时间先后，不能证明袭击由封锁引起。但如果轰炸达到了目的，8月本应比7月平静，事实并非如此。",
+    "sources": [
+     "https://soundingmaps.com/hormuz-ship-attacks/",
+     "https://en.wikipedia.org/wiki/Islamabad_Memorandum"
+    ]
+   },
+   {
+    "en": "Doubts exist inside the US government. Iran International, citing the New York Times, says some officials doubt more bombing would restart talks or stop the ship attacks. It also cites a Washington Post report that Iran kept over 70% of its prewar missiles and mobile launchers.",
+    "zh": "美国政府内部也有疑虑。伊朗国际电视台援引《纽约时报》称，一些官员怀疑继续轰炸能否重启谈判或制止袭船；该台还援引《华盛顿邮报》报道，伊朗保留了战前70%以上的导弹和机动发射装置。",
+    "sources": [
+     "https://www.iranintl.com/en/202612311624"
+    ]
+   },
+   {
+    "en": "Restraint alone does not work either. On August 1 Trump called off a strike and said a deal's outline was agreed. Tehran denied that talks were planned, the blockade stayed, and fighting resumed four weeks later. What was missing was the trade.",
+    "zh": "光靠克制也不行。8月1日，特朗普取消打击，称协议轮廓已经谈妥。德黑兰否认安排了会谈，封锁继续，四周后战火重燃。缺少的正是交换。",
+    "sources": [
+     "https://www.cnbc.com/2026/08/03/oil-prices-today-wti-brent-hormuz-trump-iran.html",
+     "https://www.cnbc.com/2026/09/01/us-strikes-iran-after-new-hormuz-strait-shipping-attacks-centcom.html"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2026-07-07",
+    "en": "The closest test. After attacks on ships, the US struck on July 7 and 8, then on 13 straight nights from July 11 to 23. The blockade returned on July 14. During the bombing, Kpler data showed only three or four commodity ships crossing Hormuz on some days. Trump then paused the strikes for diplomacy; News24 reported that advisers had also warned of running out of targets and munitions. Iran said it would hold fire as long as the US did. The lull was short: Iran fired at US forces on July 28 and the US hit dozens of targets on July 29, after five nights without strikes. Trump cancelled the next attack on August 1. On August 3 Iran denied any talks, and the blockade stayed.",
+    "zh": "这是最接近的一次检验。伊朗袭击船只后，美国于7月7日和8日动武，又在7月11日至23日连续轰炸13晚，封锁于7月14日恢复。轰炸期间，Kpler数据显示，有些日子只有三四艘大宗商品船通过霍尔木兹。随后特朗普以给外交留出空间为由暂停打击；据News24报道，顾问也曾提醒目标将尽、弹药吃紧。伊朗表示，只要美国停手，自己也停手。平静很短暂：7月28日伊朗向美军发射导弹，停打五晚之后，美国于7月29日打击了数十个目标。8月1日特朗普取消了下一轮攻击。8月3日伊朗否认有任何会谈，封锁也没有解除。",
+    "alike": {
+     "en": "Same trigger (attacks on ships), same blockade, and the same hope that force would lead to talks.",
+     "zh": "导火索相同（船只遇袭），封锁同样存在，也同样指望以武力促成谈判。"
+    },
+    "differs": {
+     "en": "July was longer than the few days to a week now reported, which makes a better result this time less likely. But nuclear sites may now be targets, and Iran has had five more months of blockade, which could make it more willing to bend.",
+     "zh": "7月的打击比如今报道的“数日至一周”更久，所以这次效果更好的可能性较低。但这次核设施可能成为目标，伊朗又多承受了五个月封锁，也许更愿意让步。"
+    },
+    "sources": [
+     "https://www.pbs.org/newshour/politics/trump-frequently-announces-hes-halting-strikes-in-iran-but-they-keep-happening",
+     "https://www.stripes.com/theaters/middle_east/2026-07-22/us-strikes-iran-12th-consecutive-day-22340982.html",
+     "https://www.news24.com/world/trump-pauses-iran-strikes-as-officials-worry-about-us-arsenal-depletion-20260727-0312",
+     "https://www.bairdmaritime.com/shipping/us-iran-strikes-keep-ships-wary-as-strait-of-hormuz-traffic-falls",
+     "https://www.iranintl.com/en/202607303502",
+     "https://www.cnbc.com/2026/08/03/oil-prices-today-wti-brent-hormuz-trump-iran.html"
+    ]
+   },
+   {
+    "when": "2026-09-01",
+    "en": "The US hit about 100 military targets in Iran after attempted attacks on shipping. A US official said this bought at least a month of reduced danger for ships. Within days Iran was hitting ships again, and on September 9 it said it had attacked 10. No talks deal followed.",
+    "zh": "因商船险遭袭击，美国打击了伊朗约100个军事目标。一名美国官员称，这为航运争取到至少一个月的较安全期。但几天之内伊朗就再次袭船，9月9日称攻击了10艘船只。此后并未达成协议。",
+    "alike": {
+     "en": "Same trigger, same blockade, and the same idea of a short, heavy blow.",
+     "zh": "触发原因相同，封锁同样存在，设想同样是短促而猛烈的一击。"
+    },
+    "differs": {
+     "en": "Now the stated aim is talks, not only safer shipping, and nuclear sites may be on the list. A bigger blow could frighten Tehran more, or provoke a bigger answer.",
+     "zh": "这次宣称的目标不只是航运安全，还有促成谈判，核设施也可能在打击之列。更重的一击可能更有威慑力，也可能招来更大的报复。"
+    },
+    "sources": [
+     "https://newsukraine.rbc.ua/news/us-strikes-over-100-iranian-targets-weakening-1788337442.html",
+     "https://www.aljazeera.com/news/2026/9/9/us-destroys-five-iranian-tankers-iran-retaliates-with-attacks-on-jordan-base"
+    ]
+   },
+   {
+    "when": "2026-06-11",
+    "en": "After two rounds of strikes, Trump called off a third and pointed to a deal. On June 17 both presidents signed a memorandum, and the blockade was lifted on June 18. It broke down by July 8 over shipping, Lebanon and sanctions.",
+    "zh": "两轮打击之后，特朗普取消第三轮，并称协议在望。6月17日两国总统签署备忘录，6月18日封锁解除。到7月8日，协议因航运、黎巴嫩和制裁等争端破裂。",
+    "alike": {
+     "en": "The same two demands were on the table: open the strait, end the blockade.",
+     "zh": "摆在桌上的是同样两项要求：开放海峡，结束封锁。"
+    },
+    "differs": {
+     "en": "Then Washington was willing to trade the blockade. Now it says it will not discuss it, by Iran's account. Trust is also lower after the collapse, so a repeat would be slower.",
+     "zh": "当时华盛顿愿意拿封锁作交换；如今据伊朗说，美方拒绝讨论。协议破裂后互信更低，即使重演也会更慢。"
+    },
+    "sources": [
+     "https://www.aljazeera.com/news/2026/6/11/trump-says-us-will-be-taking-kharg-island-in-latest-iran-war-threat",
+     "https://en.wikipedia.org/wiki/Islamabad_Memorandum"
+    ]
+   },
+   {
+    "when": "2026-04-07",
+    "en": "The case against our view. After more than five weeks of heavy bombing and a deadline threat, Iran accepted a two-week truce and promised safe passage in Hormuz. Yet by April 8 Iranian state media said tanker traffic had halted again over Israeli attacks in Lebanon.",
+    "zh": "这是不利于我们观点的先例。经过五个多星期的猛烈轰炸和最后通牒，伊朗接受两周停火，并承诺霍尔木兹安全通行。但到4月8日，伊朗官媒就称，因以色列袭击黎巴嫩，油轮通行再度中断。",
+    "alike": {
+     "en": "Force and a deadline were used to get Iran to stop closing the strait.",
+     "zh": "同样是用武力和期限迫使伊朗停止封锁海峡。"
+    },
+    "differs": {
+     "en": "That was a full war, and the US could offer to stop it. The plan now reported is days long, and there is no full bombing campaign to trade away. The likely result is a weaker effect.",
+     "zh": "当时是全面战争，美国可以拿停战作筹码。如今报道的方案只有数日，没有大规模轰炸可供交换，效果很可能更弱。"
+    },
+    "sources": [
+     "https://www.cnbc.com/2026/04/07/oil-prices-iran-war-trump-deadline-strait-hormuz.html"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "Because Iran ties talks to the blockade and the US offer reportedly left it out, a strike raises Iran's pain without giving its leaders a deal they can defend at home. So refusing stays the safer choice for them.",
+    "zh": "因为伊朗把谈判与封锁挂钩，而美方提议据称没有包括封锁，所以打击只会增加伊朗的痛苦，却没有给其领导层一份能向国内交代的协议。对他们来说，拒绝仍是更安全的选择。",
+    "rests_on": [
+     "F4",
+     "E1"
+    ]
+   },
+   {
+    "en": "Because Iran needs only drones, mines and mobile launchers to threaten ships, and reportedly still has many, bombing can thin them out but not remove them. In July about two weeks of strikes bought a lull of days; in September the promised month of calm also lasted days. The plan now reported is shorter than July's campaign. So ship attacks would probably resume soon after a new strike.",
+    "zh": "因为威胁船只只需要无人机、水雷和机动发射装置，而据报道伊朗仍有大量存货，所以轰炸能削弱却无法清除它们。7月约两周的打击，只换来几天平静；9月所说的一个月平静，也只维持了几天。如今报道的方案比7月那轮更短，因此新一轮打击后，袭船很可能很快恢复。",
+    "rests_on": [
+     "P1",
+     "P2",
+     "E2",
+     "E3"
+    ]
+   },
+   {
+    "en": "Because Iran made concessions when it got something back (an end to the bombing in April, an end to the blockade in June), but after July's bombing offered only to hold fire while the US did, and denied talks in August, the thing that works is probably the exchange. Force can buy a pause. It does not close the deal while the blockade is off the table.",
+    "zh": "因为伊朗在有所得时才让步：4月换来停止轰炸，6月换来解除封锁；而7月遭轰炸后，它只愿意以停火换停火，8月又否认会谈。所以真正起作用的很可能是交换。武力能买到暂停，但只要封锁不上谈判桌，就促不成协议。",
+    "rests_on": [
+     "P1",
+     "P3",
+     "P4",
+     "E4"
+    ]
+   },
+   {
+    "en": "Because ship attacks set off both the July and September strikes and are frequent again, and a hostile new Congress is about to sit, Trump has reasons to act soon. But some officials doubt the results, July showed the strain on targets and munitions, and since April he has repeatedly stepped back when a large strike was being weighed in public. So a large strike in January is a serious risk, but only about one in three.",
+    "zh": "因为7月和9月的打击都由袭船引发，如今袭船又很频繁，由对手掌控的新国会也即将就任，特朗普有理由尽快行动。但一些官员怀疑效果，7月已暴露出目标和弹药的压力，而且4月以来，每当公开权衡大规模打击，他屡次收手。所以1月发生大规模打击是严重风险，但可能性只有三分之一左右。",
+    "rests_on": [
+     "F1",
+     "F5",
+     "F7",
+     "P1",
+     "P2",
+     "P3",
+     "E3"
+    ]
+   },
+   {
+    "en": "Because fewer ships and higher risk cut supply whoever starts the shooting, oil can reach $100 by two routes. A large strike would probably bring more ship attacks (S2). Ship attacks alone can also do much of the work, as in October, when Brent passed $117 with no large US strike. But stocks are forecast to grow in early 2027, and the attacks of November and December did not lift Brent back to $100. So the chance is close to even, and a jump would more likely be a spike than a new level.",
+    "zh": "因为不论谁先动手，船只减少、风险上升都会压缩供应，所以油价有两条路径升到100美元。一条是大规模打击，它很可能引来更多袭船（S2）。另一条是袭船本身：10月美国没有大规模打击，布伦特仍突破117美元。但预计2027年初库存增加，而且11月和12月的袭船也没有把布伦特推回100美元。所以可能性接近一半，即使冲破，也更可能是短暂冲高，而不是新的常态。",
+    "rests_on": [
+     "F2",
+     "F5",
+     "E2",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "en": "Because neither bombing (S2) nor waiting changes the central dispute (S1), both roads lead back to the same trade: blockade for strait (S3). Each side still hopes the other will tire first. So the likeliest path for the first half of 2027 is continued stalemate with flare-ups, and a trade only later.",
+    "zh": "因为轰炸（S2）和等待都改变不了核心争端（S1），两条路最后都会回到同一笔交换：用封锁换海峡（S3）。但双方仍指望对方先撑不住。所以2027年上半年最可能的走向，是僵局持续、不时升温，交换要更晚才会出现。",
+    "rests_on": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "The strongest objection: force does move Iran, and Washington keeps stopping too soon. In April, more than five weeks of bombing won a truce. In July, after 13 straight nights, Iran said it would hold fire if the US did, and Trump stopped there instead of pressing on. After early September the strikes largely ended, and October became one of the worst months for ships. Lifting the blockade now would reward attacks on civilian ships and give up the pressure that is cutting off Iran's oil income.",
+   "zh": "最有力的反对意见是：武力确实能让伊朗松动，只是华盛顿每次都停得太早。4月，五个多星期的轰炸换来了停火。7月，连续13晚轰炸之后，伊朗表示只要美国停手自己也停手，特朗普却就此打住，没有乘势施压。9月初之后打击基本停止，10月就成了船只遇袭最多的月份之一。现在解除封锁，等于奖励袭击民用船只的行为，还会放弃正在切断伊朗石油收入的压力。"
+  },
+  "answer": {
+   "en": "We accept part of this: sustained force can buy a pause, and the October rise fits both readings. That is why our confidence is medium. But July was a test of pressing on, and it lasted longer than the few days to a week now reported. It bought a few quiet days, no talks and no open strait, and advisers were reportedly already warning about targets and munitions. Only war on the scale of March did more, and a Jerusalem Post analyst puts the chance of a repeat at \"minimal to zero\". We would be wrong if a short strike were followed within weeks by Iran accepting talks with the blockade still in place.",
+   "zh": "我们接受其中一部分：持续的武力能买到暂停，10月的上升两种解释也都说得通，所以我们只给中等信心。但7月正是一次“坚持打下去”的检验，时间比如今报道的“数日至一周”更长。结果只换来几天平静，没有会谈，海峡也没有畅通，而且据报道顾问当时已在担心目标和弹药。只有3月那种规模的战争效果更大，而《耶路撒冷邮报》分析人士认为，重演的可能性“极小甚至为零”。如果短期打击后几周内，伊朗在封锁未解除的情况下接受谈判，我们的判断就错了。"
+  },
+  "outlook": {
+   "en": "We put a large strike in January at about 35%, Brent at $100 by the end of March at close to even, and a lifted blockade by the end of June at about 30%. The turning point to watch is not the first bomb but whether Washington agrees to discuss the blockade.",
+   "zh": "我们估计，1月发生大规模打击的概率约为35%，3月底前布伦特升到100美元的概率接近一半，6月底前解除封锁的概率约为30%。真正的转折点不是第一枚炸弹，而是华盛顿是否同意讨论封锁。"
+  },
+  "confidence": "medium"
+ }
+}

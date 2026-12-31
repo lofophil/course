@@ -1,0 +1,426 @@
+{
+ "id": "e8",
+ "facts": [
+  {
+   "en": "On December 31, 2026, Pakistan's military said 23 soldiers and 45 militants had been killed in separate clashes in Balochistan and Khyber Pakhtunkhwa. The tolls come from the military; we found no independent verification.",
+   "zh": "2026年12月31日，巴基斯坦军方称，俾路支省和开伯尔-普赫图赫瓦省分别发生交火，共有23名士兵和45名武装人员死亡。数字均来自军方，我们没有查到独立核实。",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces",
+    "https://uk.news.yahoo.com/pakistan-says-45-militants-23-163147647.html",
+    "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Eighteen of the soldiers died when militants using armed quadcopters attacked a border post at Ani, north of Noshki. The military said 13 militants were killed there after reinforcements arrived, and 10 more in separate operations around Noshki.",
+   "zh": "其中18名士兵死于努什基以北阿尼的一处边境哨所，袭击者使用了武装四旋翼无人机。军方称，增援抵达后在当地打死13名武装人员，另有10人死于努什基周边的其他行动。",
+   "sources": [
+    "https://www.wral.com/news/ap/7db8e-militants-target-pakistani-troops-in-flashpoint-southwest-province-and-leave-18-soldiers-dead/",
+    "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr",
+    "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "In Khyber Pakhtunkhwa, the military said 22 militants were killed in 72 hours of operations across four districts, and five soldiers died in South Waziristan.",
+   "zh": "军方称，在开伯尔-普赫图赫瓦省，72小时内在四个县的行动中打死22名武装人员，5名士兵在南瓦济里斯坦死亡。",
+   "sources": [
+    "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr",
+    "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "According to AFP, the separatist Baloch Liberation Army (BLA) said it had attacked two military positions and killed Pakistani troops. The AFP reports we read do not say what toll it claimed.",
+   "zh": "据法新社报道，分离主义组织“俾路支解放军”称其袭击了两处军事阵地，并打死巴基斯坦军人。我们读到的法新社报道没有写明该组织宣称的死亡人数。",
+   "sources": [
+    "https://www.arabnews.pk/pakistan/pakistan-military-says-18-soldiers-killed-in-clashes-with-militants-in-southwest-3011617",
+    "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "The Pakistan Institute for Conflict and Security Studies (PICSS) counted 1,643 militant attacks nationwide in 2026, up 54% from 2025. It recorded the deaths of 759 security personnel, 724 civilians and 2,957 militants.",
+   "zh": "巴基斯坦冲突与安全研究所统计，2026年全国发生1643起武装袭击，比2025年增加54%；759名安全人员、724名平民和2957名武装人员死亡。",
+   "sources": [
+    "https://abcnews.com/International/wireStory/militant-attacks-surged-pakistan-2026-drone-rose-sharply-139232659",
+    "https://www.newsbreak.com/dpa-2102879/5098728279465-pakistan-faces-deadliest-year-in-over-a-decade-as-violence-surges"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "How fast attacks grew in Balochistan in 2026 is disputed: the government says 52%, while PICSS says 144%, from 310 to 755.",
+   "zh": "2026年俾路支省袭击增幅有不同说法：政府称增加52%；巴基斯坦冲突与安全研究所称增加144%，从310起升至755起。",
+   "sources": [
+    "https://www.pakistantoday.com.pk/2026/12/31/pakistan-reports-4813-militants-killed-in-over-77000-security-operations-during-2026",
+    "https://abcnews.com/International/wireStory/militant-attacks-surged-pakistan-2026-drone-rose-sharply-139232659"
+   ],
+   "status": "disputed"
+  },
+  {
+   "en": "In early December, militants attacked the Reko Diq copper and gold project in Balochistan and eight hostages were killed, three of them foreigners. The operator, Barrick, suspended work and issued a force majeure notice on December 18.",
+   "zh": "12月初，武装人员袭击俾路支省雷科迪克铜金矿项目，8名人质遇害，其中3人是外国人。运营方巴里克公司暂停作业，并于12月18日发出不可抗力通知。",
+   "sources": [
+    "https://www.arabnews.pk/pakistan/pakistan-military-says-18-soldiers-killed-in-clashes-with-militants-in-southwest-3011617",
+    "https://www.streetwisereports.com/article/2026/12/29/a-fatal-attack-halted-development-of-one-of-the-worlds-largest-copper-deposits.html",
+    "https://www.wral.com/news/ap/7db8e-militants-target-pakistani-troops-in-flashpoint-southwest-province-and-leave-18-soldiers-dead/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "On December 8, Pakistan struck Afghanistan's Nimroz province, linking the target to the mine attack. Pakistan said about three dozen militants were killed; Afghan officials said three of their border personnel died.",
+   "zh": "12月8日，巴基斯坦空袭阿富汗尼姆鲁兹省，称目标与矿区袭击有关。巴方称打死约36名武装人员；阿方称3名边防人员死亡。",
+   "sources": [
+    "https://www.washingtonpost.com/world/2026/12/08/afghanistan-pakistan-airstrike-southwestern-nimroz-province/39d13c94-f2d4-11f1-86fa-1c77a3d526b5_story.html",
+    "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+   ],
+   "status": "disputed"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "Militant deaths: most outlets report 45. Business Recorder reports 56, which matches adding the 11 deaths that state television reported from a separate operation in Khuzdar.",
+   "zh": "武装人员死亡人数：多数媒体报道为45人。巴基斯坦《商业纪事报》报道为56人，与加上官方电视台所报胡兹达尔另一次行动中的11人后的总数相符。"
+  },
+  {
+   "en": "Who is behind the attackers: President Zardari said they operated under foreign patronage, and Islamabad accuses India of backing them and Kabul of sheltering them. India and Afghanistan's Taliban government both deny this.",
+   "zh": "袭击者背后是谁：扎尔达里总统称他们受外国庇护；伊斯兰堡指责印度提供支持、喀布尔提供藏身地。印度和阿富汗塔利班政府均否认。"
+  },
+  {
+   "en": "Nationwide totals for 2026: the government says 4,813 militants and 874 security personnel were killed. PICSS counts 2,957 and 759. The government's militant figure includes strikes inside Afghanistan, according to Dawn.",
+   "zh": "2026年全国数字：政府称4813名武装人员和874名安全人员死亡；巴基斯坦冲突与安全研究所的统计分别为2957人和759人。据《黎明报》报道，政府的武装人员数字包含在阿富汗境内的打击。"
+  },
+  {
+   "en": "Whether talks are on offer: on July 31 Balochistan's chief minister, Sarfraz Bugti, said the door to political dialogue was open to all, even factions guilty of bloodshed. On August 14 he urged militants to talk, but excluded those involved in killing innocent people. Yet on August 4 he ruled out negotiations with armed groups, and on December 12 he said there was “no political solution” with the BLA. A December 25 article from the Indian think tank ORF also says he has ruled out political dialogue with insurgents.",
+   "zh": "是否愿意对话，说法不一：俾路支省首席部长布格蒂7月31日说，政治对话的大门向所有人敞开，包括手上沾血的派别；8月14日又呼吁武装人员来谈，但参与杀害无辜者的除外。可他在8月4日曾排除与武装组织谈判，12月12日又说，与“俾路支解放军”之间“没有政治解决办法”。印度智库观察家研究基金会12月25日的文章也称，他已排除与叛乱组织进行政治对话。"
+  }
+ ],
+ "background": {
+  "en": "Balochistan is Pakistan's poorest province, though it is rich in copper and other minerals. Armed Baloch groups have fought for decades for autonomy or independence and a larger share of its resources. In Khyber Pakhtunkhwa the main armed group is a different one, the Pakistani Taliban (TTP). Relations with Afghanistan have slid into open conflict since October 2025, and mediation by Qatar and China has not produced a lasting truce.",
+  "zh": "俾路支省是巴基斯坦最贫穷的省份，却蕴藏丰富的铜等矿产。当地武装几十年来要求自治或独立，并要求分得更多资源收益。开伯尔-普赫图赫瓦省的主要武装则是另一个组织“巴基斯坦塔利班”。2025年10月以来，巴基斯坦与阿富汗的关系滑向公开冲突，卡塔尔和中国的调解未能带来持久停火。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "Militants attacked the Ani post with armed quadcopters and gunfire. Drones probably helped them strike a fixed position before reinforcements arrived, though no detailed account of the fight has been published.",
+    "zh": "武装人员用武装四旋翼无人机和火力袭击阿尼哨所。无人机可能帮助他们在增援到达前打击固定阵地，但目前没有公开的详细战斗经过。",
+    "sources": [
+     "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr",
+     "https://www.wral.com/news/ap/7db8e-militants-target-pakistani-troops-in-flashpoint-southwest-province-and-leave-18-soldiers-dead/"
+    ]
+   },
+   {
+    "en": "Per the military's account, the assault followed army raids around Noshki that killed 10 militants. It may have been retaliation, but the order of events alone does not prove that.",
+    "zh": "按军方的说法，军队先在努什基周边突袭，打死10名武装人员，随后哨所遇袭。这可能是报复，但先后顺序本身不能证明因果。",
+    "sources": [
+     "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "Political grievances keep feeding recruitment. A West Point study of BLA publications found many fighters' stories run through detention, torture or a disappeared relative, along with anger over resource extraction.",
+    "zh": "政治积怨不断为武装组织输送兵源。西点军校反恐中心研究该组织的出版物后发现，许多成员的经历都涉及被拘押、遭酷刑或亲属失踪，此外还有对资源开采的不满。",
+    "sources": [
+     "https://ctc.westpoint.edu/dying-for-the-nation-not-for-god-inside-the-doctrine-of-the-balochistan-liberation-armys-suicide-wing/"
+    ]
+   },
+   {
+    "en": "Conflict with Kabul has probably made border cooperation unworkable. The head of PICSS cites Afghan Taliban support for militants, wider drone use and a lack of political clarity in Pakistan; Kabul denies supporting them.",
+    "zh": "与喀布尔的冲突可能使边境合作难以运转。巴基斯坦冲突与安全研究所负责人把暴力上升归因于阿富汗塔利班支持武装组织、无人机使用增加，以及巴基斯坦国内政治方向不明；喀布尔否认提供支持。",
+    "sources": [
+     "https://www.newsbreak.com/dpa-2102879/5098728279465-pakistan-faces-deadliest-year-in-over-a-decade-as-violence-surges",
+     "https://abcnews.com/International/wireStory/militant-attacks-surged-pakistan-2026-drone-rose-sharply-139232659"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "security",
+   "en": "Isolated border posts will probably need anti-drone equipment, more troops or faster reinforcement, all of which stretch forces already fighting in two provinces.",
+   "zh": "偏远边境哨所很可能需要反无人机设备、更多兵力或更快的增援，这会进一步拉长已在两省作战的部队。"
+  },
+  {
+   "field": "politics",
+   "en": "Islamabad is blaming foreign sponsors again, which makes further strikes in Afghanistan more likely and talks with Kabul harder.",
+   "zh": "伊斯兰堡再次归咎于外国支持，再次打击阿富汗境内目标的可能性因此上升，与喀布尔谈判也更难。"
+  },
+  {
+   "field": "economy",
+   "en": "Another heavy loss in the province weeks after the Reko Diq attack makes it harder to restart mining investment there.",
+   "zh": "雷科迪克遇袭后仅数周，该省再次出现重大伤亡，当地矿业投资更难重启。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "security",
+   "until": "2027-07-31",
+   "probability": 68,
+   "en": "PICSS will count at least 310 militant attacks in Balochistan in January–June 2027, as many in six months as in all of 2025.",
+   "zh": "巴基斯坦冲突与安全研究所将统计到，2027年1月至6月俾路支省至少发生310起武装袭击，半年就达到2025年全年的数量。",
+   "basis": {
+    "en": "Its annual count has risen in each of the last four years. October and November 2026 averaged about 61 attacks a month, a pace that gives about 366 in six months. We hold back because November alone (47) would give only about 282.",
+    "zh": "该机构的年度统计已连续四年上升。2026年10月和11月平均每月约61起，按此速度半年约366起。但若只按11月的47起推算，半年只有约282起，因此概率不宜过高。"
+   },
+   "signals": {
+    "en": "PICSS monthly reports: whether Balochistan stays above about 52 attacks a month.",
+    "zh": "该机构的月度报告：俾路支省每月袭击是否保持在约52起以上。"
+   },
+   "against": {
+    "en": "A sustained fall below 50 a month, or an amnesty with legal force that brings surrenders from the BLA's own ranks.",
+    "zh": "每月袭击持续低于50起，或有法律效力的赦免促使“俾路支解放军”自己的成员缴械。"
+   },
+   "from": [
+    "S5"
+   ]
+  },
+  {
+   "field": "politics",
+   "until": "2027-02-15",
+   "probability": 88,
+   "en": "Pakistan will carry out at least one more air or drone strike inside Afghanistan, acknowledged by Islamabad or reported by Afghan authorities.",
+   "zh": "巴基斯坦将至少再对阿富汗境内发动一次空袭或无人机打击，由伊斯兰堡承认或由阿富汗当局通报。",
+   "basis": {
+    "en": "The government claims 163 strikes in Afghanistan in 2026. Two came in December alone, on the 8th and the 23rd, the first within days of the mine attack. That record supports a high figure.",
+    "zh": "政府称2026年在阿富汗境内实施了163次打击，仅12月就有8日和23日两次，其中第一次距矿区遇袭只有几天。这一记录支持较高的概率。"
+   },
+   "signals": {
+    "en": "Whether Islamabad publicly links the Ani attackers to a location across the border.",
+    "zh": "伊斯兰堡是否公开把阿尼的袭击者与边境另一侧的某个地点联系起来。"
+   },
+   "against": {
+    "en": "A truce brokered by Qatar, China or Saudi Arabia that takes effect in January.",
+    "zh": "卡塔尔、中国或沙特促成停火，并在1月生效。"
+   },
+   "from": [
+    "S4"
+   ]
+  },
+  {
+   "field": "technology",
+   "until": "2027-03-31",
+   "probability": 75,
+   "en": "Pakistani officials will confirm at least one more armed-drone attack by militants that kills security personnel in Balochistan.",
+   "zh": "巴基斯坦官方将确认，俾路支省至少再发生一起武装组织用无人机打死安全人员的袭击。",
+   "basis": {
+    "en": "The military confirmed two such attacks in about seven weeks, on November 14 and December 31. The sample is small, and 18 of November's 21 quadcopter attacks were in Khyber Pakhtunkhwa, so we lower the figure.",
+    "zh": "军方在约七周内确认了两起此类袭击，分别在11月14日和12月31日。样本很少，而且11月的21起四旋翼无人机袭击中有18起在开伯尔-普赫图赫瓦省，因此概率下调。"
+   },
+   "signals": {
+    "en": "Orders for jammers at border posts, and drone counts in PICSS weekly reports.",
+    "zh": "边境哨所是否配备干扰设备，以及该机构周报中的无人机袭击数量。"
+   },
+   "against": {
+    "en": "Fast deployment of jamming equipment, or the military ceasing to disclose drone use.",
+    "zh": "干扰设备迅速到位，或军方不再披露无人机的使用情况。"
+   },
+   "from": [
+    "S3"
+   ]
+  },
+  {
+   "field": "economy",
+   "until": "2027-06-30",
+   "probability": 10,
+   "en": "Barrick will announce that construction at Reko Diq has resumed.",
+   "zh": "巴里克公司将宣布雷科迪克项目已恢复施工。",
+   "basis": {
+    "en": "Barrick had already slowed the project in April 2026 and extended its review to mid-2027. It then stopped all work and gave no restart date. We know of no close precedent, so this rests on the company's own timetable.",
+    "zh": "巴里克在2026年4月就已放慢项目，并把评估延长到2027年年中；此后又全面停工，没有给出复工日期。我们没有找到相近的先例，这一判断主要依据公司自己的时间表。"
+   },
+   "signals": {
+    "en": "Barrick's next quarterly report, and whether the International Finance Corporation lifts its hold.",
+    "zh": "巴里克的下一份季度报告，以及国际金融公司是否解除“暂停”状态。"
+   },
+   "against": {
+    "en": "A large dedicated protection force and a quick end to the review.",
+    "zh": "政府派出大规模专门护卫力量，且公司评估提前结束。"
+   },
+   "from": [
+    "S5"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "security",
+  "claim": {
+   "en": "Pakistan is keeping the wrong score: in Balochistan, killing more militants has not reduced attacks, and offering jobs to those who surrender is not enough. Without legal guarantees and political talks, attacks will probably stay far above 2025 levels through mid-2027.",
+   "zh": "巴基斯坦记错了分：在俾路支省，打死更多武装人员并没有减少袭击，只向缴械者许诺工作也不够。没有法律保障和政治谈判，到2027年年中，袭击很可能仍远高于2025年的水平。"
+  },
+  "evidence": [
+   {
+    "en": "PICSS counts militant deaths in Balochistan rising from 415 to 1,499 in 2026, while attacks rose from 310 to 755. The government's own figures point the same way: militants killed up 127%, incidents up 52%. If killing were wearing the groups down, the second number should fall.",
+    "zh": "据巴基斯坦冲突与安全研究所统计，2026年俾路支省武装人员死亡从415人增至1499人，袭击却从310起增至755起。政府自己的数字方向相同：打死的武装人员增加127%，袭击增加52%。如果打击真在削弱这些组织，后一个数字应当下降。",
+    "sources": [
+     "https://abcnews.com/International/wireStory/militant-attacks-surged-pakistan-2026-drone-rose-sharply-139232659",
+     "https://www.pakistantoday.com.pk/2026/12/31/pakistan-reports-4813-militants-killed-in-over-77000-security-operations-during-2026"
+    ]
+   },
+   {
+    "en": "The headline of 45 militants to 23 soldiers looks like two to one in the army's favor. At the Ani post itself, the army's own count is 18 soldiers to 13 militants. The favorable total comes from adding raids elsewhere, so it hides how exposed the post was.",
+    "zh": "45名武装人员对23名士兵，看上去军方以二比一占优。但在阿尼哨所，军方自己的数字是18名士兵对13名武装人员。总数好看，是因为加上了其他地方的突袭，这掩盖了哨所有多脆弱。",
+    "sources": [
+     "https://www.wral.com/news/ap/7db8e-militants-target-pakistani-troops-in-flashpoint-southwest-province-and-leave-18-soldiers-dead/",
+     "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr"
+    ]
+   },
+   {
+    "en": "A West Point study of BLA eulogies found one fighter's path after another running through detention, torture or a missing relative. That explains how losses are replaced. The authors warn that this is the group's own propaganda, so it shows what recruiters use, not how many join.",
+    "zh": "西点军校反恐中心研究该组织的悼念文章，发现一个又一个成员走上武装道路前，都有过被拘押、遭酷刑或亲属失踪的经历。这解释了损失为何能补上。作者提醒，这些材料是该组织的宣传品，只能说明它靠什么招人，不能说明招了多少人。",
+    "sources": [
+     "https://ctc.westpoint.edu/dying-for-the-nation-not-for-god-inside-the-doctrine-of-the-balochistan-liberation-armys-suicide-wing/"
+    ]
+   },
+   {
+    "en": "Armed quadcopters are becoming routine. PICSS logged 21 such attacks in November, up from 11 in October, and on November 14 one killed two soldiers, including a major, in Balochistan. A cheap weapon lets smaller groups do serious damage, so losing fighters matters less.",
+    "zh": "武装四旋翼无人机正变得常见。该所记录11月有21起此类袭击，10月为11起；11月14日，俾路支省两名军人被无人机炸死，其中一人是少校。廉价武器让更小的队伍也能造成重大伤亡，损失人手的影响因此变小。",
+    "sources": [
+     "https://davidfiresterphd.substack.com/p/the-terrorism-count-no-2-lull-or",
+     "https://www.arabnews.pk/pakistan/pakistan-military-says-24-militants-four-soldiers-killed-in-western-provinces-3007029"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2022-02",
+    "en": "Militants attacked army camps in Noshki and Panjgur on February 2. Three days later the military declared the operation complete: 20 militants and nine security personnel dead. The lull did not last. PICSS counted 170 attacks in Balochistan in 2023, up 65% on 2022, and 293 in 2024.",
+    "zh": "2月2日，武装人员袭击努什基和本杰古尔的军营。三天后军方宣布行动结束：20名武装人员和9名安全人员死亡。平静没有持续。据巴基斯坦冲突与安全研究所统计，2023年俾路支省发生170起袭击，比2022年增加65%，2024年增至293起。",
+    "alike": {
+     "en": "The same district, the same kind of target and the same official measure of success.",
+     "zh": "同一个县、同类目标，官方也用同样的标准宣布胜利。"
+    },
+    "differs": {
+     "en": "The attackers now have armed drones, and Pakistan and Afghanistan are in open conflict. Both make a quick recovery less likely.",
+     "zh": "如今袭击者有了武装无人机，巴阿两国又处于公开冲突中，局势更难很快好转。"
+    },
+    "sources": [
+     "https://www.geo.tv/latest/397385-20-terrorists-killed-in-panjgur-naushki-operations-as-security-forces-complete-clearance-operation",
+     "https://www.geo.tv/latest/525281-2023-concludes-with-69-surge-in-militant-attacks",
+     "https://picss.net/wp-content/uploads/2025/04/PICSS-Annual-Report-2024-Final.pdf"
+    ]
+   },
+   {
+    "when": "2026-01",
+    "en": "The BLA struck Noshki and other towns at once on January 31. On February 5 the military said it had killed 216 militants and badly damaged their command. Attacks still reached 132 in Balochistan in September, and Noshki was hit again in December.",
+    "zh": "1月31日，“俾路支解放军”同时袭击努什基等多座城镇。2月5日，军方称已打死216名武装人员，并重创其指挥体系。但9月俾路支省的袭击仍达132起，12月努什基再次遇袭。",
+    "alike": {
+     "en": "A large official kill count was presented as proof that the group had been weakened.",
+     "zh": "官方同样用庞大的击毙人数证明该组织已被削弱。"
+    },
+    "differs": {
+     "en": "January was a province-wide offensive in towns. December's was an assault on one remote post, so the army can answer it without a large urban battle.",
+     "zh": "1月是全省范围的城镇攻势，12月则是针对一处偏远哨所的袭击，军方不必打一场大规模城市战就能应对。"
+    },
+    "sources": [
+     "https://www.arabnews.pk/pakistan/pakistan-says-military-operation-concluded-in-balochistan-216-militants-killed-2631817",
+     "https://www.aljazeera.com/news/2026/2/2/pakistani-forces-kill-145-fighters-in-balochistan-after-deadly-attacks",
+     "https://balochistanpulse.com/balochistan-terrorist-attacks-drop-october-picss/"
+    ]
+   },
+   {
+    "when": "2015",
+    "en": "The opposite result: during a nationwide offensive, attacks in Balochistan fell 41% in 2015, by PICSS's count, though deaths there rose. That year an amnesty was announced, the provincial government said cases against those who disarmed would be dropped, and it courted exiled leaders. About 400 militants surrendered at one ceremony in August.",
+    "zh": "结果相反的先例：2015年全国大规模清剿期间，据巴基斯坦冲突与安全研究所统计，俾路支省袭击减少41%，但死亡人数上升。同年当局宣布赦免，省政府表示将撤销对缴械者的案件，并与流亡领导人接触；8月的一场仪式上约有400名武装人员缴械。",
+    "alike": {
+     "en": "The army was on the offensive then too, and killed militants in large numbers: 1,987 nationwide that year.",
+     "zh": "当时军方同样在主动进攻，也打死了大量武装人员，全年全国共1987人。"
+    },
+    "differs": {
+     "en": "There is an offer now too: jobs, schooling and healthcare for those who disarm. But 2015 added two things: a promise to drop cases, and contacts with exiled leaders. The 2026 reports we read mention no legal protection, and the chief minister now rules out talks with armed groups. That makes the same drop less likely, though one case cannot prove the amnesty caused it.",
+     "zh": "如今同样有提议：向缴械者提供工作、子女教育和医疗。但2015年还多两样：承诺撤案，以及与流亡领导人接触。我们读到的2026年报道没有提到法律保障，首席部长如今也排除与武装组织谈判。所以同样的下降较难重现，不过单凭一个先例，不能证明当年的下降是赦免带来的。"
+    },
+    "sources": [
+     "https://tribune.com.pk/story/1020621/think-tank-reports-2015-witnessed-significant-decline-in-violence",
+     "https://www.dawn.com/news/1203190",
+     "https://tribune.com.pk/story/2621345/balochistan-cm-offers-dialogue-rehabilitation-to-militants-willing-to-surrender",
+     "https://www.dawn.com/news/2050956"
+    ]
+   },
+   {
+    "when": "2025-12",
+    "en": "Surrender has been tried in this conflict. In early December 2025 a commander of the Baloch Republican Army (BRA) and more than 100 fighters disarmed in Sui. On February 6, 2026, state radio reported that another leader and 25 associates had done so. On July 31 the chief minister said a plan was ready offering jobs, schooling and healthcare to those who disarm, and he appealed again on August 14. PICSS still counted 755 attacks in the province in 2026, up 144%.",
+    "zh": "这场冲突中已有人缴械。2025年12月初，“俾路支共和军”一名指挥官率100多人在苏伊放下武器。2026年2月6日，官方电台报道，另一名头目与25名同伙缴械。7月31日，首席部长称已备好方案，向缴械者提供工作、子女教育和医疗；8月14日他再次呼吁。但据巴基斯坦冲突与安全研究所统计，2026年该省袭击仍达755起，增加144%。",
+    "alike": {
+     "en": "The same province and the same mix as today: raids for those who fight on, benefits for those who give up.",
+     "zh": "同一个省份，做法也和现在一样：对继续作战者突袭，对放弃者给好处。"
+    },
+    "differs": {
+     "en": "The December 2025 group was the BRA, not the BLA, which claimed the latest attacks; state radio did not name the February group's affiliation. The plan was announced only in July, so 2026 is not a full test of it. If BLA fighters began to disarm, our forecast would weaken.",
+     "zh": "2025年12月缴械的是“俾路支共和军”，不是宣称发动这次袭击的“俾路支解放军”；官方电台没有写明2月那批人属于哪个组织。安置方案到7月才公布，2026年还算不上完整的检验。如果“俾路支解放军”成员开始缴械，我们的判断就会被削弱。"
+    },
+    "sources": [
+     "https://tribune.com.pk/story/2580816/over-100-militants-surrender-including-baloch-republican-army-commander-in-dera-bugti",
+     "https://www.radio.gov.pk/06-02-2026/group-of-notorious-terrorists-in-balochistan-surrendered-laid-down-arms",
+     "https://tribune.com.pk/story/2621345/balochistan-cm-offers-dialogue-rehabilitation-to-militants-willing-to-surrender",
+     "https://www.dawn.com/news/2022931/balochistan-cm-bugti-calls-on-violent-elements-to-opt-for-talks",
+     "https://www.pakistantoday.com.pk/2026/08/04/bugti-says-balochistan-will-not-negotiate-with-armed-groups",
+     "https://www.dawn.com/news/2050956",
+     "https://www.orfonline.org/expert-speak/fault-lines-at-reko-diq-pakistan-s-unresolved-balochistan-crisis",
+     "https://abcnews.com/International/wireStory/militant-attacks-surged-pakistan-2026-drone-rose-sharply-139232659"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "Because attacks more than doubled in the same year that militant deaths more than tripled, and big kill counts in 2022 and early 2026 were followed by more attacks, the groups must be replacing their losses. The kill count therefore does not show them getting weaker.",
+    "zh": "武装人员死亡增至三倍多的同一年，袭击也增加一倍多；2022年和2026年初两次大规模击毙之后，袭击反而更多。所以，这些组织应当补上了损失，击毙人数不能说明它们在变弱。",
+    "rests_on": [
+     "E1",
+     "P1",
+     "P2"
+    ]
+   },
+   {
+    "en": "Because recruiters draw on detentions and disappearances, raids without accountability probably supply new grievances. An offer to those who surrender does exist, and some fighters have disarmed. But the reports we read do not say whether the plan was formally approved or protects people from prosecution, and the chief minister says there is no political solution with the BLA. In 2015, when attacks fell, a promise to drop cases and contacts with exiled leaders accompanied force. So the offer may draw off individuals, but it probably will not cut the supply of fighters.",
+    "zh": "武装组织靠拘押和失踪引发的怨恨招人，所以缺乏问责的突袭很可能制造新的怨恨。对缴械者的提议确实存在，也已有人放下武器。但我们读到的报道没有写明方案是否正式批准、能否免于起诉；首席部长还说，与“俾路支解放军”之间没有政治解决办法。2015年袭击减少时，动武之外还有撤案承诺和与流亡领导人的接触。所以，现有提议可能拉走一些个人，却很可能断不了兵源。",
+    "rests_on": [
+     "S1",
+     "E3",
+     "P3",
+     "P4"
+    ]
+   },
+   {
+    "en": "Because the army must hold remote posts to stop infiltration, and cheap drones can now hit them, militants can choose the weakest one and strike before help comes. The Ani toll shows that this works, so commanders on that side have every reason to repeat it.",
+    "zh": "军队要阻止渗透，就必须守住偏远哨所；廉价无人机如今能打到这些哨所，武装人员就可以挑最弱的一处，在增援到来前动手。阿尼的伤亡说明这种打法有效，对方指挥者有充分理由再用。",
+    "rests_on": [
+     "F2",
+     "E2",
+     "E4"
+    ]
+   },
+   {
+    "en": "Because leaders blame foreign sponsors, a visible answer to heavy losses is to strike across the border, as they did days after the mine attack. That satisfies demand for a response but leaves recruitment inside Balochistan untouched.",
+    "zh": "领导人把袭击归咎于外国支持，所以遭受重大伤亡后，越境打击是最显眼的回应，矿区遇袭几天后他们就是这样做的。这能回应国内要求，却碰不到俾路支省内的兵源。",
+    "rests_on": [
+     "F8",
+     "S2"
+    ]
+   },
+   {
+    "en": "Because recruitment continues, posts stay exposed and the response is aimed abroad, attacks are likely to stay far above 2025 levels through mid-2027, with short lulls. Investors such as Barrick will then have little reason to return early.",
+    "zh": "兵源不断、哨所依旧脆弱，回应又指向境外，所以到2027年年中，袭击很可能仍远高于2025年的水平，中间会有短暂平静。巴里克这样的投资者也就没有理由提前回来。",
+    "rests_on": [
+     "S2",
+     "S3",
+     "S4",
+     "F7"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "The way out already exists, so its absence cannot explain the violence. Fighters surrendered in December 2025 and February 2026, and jobs and schooling were offered in July, yet attacks rose 144% in 2026. That suggests the BLA wants independence, not better terms. Pressure is what works, with a delay: Balochistan attacks fell from 132 in September to 47 in November. In Khyber Pakhtunkhwa, the government says incidents fell 11% as militant deaths rose 20%. And no state can bargain with people who have just executed hostages.",
+   "zh": "出路早就有了，所以不能用“没有出路”来解释暴力。2025年12月和2026年2月都有人缴械，7月又提出给工作、给教育，2026年袭击却仍增加144%。这说明“俾路支解放军”要的是独立，不是更好的条件。真正有效的是施压，只是有滞后：俾路支省的袭击从9月的132起降到11月的47起。政府称，在开伯尔-普赫图赫瓦省，打死的武装人员增加20%，袭击减少11%。何况，没有哪个国家能和刚刚杀害人质的人讨价还价。"
+  },
+  "answer": {
+   "en": "This objection narrows our claim: surrender terms alone have not stopped the rise, and hard-core BLA fighters may reject any offer. But it does not show that force works. What is on offer is benefits for individuals; reports mention no legal protection, and talks with the armed groups are ruled out. Talks need not include killers of hostages; in 2015 the contacts were with exiled leaders. The autumn drop is real, yet November's pace still means about 564 attacks a year, against 310 in 2025, and Reko Diq and Ani both followed it. With only one favorable precedent, our confidence is medium.",
+   "zh": "这条反对意见让我们收窄了观点：单靠缴械优待没有止住上升，“俾路支解放军”的死硬成员也可能拒绝任何提议。但它并不能证明动武有效。现有提议是给个人的好处；报道没有提到法律保障，与武装组织的谈判也被排除。谈判不必包括杀害人质者，2015年接触的是流亡领导人。秋季的下降是真实的，但按11月的速度，一年仍约564起，2025年是310起；雷科迪克和阿尼的袭击也都发生在这之后。有利的先例只有一个，所以我们只给中等把握。"
+  },
+  "outlook": {
+   "en": "Expect more raids, more strikes in Afghanistan and attacks in Balochistan still well above 2025 levels through mid-2027, with work at Reko Diq still stopped. The turning point is not the next kill count or surrender ceremony, but whether the July offer gains legal force, such as dropped cases, and is joined by talks.",
+   "zh": "到2027年年中，突袭和对阿富汗境内的打击很可能继续，俾路支省的袭击仍明显高于2025年，雷科迪克项目很可能仍未复工。真正的转折点不是下一个击毙数字，也不是下一场缴械仪式，而是7月的提议能否获得法律效力（例如撤案），并配上谈判。"
+  },
+  "confidence": "medium"
+ }
+}

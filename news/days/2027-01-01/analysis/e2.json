@@ -1,0 +1,436 @@
+{
+ "id": "e2",
+ "facts": [
+  {
+   "en": "Reuters reported on December 30–31, 2026, citing three anonymous people familiar with the intelligence, that US agencies have not determined that Cuba is testing or producing missiles able to hit the United States, as President Trump claimed. Photos released by the administration show drones and a torpedo-shaped weapon but no missiles.",
+   "zh": "据路透社2026年12月30日至31日报道，三名了解情报的匿名人士说，美国情报机构并未认定古巴正在试验或生产能打到美国的导弹，这与特朗普总统的说法不符。美方公布的照片里有无人机和一件鱼雷状武器，没有导弹。",
+   "sources": [
+    "https://whbl.com/2026/12/30/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say/",
+    "https://www.outlookindia.com/international/trump-cuba-strikes-us-intelligence-missile-threat-evidence"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "A CIA assessment from the past two months found that Cuba's home-made drones could not reach the continental United States. CNN reported it on December 30 citing three sources; CBS News got the same account from two US officials. The CIA responded that those who anonymously leak such purported assessments \"will be held accountable to the fullest extent of the law\".",
+   "zh": "中央情报局近两个月内的一份评估认为，古巴自制无人机飞不到美国本土。美国有线电视新闻网12月30日援引三名消息人士率先报道，哥伦比亚广播公司也从两名美国官员处得到相同说法。中情局回应称，匿名泄露这类所谓评估的人“将被依法追究到底”。",
+   "sources": [
+    "https://sg.news.yahoo.com/exclusive-recent-cia-assessment-cuban-222301032.html",
+    "https://www.yahoo.com/news/us/articles/cia-assessed-cuban-made-drones-033530453.html",
+    "https://www.cbsnews.com/news/cia-cuba-made-drones-us/",
+    "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-31"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "On Monday, December 28, 2026, US F-35s dropped 32 small-diameter bombs on four warehouses at a naval shipyard and military facility in the Port of Havana. US officials said they held aerial and underwater drones and torpedoes.",
+   "zh": "2026年12月28日（周一），美军F-35战机向哈瓦那港一处海军船厂和军事设施内的四座仓库投下32枚小直径炸弹。美国官员称，仓库里存放着空中和水下无人机以及鱼雷。",
+   "sources": [
+    "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+    "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Trump's War Powers letter to Congress, dated December 29, says the strikes answered threats from Cuba's \"unmanned weapons systems\" and relies on his constitutional authority as commander in chief and chief executive.",
+   "zh": "特朗普依据《战争权力决议》致国会的信署期12月29日。信中说，空袭是为了应对古巴“无人武器系统”构成的威胁，依据是他作为三军统帅和行政首脑的宪法权力。",
+   "sources": [
+    "https://www.lawfaremedia.org/article/trump-submits-to-congress-war-powers-report-on-cuba-strikes",
+    "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Cuba has cut diplomatic relations with Washington. On December 30 President Miguel Díaz-Canel said the country would not \"surrender and kneel\", while saying dialogue on respectful and equal terms remained possible.",
+   "zh": "古巴已宣布与美国断绝外交关系。12月30日，国家主席迪亚斯-卡内尔表示古巴不会“投降下跪”，同时称仍可在相互尊重、平等的基础上对话。",
+   "sources": [
+    "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+    "https://www.nbcwashington.com/news/national-international/trump-briefed-cuban-drones-could-target-mar-a-lago/4201705/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "House Democrats are aiming for a January 5 vote on a resolution to curb further force against Cuba. From January 3 the party holds 260 of 435 House seats and 56 of 100 in the Senate, counting two allied independents. In April the Senate blocked a similar measure 51–47.",
+   "zh": "众议院民主党人计划1月5日就限制继续对古巴动武的决议表决。从1月3日起，民主党在众议院435席中占260席，在参议院100席中占56席（含两名与其结盟的独立议员）。今年4月，参议院曾以51比47挡下类似议案。",
+   "sources": [
+    "https://www.yahoo.com/news/politics/articles/democrats-plan-vote-curb-trumps-212925492.html",
+    "https://www.lawyerherald.com/articles/64277/20261230/senate-blocked-cuba-war-powers-vote-april-its-reason-may-gone.htm",
+    "https://www.aljazeera.com/news/2026/4/29/us-senate-blocks-bid-to-stop-trump-using-military-against-cuba"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Reuters reported that Trump was briefed in 2025 on Israeli intelligence that Iran had delivered drones to Cuba, which US intelligence reporting has not corroborated. A July 2026 State Department report, however, said intelligence reports \"suggest that Cuba has acquired attack drones from Iran\". Trump told NBC News on December 31 that he had been briefed that drones could target Mar-a-Lago. The office of former Israeli prime minister Benjamin Netanyahu denies that he ever spoke to Trump about a threat from Cuba; a Reuters reporter replied that the report never claimed he had.",
+   "zh": "路透社报道，特朗普2025年曾听取以色列情报的简报，称伊朗已向古巴交付无人机，美国情报至今未能证实。但美国国务院2026年7月的一份报告写道，有情报报告“提示古巴已从伊朗获得攻击无人机”。特朗普12月31日对全国广播公司说，他确实听过无人机可能袭击海湖庄园的简报。以色列前总理内塔尼亚胡的办公室否认他曾与特朗普谈过古巴威胁；路透社记者回应说，报道从未称是内塔尼亚胡本人通报的。",
+   "sources": [
+    "https://www.yahoo.com/news/politics/articles/exclusive-trump-briefed-israeli-intelligence-213639401.html",
+    "https://www.timesofisrael.com/trump-was-briefed-in-2025-on-israeli-intel-asserting-cuba-got-drones-from-iran-sources-say/",
+    "https://www.mediaite.com/media/news/netanyahu-denies-hes-the-one-who-passed-trump-intel-on-cuba-drones/",
+    "https://www.nbcwashington.com/news/national-international/trump-briefed-cuban-drones-could-target-mar-a-lago/4201705/",
+    "https://www.ibtimes.co.uk/us-intelligence-cuban-missile-programme-trump-strikes-1842221"
+   ],
+   "status": "disputed"
+  },
+  {
+   "en": "Opposition leader Manuel Cuesta Morúa, detained hours after the strikes, was moved to indefinite house arrest on December 30 after about 57 hours, according to the group he chairs. He is accused of incitement to commit a crime.",
+   "zh": "反对派领导人曼努埃尔·奎斯塔·莫鲁亚在空袭后数小时内被拘押。据他领导的组织称，约57小时后，他于12月30日被改为无限期软禁，被控煽动犯罪。",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says",
+    "https://www.ksat.com/news/world/2026/12/31/cuba-releases-opposition-activist-detained-after-us-strike-but-places-him-under-house-arrest/"
+   ],
+   "status": "confirmed"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "Missiles: Trump says Cuba was developing \"menacing missiles\". Three Reuters sources say US agencies have reached no such finding, and Cuba calls the claim false. A CIA spokesperson told Reuters the agency had supplied intelligence supporting the strike but did not directly address missiles. Some experts note that classified evidence could show more.",
+   "zh": "导弹：特朗普称古巴在研发“来势汹汹的导弹”。路透社的三名消息人士说，美国情报机构没有得出这种结论，古巴也斥之为不实。中情局发言人对路透社说，该机构提供过支持空袭的情报，但没有正面回应导弹问题。也有专家指出，未公开的机密证据可能显示更多情况。"
+  },
+  {
+   "en": "Drone reach: Trump says drones could reach US shores \"in a matter of minutes\". The reported CIA assessment says Cuban-made drones cannot reach the mainland. US officials answer that they could be launched from boats; one intelligence official conceded to Fox News that such an attack was unlikely.",
+   "zh": "无人机航程：特朗普说无人机“几分钟内”就能抵达美国海岸；媒体披露的中情局评估说，古巴自制无人机飞不到美国本土。美国官员则回应，无人机可以从船上发射，但一名情报官员对福克斯新闻承认，这种袭击不太可能发生。"
+  },
+  {
+   "en": "Iranian drones: the State Department's July 2026 report said intelligence reports \"suggest that Cuba has acquired attack drones from Iran\", without naming the agency that collected the intelligence. Reuters' sources say US intelligence shows Cuba tried to acquire Iranian technology but does not confirm any drone delivery. The reported CIA range finding covers only Cuban-made drones, so it does not settle what Iranian ones could reach.",
+   "zh": "伊朗无人机：美国国务院2026年7月的报告写道，有情报报告“提示古巴已从伊朗获得攻击无人机”，但没有说明情报出自哪个机构。路透社的消息人士则说，美国情报显示古巴曾试图获取伊朗技术，但不能证实有无人机交付。媒体披露的中情局航程评估只涉及古巴自制无人机，因此无法说明伊朗无人机能飞多远。"
+  },
+  {
+   "en": "Talks: Trump says Secretary of State Marco Rubio is in near-constant contact with Cuba to \"deliver our terms\". Cuba's deputy foreign minister says there is communication but no \"negotiation or structured dialogue\".",
+   "zh": "谈判：特朗普说国务卿鲁比奥几乎不间断地与古巴联络，去“递交我们的条件”。古巴副外长则说，双方有沟通，但没有“谈判或有组织的对话”。"
+  },
+  {
+   "en": "Casualties: US ambassador to the UN Mike Waltz said there were none. Cuban authorities reported one person injured.",
+   "zh": "伤亡：美国常驻联合国代表沃尔茨称无人伤亡；古巴当局通报有一人受伤。"
+  },
+  {
+   "en": "Notice to Congress: the White House says senior lawmakers were briefed before the strikes. Democrats Chuck Schumer and Jim Himes say they were told only afterwards.",
+   "zh": "是否事先通报国会：白宫称空袭前已向国会高层通报；民主党人舒默和海姆斯说，他们是事后才得知的。"
+  }
+ ],
+ "background": {
+  "en": "Washington tightened pressure on Cuba through 2026. After US forces seized Venezuela's Nicolás Maduro on January 3, Cuba lost Venezuelan oil, and the US moved to block other fuel shipments. Talks were confirmed in March but stalled over American demands, which USA TODAY reported included handing major state industries to private buyers. In mid-December the New York Times reported that Cuban leaders were being pressed to go into exile, and two weeks later the US bombed the Port of Havana.",
+  "zh": "2026年，美国不断对古巴加压。1月3日美军抓走委内瑞拉的马杜罗后，古巴失去委内瑞拉石油，美国又着手拦阻其他燃料运输。双方3月证实正在会谈，但因美方要价陷入停滞；据《今日美国报》报道，要价包括把主要国有产业交给私人买家。12月中旬，《纽约时报》报道美方正施压古巴领导人流亡，两周后美军轰炸了哈瓦那港。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "The stated trigger was Cuba's drone programme. The administration says it warned Havana in May to stop and acted when it received more specific evidence, which it has not made public.",
+    "zh": "美方公开的动武理由是古巴的无人机项目。美国政府称5月已警告古巴停止，后来得到更具体的证据才动手，但证据没有公开。",
+    "sources": [
+     "https://www.yahoo.com/news/us/articles/cia-assessed-cuban-made-drones-033530453.html",
+     "https://sg.news.yahoo.com/exclusive-recent-cia-assessment-cuban-222301032.html"
+    ]
+   },
+   {
+    "en": "The dispute over that rationale was set off by leaks: officials familiar with the intelligence described findings to CNN, CBS and Reuters that do not match what the president said.",
+    "zh": "这场关于动武理由的争议由泄密引发：了解情报的人士向美国有线电视新闻网、哥伦比亚广播公司和路透社透露的结论，与总统的说法对不上。",
+    "sources": [
+     "https://sg.news.yahoo.com/exclusive-recent-cia-assessment-cuban-222301032.html",
+     "https://whbl.com/2026/12/30/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say/"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "The administration wants a different leadership or economic system in Havana, and months of sanctions, fuel cuts and talks had not delivered it. This may have made force more attractive, though no source proves that failed talks caused the strike.",
+    "zh": "美国政府希望哈瓦那更换领导层或改变经济体制，但几个月的制裁、断油和会谈都没有做到。这可能使动武更有吸引力，不过没有来源能证明空袭就是谈判失败造成的。",
+    "sources": [
+     "https://www.yahoo.com/news/politics/articles/key-takeaways-usa-today-investigation-100536281.html",
+     "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change"
+    ]
+   },
+   {
+    "en": "A security spiral: according to CNN's sources, Cuba expanded drone production after the US raid on Venezuela in order to deter an invasion, and some Cuban officials feared longer-range weapons would give Washington a pretext.",
+    "zh": "安全困境：据美国有线电视新闻网的消息人士说，美军突袭委内瑞拉后，古巴为防备入侵扩大了无人机生产，而一些古巴官员也担心，发展更远程的武器会给华盛顿留下口实。",
+    "sources": [
+     "https://sg.news.yahoo.com/exclusive-recent-cia-assessment-cuban-222301032.html",
+     "https://tass.com/world/2243807"
+    ]
+   },
+   {
+    "en": "Congress has weak brakes on presidential strikes. The War Powers Resolution lets a president act first and report within 48 hours, and undoing the action over a veto takes two-thirds of both chambers.",
+    "zh": "国会对总统动武的约束很弱。按《战争权力决议》的做法，总统可以先行动、48小时内再报告；要在总统否决后仍加以阻止，需要两院各三分之二多数。",
+    "sources": [
+     "https://www.lawfaremedia.org/article/trump-submits-to-congress-war-powers-report-on-cuba-strikes",
+     "https://www.lawyerherald.com/articles/64277/20261230/senate-blocked-cuba-war-powers-vote-april-its-reason-may-gone.htm"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "politics",
+   "en": "The leaks give the incoming Democratic majority a concrete line of inquiry, and some Republicans are already doubting the case: Senator Bill Cassidy has called for a funding cutoff.",
+   "zh": "泄露的情报给即将掌权的民主党多数提供了具体的调查方向，一些共和党人也已提出质疑，参议员卡西迪主张切断拨款。"
+  },
+  {
+   "field": "security",
+   "en": "With embassies closing and each side warning the other, there are fewer ways to defuse a misunderstanding. Senior Democrats say the strike could push Cuba to build up its military.",
+   "zh": "使馆即将关闭，双方又互相警告，化解误判的渠道更少了。民主党高层议员认为，空袭可能反而促使古巴扩充军力。"
+  },
+  {
+   "field": "economy",
+   "en": "Airlines cancelled or paused flights after the strike. Tourism was already collapsing: arrivals from January to November fell 67% to 537,828, so the likely effect is a delayed recovery.",
+   "zh": "空袭后多家航空公司取消或暂停航班。古巴旅游业此前已在崩塌：1月至11月入境游客下降67%，只有537828人次。因此更可能的影响是复苏被推迟。"
+  },
+  {
+   "field": "society",
+   "en": "Space for dissent inside Cuba is shrinking. Legal advocacy groups logged at least 73 incidents of repression across 10 provinces after the strikes.",
+   "zh": "古巴国内的异议空间进一步收窄。法律维权团体称，空袭后已在10个省记录到至少73起打压事件。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "politics",
+   "until": "2027-03-31",
+   "probability": 78,
+   "en": "By March 31, 2027, both chambers of Congress will have passed a joint resolution restricting US force against Cuba, and it will not have become law.",
+   "zh": "到2027年3月31日，美国国会两院将已通过一项限制对古巴动武的联合决议，但该决议没有成为法律。",
+   "basis": {
+    "en": "Democrats have the seats to pass it without Republican help. The closest precedent, the 2020 Iran resolution, passed both chambers, was vetoed, and the override failed 49–44. That is only one direct case, but this time the majority is larger, which raises the odds of passage. Senate delay and possible Democratic defections keep the figure below 80.",
+    "zh": "民主党的席位足以在没有共和党支持的情况下通过决议。最接近的先例是2020年的伊朗决议：两院通过，遭总统否决，推翻否决的表决以49比44失败。直接先例只有这一次，但这次多数更大，通过的可能性更高。参议院可能拖延，民主党内也可能有人倒戈，所以概率没有写到80以上。"
+   },
+   "signals": {
+    "en": "The January 5 House vote and how many Republicans join it; whether the Senate can force its version out of committee in mid-January.",
+    "zh": "1月5日众议院表决及倒戈的共和党人数；参议院能否在1月中旬强制把议案调出委员会。"
+   },
+   "against": {
+    "en": "The Senate stalls or the two chambers pass different texts; or new evidence of a real missile programme splits the Democrats.",
+    "zh": "参议院拖延，或两院通过的文本不一致；又或出现导弹项目确实存在的新证据，使民主党内部分裂。"
+   },
+   "from": [
+    "S4"
+   ]
+  },
+  {
+   "field": "security",
+   "until": "2027-03-31",
+   "probability": 35,
+   "en": "The US will openly carry out at least one more military strike on Cuban territory by March 31, 2027.",
+   "zh": "到2027年3月31日，美国将至少再次公开对古巴领土实施一次军事打击。",
+   "basis": {
+    "en": "Of our four precedents, two (Iran 2026, Venezuela 2025) led to larger US action after intelligence was disputed, while two (Sudan 1998, Iran 2020) did not turn into a wider US war in the following months. That suggests roughly even odds, though 1998 counts for less: the Sudan strike was one half of an operation that also hit camps in Afghanistan, so it is not a clean case of one blow at one target. We go lower because Trump told the Wall Street Journal he is \"not looking for\" more strikes, a US official told NBC News none are planned, the window is only three months and polls show most Americans opposed. We stop at about a third because he also said \"there could be more\". Four hand-picked cases are a thin base.",
+    "zh": "我们选的四个先例中，两个（2026年伊朗、2025年委内瑞拉）在情报受到质疑后美国行动反而升级，另两个（1998年苏丹、2020年伊朗）在随后几个月里没有演变成更大规模的战争，大致是一半对一半。不过1998年这一例分量较轻：打击苏丹只是整个行动的一半，同日还袭击了阿富汗的营地，算不上“只打一个目标、打一次就停”的典型。我们下调概率，是因为特朗普对《华尔街日报》说“并不打算”再打，有美国官员对全国广播公司说目前没有计划，时间窗口只有三个月，民调也显示多数美国人反对。没有降到三分之一以下，是因为他同时说过“可能还有更多”。四个人工挑选的案例样本很小，不能看得太重。"
+   },
+   "signals": {
+    "en": "A deadline attached to the American terms; tanker aircraft and special operations units moving to Florida; the embassy in Havana emptying.",
+    "zh": "美方是否给条件设定期限；加油机和特种部队是否向佛罗里达集结；美国驻哈瓦那使馆是否撤空。"
+   },
+   "against": {
+    "en": "A visible deal through the Castro family channel, or a Republican revolt over money, would push this well down. Cuban retaliation would push it sharply up.",
+    "zh": "如果通过卡斯特罗家族渠道达成看得见的协议，或共和党人在拨款上反水，概率会明显下降；古巴一旦报复，概率会大幅上升。"
+   },
+   "from": [
+    "S6"
+   ]
+  },
+  {
+   "field": "economy",
+   "until": "2027-04-15",
+   "probability": 83,
+   "en": "Cuba's statistics office will report fewer than 60,000 international visitors for January 2027.",
+   "zh": "古巴国家统计局公布的2027年1月入境游客将少于6万人次。",
+   "basis": {
+    "en": "November 2026 brought only 30,745 visitors, about 80% fewer than a year earlier, before any bombs fell. January is high season, but numbers would have to nearly double despite cancelled flights and travel warnings. The main doubt is whether the figure is published on time.",
+    "zh": "2026年11月只有30745名游客，同比下降约80%，而那时还没有空袭。1月虽是旺季，但在航班取消、旅行警告发布的情况下，人数要接近翻倍才会超过6万。主要的不确定因素是数据能否按时公布。"
+   },
+   "signals": {
+    "en": "Whether European flight-safety advice is extended past January 4 and when Miami–Havana flights resume.",
+    "zh": "欧洲的航空安全建议是否延长到1月4日之后，迈阿密至哈瓦那航班何时恢复。"
+   },
+   "against": {
+    "en": "A quick political deal that restores jet fuel and airline routes, or a surge of visits by Cubans living abroad.",
+    "zh": "双方迅速达成政治协议，航空燃油和航线恢复；或海外古巴人大量回国探亲。"
+   },
+   "from": [
+    "S5"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "doubt",
+  "claim": {
+   "en": "Our view: the weapons were the occasion for the strike, not its main purpose. It was meant to force political terms on Havana, so proving the missile claim wrong will not by itself stop the next one.",
+   "zh": "我们的观点：武器只是这次空袭的由头，不是主要目的。空袭是为了逼哈瓦那接受政治条件，所以就算证明导弹之说站不住脚，也不足以阻止下一次打击。"
+  },
+  "evidence": [
+   {
+    "en": "The missiles vanish when the claim goes on paper. Trump spoke publicly of \"menacing missiles\", but none of the four accounts of his letter to Congress that we read mentions them; they quote only \"unmanned weapons systems\". The released photos show no missiles either. We have not seen the full letter. When the most alarming claim is missing from the formal document, it was probably serving the sales pitch more than the decision.",
+    "zh": "导弹一落到纸面上就不见了。特朗普公开说的是“来势汹汹的导弹”，但我们查阅的四家媒体对他致国会信件的报道，没有一家提到导弹，引用的只有“无人武器系统”；公布的照片里也没有导弹。我们没有看到信件全文。最吓人的说法没有出现在正式文件里，说明它更可能是用来说服公众，而不是决策的依据。",
+    "sources": [
+     "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663",
+     "https://www.jpost.com/international/article-919879",
+     "https://www.prensalibre.com/internacional/estados-unidos/trump-dice-al-congreso-que-ordeno-el-ataque-contra-cuba-para-proteger-el-territorio-de-estados-unidos/",
+     "https://whbl.com/2026/12/30/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say/"
+    ]
+   },
+   {
+    "en": "Trump himself tied further force to politics. On December 28 he said of the weapons that \"everything was destroyed\", then, turning to talks with Cuba's leaders, added: \"if it doesn't happen to our satisfaction, we're not finished.\" Asked whether Díaz-Canel could stay, he first said \"We'll have to see. It's going to play out\", then that he wanted, \"ideally, a free Cuba\"; he also said he did not want drones or missiles threatening Florida. That is not an open demand for regime change. The same day he told the Wall Street Journal he was \"not looking for\" more strikes, a stance reported as subject to change if Cuba retaliates, and a US official told NBC News none were planned. We still hold our view because he also told NBC \"there could be more\", and the condition he set was how the talks go, not whether new weapons turn up.",
+    "zh": "把继续动武和政治条件挂钩的，正是特朗普本人。12月28日他先说武器“全部被摧毁了”，接着谈到与古巴领导层的对话，又说如果结果“不能让我们满意，我们就没完”。被问到迪亚斯-卡内尔能否留任时，他先回答“再看吧，事情会见分晓”，随后说“理想情况下”想看到自由的古巴，也提到不愿让无人机或导弹威胁佛罗里达。这还算不上公开要求政权更迭。同一天，他对《华尔街日报》说“并不打算”再打，据报道，若古巴报复，这一态度可能改变；一名美国官员也对全国广播公司说目前没有后续打击计划。我们仍维持原观点，因为他同时对全国广播公司说“可能还有更多”，而且他设定的条件是谈判结果如何，不是有没有发现新武器。",
+    "sources": [
+     "https://singjupost.com/full-transcript-of-president-trumps-press-conference-on-strikes-in-cuba/",
+     "https://www.timesofisrael.com/liveblog_entry/trump-says-no-more-attacks-on-cuba-planned/",
+     "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+    ]
+   },
+   {
+    "en": "The demands came before the bombs. USA TODAY reported by December 15 that Washington had pressed Cuba to give up control of ports, energy and other state industries. On the day of the strike Rubio phoned Raúl Castro's grandson, and according to Fox News said the US wanted a political agreement but could act again. Bombing and bargaining on the same day is how coercion works.",
+    "zh": "要价在前，炸弹在后。《今日美国报》在12月15日前就报道，华盛顿曾施压古巴交出港口、能源等国有产业的控制权。空袭当天，鲁比奥打电话给劳尔·卡斯特罗的孙子；据福克斯新闻报道，他说美国想要一份政治协议，但也可能再次动手。同一天又炸又谈，正是以武力逼对方让步的做法。",
+    "sources": [
+     "https://www.yahoo.com/news/politics/articles/key-takeaways-usa-today-investigation-100536281.html",
+     "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
+     "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-31"
+    ]
+   },
+   {
+    "en": "Being contradicted by Congress has carried little practical cost so far. In 2026 both chambers voted to tell Trump to end hostilities with Iran: the House by 215–208 on June 3 and the Senate by 50–48 on June 23. The resolution lacked the force of law, and Republican Senator Jim Risch said the president would pay it no attention. A week before the Senate vote, asked on Axios's programme whether the Iran war had taught him the limits of his executive power, Trump had said \"there are no limits\".",
+    "zh": "到目前为止，被国会公开反对几乎没有实际代价。2026年，两院先后表决要求特朗普停止对伊朗的敌对行动：众议院6月3日以215比208通过，参议院6月23日以50比48通过。该决议没有法律效力，共和党参议员里施说总统根本不会理会。参议院表决前一周，特朗普在Axios的节目中被问到伊朗战争是否让他认识到行政权力的限度，他的回答是“没有任何限制”。",
+    "sources": [
+     "https://www.aljazeera.com/news/2026/6/24/us-senate-approves-iran-war-powers-resolution-what-that-means-for-trump",
+     "https://www.lawyerherald.com/articles/64277/20261230/senate-blocked-cuba-war-powers-vote-april-its-reason-may-gone.htm"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2026-02-26",
+    "en": "Reuters reported that US intelligence did not support Trump's statement that Iranian missiles would \"soon\" reach the United States. Two days later, on February 28, the US and Israel began a war on Iran. In March the head of the National Counterterrorism Center resigned, saying Iran had posed no imminent threat. The war went on.",
+    "zh": "路透社报道，特朗普称伊朗导弹“很快”就能打到美国，但美国情报并不支持这一说法。两天后的2月28日，美国和以色列对伊朗开战。3月，美国国家反恐中心主任辞职，称伊朗并未构成迫在眉睫的威胁，战争仍在继续。",
+    "alike": {
+     "en": "The same president made the same kind of claim, a missile that could hit America, and it was contradicted the same way, by anonymous officials.",
+     "zh": "同一位总统，同一类说法（能打到美国的导弹），反驳的方式也相同，都是匿名官员向媒体透露。"
+    },
+    "differs": {
+     "en": "That leak came before the attack, and Israel was a fighting partner. Cuba has no such ally pushing alongside Washington, and Congress is about to change hands, which makes a full war less likely this time.",
+     "zh": "那次泄密发生在开战之前，而且以色列是并肩作战的伙伴。这次没有这样的盟友一起推动，国会又即将易手，爆发全面战争的可能性更低。"
+    },
+    "sources": [
+     "https://www.timesofisrael.com/trumps-claim-on-iranian-missile-development-said-unsupported-by-us-intelligence/",
+     "https://www.aljazeera.com/news/2026/3/17/us-national-counterterrorism-center-director-joe-kent-resigns-over-iran-war"
+    ]
+   },
+   {
+    "when": "2025-04",
+    "en": "A US intelligence memo found that Venezuela's government did not direct the gang Tren de Aragua, undercutting a White House claim. In May two leaders of the council that produced it were fired. Strikes on alleged drug boats began on September 2, and on January 3, 2026 US forces seized Maduro in Caracas.",
+    "zh": "美国一份情报备忘录认定，委内瑞拉政府并未指挥“阿拉瓜火车”帮派，与白宫的说法相反。5月，负责撰写备忘录的机构有两名负责人被解职。9月2日美军开始打击所谓运毒船，2026年1月3日美军在加拉加斯抓走马杜罗。",
+    "alike": {
+     "en": "Intelligence contradicted the public case against a Latin American government that Washington wanted gone, and the pressure still grew step by step.",
+     "zh": "华盛顿都希望这个拉美政府下台，情报都推翻了公开理由，而压力仍然一步步加大。"
+    },
+    "differs": {
+     "en": "The memo was about a gang and deportations, not the later strikes, so it is a pattern rather than proof of cause. France 24 also notes that Cuba's ruling family has a tighter grip, which makes a quick seizure harder.",
+     "zh": "那份备忘录针对的是帮派和驱逐移民，不是后来的军事打击，所以这只是一种规律，不能证明因果。法国24台也指出，古巴执政家族对权力的掌控更牢，照搬速战抓人的做法更难。"
+    },
+    "sources": [
+     "https://www.nbcnews.com/politics/national-security/gabbard-fires-intel-officials-oversaw-memo-contradicting-white-house-c-rcna206918",
+     "https://www.as-coa.org/articles/timeline-us-military-ramp-caribbean-culminates-capture-maduro"
+    ]
+   },
+   {
+    "when": "1998-08-20",
+    "en": "US cruise missiles destroyed the Al-Shifa medicine factory in Sudan, which Washington said was linked to nerve gas and al-Qaeda. Officials later conceded the evidence was \"not as solid as first portrayed\". A 1998 study in the Nonproliferation Review judged it more probable that the plant had no role in chemical weapons production, without ruling out some link to a precursor. The owner sued for $50 million, and US courts dismissed the case as a political question.",
+    "zh": "美国用巡航导弹摧毁苏丹的希法制药厂，称其与神经毒剂和“基地”组织有关。美国官员后来承认，证据“不像最初描述的那样可靠”。《不扩散评论》1998年的一篇研究认为，该厂更可能与化学武器生产毫无关系，但没有排除它与某种前体物质有牵连。工厂主索赔5000万美元，美国法院以属于政治问题为由驳回。",
+    "alike": {
+     "en": "Inside Sudan the US hit one site, in one night, and justified it with weapons intelligence that weakened once outsiders examined it.",
+     "zh": "在苏丹境内，美国同样只在一夜之间打击了一处目标，同样以武器情报为理由，而外界一查，情报就显得站不稳。"
+    },
+    "differs": {
+     "en": "The same operation also hit al-Qaeda camps in Afghanistan that day. It answered real embassy bombings and was aimed at a network in two countries, not at winning terms from Sudan's leaders. So it is a good guide to how weapons claims can fall apart, but a weak one to whether Washington will strike Cuba again.",
+     "zh": "同一次行动当天还袭击了“基地”组织在阿富汗的营地。它是对真实发生的使馆爆炸案的回应，针对的是分布在两个国家的组织网络，不是为了逼苏丹领导人接受条件。所以，这一例能很好地说明武器指控怎样站不住脚，却不太能用来判断美国会不会再次打击古巴。"
+    },
+    "sources": [
+     "https://www.nonproliferation.org/wp-content/uploads/npr/barlet61.pdf",
+     "https://en.wikipedia.org/wiki/Al-Shifa_pharmaceutical_factory"
+    ]
+   },
+   {
+    "when": "2020-05-07",
+    "en": "A result that cuts the other way. After a US strike killed Iran's General Qassem Soleimani in January 2020, Congress passed a resolution to restrain Trump. He vetoed it on May 6 and the Senate override failed 49–44 the next day. Even so, that crisis did not become a full war that year.",
+    "zh": "这是一个走向相反的例子。2020年1月美军炸死伊朗将领苏莱曼尼后，国会通过决议约束特朗普。他5月6日否决，次日参议院推翻否决的表决以49比44失败。即便如此，那场危机当年也没有演变成全面战争。",
+    "alike": {
+     "en": "A surprise strike with a contested rationale, followed by a Congress that could object but not override.",
+     "zh": "同样是突然打击、理由受到质疑，国会同样能反对却无力推翻否决。"
+    },
+    "differs": {
+     "en": "Iran hit back at a base in Iraq and both sides then stepped back. Cuba is far weaker and has mostly answered with words, so restraint now depends more on what Washington decides it wants.",
+     "zh": "当时伊朗报复性袭击了伊拉克境内的一处基地，随后双方各退一步。古巴实力弱得多，目前主要是口头回应，所以能否收手，更取决于华盛顿想要什么。"
+    },
+    "sources": [
+     "https://www.militarytimes.com/news/pentagon-congress/2020/05/07/senate-fails-to-override-trump-veto-on-iran-conflict/"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "Because the missile claim lacks a known intelligence finding behind it and is absent from accounts of the formal letter, and Cuba's home-made drones reportedly cannot reach the mainland, the public case rests heavily on Iranian drones whose delivery US intelligence has reportedly not confirmed. So the threat described in public is probably not what decided the timing, though a confirmed Iranian delivery would weaken this step.",
+    "zh": "导弹之说没有已知的情报结论支持，正式信件的相关报道里也看不到它，而古巴自制的无人机据报飞不到美国本土。这样一来，公开理由在很大程度上就要靠伊朗无人机来支撑，而据报道，美国情报并未证实这批无人机已经交付。所以，公开宣称的威胁很可能不是选择此时动手的决定因素；但如果交付得到证实，这一步推理就会被削弱。",
+    "rests_on": [
+     "F1",
+     "F2",
+     "F7",
+     "E1"
+    ]
+   },
+   {
+    "en": "Because the demands on Havana came first, and Trump says more force depends on whether he is satisfied, the strike works as leverage. Debunking the missiles therefore leaves the motive intact.",
+    "zh": "对哈瓦那的要价在先，特朗普又说是否继续动武取决于他满不满意，所以这次空袭起的是施压筹码的作用。即使导弹之说被推翻，动机也还在。",
+    "rests_on": [
+     "S1",
+     "E2",
+     "E3"
+    ]
+   },
+   {
+    "en": "Because the motive survives, doubts about the intelligence are unlikely to change the policy by themselves. Over Venezuela and Iran, policy did not change after the intelligence was questioned. This time the CIA's public answer has included a threat to hold leakers accountable. So the administration will probably contest the leaks rather than drop its demands on Havana.",
+    "zh": "动机还在，仅凭情报受到质疑，政策就不太可能改变。在委内瑞拉和伊朗问题上，情报受到质疑后，政策都没有改变。这一次，中情局的公开回应中就包括扬言追究泄密者。所以，美国政府更可能去反击泄密，而不是放弃对哈瓦那的要求。",
+    "rests_on": [
+     "S2",
+     "F2",
+     "P1",
+     "P2"
+    ]
+   },
+   {
+    "en": "Because the executive is unlikely to correct itself, the check moves to Congress. Democrats have the seats to pass a resolution, but an override needs about 30 House Republicans and 11 Republican senators. So Congress can raise the political price without legally stopping a strike, unless it cuts the money.",
+    "zh": "行政部门不太可能自我纠正，制衡的担子就落到国会。民主党有足够席位通过决议，但推翻否决还需要约30名众议院共和党人和11名共和党参议员。所以国会能抬高政治代价，却无法在法律上叫停，除非切断拨款。",
+    "rests_on": [
+     "S3",
+     "F6",
+     "P4",
+     "E4"
+    ]
+   },
+   {
+    "en": "Because the terms appear to threaten the leadership's own survival, Havana has more to lose by accepting than by enduring. It has cut ties and tightened control at home. Airlines and visitors will stay away while that lasts, so Cuba gets poorer without giving in quickly.",
+    "zh": "美方的条件看来威胁到古巴领导层自身的存续，对哈瓦那来说，接受比硬扛损失更大。它已经断交，并收紧国内控制。僵局不解，航空公司和游客就不会回来，所以古巴会更穷，却不会很快让步。",
+    "rests_on": [
+     "S2",
+     "F5",
+     "F8"
+    ]
+   },
+   {
+    "en": "Because neither side gets what it wants and no one can legally block Washington, the likeliest path is a tense stand-off with the threat kept alive. A second strike by spring is a real risk but less likely than not, since the 2020 crisis shows that leaders can stop after one blow when the next step looks costly.",
+    "zh": "双方都得不到想要的结果，又没有人能在法律上拦住华盛顿，最可能的局面是紧张对峙、威胁不撤。春天之前再打一次的风险真实存在，但不打的可能性更大，因为2020年的危机表明，当下一步代价太高时，领导人可以打一次就停手。",
+    "rests_on": [
+     "S3",
+     "S4",
+     "S5",
+     "P4"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "A defender of the strike would say the leaks answer the wrong question. The CIA finding covers only Cuban-made drones, while the State Department said in July that intelligence reports suggest Cuba has acquired attack drones from Iran. If those were delivered, the range finding may not apply to them, and any drone can be launched from a boat. Cuba was warned in May and kept building. Waiting until a neighbour 90 miles away can hit Florida would be negligent. And this was one limited strike that injured at most one person: Trump said he was \"not looking for\" another, which is not how a war for regime change begins.",
+   "zh": "支持空袭的人会说，泄密回答的是错误的问题。中情局评估的只是古巴自制无人机，而国务院7月就说过，有情报报告提示古巴已从伊朗获得攻击无人机。如果伊朗无人机确已交付，航程结论就未必适用，何况无人机还可以从船上发射。古巴5月就受到警告，却照造不误。非要等到90英里外的邻国能打到佛罗里达才动手，才是失职。况且这是一次有限打击，最多造成一人受伤，特朗普也说“并不打算”再打，为政权更迭而战不会是这样开场的。"
+  },
+  "answer": {
+   "en": "The Iranian drones are the strongest part of this case. If delivery were confirmed, the CIA range finding might not cover them, the threat would be more real than the leaks suggest, and we would have to give the weapons more weight as a motive. That is why our confidence is only medium. But Reuters' sources say US intelligence has not confirmed a delivery, and even a real drone threat would not explain why more force depends on how talks with Havana go. Nor does \"not looking for\" more strikes close the matter: the same day Trump said \"we're not finished\" and \"there could be more\". We would change our mind if Washington showed evidence of missiles or of delivered long-range drones, or if it said plainly that the matter is closed whatever Havana answers.",
+   "zh": "伊朗无人机是这番反驳中最有力的一点。如果交付得到证实，中情局的航程结论就未必适用，威胁会比泄密内容显示的更真实，我们也得承认武器在动机中占更大分量。正因如此，我们只有中等把握。但路透社的消息人士说，美国情报并未证实交付；而且即使无人机威胁属实，也解释不了为什么是否继续动武要看与哈瓦那谈得怎样。“并不打算”再打也不等于到此为止：同一天特朗普还说过“我们没完”“可能还有更多”。如果华盛顿拿出导弹或远程无人机已经交付的证据，或者明确表示无论哈瓦那如何答复，此事都到此为止，我们就会改变看法。"
+  },
+  "outlook": {
+   "en": "Expect a stand-off: Congress will probably pass a rebuke that does not become law, Cuba will grow poorer without yielding, and there is about a one-in-three chance of another strike by the end of March. The turning point is whether Washington puts a deadline on its terms.",
+   "zh": "接下来很可能是僵持：国会多半会通过一项成不了法律的限制决议，古巴更加困窘但不会让步，3月底前再次遭到打击的概率约为三分之一。转折点在于华盛顿会不会给自己的条件设定最后期限。"
+  },
+  "confidence": "medium"
+ }
+}

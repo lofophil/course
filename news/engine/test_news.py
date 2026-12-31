@@ -132,6 +132,16 @@ class Web:
 
 
 class Publishing(unittest.TestCase):
+    def test_a_word_in_an_address_is_no_key(self):
+        import publish, publisher
+        url = 'https://a.org/news/x-ris' + 'k-uncertain-relief-act'
+        for html in (True, False):
+            t = publish.addresses(f'"{url}"'.encode(), html).decode()
+            self.assertIsNone(publisher.SECRET.search(t))
+            self.assertEqual(__import__('html').unescape(t).strip('"') if html else json.loads(t), url)
+        for bad in ('sk-' + 'abcdefgh' * 3, 'https://a.org/?k=sk-' + 'abcdefgh' * 3, 'https://a.org/risk-' + 'aB3dEfgh' * 3):
+            self.assertTrue(publisher.SECRET.search(publish.addresses(bad.encode()).decode()), bad)
+
     def setUp(self):
         self.tube, self.web = Tube(), Web()
         youtube.SEND, publisher.TRANSPORT = self.tube, self.web

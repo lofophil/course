@@ -1,0 +1,420 @@
+{
+ "id": "e7",
+ "facts": [
+  {
+   "en": "On 30 December 2026 Anthropic chief executive Dario Amodei wrote on X that the company had \"avoided being compromised by this week's attacks\", and added that who resists an attack \"can involve a lot of luck\". He gave no number of attacks, no dates, no targets and no suspect.",
+   "zh": "2026年12月30日，Anthropic首席执行官阿莫代伊在X上说，公司在“本周的攻击中没有被攻破”，并说谁能挡住攻击“可能很大程度上靠运气”。他没有说明攻击的次数、日期、目标和嫌疑人。",
+   "sources": [
+    "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
+    "https://www.lessentiel.lu/fr/story/intelligence-artificielle-anthropic-a-aussi-ete-vise-par-une-attaque-mais-l-a-dejoue-103694589",
+    "https://thecyberexpress.com/anthropic-cyberattack-after-google-gemini/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "According to Reuters on 30 December, citing one unnamed person, the attempts resembled the Google break-in and there was no sign that source code, models, model weights, or customer or employee data were affected. Other outlets repeat this single report. Reuters could not establish whether the same attacker was behind both.",
+   "zh": "据路透社12月30日报道，一名匿名知情人士说，这些攻击与谷歌遭遇的入侵相似，没有迹象显示源代码、模型、模型权重以及客户和员工数据受到影响。其他媒体引用的都是这一篇报道。路透社未能确定两起事件是否为同一攻击者所为。",
+   "sources": [
+    "https://live.euronext.com/en/financial-news/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "Google disclosed on 29 December that an intruder entered a standalone cloud testing environment on 24 and 25 December through a flaw involving an employee credential, and copied code from two models, Gemini 4 Hydrogen and Gemini 4 Carbon. Its parent Alphabet reported this to the US securities regulator as a material cyber incident.",
+   "zh": "谷歌12月29日披露，有人在12月24日和25日利用一个涉及员工凭证的漏洞，进入一处独立的云测试环境，复制了Gemini 4 Hydrogen和Gemini 4 Carbon两个模型的代码。母公司Alphabet已将此事作为重大网络安全事件，向美国证券监管机构申报。",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+    "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Amodei said Anthropic will put security first in 2027 \"even if it slows down model development\", called on the whole industry to do so \"in tandem\", and said the company broadly supports a law tying computing power for AI research to security standards.",
+   "zh": "阿莫代伊表示，Anthropic在2027年将把安全放在首位，“即使这会放慢模型研发”。他呼吁整个行业“同步”行动，并说公司大体支持立法，把可用于AI研究的算力与安全标准挂钩。",
+   "sources": [
+    "https://live.euronext.com/en/financial-news/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai",
+    "https://thecyberexpress.com/anthropic-cyberattack-after-google-gemini/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Before these attacks, Anthropic had already moved the main training run of its next model from November 2026 to January 2027 at the earliest, a delay of at least six weeks. On 10 December it said no frontier AI developer has security strong enough to stop the most capable attackers from stealing model weights.",
+   "zh": "在这些攻击之前，Anthropic已把下一代模型的预训练从2026年11月推迟到最早2027年1月，至少推迟六周。12月10日，该公司称，目前没有一家前沿AI开发商的安全措施足以阻止最强的攻击者窃取模型权重。",
+   "sources": [
+    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "https://casrai.org/news/anthropic-ai-rd-ris\u006b-uncertain-ris\u006b-report-update-2026",
+    "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "On 30 December the US National Security Agency and other agencies named encryption methods weakened by AI-assisted research, including P-256, which protects much web traffic. The US standards body NIST will disallow P-256 for new protection after 31 December 2027. Officials said the threat is not \"imminent and widespread\".",
+   "zh": "12月30日，美国国家安全局等机构点名了因AI辅助研究而变弱的加密方法，其中包括保护大量网页流量的P-256。美国标准机构NIST规定，2027年12月31日之后不得再用P-256提供新的保护。官员称，威胁并非“迫在眉睫且普遍存在”。",
+   "sources": [
+    "https://wallstreetcn.com/articles/3789273",
+    "https://symbolic.software/blog/2026-12-31-usg-post-quantum-follow-up/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "On 30 December incoming US Senate Majority Leader Chuck Schumer called for immediate passage of AI safety and security rules. The heads of Anthropic, OpenAI, Meta, SpaceX and Google are due before a House committee on 9 February 2027.",
+   "zh": "12月30日，即将出任美国参议院多数党领袖的舒默呼吁立即通过AI安全与安保法规。Anthropic、OpenAI、Meta、SpaceX和谷歌的负责人定于2027年2月9日出席众议院一个委员会的听证会。",
+   "sources": [
+    "https://www.yahoo.com/news/politics/articles/schumer-calls-ai-guardrails-google-222141522.html",
+    "https://casrai.org/news/anthropic-attacks-amodei-research-compute-security-law-2026"
+   ],
+   "status": "confirmed"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "How serious is the Google theft? Google says it found no sign of tampering or of access to customer or training data, but has not said whether the models' weights were taken. Security researcher Juan Andres Guerrero-Saade of SentinelOne says the theft is \"not all that worrying\" if only surrounding software was copied, and \"a different level of concern altogether\" if weights were.",
+   "zh": "谷歌失窃有多严重？谷歌称没有发现模型被篡改，也没有发现客户数据或训练数据被访问，但没有说明模型权重是否被盗。SentinelOne的安全研究员格雷罗-萨阿德说，如果只是外围软件被复制，“不太令人担心”；如果是权重，“严重程度完全不同”。"
+  },
+  {
+   "en": "Were the two attacks connected? The Reuters source calls the attempts similar. Reuters could not confirm a common attacker, and Amodei did not name Google or describe the method.",
+   "zh": "两起攻击有没有关联？路透社的消息人士称两者相似。路透社无法确认是同一攻击者，阿莫代伊没有点名谷歌，也没有说明攻击手法。"
+  },
+  {
+   "en": "Is a lead in AI worth having if it can be stolen? Writer Kelsey Piper argues that at today's security levels stronger AI brings \"almost zero geopolitical advantage\". Amodei accepts that a lead is pointless if models can simply be stolen, but still says democracies must stay ahead of autocracies.",
+   "zh": "如果会被偷走，AI领先还有没有意义？作家凯尔西·派珀认为，以目前的安全水平，更强的AI“几乎不带来地缘政治优势”。阿莫代伊承认，如果模型可以轻易被偷，领先就没有意义，但仍主张民主国家必须领先于威权国家。"
+  }
+ ],
+ "background": {
+  "en": "A model's weights are the numbers it learns in training. Whoever copies them can run the model without paying for that training. In September 2026 Anthropic reported that a Russian-speaking criminal group had targeted about 30 AI companies in four days while seeking an unreleased Claude model, and said every attempt to reach it failed. On 27 December the French company Mistral disclosed that intruders had reached some of its testing environments in early November. Two days later came Google's announcement, which experts described as the first disclosed theft of AI technology from a major Silicon Valley firm.",
+  "zh": "模型权重是模型在训练中学到的参数，谁复制了权重，谁就能运行这个模型，而不必支付训练费用。2026年9月，Anthropic报告称，一个讲俄语的犯罪团伙在四天内攻击了约30家AI公司，想获取一个尚未发布的Claude模型，并说所有尝试都失败了。12月27日，法国公司Mistral披露，有人在11月初进入了它的部分测试环境。两天后谷歌公布失窃，专家称这是硅谷大公司首次公开承认AI技术被盗。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "Google's disclosure on 29 December that model code had been stolen, followed a day later by the Reuters report about Anthropic, probably prompted Amodei to speak publicly. The order of events is clear; his motive is our inference.",
+    "zh": "谷歌12月29日披露模型代码被盗，次日路透社又报道了Anthropic遇袭，这可能促使阿莫代伊公开表态。先后顺序是清楚的，动机是我们的推断。",
+    "sources": [
+     "https://live.euronext.com/en/financial-news/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai"
+    ]
+   },
+   {
+    "en": "Attackers were trying several AI companies in the same period. Google said it had seen attempts to access, copy or steal model code from itself and from other AI firms, which it did not name.",
+    "zh": "同一时期，攻击者在尝试入侵多家AI公司。谷歌称，它发现有人试图访问、复制或窃取自己和其他AI公司的模型代码，但没有点名。",
+    "sources": [
+     "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/",
+     "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "The prize is very large and easy to carry away. Weights condense a costly process of data and computing into files, and one security researcher calls them \"the crown jewels of the AI trade\".",
+    "zh": "目标价值极高，又容易带走。权重把昂贵的数据和计算过程浓缩成文件，一位安全研究员称之为“AI行业的皇冠明珠”。",
+    "sources": [
+     "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
+    ]
+   },
+   {
+    "en": "Competition rewards speed more visibly than security. In February 2026 Anthropic itself dropped a promise to halt training without proven safeguards. Its chief scientist, Jared Kaplan, said such one-sided promises made little sense \"if competitors are blazing ahead\".",
+    "zh": "竞争对速度的奖励比对安全的奖励更明显。2026年2月，Anthropic自己放弃了“没有充分保障就不训练”的承诺。其首席科学官卡普兰说，“如果竞争对手一路狂奔”，单方面承诺就没有多大意义。",
+    "sources": [
+     "https://time.com/7380854/exclusive-anthropic-drops-flagship-safety-pledge/"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "technology",
+   "en": "Anthropic says more of its best technical staff will move to security in January. That probably means slower work on new models in the short term. The company has not said by how much.",
+   "zh": "Anthropic称1月将把更多顶尖技术人员调往安全岗位，短期内新模型的研发很可能放慢。公司没有说明会慢多少。"
+  },
+  {
+   "field": "politics",
+   "en": "The Google theft has given supporters of US federal AI rules a concrete case. Schumer cited it within a day, and the 9 February hearing will probably press company heads on security.",
+   "zh": "谷歌失窃案给支持美国联邦AI立法的人提供了具体案例。舒默一天之内就引用了它，2月9日的听证会很可能就安全问题追问各公司负责人。"
+  },
+  {
+   "field": "security",
+   "en": "Other AI developers are likely to search their own logs for similar intrusions, so some older break-ins may come to light.",
+   "zh": "其他AI开发商很可能会排查自己的日志，寻找类似的入侵痕迹，一些更早的入侵可能因此曝光。"
+  },
+  {
+   "field": "economy",
+   "en": "Banks, telecom operators, utilities and websites that use P-256 will face the cost of replacing it. US federal standards set the end of 2027 as the cut-off, and smaller organisations will probably find it hardest.",
+   "zh": "使用P-256的银行、电信、公用事业和网站要承担更换加密方法的成本。美国联邦标准把期限定在2027年底，较小的机构很可能最吃力。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "politics",
+   "until": "2027-12-31",
+   "probability": 20,
+   "en": "By 31 December 2027 the United States will have enacted a federal law that requires developers of the most advanced AI models to meet security standards or report thefts of model weights.",
+   "zh": "到2027年12月31日，美国将正式颁布一部联邦法律，要求最先进AI模型的开发商达到安全标准，或报告模型权重失窃。",
+   "basis": {
+    "en": "The one close precedent here points to slowness: the 2022 law on reporting cyber incidents came about 15 months after the SolarWinds hack was revealed, and its detailed rule was still unpublished in late 2026. A Senate leader's backing and support from some companies raise the odds. A Republican president who has favoured light regulation lowers them.",
+    "zh": "这里可比的先例只有一个，结果是缓慢：2022年的网络事件报告法在SolarWinds入侵曝光约15个月后才通过，到2026年底实施细则仍未公布。参议院领袖和部分公司的支持提高了概率，主张宽松监管的共和党总统则降低了概率。"
+   },
+   "signals": {
+    "en": "Whether a bill with specific security duties is introduced after the 9 February hearing, and whether it gains Republican co-sponsors.",
+    "zh": "2月9日听证会之后，是否有人提出写明安全义务的法案，以及是否有共和党议员联署。"
+   },
+   "against": {
+    "en": "Proof that model weights reached a hostile state, or a short security clause attached to a must-pass defence bill.",
+    "zh": "有证据显示模型权重落入敌对国家手中，或有人把简短的安全条款附加到必须通过的国防法案中。"
+   },
+   "from": [
+    "S4"
+   ]
+  },
+  {
+   "field": "technology",
+   "until": "2027-06-30",
+   "probability": 15,
+   "en": "By 30 June 2027 Anthropic will have said publicly that it held back the main training run of its next frontier model beyond 31 March 2027 for security or safety reasons.",
+   "zh": "到2027年6月30日，Anthropic将公开表示，出于安全原因，下一代前沿模型的预训练被推迟到2027年3月31日之后。",
+   "basis": {
+    "en": "Precedents split. Anthropic dropped its own pause pledge in February 2026, while Microsoft in 2002 did accept a long delay, but with far less fear of being overtaken. Anthropic has said it will extend the delay if progress is poor, so the chance is low but real.",
+    "zh": "先例结果不一。Anthropic在2026年2月放弃了自己的暂停承诺；微软2002年确实接受了长时间推迟，但它远不必那么担心被超越。Anthropic说过，进展不理想就会继续推迟，所以可能性低，但确实存在。"
+   },
+   "signals": {
+    "en": "What Anthropic says after its January review, and whether Google or OpenAI announce any delay of their own.",
+    "zh": "Anthropic在1月评估后怎么说，以及谷歌或OpenAI是否也宣布推迟。"
+   },
+   "against": {
+    "en": "A successful break-in at Anthropic, or a joint delay agreed with its main rivals.",
+    "zh": "Anthropic被成功入侵，或与主要对手商定共同推迟。"
+   },
+   "from": [
+    "S3"
+   ]
+  },
+  {
+   "field": "security",
+   "until": "2027-06-30",
+   "probability": 35,
+   "en": "By 30 June 2027 at least one of OpenAI, Anthropic, Meta, Microsoft, SpaceX or Mistral will publicly confirm that intruders took AI model code or weights from it.",
+   "zh": "到2027年6月30日，OpenAI、Anthropic、Meta、微软、SpaceX和Mistral中，至少有一家将公开确认AI模型的代码或权重被入侵者窃走。",
+   "basis": {
+    "en": "Public confirmations have been very rare: experts call Google's the first from a major firm. But several companies were targeted in the same period, and firms are now looking harder. The low base rate keeps this below even.",
+    "zh": "公开承认的案例极少，专家称谷歌是大公司中的第一例。但同一时期有多家公司遭到攻击，各公司也查得更严了。过去发生率很低，所以概率不到一半。"
+   },
+   "signals": {
+    "en": "Securities filings, notices to customers, and any FBI statement that names more victims.",
+    "zh": "证券申报文件、发给客户的通知，以及FBI是否点名更多受害公司。"
+   },
+   "against": {
+    "en": "A quick arrest that shows the attacker reached only Google, or companies that tell regulators at most and say nothing to the public.",
+    "zh": "嫌疑人很快落网，并证明只有谷歌被攻破；或者各公司至多告诉监管机构，对公众保持沉默。"
+   },
+   "from": [
+    "S5"
+   ]
+  },
+  {
+   "field": "economy",
+   "until": "2027-03-31",
+   "probability": 40,
+   "en": "By 31 March 2027 Google or Alphabet will state explicitly, in a filing or a public statement, whether the weights of the two Gemini models were copied.",
+   "zh": "到2027年3月31日，谷歌或Alphabet将在申报文件或公开声明中，明确说明两个Gemini模型的权重是否被复制。",
+   "basis": {
+    "en": "Investors, senators and the 9 February hearing all give Google reasons to answer, and its annual report is due in the period. Against that, its first filing left the question open, and firms seldom volunteer bad news during a criminal inquiry. We have no close precedent, so we stay below 50.",
+    "zh": "投资者、参议员和2月9日的听证会都在促使谷歌作答，年度报告也将在这段时间发布。但它的首份申报没有回答这个问题，而且公司很少在刑事调查期间主动公布坏消息。我们没有找到相近的先例，所以概率定在50%以下。"
+   },
+   "signals": {
+    "en": "An amended securities filing, the annual report, and Sundar Pichai's answers in Congress.",
+    "zh": "修订后的证券申报、年度报告，以及皮查伊在国会的回答。"
+   },
+   "against": {
+    "en": "Law enforcement asks Google to keep details private, or it answers only in closed briefings.",
+    "zh": "执法部门要求谷歌不公开细节，或谷歌只在闭门会议中说明。"
+   },
+   "from": [
+    "S5"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "law",
+  "claim": {
+   "en": "Our view: Anthropic's promise to put security before speed will buy weeks, not a lasting slowdown, because security pays only under a rule that binds every rival and shows the public the results, and neither US state laws nor the EU's reports to regulators do that yet.",
+   "zh": "我们的观点：Anthropic“安全优先于速度”的承诺只能换来几周的推迟，换不来持久的减速，因为只有约束所有对手、并让公众看到结果的规则，才能让重视安全的公司不吃亏，而美国州法和欧盟只向监管机构报告的制度，目前都做不到这一点。"
+  },
+  "evidence": [
+   {
+    "en": "Existing rules rarely tell the public about a theft. In the US, California, New York and Illinois require AI developers to report serious incidents, and the New York and Illinois duties start on 1 January 2027. But, according to a legal comparison, theft of model weights counts only if it leads to death or injury. The EU goes further. Article 55 of its AI Act makes providers of general-purpose models with systemic risk report serious incidents to the EU's AI Office. A code of practice signed by Anthropic, Google, OpenAI, Microsoft and Mistral lists theft of model weights as such an incident, with a first report due within five days. But signing the code is voluntary, and the reports go to the regulator, not the public. In October, The Primary Wire reported, the AI Office said it had received reports of incidents involving loss of control over AI, but named no company. It is also unclear whether the \"code\" taken from Google would count.",
+    "zh": "现有规则很少能让公众知道失窃。在美国，加州、纽约州和伊利诺伊州都要求AI开发商报告严重事件，其中纽约州和伊利诺伊州的义务从2027年1月1日开始。但据一份法律对比，模型权重被盗只有造成伤亡才算这类事件。欧盟走得更远：《AI法》第55条要求有系统性风险的通用AI模型提供者，向欧盟AI办公室报告严重事件。Anthropic、谷歌、OpenAI、微软和Mistral签署的行为准则，把模型权重被盗列为须报告的事件，首次报告不晚于知悉后五天。但准则是自愿签署的，报告交给监管机构，而不是公众。据The Primary Wire报道，AI办公室10月表示收到过AI失控事件的报告，但没有点名任何公司。谷歌这次被盗的“代码”是否适用，也不清楚。",
+    "sources": [
+     "https://www.recordinglaw.com/us-laws/ai-laws/frontier-ai-safety-laws/",
+     "https://artificialintelligenceact.eu/article/55/",
+     "https://code-of-practice.ai/?section=safety-security",
+     "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "https://theprimarywire.com/articles/eu-ai-office-has-received-incident-reports-on-ai-loss-of-control-expert-panel-urges-task",
+     "https://casrai.org/news/anthropic-attacks-amodei-research-compute-security-law-2026"
+    ]
+   },
+   {
+    "en": "Anthropic's own chief executive says promises are not enough. In November Amodei wrote that \"no one should trust self-regulation by large tech companies as a complete solution\" and that the only way to ensure everyone complies is \"to mandate it in law\". This week he again asked the industry to move \"in tandem\". That is an admission that acting alone is costly.",
+    "zh": "Anthropic的首席执行官自己就说，光靠承诺不够。阿莫代伊11月写道，“谁都不应把大型科技公司的自我监管当作完整的解决办法”，要让所有人遵守，唯一的办法是“写进法律”。本周他再次要求全行业“同步”行动。这等于承认，单独行动代价很高。",
+    "sources": [
+     "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+     "https://thecyberexpress.com/anthropic-cyberattack-after-google-gemini/"
+    ]
+   },
+   {
+    "en": "Binding rules bring out facts. Alphabet's securities filing gives the dates, the way in and the models affected. Anthropic's post on X gives none of these. The cases differ, since Google lost code and Anthropic says it did not. Even so, the public knows far more about the case covered by a legal duty.",
+    "zh": "有约束力的规则能让事实公开。Alphabet的证券申报写明了日期、入侵途径和受影响的模型，Anthropic在X上的帖子一样都没有。两件事并不相同，谷歌丢了代码，Anthropic说自己没有。但受法律义务约束的那件事，公众知道的要多得多。",
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+     "https://thecyberexpress.com/anthropic-cyberattack-after-google-gemini/"
+    ]
+   },
+   {
+    "en": "Outside eyes matter for Anthropic too. From 15 to 27 December its desktop app ran an undisclosed test that collected device data to catch account resellers. An outside researcher published the code on 26 December, and the company then removed it. This was a privacy matter, not a break-in, but it shows that a company's silence does not mean there is nothing to report.",
+    "zh": "外部监督对Anthropic同样重要。12月15日至27日，它的桌面应用运行了一项没有告知用户的测试，收集设备数据，用来查找倒卖账号的人。12月26日，一名外部研究者公布了代码，公司随后将其移除。这是隐私问题，不是入侵，但它说明，公司没有说，不等于没有事。",
+    "sources": [
+     "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2023",
+    "en": "A hacker entered OpenAI's internal messaging system in 2023 and took details about its technology. Managers told staff and the board in April 2023, but not the public or federal law enforcement. The New York Times revealed it in July 2024, more than a year later.",
+    "zh": "2023年，一名黑客进入OpenAI的内部通讯系统，窃取了技术细节。管理层在2023年4月告诉了员工和董事会，但没有告诉公众，也没有通知联邦执法部门。2024年7月，《纽约时报》披露此事，距当时已一年多。",
+    "alike": {
+     "en": "A leading AI company decided for itself what outsiders should know about an intrusion.",
+     "zh": "都是由一家领先的AI公司自行决定，外界可以知道多少入侵情况。"
+    },
+    "differs": {
+     "en": "Anthropic confirmed the attempts within days and says nothing was breached. That makes a long cover-up less likely, but the public still cannot check the claim.",
+     "zh": "Anthropic在几天内就承认遭到攻击，并称没有被攻破。长期隐瞒的可能性因此较小，但公众仍然无法核实。"
+    },
+    "sources": [
+     "https://www.insurancejournal.com/news/national/2024/07/05/782601.htm"
+    ]
+   },
+   {
+    "when": "2026-02-24",
+    "en": "Anthropic dropped its 2023 promise never to train a model unless it could guarantee adequate safeguards in advance. Under the new policy it commits to delay only if it believes it leads the AI race and also sees a significant risk of catastrophe. No rival had made the same promise.",
+    "zh": "Anthropic放弃了2023年的承诺，即不能事先保证安全措施充分就不训练模型。按照新政策，只有在它认为自己处于领先、同时灾难风险显著时，才承诺推迟。此前没有对手作出过同样的承诺。",
+    "alike": {
+     "en": "The same company, the same rivals and the same kind of promise: to accept slower progress for safety.",
+     "zh": "同一家公司、同样的对手、同一类承诺：为了安全接受较慢的进展。"
+    },
+    "differs": {
+     "en": "Theft hurts the company's own business, so it has a selfish reason to spend on security. That makes the spending more durable than the delay.",
+     "zh": "失窃会直接损害公司自身的生意，所以它有利己的理由投入安全。因此，投入会比推迟更持久。"
+    },
+    "sources": [
+     "https://time.com/7380854/exclusive-anthropic-drops-flagship-safety-pledge/"
+    ]
+   },
+   {
+    "when": "2002-01-15",
+    "en": "A case that points the other way. Microsoft founder Bill Gates told staff to choose security over new features. The company halted Windows development for about two months and spent more than $100 million by July 2002. An analyst blamed the drive for most of a 16 to 18 month delay to Windows Server 2003. No law had required it.",
+    "zh": "这是一个结果相反的先例。微软创始人盖茨要求员工在新功能和安全之间选择安全。公司暂停Windows开发约两个月，到2002年7月花费超过1亿美元。一名分析师认为，Windows Server 2003推迟16至18个月，主要就是因为这项行动。当时没有法律要求它这样做。",
+    "alike": {
+     "en": "A chief figure at a leading technology company publicly put security ahead of new products after a run of attacks.",
+     "zh": "都是在接连遭到攻击之后，由领先科技公司的核心人物公开宣布安全优先于新产品。"
+    },
+    "differs": {
+     "en": "Microsoft dominated desktop software, so customers had few places to go while they waited. Anthropic faces Google and OpenAI at close range, which makes a long solo delay far more costly.",
+     "zh": "微软在桌面软件市场占主导地位，客户等待时几乎没有别的选择。Anthropic身边紧跟着谷歌和OpenAI，单独长期推迟的代价要高得多。"
+    },
+    "sources": [
+     "https://helpwithwindows.com/billg-email.html",
+     "https://www.serverwatch.com/servers/microsoft-to-send-server-2003-to-manufacturers/",
+     "https://www.neowin.net/news/microsoft-briefly-stopped-windows-development-in-february-2002-to-focus-on-security/"
+    ]
+   },
+   {
+    "when": "2022-03",
+    "en": "The US Congress passed a law requiring critical industries to report cyber incidents, about 15 months after the SolarWinds hack became public in December 2020. The detailed rule missed its October 2025 deadline and later target dates. The government agency in charge still lists it as unfinished, so the reporting duty has not begun.",
+    "zh": "2020年12月SolarWinds入侵曝光约15个月后，美国国会通过法律，要求关键行业报告网络事件。实施细则错过了2025年10月的期限，此后的目标日期也一再错过。主管机构的网页仍显示细则尚未完成，报告义务也还没有开始。",
+    "alike": {
+     "en": "Shocking break-ins created political will for mandatory reporting, and industry had to be brought along.",
+     "zh": "都是令人震惊的入侵催生了强制报告的政治意愿，同时需要争取行业配合。"
+    },
+    "differs": {
+     "en": "Only a handful of firms build the most advanced AI, and at least one asks for rules. That could make drafting quicker, but does not guarantee votes or a signature.",
+     "zh": "开发最先进AI的公司只有几家，其中至少一家主动要求立规。起草可能更快，但不能保证票数和总统签字。"
+    },
+    "sources": [
+     "https://www.cisa.gov/topics/cyber-threats-and-advisories/information-sharing/cyber-incident-reporting-critical-infrastructure-act-2022-circia",
+     "https://ampyxcyber.com/blog/circia-harmonization-gao-panel",
+     "https://www.govinfosecurity.com/fireeye-solarwinds-hack-genuinely-impacted-50-victims-a-15637"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "The claim that nothing was taken from Anthropic rests on one unnamed source, and the chief executive credits luck. US state laws would not force a report of a theft that hurt nobody, and a report under EU rules would go to the regulator, not the public. OpenAI kept a break-in from the public for over a year. So customers and the public cannot tell a secure company from a lucky one.",
+    "zh": "Anthropic什么都没丢，这个说法依据的是一名匿名人士，首席执行官自己也说有运气成分。没有造成伤亡的失窃，美国州法并不强制报告；按欧盟规则提交的报告，也只交给监管机构，而不是公众。OpenAI曾把一次入侵对公众隐瞒了一年多。所以，客户和公众都分不清一家公司是真安全，还是只是运气好。",
+    "rests_on": [
+     "F1",
+     "F2",
+     "E1",
+     "P1"
+    ]
+   },
+   {
+    "en": "Because customers and the public cannot see good security, but can see a late product, a company that slows down alone pays the cost and earns little credit. That is why Amodei asks everyone to move together, and why Anthropic gave up its earlier one-sided pledge.",
+    "zh": "因为客户和公众看不见好的安全措施，却看得见产品迟到，所以单独放慢的公司要付出代价，却得不到多少回报。这就是阿莫代伊要求大家一起行动的原因，也是Anthropic当初放弃单方面承诺的原因。",
+    "rests_on": [
+     "S1",
+     "E2",
+     "P2"
+    ]
+   },
+   {
+    "en": "Microsoft could hold out for many months because its customers had few alternatives. Anthropic has close rivals, and its present delay is measured in weeks. So it will probably keep spending on security but start its next big training run within the first months of 2027.",
+    "zh": "微软能撑很多个月，是因为客户几乎没有别的选择。Anthropic有实力接近的对手，目前的推迟也只以周计算。所以它很可能继续增加安全投入，但会在2027年头几个月内启动下一次大规模训练。",
+    "rests_on": [
+     "S2",
+     "F5",
+     "P3"
+    ]
+   },
+   {
+    "en": "Because no company wants to slow alone, some will back a common rule, and the Google theft gives lawmakers a reason to write one. But the 2022 reporting law shows how slowly Congress and agencies move even when they agree. So a binding federal rule in 2027 is possible, but unlikely.",
+    "zh": "因为没有公司愿意单独放慢，一些公司会支持共同规则，谷歌失窃也给了议员立法的理由。但2022年的报告法说明，即使有共识，国会和主管机构也行动缓慢。所以2027年出现有约束力的联邦规则是可能的，但概率不大。",
+    "rests_on": [
+     "S2",
+     "F7",
+     "P4"
+    ]
+   },
+   {
+    "en": "Until then, EU regulators may learn of some thefts, but the facts the public can see will come mainly from securities filings, companies' own statements, reporters and outside researchers. Attackers tried several firms in the same period, and firms are probably checking their systems now. So more incidents will probably surface, though often late and incomplete.",
+    "zh": "在那之前，欧盟监管机构可能会得知一些失窃事件，但公众能看到的事实，主要来自证券申报、公司自己的声明、记者和外部研究者。攻击者在同一时期尝试了多家公司，各公司现在很可能也在自查。所以很可能会有更多事件曝光，但往往来得晚，也不完整。",
+    "rests_on": [
+     "S1",
+     "F3",
+     "E1",
+     "E3",
+     "E4"
+    ]
+   },
+   {
+    "en": "Put together: 2027 brings more security spending, a short pause at Anthropic, and more disclosed break-ins, while the race itself goes on. It slows only if a common rule arrives or a much worse theft is proven.",
+    "zh": "合起来看：2027年安全投入会增加，Anthropic会短暂停顿，更多入侵会被公开，但竞赛本身会继续。只有出现共同规则，或证实发生了严重得多的失窃，竞赛才会放慢。",
+    "rests_on": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "A company does not need a new law to protect its own treasure. Theft of its models would destroy the value of its work, so self-interest is enough. Anthropic delayed training before this week's attacks and the Google theft became public, and said no safety or security incident had caused the delay. It moved dozens of technical staff to alignment, security, monitoring and safeguards, said it was moving over 100 more, and says it fixed more than 18,000 internal security issues. Microsoft shows that such a drive can last for years. Nor is there a legal vacuum: EU law already obliges providers of models with systemic risk to protect them and report serious incidents, and a regulator can act on a report the public never sees. More rules may only add forms to fill in, and giving details of an attack too early can help the attacker.",
+   "zh": "公司保护自己的宝贝，不需要新的法律来逼。模型被盗会毁掉它的价值，光是自身利益就足够了。在本周的攻击和谷歌失窃曝光之前，Anthropic就推迟了训练，并说推迟不是因为发生了安全事件。它把几十名技术人员调往对齐、安全、监控和防护等工作，称正在再调100多人，并称修复了18000多个内部安全问题。微软的例子说明，这样的行动可以持续多年。何况法律并非空白：欧盟已经要求有系统性风险的模型的提供者保护模型、报告严重事件，公众看不到的报告，监管机构照样可以据此采取行动。再加规则可能只是多填几张表，而过早公布攻击细节还可能帮到攻击者。"
+  },
+  "answer": {
+   "en": "We accept half of this: self-interest will keep the spending going. But a stolen model also harms people who never dealt with the company, and that cost does not appear in its accounts. Self-interest therefore buys less security than the public needs, and it does not hold back rivals. The EU rule is a real step and may raise minimum standards. It does not overturn our view: customers who never see the reports cannot reward the safer company, so slowing down alone still does not pay. We lower our confidence because strict EU enforcement could change that, and because Anthropic's January decision is close and could prove us wrong. Disclosure: this commentary was written by an AI model made by Anthropic, so readers should weigh it with that in mind.",
+   "zh": "这个意见我们接受一半：自身利益会让投入持续下去。但模型被盗也会伤害与公司毫无往来的人，而这笔代价不会记在公司账上。所以，只靠自身利益，安全水平会低于公众所需，也约束不了对手。欧盟的规则是实实在在的一步，可能提高最低标准，但不足以推翻我们的观点：客户看不到这些报告，就无法奖励更安全的公司，单独放慢仍然吃亏。欧盟如果严格执法，情况可能改变；Anthropic在1月就要作出决定，也可能证明我们错了，因此我们降低了把握程度。利益说明：本评论由Anthropic开发的AI模型撰写，请读者阅读时考虑这一点。"
+  },
+  "outlook": {
+   "en": "Expect more security spending and a short delay at Anthropic, not a lasting slowdown, and only about a one-in-five chance of a binding US federal rule by the end of 2027. The turning point is the 9 February hearing: watch whether lawmakers demand mandatory theft reports and outside checks, or settle for promises.",
+   "zh": "预计Anthropic会增加安全投入并短暂推迟，但不会持久减速；到2027年底美国出台有约束力的联邦规则，概率只有约20%。转折点是2月9日的听证会：看议员是要求强制报告失窃和外部核查，还是满足于口头承诺。"
+  },
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,411 @@
+{
+ "id": "e4",
+ "facts": [
+  {
+   "en": "On December 30, 2026, President Trump signed a proclamation under Section 232 of the Trade Expansion Act. It puts a 15% duty on refined copper, including copper alloys, from January 1, 2027, and 30% from January 1, 2028. Ore, concentrate and scrap are not covered.",
+   "zh": "2026年12月30日，特朗普依据《贸易扩展法》第232条签署公告：自2027年1月1日起对精炼铜（含铜合金）征收15%关税，2028年1月1日起升至30%。铜矿石、铜精矿和废铜不在征税之列。",
+   "sources": [
+    "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+    "https://www.latercera.com/pulso/noticia/trump-firma-arancel-de-15-al-cobre-refinado-una-medida-sensible-para-chile/",
+    "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "On December 31, New York copper futures rose by as much as 18–19% during the day and closed about 10% higher at $6.031 a pound. London and Shanghai prices rose by up to 9% before easing.",
+   "zh": "12月31日，纽约铜期货盘中最多上涨18%至19%，收盘涨约10%，报每磅6.031美元。伦敦和上海铜价最多上涨约9%，随后回落。",
+   "sources": [
+    "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+    "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html",
+    "https://www.euronews.com/2026/12/31/copper-prices-surge-worldwide-as-trump-imposes-15-import-tariff-raising-fears-of-supply-sh"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The US imported a record 1.79 million tonnes of refined copper and alloys in January–October 2026, already more than the 1.64 million tonnes in all of 2025. Research firm CRU estimates that about 1.7 million tonnes of refined copper now sit in the country, roughly a year of US consumption.",
+   "zh": "2026年1月至10月，美国进口精炼铜及合金179万吨，创下纪录，已超过2025年全年的164万吨。研究机构CRU估计，美国境内现有精炼铜约170万吨，大约够国内用一年。",
+   "sources": [
+    "https://news.metal.com/newscontent/2OULCWSOKGYUVKGTKXQA5TZRBF2NX3UXC4VNTKA-smm-copper-us-refined-copper-tariffs-drive-comex%E2%80%93lme-spread-wider-reshaping-global-copper-trade-flows",
+    "https://portalportuario.cl/chile-podria-solicitar-una-exencion-al-nuevo-arancel-estadounidense-aplicado-al-cobre-refinado",
+    "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "US refineries made about 850,000 tonnes of refined copper in 2025, about half of what the country used, according to US Geological Survey estimates. Only two primary copper smelters are operating, one owned by Freeport-McMoRan and one by Rio Tinto.",
+   "zh": "据美国地质调查局估计，2025年美国生产精炼铜约85万吨，约为国内消费量的一半。全美仍在运转的原生铜冶炼厂只有两座，分别属于自由港麦克莫兰公司和力拓集团。",
+   "sources": [
+    "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/",
+    "https://portalportuario.cl/chile-podria-solicitar-una-exencion-al-nuevo-arancel-estadounidense-aplicado-al-cobre-refinado",
+    "https://payneinstitute.mines.edu/united-states-copper-smelting-and-refining-capacity-and-the-case-for-western-allied-cooperation/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "No country is exempt automatically. The US commerce secretary may pause or change the duty for countries that conclude a trade agreement with Washington by January 1, 2028.",
+   "zh": "没有任何国家自动获得豁免。2028年1月1日前与美国达成贸易协议的国家，美国商务部长可以对其暂停或调整这项关税。",
+   "sources": [
+    "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+    "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/",
+    "https://portalportuario.cl/chile-podria-solicitar-una-exencion-al-nuevo-arancel-estadounidense-aplicado-al-cobre-refinado"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Chile is the largest supplier. It shipped about 40% of the 271,786 tonnes the US imported in October 2026. Its foreign ministry said it would raise its concerns through bilateral channels and that the measure was not aimed specifically at Chile.",
+   "zh": "智利是最大供应国，2026年10月美国进口的271,786吨精炼铜中，约40%来自智利。智利外交部表示将通过双边渠道提出关切，并称这项措施并非专门针对智利。",
+   "sources": [
+    "https://www.latercera.com/pulso/noticia/trump-firma-arancel-de-15-al-cobre-refinado-una-medida-sensible-para-chile/",
+    "https://www.cnnchile.com/pais/gobierno-expresa-preocupacion-a-ee-uu-por-arancel-del-15-a-importaciones-de-cobre-analizara-el-alcance-de-la-medida/",
+    "https://portalportuario.cl/chile-podria-solicitar-una-exencion-al-nuevo-arancel-estadounidense-aplicado-al-cobre-refinado"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Before the decision, copper had begun to leave the US: PortalPortuario, citing Reuters, reports that tens of thousands of tonnes were shipped to China as Chinese buyers paid higher premiums. Benchmark Mineral Intelligence analyst Albert Mackenzie said these exports may have influenced the timing.",
+   "zh": "关税公布前，已有铜从美国外流。据智利PortalPortuario援引路透社报道，由于中国买家愿付更高溢价，数万吨铜被运往中国。基准矿业情报公司分析师艾伯特·麦肯齐认为，出口增加可能影响了关税出台的时机。",
+   "sources": [
+    "https://portalportuario.cl/chile-podria-solicitar-una-exencion-al-nuevo-arancel-estadounidense-aplicado-al-cobre-refinado"
+   ],
+   "status": "single"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "Do copper tariffs build capacity? The White House says existing duties are already strengthening the industry. Evercore ISI's Sarah Bianchi sees little evidence that US refining capacity has improved, and ING's Ewa Manthey says tariffs will only redistribute existing supply.",
+   "zh": "关税能否带来产能？白宫称，现有铜关税已在增强本土产业。Evercore ISI的萨拉·比安基则认为，几乎没有证据显示美国精炼能力有所改善；荷兰国际集团的埃娃·曼泰说，关税只会重新分配现有的铜。"
+  },
+  {
+   "en": "Will imports keep coming? CRU and BMO expect the 2028 step to 30% to keep drawing metal into the US through 2027. Shanghai Metals Market expects buying to last through the first quarter, then sees a risk of weaker imports as users work through stocks.",
+   "zh": "进口还会持续吗？CRU和蒙特利尔银行认为，2028年税率将升至30%，因此2027年全年仍会有铜流入美国。上海有色网则认为，抢购会延续到一季度，之后买家消化库存，进口可能转弱。"
+  },
+  {
+   "en": "Is it good or bad for Chile? Economist Gustavo Lagos says higher prices make the effect positive for now. Javier Mella of the Universidad de los Andes and the business federation CPC call it bad news.",
+   "zh": "对智利是好是坏？经济学家古斯塔沃·拉戈斯认为，铜价上涨使影响暂时偏正面；智利安第斯大学的哈维尔·梅利亚和企业联合会CPC都称之为坏消息。"
+  },
+  {
+   "en": "Supplier rankings differ. Reuters puts Chile's share of US refined copper imports at 46%, against about 40% for October alone. PortalPortuario, citing UN data, says the Democratic Republic of Congo overtook Canada as second-largest supplier in 2025, while Reuters still lists Canada second.",
+   "zh": "供应国的占比和排名说法不一。路透社称智利占美国精炼铜进口的46%，而10月单月约为40%。PortalPortuario援引联合国数据称，刚果（金）2025年已超过加拿大成为第二大供应国；路透社仍把加拿大列在第二位。"
+  }
+ ],
+ "background": {
+  "en": "The US once refined most of its own copper, but smelting has moved to Asia over several decades. In July 2025 Trump put a 50% duty on semi-finished copper goods and spared refined copper, while publishing a possible schedule of 15% in 2027 and 30% in 2028. Traders shipped metal to the US to get in ahead of that schedule. The debate is an old one: in 1984 President Reagan refused to protect copper producers, arguing that higher US prices would hurt the factories that use the metal.",
+  "zh": "美国曾长期自己精炼大部分用铜，但几十年来冶炼业逐步转移到亚洲。2025年7月，特朗普对半成品铜征收50%关税，放过了精炼铜，同时公布了2027年征15%、2028年征30%的备选时间表，贸易商于是抢先把铜运进美国。这场争论由来已久：1984年，里根总统拒绝保护铜生产商，理由是抬高美国铜价会伤害用铜的工厂。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "The commerce secretary reported that refined copper imports had risen over the past year and that domestic output must grow faster. He recommended the 15% and 30% rates, and the president adopted them.",
+    "zh": "美国商务部长报告称，过去一年精炼铜进口上升，本土产量必须更快增长，并建议征收15%和30%的关税，总统予以采纳。",
+    "sources": [
+     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+    ]
+   },
+   {
+    "en": "A possible trigger for the timing: copper was starting to flow out of US warehouses to China. This is one analyst's reading; the proclamation does not say so.",
+    "zh": "时机上的可能诱因：铜开始从美国仓库流向中国。这是一位分析师的看法，公告本身没有这样说。",
+    "sources": [
+     "https://portalportuario.cl/chile-podria-solicitar-una-exencion-al-nuevo-arancel-estadounidense-aplicado-al-cobre-refinado"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "Smelting moved to Asia, whose share of world smelter output rose from 21% in 1990 to 70% in 2024. China alone makes about half. Lower building costs there make it hard for new US plants to compete.",
+    "zh": "冶炼业转移到亚洲：亚洲占全球冶炼产量的比例从1990年的21%升至2024年的70%，仅中国就占约一半。当地建厂成本更低，美国新厂很难竞争。",
+    "sources": [
+     "https://payneinstitute.mines.edu/united-states-copper-smelting-and-refining-capacity-and-the-case-for-western-allied-cooperation/"
+    ]
+   },
+   {
+    "en": "US dependence on imported refined copper grew from about 41% of consumption in 2022 to 57% in 2025. Part of the 2025 jump reflects stockpiling ahead of tariffs, not only weaker output.",
+    "zh": "美国对进口精炼铜的依赖度从2022年的约41%升至2025年的57%。2025年的跃升有一部分来自关税前的囤货，不全是产量下降所致。",
+    "sources": [
+     "https://payneinstitute.mines.edu/united-states-copper-smelting-and-refining-capacity-and-the-case-for-western-allied-cooperation/",
+     "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "economy",
+   "en": "Copper already in the US became more valuable overnight, and US producers can sell at a higher price: Freeport-McMoRan shares rose 12.5% on December 31. Makers of cables, cars and electrical equipment there now face higher metal costs than rivals abroad.",
+   "zh": "已在美国境内的铜一夜升值，本土生产商也能卖出更高的价钱，自由港麦克莫兰股价12月31日上涨12.5%；美国的电缆、汽车和电气设备厂商，用铜成本高于海外同行。"
+  },
+  {
+   "field": "economy",
+   "en": "Supply outside the US is likely to feel tighter, because metal held in US warehouses is now less likely to be shipped out.",
+   "zh": "美国以外的铜供应很可能更紧，因为存放在美国仓库的铜更不容易运出来。"
+  },
+  {
+   "field": "politics",
+   "en": "Chile, Peru and other suppliers have a stronger reason to finish trade deals with Washington, which gives the US more bargaining power.",
+   "zh": "智利、秘鲁等供应国更有理由尽快与华盛顿谈成贸易协议，美国的谈判筹码随之增加。"
+  },
+  {
+   "field": "technology",
+   "en": "Power grids, electric vehicles and data centres in the US are likely to pay more for copper, and some buyers may switch to aluminium or recycled metal.",
+   "zh": "美国的电网、电动汽车和数据中心用铜很可能更贵，部分买家可能改用铝或再生铜。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "economy",
+   "until": "2027-03-31",
+   "probability": 80,
+   "en": "At the close on March 31, 2027, the most-active New York copper contract will cost less than 15% more than London three-month copper.",
+   "zh": "2027年3月31日收盘时，纽约主力铜合约相对伦敦三个月期铜的溢价将低于15%。",
+   "basis": {
+    "en": "In two comparable cases the US premium did not reach the full duty within about three months. In July 2025 New York copper peaked at roughly 30% above London when a 50% duty was expected. US aluminium needed about five months after its 50% duty. Today's copper stockpile is far larger, which raises the odds; the 30% rate due in 2028 lowers them a little. Two cases is a small sample.",
+    "zh": "在两个可比的先例中，美国溢价都没有在三个月左右涨满税率。2025年7月市场预期征50%时，纽约铜最高只比伦敦贵约30%；铝被征50%后，用了约五个月才涨到位。这次铜库存大得多，概率调高；2028年将升至30%，概率略微调低。先例只有两个，样本很小。"
+   },
+   "signals": {
+    "en": "The daily New York–London gap, exchange stocks in the US, and monthly US import data.",
+    "zh": "纽约与伦敦的每日价差、美国境内交易所库存，以及美国每月进口数据。"
+   },
+   "against": {
+    "en": "Holders refuse to sell and wait for the 30% rate, or much of the stock proves hard to deliver. Either could push the premium up to the full duty quickly.",
+    "zh": "持货者惜售，坐等30%税率；或者大量库存难以交割。两种情况都可能让溢价很快涨满税率。"
+   },
+   "from": [
+    "S2"
+   ]
+  },
+  {
+   "field": "politics",
+   "until": "2027-12-31",
+   "probability": 45,
+   "en": "By December 31, 2027, the US will have officially paused or lowered the refined copper duty for at least one of Chile, Peru, Canada or Mexico.",
+   "zh": "到2027年12月31日，美国将正式对智利、秘鲁、加拿大、墨西哥中至少一国暂停或下调精炼铜关税。",
+   "basis": {
+    "en": "Precedents split. Canada and Mexico won relief from the 2018 metals duties in under a year, but those exemptions were ended in 2025. This proclamation contains a pause clause, and Chile and Peru were already negotiating, which raises the odds. Chile says any deal needs its Congress and that it will not sign a bad one, which lowers them.",
+    "zh": "先例一正一反：2018年的钢铝关税，加拿大和墨西哥不到一年就获得豁免；但这些豁免在2025年又被取消。这次公告写明了暂停条款，智利和秘鲁也已在谈判，概率调高；智利称协议须经本国国会批准，条件不好就不签，概率调低。"
+   },
+   "signals": {
+    "en": "A signed trade agreement with Chile or Peru, and any Commerce Department notice in the Federal Register.",
+    "zh": "智利或秘鲁是否签署贸易协议，以及美国商务部是否在《联邦公报》发布通知。"
+   },
+   "against": {
+    "en": "Washington decides that exemptions would defeat the purpose, since these countries supply most of the metal.",
+    "zh": "华盛顿认定豁免会让关税失去意义，因为大部分进口铜正来自这些国家。"
+   },
+   "from": [
+    "S5"
+   ]
+  },
+  {
+   "field": "technology",
+   "until": "2027-12-31",
+   "probability": 20,
+   "en": "By December 31, 2027, Grupo México will have publicly announced a firm decision to restart its idle Hayden copper smelter in Arizona.",
+   "zh": "到2027年12月31日，墨西哥集团将公开宣布，确定重启其在亚利桑那州停产的海登铜冶炼厂。",
+   "basis": {
+    "en": "Restarting old plants is the fastest response to a tariff: several US aluminium lines came back within a year of the 2018 duties. Hayden is harder. It has been idle since 2020, is a contaminated site needing clean-up and permits, and was still under technical study in late 2026. Smelting fees near zero lower the odds further.",
+    "zh": "重启旧厂是对关税最快的反应：2018年加征关税后一年内，美国就有多条铝生产线复产。海登更难：它2020年起停产，厂区受污染，需要清理和办理许可，2026年底仍处于技术评估阶段；冶炼加工费接近零，概率还要再调低。"
+   },
+   "signals": {
+    "en": "Grupo México's quarterly reports, air-permit filings in Arizona, and labour talks.",
+    "zh": "墨西哥集团的季度报告、亚利桑那州的空气排放许可申请，以及劳资谈判。"
+   },
+   "against": {
+    "en": "Federal money, faster permits or a firm promise that the 30% rate will last could bring the decision forward.",
+    "zh": "如果有联邦资金、更快的审批，或者30%税率长期不变的明确承诺，决定可能提前作出。"
+   },
+   "from": [
+    "S4"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "economy",
+  "claim": {
+   "en": "In its first year this tariff will work as a lock on the copper America has already hoarded, not as a builder of refineries: stockpile owners and existing US copper producers gain first, US factories pay, and no new smelter arrives before the 30% rate does.",
+   "zh": "这项关税第一年的真正作用，是锁住美国已经囤下的铜，而不是建起新的精炼厂：先获利的是囤铜者和现有的本土铜生产商，付钱的是美国工厂，而在税率升到30%之前，不会有新冶炼厂投产。"
+  },
+  "evidence": [
+   {
+    "en": "The market is not pricing in the full tax. Around midday on December 31, New York copper was $6.041 a pound, about $13,320 a tonne, against $12,529 in London. That gap of about $790 is 6%, while the duty would cost about $1,880. By our calculation, it covers only about 42% of the tax, so importing at the new rate does not yet pay.",
+    "zh": "市场并没有把关税全部计入价格。12月31日午间，纽约铜价每磅6.041美元，约合每吨13,320美元；伦敦为12,529美元。两地相差约790美元，即6%，而关税约为1,880美元。据我们计算，价差只抵得上税额的约42%，所以按新税率进口暂时还不划算。",
+    "sources": [
+     "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/"
+    ]
+   },
+   {
+    "en": "Two separate sums show who gains, by our rough estimate at a $790 gap. First, a one-off paper gain: the 1.7 million tonnes in stock are worth about $1.3 billion more than in London. Second, a yearly bill: if the gap lasted, US users would pay about $1.3 billion extra on a year's copper. The two match only because stock and yearly use are about equal. About half of that bill, some $670 million, would go to US producers, who refine about 850,000 tonnes. The rest would go to sellers of stock or, on new imports, toward the duty owed to the US Treasury. Freeport-McMoRan, which says it makes about 70% of US refined copper and generally sells its US mine output at New York prices, rose 12.5% on December 31. These gains go to metal and plants that already exist; no one has to build to collect them.",
+    "zh": "谁得利，要分两笔账看（按每吨790美元价差粗略估算）。第一笔是一次性的账面增值：170万吨存铜比放在伦敦多值约13亿美元。第二笔是每年的账单：价差若维持一年，美国用户买一年的铜要多付约13亿美元。两个数字相近，只因存量恰好约等于一年用量，并不是同一笔钱。第二笔中约一半、即约6.7亿美元归本土生产商，他们每年精炼约85万吨；其余归卖出存铜的人，若是新进口的铜，则用来抵付上缴美国财政部的关税。自由港麦克莫兰称自己生产全美约70%的精炼铜，其美国矿山的铜一般按纽约价出售，12月31日股价上涨12.5%。这些好处都落在已有的铜和已有的工厂上，不必新建产能就能拿到。",
+    "sources": [
+     "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/",
+     "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html",
+     "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+     "https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/fcx-20251231.htm"
+    ]
+   },
+   {
+    "en": "The lock is already working. The day before the decision, New York's premium was only about $75 a tonne and metal was leaving for China. Shanghai Metals Market now says shipping US stocks abroad no longer pays, and BMO says the move should effectively lock much of this metal in the US.",
+    "zh": "这把锁已经起作用。关税公布前一天，纽约溢价每吨只有约75美元，铜正流向中国。上海有色网现在认为，把美国库存运往海外已不划算；蒙特利尔银行也说，此举实际上会把大量铜锁在美国。",
+    "sources": [
+     "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/",
+     "https://news.metal.com/newscontent/2OULCWSOKGYUVKGTKXQA5TZRBF2NX3UXC4VNTKA-smm-copper-us-refined-copper-tariffs-drive-comex%E2%80%93lme-spread-wider-reshaping-global-copper-trade-flows",
+     "https://portalportuario.cl/chile-podria-solicitar-una-exencion-al-nuevo-arancel-estadounidense-aplicado-al-cobre-refinado"
+    ]
+   },
+   {
+    "en": "Refineries cannot answer in time. The Payne Institute puts a new US smelter at about $5 billion at least and a full project at 6–10 years. The yearly benchmark fee that miners pay smelters fell to $0 for 2026. The bottleneck is time and thin margins, and a 12-month step in the rate fixes neither.",
+    "zh": "精炼厂来不及回应。佩恩研究所估计，在美国新建一座铜冶炼厂至少要约50亿美元，整个项目需6至10年；矿商付给冶炼厂的年度基准加工费，2026年已降到0美元。真正的瓶颈是时间和微薄的利润，税率一年后上调，两样都解决不了。",
+    "sources": [
+     "https://payneinstitute.mines.edu/united-states-copper-smelting-and-refining-capacity-and-the-case-for-western-allied-cooperation/"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2025-07",
+    "en": "Traders rushed copper into the US expecting a 50% duty, and New York's premium over London peaked near $2,940 a tonne. On July 30 the White House spared refined copper. New York prices fell 22% in a day, a record, and the premium vanished.",
+    "zh": "贸易商预期美国将征50%关税，抢运铜入境，纽约对伦敦的溢价一度接近每吨2,940美元。7月30日白宫宣布放过精炼铜，纽约铜价单日暴跌22%，创下纪录，溢价随之消失。",
+    "alike": {
+     "en": "The US premium was created by policy, not by a real shortage in the country.",
+     "zh": "美国的溢价都由政策造成，并不是国内真的缺铜。"
+    },
+    "differs": {
+     "en": "This time the duty is signed and in force, so the premium has a floor. It can still shrink if countries win exemptions.",
+     "zh": "这次关税已经签署生效，溢价有了支撑；但如果有国家获得豁免，溢价仍会缩小。"
+    },
+    "sources": [
+     "https://www.investing.com/news/commodities-news/us-copper-market-plunges-as-trump-exempts-refined-metal-from-tariffs-93CH-4162657",
+     "https://think.ing.com/articles/whats-next-for-us-copper-import-tariffs/"
+    ]
+   },
+   {
+    "when": "2025-06",
+    "en": "The US doubled its aluminium duty to 50% on June 4, 2025. The extra price paid by US buyers did not cover the tax at first. By October 31 it was about 88.5 cents a pound, inside the 88–90 cents Alcoa said was needed to cover duty and freight. Warehouse stocks were then down to about one month of use.",
+    "zh": "2025年6月4日，美国把铝关税翻倍至50%。起初，美国买家多付的溢价并不足以抵税；到10月31日已升至每磅约88.5美分，达到美国铝业所说抵消关税和运费所需的88至90美分。当时仓库存铝只够用约一个月。",
+    "alike": {
+     "en": "A metal the US must import, taxed suddenly, with buyers first living off stocks.",
+     "zh": "同样是美国必须进口的金属，突然加税，买家先靠库存支撑。"
+    },
+    "differs": {
+     "en": "Copper stocks equal about a year of use, so full pass-through should take longer. But this case cuts against any claim that users will escape the tax: once stocks run down, they pay it all.",
+     "zh": "铜库存约够用一年，税负完全转嫁应该更慢。但这个先例也说明用户躲不掉：库存一旦见底，关税会全部由他们承担。"
+    },
+    "sources": [
+     "https://www.hellenicshippingnews.com/aluminum-us-midwest-premium-reaches-90-cents-lb-for-the-first-time/"
+    ]
+   },
+   {
+    "when": "2018-03",
+    "en": "Washington put a 10% duty on aluminium to revive smelting. Idle lines restarted and output rose from 741,000 tonnes in 2017 to about 1.09 million in 2019. Then it fell to about 750,000 tonnes in 2023, back near the start, as power costs and old equipment forced closures.",
+    "zh": "美国对铝征收10%关税，意在重振冶炼业。闲置生产线重启，产量从2017年的74.1万吨升至2019年的约109万吨；此后电价高、设备老旧，工厂接连关停，2023年又降到约75万吨，几乎回到原点。",
+    "alike": {
+     "en": "The same law, the same security argument, and an industry held back by costs that a tariff does not touch.",
+     "zh": "同一部法律、同样的国家安全理由，而且制约行业的都是关税管不到的成本。"
+    },
+    "differs": {
+     "en": "Aluminium had idle lines ready to restart. Copper has few, so even the early rebound may be weaker. The planned 30% rate is higher, which could help later projects.",
+     "zh": "当年铝业有现成的闲置产能可以重启，铜业几乎没有，早期反弹可能更弱；不过30%的税率更高，对后续项目可能有帮助。"
+    },
+    "sources": [
+     "https://pubs.usgs.gov/periodicals/mcs2022/mcs2022-aluminum.pdf",
+     "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-aluminum.pdf",
+     "https://www.lightmetalage.com/news/industry-news/smelting/decline-of-u-s-primary-aluminum-production-and-the-growth-of-secondary-aluminum/"
+    ]
+   },
+   {
+    "when": "2019-05-17",
+    "en": "The US agreed to lift its steel and aluminium duties on Canada and Mexico, less than a year after applying them on June 1, 2018. The relief was not unbroken: in August 2020 the US briefly put a 10% duty back on some Canadian aluminium. From March 12, 2025, it ended both countries' exemptions entirely.",
+    "zh": "美国同意取消对加拿大和墨西哥的钢铝关税，此时距2018年6月1日开征还不到一年。其间2020年8月，美国曾对部分加拿大铝短暂恢复征收10%关税；2025年3月12日起，两国的豁免被全部取消。",
+    "alike": {
+     "en": "The largest suppliers were taxed first, then used trade talks to get out.",
+     "zh": "主要供应国都是先被征税，再借贸易谈判脱身。"
+    },
+    "differs": {
+     "en": "Chile and Peru have less leverage than two neighbours tied into US factories, but this time the exit is written into the proclamation.",
+     "zh": "智利和秘鲁的筹码不如与美国工厂紧密相连的两个邻国，但这次退出的办法已写进公告。"
+    },
+    "sources": [
+     "https://www.canada.ca/en/global-affairs/news/2019/05/joint-statement-by-the-united-states-and-canada-on-section-232-duties-on-steel-and-aluminum.html",
+     "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2019/may/united-states-announces-deal-canada-and",
+     "https://www.skadden.com/insights/publications/2025/02/the-return-of-steel-and-aluminum-tariffs",
+     "https://globalimportblog.bakermckenzie.com/2020/11/12/us-cbp-issues-guidance-on-entry-summary-and-psc-for-sec-232-exemption-for-canadian-unwrought-aluminum/"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "Because replacing US copper now means paying a 15% duty, anyone who ships it abroad gives up metal that is costly to replace. So the owners keep it at home, and the leak to China slows or stops.",
+    "zh": "因为现在要补进一吨铜就得交15%的关税，把铜运出去等于放弃一批补货很贵的库存；所以持货者会把铜留在国内，流向中国的缺口随之缩小甚至堵住。",
+    "rests_on": [
+     "F1",
+     "F7",
+     "E3"
+    ]
+   },
+   {
+    "en": "Because about a year of supply is already inside the border, factories can buy from that stock instead of paying the full duty. So the US premium stays below 15% at first and rises only as stocks fall, as it did with aluminium in 2025.",
+    "zh": "因为境内已有约一年的存量，工厂可以先买这批货，不必承担全部关税；所以美国溢价起初会低于15%，库存下降后才逐步上升，2025年的铝就是这样。",
+    "rests_on": [
+     "F3",
+     "E1",
+     "P1",
+     "P2",
+     "S1"
+    ]
+   },
+   {
+    "en": "Because the rate doubles in January 2028, holding or importing copper during 2027 is a quick, simple bet, while building a refinery is a slow and risky one. US producers, too, earn the premium on what they already make, without adding capacity. So the early gains go to stockpile owners and existing producers, factories pay the premium, and new money is likely to reach warehouses before new plants.",
+    "zh": "因为2028年1月税率翻倍，2027年囤铜或进口铜是一笔快而简单的买卖，建精炼厂却又慢又有风险；本土生产商也一样，不扩产，现有产量就能卖出溢价。所以早期收益归囤铜者和现有生产商，溢价由工厂承担，新资金很可能先流向仓库，而不是新厂。",
+    "rests_on": [
+     "F1",
+     "F4",
+     "E2",
+     "S2"
+    ]
+   },
+   {
+    "en": "Because a new smelter takes 6–10 years and smelting fees are near zero, the tariff can at best speed up restarts and studies in 2027. The 2018 aluminium case shows that even real restarts fade when basic costs stay high. So no large new capacity will arrive before the 30% rate.",
+    "zh": "因为新建冶炼厂要6至10年，加工费又接近零，2027年关税最多只能加快复产和评估。2018年铝业的经历说明，基本成本降不下来，即使真的复产也难以持久；所以在30%税率生效前，不会有大规模新产能。",
+    "rests_on": [
+     "F4",
+     "E4",
+     "P3",
+     "S3"
+    ]
+   },
+   {
+    "en": "Because the proclamation lets Washington pause the duty for countries that sign deals, suppliers will bargain for a way out, as Canada and Mexico did. Investors know this, so they will not fully trust a price that one agreement could erase. That weakens the case for building even more.",
+    "zh": "因为公告允许对签约国暂停征税，供应国会像当年的加拿大和墨西哥那样谈判脱身。投资者明白这一点，不会完全相信一纸协议就能抹掉的高价，建厂的理由因此更弱。",
+    "rests_on": [
+     "F5",
+     "F6",
+     "P1",
+     "P4",
+     "S4"
+    ]
+   },
+   {
+    "en": "So 2027 is likely to bring a split market: a well-stocked but pricier US, and tighter supply elsewhere. The turning point comes when US stocks run down enough for the premium to reach 15%. From then on, US factories carry the whole tax.",
+    "zh": "因此，2027年很可能出现两个市场：美国库存充足但价格更高，其他地区供应更紧。转折点在于美国库存降到一定程度、溢价涨到15%的那一刻；从那时起，美国工厂将承担全部关税。",
+    "rests_on": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "Supporters would say this judges a long project by its first year. Dearer imports improve the economics of US mines, smelters and refineries, and producers' higher earnings can pay for expansion. High, lasting duties can bring investment. After aluminium duties reached 50%, Century Aluminum brought its South Carolina plant back to full capacity in June 2026, adding nearly 10% to US output, and it plans a large new smelter in Oklahoma with Emirates Global Aluminium. A country that makes only half its copper and has two smelters is exposed in a crisis, and a stockpile held at home is itself a form of security.",
+   "zh": "支持者会说，这是拿第一年的成绩评判一项长期工程。进口铜变贵，本土采矿、冶炼和精炼就更划算，生产商多赚的钱也可以用来扩产。高而持久的关税确实能引来投资：铝关税升至50%后，世纪铝业在南卡罗来纳州的工厂于2026年6月恢复满产，使美国铝产量增加近10%；它还计划与阿联酋环球铝业在俄克拉何马州新建大型冶炼厂。一个只能生产一半用铜、仅剩两座冶炼厂的国家，遇到危机就很脆弱；把铜留在国内，本身也是一种安全保障。"
+  },
+  "answer": {
+   "en": "The security argument is fair, and it supports our reading: what the tariff secures in 2027 is a stockpile. Producers' gains are real too, but they come from a higher price on current output, and nothing in that price obliges them to build. The aluminium example is also about timing. That Oklahoma plant, backed by a 50% duty, aims for first metal only at the end of 2029. Our view should be marked down if a firm smelter decision comes in 2027, or if Washington rules out exemptions and guarantees the 30% rate for many years.",
+   "zh": "安全的理由站得住，而且恰好印证我们的判断：2027年关税保住的是一堆库存。本土生产商的收益也是真的，但来自现有产量卖得更贵，涨价本身并不要求他们建厂。铝的例子同样要看时间：有50%关税撑腰，俄克拉何马新厂也要到2029年底才计划产出第一批铝。如果2027年就有冶炼厂作出确定的投资决定，或者华盛顿排除豁免、保证30%税率维持多年，我们的观点就要打折扣。"
+  },
+  "outlook": {
+   "en": "We expect the US premium to stay below the full 15% through March, with bargaining over exemptions close to an even chance and a firm smelter restart unlikely this year. Watch the New York–London gap: when it reaches 15%, the cushion is gone and American factories are paying the whole bill.",
+   "zh": "我们判断，到3月底美国溢价仍不会涨满15%；年内有国家谈成豁免的可能性接近一半，而冶炼厂确定重启的可能性不大。最该盯住的是纽约与伦敦的价差：一旦达到15%，缓冲就用完了，账单将全部由美国工厂支付。"
+  },
+  "confidence": "medium"
+ }
+}

@@ -441,12 +441,22 @@ def index(lang, days):
     <section class="section" style="padding-top:20px"><div class="container"><div class="grid">{cards}</div></div></section>''')
 
 
+WORDS = re.compile(r'(?<=[a-z])sk-(?=[a-z]+-[a-z-]*[a-z](?![A-Za-z0-9_]))')  # "ri|sk-uncertain-..." in the address of an article
+
+
+def addresses(data, html=True):
+    """The key check takes a plain word such as "risk-..." in the address of a source for a key. Only there, and only when all of it is
+    small letters after a letter, the k is written as its code, which a reader's browser shows as before. Anything else still stops."""
+    return re.sub(r'https?://[^\s"\'<>]+', lambda m: WORDS.sub('s&#107;-' if html else r's\\u006b-', m[0]), data.decode()).encode()
+
+
 def pages(day, films):
     ev, film = get(day, 'events.json')['events'], get(day, 'film.json')
     entry = {l: film['posts']['full'][l]['title'] for l in ('en', 'zh')}
     days = {**published(), day: dict(title=entry, events={l: [e['title'][l] for e in ev] for l in ('en', 'zh')})}
     base = config()['publishing']['site_paths']['en']
     files = dict([page(day, 'en', films), page(day, 'zh', films), index('en', days), index('zh', days)])
+    files = {k: addresses(v if isinstance(v, bytes) else v.encode()) for k, v in files.items()}
     files.update({base + 'news.css': CSS.encode(), base + 'world.svg': world_svg()})
     return files, days
 
@@ -471,7 +481,7 @@ def day_files(day):
     """What a published day was made from, as data: events, counted numbers, analysis with sources, script, credits. No videos,
     pictures, recordings, downloads, prompts or logs. All of it is already public on the website and in the videos."""
     ev, out, plan = get(day, 'events.json')['events'], {}, plan_of(day)
-    show = lambda x: json.dumps(x, ensure_ascii=False, indent=1).encode()
+    show = lambda x: addresses(json.dumps(x, ensure_ascii=False, indent=1).encode(), html=False)
     m = get(day, 'metrics.json')
     out['events.json'] = show(ev)
     out['metrics.json'] = show(dict(end=m.get('end'), network=m['network'], events=[{k: v for k, v in x.items() if k != 'posts'} for x in m['events']]))

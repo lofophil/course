@@ -1,0 +1,903 @@
+[
+ {
+  "id": "e1",
+  "candidates": [
+   "c03",
+   "c16"
+  ],
+  "title": {
+   "en": "Trump weighs new Iran strikes; oil jumps, Tehran defiant",
+   "zh": "特朗普权衡再袭伊朗，油价急升"
+  },
+  "summary": {
+   "en": "US media report that President Trump and his advisers have discussed a new round of major strikes on Iran, but no final decision has been made; Iran's foreign minister says the country is ready for war. New since yesterday: Brent crude rose as much as 7% on Thursday and passed $90 a barrel, and oil closed 2026 with its biggest annual gain in five years.",
+   "zh": "多家美国媒体报道，特朗普与顾问讨论了对伊朗发动新一轮大规模打击，但尚未作出最终决定；伊朗外长称伊朗已做好战争准备。与昨日相比的新进展：布伦特原油周四盘中一度上涨7%，突破每桶90美元，国际油价创下五年来最大年度涨幅。"
+  },
+  "why": {
+   "en": "A return to major combat could widen the Middle East war and raise energy costs for importing countries worldwide.",
+   "zh": "若大规模战事重启，中东战火可能扩大，全球能源进口国的成本也可能上升。"
+  },
+  "category": "security",
+  "impact": {
+   "scope": 5,
+   "duration": 4,
+   "irreversible": 4
+  },
+  "place": {
+   "en": "Pickaxe Mountain, near Natanz, Iran",
+   "zh": "伊朗纳坦兹附近的镐山",
+   "lat": 33.7,
+   "lon": 51.71,
+   "countries": [
+    "IR",
+    "US",
+    "IL"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Iran",
+    "zh": "伊朗",
+    "also": [
+     "Irán",
+     "Irã",
+     "Иран",
+     "إيران",
+     "Tehran",
+     "德黑兰"
+    ]
+   },
+   {
+    "en": "Donald Trump",
+    "zh": "特朗普",
+    "also": [
+     "Trump",
+     "川普",
+     "Трамп",
+     "ترامب"
+    ]
+   },
+   {
+    "en": "United States",
+    "zh": "美国",
+    "also": [
+     "US",
+     "U.S.",
+     "USA",
+     "EE.UU.",
+     "États-Unis",
+     "США"
+    ]
+   },
+   {
+    "en": "Israel",
+    "zh": "以色列",
+    "also": [
+     "Israël",
+     "Израиль",
+     "إسرائيل"
+    ]
+   },
+   {
+    "en": "Abbas Araghchi",
+    "zh": "阿拉格齐",
+    "also": [
+     "Araghchi",
+     "Araqchi",
+     "Аракчи",
+     "عراقجي"
+    ]
+   }
+  ],
+  "footage": [
+   "Natanz",
+   "Tehran",
+   "Abbas Araghchi",
+   "Strait of Hormuz",
+   "Donald Trump",
+   "B-2 Spirit",
+   "oil tanker",
+   "aircraft carrier",
+   "Iranian missile",
+   "oil refinery"
+  ],
+  "search": {
+   "en": "Trump Iran strikes",
+   "zh": "特朗普 伊朗 打击"
+  }
+ },
+ {
+  "id": "e2",
+  "candidates": [
+   "c04",
+   "c07",
+   "c22"
+  ],
+  "title": {
+   "en": "US intelligence reports undercut Trump's case on Cuba",
+   "zh": "美情报评估未支持空袭古巴理由"
+  },
+  "summary": {
+   "en": "New since yesterday: Reuters, citing people familiar with the matter, reports that US intelligence does not support President Trump's claim that Cuba is developing missiles, and CBS News reports that the CIA judged Cuban drones unable to reach the United States. Cuba's president says the country will never surrender, while an opposition figure held after the strikes has been moved to house arrest, according to an activist group.",
+   "zh": "与昨日相比的新进展：路透社援引知情人士报道，美国情报评估不支持特朗普关于古巴正在研发导弹的说法；哥伦比亚广播公司报道，中央情报局认定古巴无人机飞不到美国。古巴国家主席表示绝不投降；据一家活动团体称，空袭后被拘押的一名反对派人士已改为软禁。"
+  },
+  "why": {
+   "en": "The dispute bears on the legal and political basis for US force against a neighbour, and on whether the confrontation escalates.",
+   "zh": "这一争议关系到美国对邻国动武的法律和政治依据，也影响对抗是否继续升级。"
+  },
+  "category": "politics",
+  "impact": {
+   "scope": 4,
+   "duration": 4,
+   "irreversible": 4
+  },
+  "place": {
+   "en": "Havana, Cuba",
+   "zh": "古巴哈瓦那",
+   "lat": 23.136,
+   "lon": -82.359,
+   "countries": [
+    "CU",
+    "US"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Cuba",
+    "zh": "古巴",
+    "also": [
+     "Kuba",
+     "Куба",
+     "كوبا",
+     "Havana",
+     "La Habana",
+     "哈瓦那"
+    ]
+   },
+   {
+    "en": "Donald Trump",
+    "zh": "特朗普",
+    "also": [
+     "Trump",
+     "川普",
+     "Трамп",
+     "ترامب"
+    ]
+   },
+   {
+    "en": "United States",
+    "zh": "美国",
+    "also": [
+     "US",
+     "U.S.",
+     "USA",
+     "EE.UU.",
+     "États-Unis",
+     "США"
+    ]
+   },
+   {
+    "en": "Miguel Díaz-Canel",
+    "zh": "迪亚斯-卡内尔",
+    "also": [
+     "Díaz-Canel",
+     "Diaz-Canel",
+     "Диас-Канель"
+    ]
+   },
+   {
+    "en": "CIA",
+    "zh": "中央情报局",
+    "also": [
+     "Central Intelligence Agency",
+     "中情局",
+     "ЦРУ"
+    ]
+   }
+  ],
+  "footage": [
+   "Havana",
+   "Havana harbor",
+   "CIA headquarters",
+   "Miguel Díaz-Canel",
+   "United States Capitol",
+   "Cuban Navy",
+   "Cuba protest",
+   "military drone",
+   "Cuban flag",
+   "F-35"
+  ],
+  "search": {
+   "en": "Cuba strikes intelligence",
+   "zh": "古巴 空袭 情报"
+  }
+ },
+ {
+  "id": "e3",
+  "candidates": [
+   "c05"
+  ],
+  "title": {
+   "en": "Russia and Ukraine swap 700 prisoners in shaky truce",
+   "zh": "俄乌停火中交换700名战俘"
+  },
+  "summary": {
+   "en": "New since yesterday: Russia and Ukraine exchanged 700 prisoners of war as a 48-hour New Year ceasefire took hold. The BBC says the truce appears to be largely holding, but each side accuses the other of violations, and Ukraine says three people were killed.",
+   "zh": "与昨日相比的新进展：俄罗斯与乌克兰在48小时新年停火期间交换了700名战俘。英国广播公司称停火看来大体得到遵守，但双方互相指责对方违反停火，乌克兰称有三人死亡。"
+  },
+  "why": {
+   "en": "Whether a short truce holds is a test of any wider ceasefire in Europe's largest war since 1945.",
+   "zh": "短暂停火能否守住，是检验这场二战后欧洲最大规模战争能否走向更广泛停火的一次考验。"
+  },
+  "category": "security",
+  "impact": {
+   "scope": 4,
+   "duration": 3,
+   "irreversible": 2
+  },
+  "place": {
+   "en": "Kharkiv, Ukraine",
+   "zh": "乌克兰哈尔科夫",
+   "lat": 49.993,
+   "lon": 36.231,
+   "countries": [
+    "UA",
+    "RU",
+    "US"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Ukraine",
+    "zh": "乌克兰",
+    "also": [
+     "Ucrania",
+     "Ucrânia",
+     "Украина",
+     "Україна",
+     "أوكرانيا",
+     "Kyiv",
+     "基辅"
+    ]
+   },
+   {
+    "en": "Russia",
+    "zh": "俄罗斯",
+    "also": [
+     "Rusia",
+     "Rússia",
+     "Russie",
+     "Россия",
+     "روسيا",
+     "Moscow",
+     "莫斯科"
+    ]
+   },
+   {
+    "en": "Volodymyr Zelensky",
+    "zh": "泽连斯基",
+    "also": [
+     "Zelensky",
+     "Zelenskyy",
+     "Zelenski",
+     "Зеленский"
+    ]
+   },
+   {
+    "en": "Vladimir Putin",
+    "zh": "普京",
+    "also": [
+     "Putin",
+     "Poutine",
+     "Путин",
+     "بوتين"
+    ]
+   }
+  ],
+  "footage": [
+   "Kharkiv",
+   "Kyiv",
+   "Volodymyr Zelensky",
+   "Vladimir Putin",
+   "Moscow Kremlin",
+   "prisoner exchange",
+   "Ukrainian soldiers",
+   "Kharkiv attack",
+   "Shahed drone",
+   "war trench"
+  ],
+  "search": {
+   "en": "Ukraine Russia prisoner swap",
+   "zh": "俄乌 停火 换俘"
+  }
+ },
+ {
+  "id": "e4",
+  "candidates": [
+   "c12"
+  ],
+  "title": {
+   "en": "US puts 15% tariff on refined copper, rising to 30% in 2028",
+   "zh": "美国对精炼铜征15%关税"
+  },
+  "summary": {
+   "en": "President Trump has imposed a 15% tariff on imports of refined copper from January 1, 2027, rising to 30% in 2028, with the stated aim of reviving domestic production. Global copper prices surged, at one point by more than 9%, according to RFI.",
+   "zh": "特朗普宣布自2027年1月1日起对进口精炼铜征收15%的关税，2028年升至30%，称意在重振美国本土生产。国际铜价大幅上涨，据法广报道，一度涨逾9%。"
+  },
+  "why": {
+   "en": "Copper is used in power grids, electric vehicles, electronics and data centres, so higher costs could spread across many industries and exporting countries.",
+   "zh": "电网、电动汽车、电子产品和数据中心都要用铜，涨价可能波及多个行业和铜出口国。"
+  },
+  "category": "economy",
+  "impact": {
+   "scope": 4,
+   "duration": 4,
+   "irreversible": 2
+  },
+  "place": {
+   "en": "White House, Washington, United States",
+   "zh": "美国华盛顿白宫",
+   "lat": 38.8977,
+   "lon": -77.0365,
+   "countries": [
+    "US",
+    "CL",
+    "CA",
+    "PE"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Donald Trump",
+    "zh": "特朗普",
+    "also": [
+     "Trump",
+     "川普",
+     "Трамп",
+     "ترامب"
+    ]
+   },
+   {
+    "en": "United States",
+    "zh": "美国",
+    "also": [
+     "US",
+     "U.S.",
+     "USA",
+     "EE.UU.",
+     "États-Unis",
+     "США"
+    ]
+   },
+   {
+    "en": "White House",
+    "zh": "白宫",
+    "also": [
+     "Casa Blanca",
+     "Casa Branca",
+     "Maison Blanche",
+     "Белый дом"
+    ]
+   }
+  ],
+  "footage": [
+   "White House",
+   "Donald Trump",
+   "Chuquicamata",
+   "Escondida mine",
+   "Morenci mine",
+   "copper cathode",
+   "copper smelter",
+   "copper wire",
+   "container port",
+   "data center"
+  ],
+  "search": {
+   "en": "copper tariff",
+   "zh": "精炼铜 关税"
+  }
+ },
+ {
+  "id": "e5",
+  "candidates": [
+   "c31"
+  ],
+  "title": {
+   "en": "Israel sets April 15 deadline for disarming Hamas",
+   "zh": "以色列限4月15日前解除哈马斯武装"
+  },
+  "summary": {
+   "en": "Israel's new defence minister, Avigdor Lieberman, told army radio that the Board of Peace has until April 15 to disarm Hamas in Gaza. After that date, he said, Israel will have a free hand; a fragile truce has been in place since October 10, 2025.",
+   "zh": "以色列新任国防部长利伯曼对军队电台表示，和平委员会须在4月15日前解除哈马斯在加沙的武装。他说，过了这一期限，以色列将可以自由行动；加沙自2025年10月10日起维持着脆弱的停火。"
+  },
+  "why": {
+   "en": "The deadline puts a date on a possible return to full-scale war in Gaza and tests the US-backed plan for the territory.",
+   "zh": "这一期限为加沙可能重燃全面战争划出了时间点，也考验美国支持的加沙方案。"
+  },
+  "category": "security",
+  "impact": {
+   "scope": 3,
+   "duration": 4,
+   "irreversible": 3
+  },
+  "place": {
+   "en": "Gaza City, Gaza Strip",
+   "zh": "加沙地带加沙城",
+   "lat": 31.5,
+   "lon": 34.466,
+   "countries": [
+    "PS",
+    "IL",
+    "US"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Israel",
+    "zh": "以色列",
+    "also": [
+     "Israël",
+     "Израиль",
+     "إسرائيل"
+    ]
+   },
+   {
+    "en": "Hamas",
+    "zh": "哈马斯",
+    "also": [
+     "Hamás",
+     "ХАМАС",
+     "حماس"
+    ]
+   },
+   {
+    "en": "Avigdor Lieberman",
+    "zh": "利伯曼",
+    "also": [
+     "Liberman",
+     "Lieberman",
+     "Либерман",
+     "ليبرمان"
+    ]
+   },
+   {
+    "en": "Board of Peace",
+    "zh": "和平委员会",
+    "also": [
+     "Conseil de paix",
+     "Consejo de la Paz",
+     "Consejo de Paz",
+     "Friedensrat",
+     "مجلس السلام"
+    ]
+   }
+  ],
+  "footage": [
+   "Gaza City",
+   "Gaza Strip",
+   "Avigdor Lieberman",
+   "Rafah crossing",
+   "Hamas",
+   "Gaza destruction",
+   "Israeli tank",
+   "Merkava",
+   "Gaza tents",
+   "aid trucks"
+  ],
+  "search": {
+   "en": "Lieberman Hamas disarm April",
+   "zh": "以色列 哈马斯 解除武装"
+  }
+ },
+ {
+  "id": "e6",
+  "candidates": [
+   "c19"
+  ],
+  "title": {
+   "en": "Sudan says drone that hit Gedaref hotel came from Ethiopia",
+   "zh": "苏丹称袭击酒店无人机来自埃塞"
+  },
+  "summary": {
+   "en": "New since yesterday: Al Jazeera says one of its cameramen was killed in a drone strike on a hotel in Gedaref, eastern Sudan; The New York Times reports three civilians died. Sudan's government says the drone was launched from Ethiopian territory, as clashes between the two countries raise fears of a wider war.",
+   "zh": "与昨日相比的新进展：半岛电视台称，其一名摄像师在苏丹东部加达里夫一家酒店遭无人机袭击时遇难；据《纽约时报》报道，共有三名平民死亡。苏丹政府称无人机从埃塞俄比亚境内发射，两国冲突令外界担心战事扩大。"
+  },
+  "why": {
+   "en": "A direct Sudan-Ethiopia conflict could turn Sudan's civil war into a regional one and displace more people.",
+   "zh": "若苏丹与埃塞俄比亚直接交战，苏丹内战可能演变为地区战争，并使更多人流离失所。"
+  },
+  "category": "security",
+  "impact": {
+   "scope": 3,
+   "duration": 4,
+   "irreversible": 4
+  },
+  "place": {
+   "en": "Gedaref, Sudan",
+   "zh": "苏丹加达里夫",
+   "lat": 14.035,
+   "lon": 35.383,
+   "countries": [
+    "SD",
+    "ET"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Sudan",
+    "zh": "苏丹",
+    "also": [
+     "Sudán",
+     "Soudan",
+     "Sudão",
+     "Судан",
+     "السودان",
+     "Khartoum",
+     "Jartum"
+    ]
+   },
+   {
+    "en": "Ethiopia",
+    "zh": "埃塞俄比亚",
+    "also": [
+     "Etiopía",
+     "Éthiopie",
+     "Etiópia",
+     "Эфиопия",
+     "إثيوبيا"
+    ]
+   },
+   {
+    "en": "Al Jazeera",
+    "zh": "半岛电视台",
+    "also": [
+     "Al-Jazeera",
+     "Aljazeera",
+     "الجزيرة"
+    ]
+   }
+  ],
+  "footage": [
+   "Gedaref",
+   "Sudan",
+   "Khartoum",
+   "Al Jazeera",
+   "Addis Ababa",
+   "Sudanese army",
+   "Sudan refugees",
+   "military drone",
+   "Sudan war",
+   "refugee camp"
+  ],
+  "search": {
+   "en": "Gedaref drone strike",
+   "zh": "苏丹 加达里夫 无人机"
+  }
+ },
+ {
+  "id": "e7",
+  "candidates": [
+   "c09"
+  ],
+  "title": {
+   "en": "Anthropic says it blocked cyberattack after Google AI theft",
+   "zh": "Anthropic称挫败针对其的网络攻击"
+  },
+  "summary": {
+   "en": "New since yesterday: AI company Anthropic says it blocked an attempted cyberattack, days after the theft of Google AI code, and its chief executive says security will come first in 2027 even if model development slows. The US National Security Agency has also specified which widely used encryption methods could be at risk from advances in AI.",
+   "zh": "与昨日相比的新进展：人工智能公司Anthropic称挫败了一次网络攻击企图，此前谷歌的AI代码被盗；其首席执行官表示，2027年将把安全放在首位，即使因此放慢模型研发。美国国家安全局也进一步说明了哪些常用加密技术可能受到AI进展的威胁。"
+  },
+  "why": {
+   "en": "Stolen AI models and weaker encryption could expose banking, communications and government systems that billions of people rely on.",
+   "zh": "AI模型失窃和加密减弱，可能危及数十亿人依赖的银行、通信和政务系统。"
+  },
+  "category": "technology",
+  "impact": {
+   "scope": 5,
+   "duration": 4,
+   "irreversible": 4
+  },
+  "place": {
+   "en": "San Francisco, United States",
+   "zh": "美国旧金山",
+   "lat": 37.79,
+   "lon": -122.4,
+   "countries": [
+    "US"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Anthropic",
+    "zh": "Anthropic",
+    "also": [
+     "Claude"
+    ]
+   },
+   {
+    "en": "National Security Agency",
+    "zh": "美国国家安全局",
+    "also": [
+     "NSA",
+     "国安局",
+     "АНБ"
+    ]
+   },
+   {
+    "en": "Google",
+    "zh": "谷歌",
+    "also": [
+     "Alphabet",
+     "Гугл",
+     "جوجل"
+    ]
+   },
+   {
+    "en": "Dario Amodei",
+    "zh": "阿莫代伊",
+    "also": [
+     "Amodei",
+     "阿莫迪"
+    ]
+   }
+  ],
+  "footage": [
+   "Dario Amodei",
+   "NSA headquarters",
+   "Fort Meade",
+   "Googleplex",
+   "San Francisco",
+   "data center",
+   "server room",
+   "supercomputer",
+   "computer code",
+   "fiber optic"
+  ],
+  "search": {
+   "en": "Anthropic cyberattack",
+   "zh": "Anthropic 网络攻击"
+  }
+ },
+ {
+  "id": "e8",
+  "candidates": [
+   "c45"
+  ],
+  "title": {
+   "en": "Pakistan says 23 soldiers, 45 militants killed in clashes",
+   "zh": "巴基斯坦两省交火，23名士兵死亡"
+  },
+  "summary": {
+   "en": "Pakistan's military says 23 soldiers and 45 militants were killed in separate clashes in Balochistan and Khyber Pakhtunkhwa. Eighteen of the soldiers died in an attack on a security post in Noshki, near the Afghan border, in which drones were used, according to Al Jazeera.",
+   "zh": "巴基斯坦军方称，俾路支省和开伯尔-普赫图赫瓦省分别发生交火，共有23名士兵和45名武装人员死亡。其中18名士兵死于阿富汗边境附近努什基一处安全哨所遇袭；据半岛电视台报道，袭击中使用了无人机。"
+  },
+  "why": {
+   "en": "Growing insurgent violence, now with drones, threatens the stability of a nuclear-armed state of more than 240 million people.",
+   "zh": "武装袭击加剧并用上无人机，威胁这个拥有核武器、人口超过2.4亿的国家的稳定。"
+  },
+  "category": "security",
+  "impact": {
+   "scope": 3,
+   "duration": 4,
+   "irreversible": 3
+  },
+  "place": {
+   "en": "Noshki, Balochistan, Pakistan",
+   "zh": "巴基斯坦俾路支省努什基",
+   "lat": 29.552,
+   "lon": 66.023,
+   "countries": [
+    "PK"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Pakistan",
+    "zh": "巴基斯坦",
+    "also": [
+     "Pakistán",
+     "Paquistão",
+     "Пакистан",
+     "باكستان",
+     "Πακιστάν"
+    ]
+   },
+   {
+    "en": "Pakistan Army",
+    "zh": "巴基斯坦军方",
+    "also": [
+     "Pakistani military",
+     "Pakistan's military",
+     "Pak soldiers"
+    ]
+   },
+   {
+    "en": "Baloch militants",
+    "zh": "俾路支武装",
+    "also": [
+     "Baloch rebels",
+     "Baloch insurgents",
+     "Balochistan",
+     "Baluchistán",
+     "俾路支"
+    ]
+   }
+  ],
+  "footage": [
+   "Balochistan",
+   "Nushki",
+   "Quetta",
+   "Pakistan Army",
+   "Khyber Pakhtunkhwa",
+   "Pakistani soldiers",
+   "military checkpoint",
+   "Durand Line",
+   "quadcopter",
+   "Pakistan helicopter"
+  ],
+  "search": {
+   "en": "Noshki attack Pakistan",
+   "zh": "巴基斯坦 俾路支 袭击"
+  }
+ },
+ {
+  "id": "e9",
+  "candidates": [
+   "c18",
+   "c24",
+   "c39"
+  ],
+  "title": {
+   "en": "Avalanche buries Kashmir village; minister says 65 dead",
+   "zh": "克什米尔雪崩埋村，部长称65死"
+  },
+  "summary": {
+   "en": "An avalanche buried a remote village in the Gurez area of Indian-administered Kashmir amid the heaviest snowfall in decades, and news took days to get out because communications were cut. An Indian minister says at least 65 people died, while other reports say 31 bodies have been recovered and 25 people are missing.",
+   "zh": "印控克什米尔古雷兹地区一座偏远村庄被雪崩掩埋，当地正遭遇数十年来最大降雪，因通信中断，消息数日后才传出。一名印度部长称至少65人死亡，另有报道称已找到31具遗体，25人失踪。"
+  },
+  "why": {
+   "en": "The snowfall has cut off large parts of the Himalayan region, stranding tens of thousands and exposing gaps in warning and rescue.",
+   "zh": "暴雪使喜马拉雅地区大片区域与外界隔绝，数万人受困，也暴露出预警和救援的不足。"
+  },
+  "category": "nature",
+  "impact": {
+   "scope": 2,
+   "duration": 2,
+   "irreversible": 5
+  },
+  "place": {
+   "en": "Gurez Valley, Bandipora, Indian-administered Kashmir",
+   "zh": "印控克什米尔班迪波拉古雷兹山谷",
+   "lat": 34.635,
+   "lon": 74.835,
+   "countries": [
+    "IN"
+   ]
+  },
+  "actors": [
+   {
+    "en": "India",
+    "zh": "印度",
+    "also": [
+     "Inde",
+     "Indien",
+     "Índia",
+     "Индия",
+     "الهند"
+    ]
+   },
+   {
+    "en": "Jammu and Kashmir",
+    "zh": "查谟和克什米尔",
+    "also": [
+     "Kashmir",
+     "J&K",
+     "Cachemira",
+     "Cachemire",
+     "Caxemira",
+     "Кашмир",
+     "克什米尔"
+    ]
+   },
+   {
+    "en": "Omar Abdullah",
+    "zh": "奥马尔·阿卜杜拉",
+    "also": [
+     "CM Omar",
+     "Abdullah"
+    ]
+   }
+  ],
+  "footage": [
+   "Gurez",
+   "Bandipora",
+   "Kashmir snow",
+   "Omar Abdullah",
+   "Srinagar",
+   "avalanche",
+   "avalanche rescue",
+   "Indian Army snow",
+   "Mi-17 helicopter",
+   "Himalaya village"
+  ],
+  "search": {
+   "en": "Kashmir Gurez avalanche",
+   "zh": "克什米尔 雪崩"
+  }
+ },
+ {
+  "id": "e10",
+  "candidates": [
+   "c23"
+  ],
+  "title": {
+   "en": "Guterres leaves UN after a decade, with body in crisis",
+   "zh": "古特雷斯卸任，联合国陷入困境"
+  },
+  "summary": {
+   "en": "António Guterres ended ten years as United Nations secretary-general on Thursday, saying he leaves without illusions about the state of the world. He hands over an organisation facing a financial crisis, loss of standing and several major wars.",
+   "zh": "联合国秘书长古特雷斯周四结束十年任期，他说自己对世界现状不抱幻想。他交出的是一个面临财政危机、威信受损的组织，同时世界上仍有多场重大战争。"
+  },
+  "why": {
+   "en": "The change of leader at a body of 193 member states comes as its money and authority to mediate wars and deliver aid are both under strain.",
+   "zh": "这个有193个会员国的组织换帅之际，其调停战争、提供援助所需的资金和权威都在承压。"
+  },
+  "category": "politics",
+  "impact": {
+   "scope": 5,
+   "duration": 3,
+   "irreversible": 2
+  },
+  "place": {
+   "en": "United Nations Headquarters, New York, United States",
+   "zh": "美国纽约联合国总部",
+   "lat": 40.7489,
+   "lon": -73.968,
+   "countries": [
+    "US",
+    "PT"
+   ]
+  },
+  "actors": [
+   {
+    "en": "António Guterres",
+    "zh": "古特雷斯",
+    "also": [
+     "Guterres",
+     "Antonio Guterres",
+     "Гутерриш",
+     "غوتيريش"
+    ]
+   },
+   {
+    "en": "United Nations",
+    "zh": "联合国",
+    "also": [
+     "UN",
+     "U.N.",
+     "ONU",
+     "Uno",
+     "Vereinte Nationen",
+     "ООН",
+     "الأمم المتحدة"
+    ]
+   }
+  ],
+  "footage": [
+   "António Guterres",
+   "UN headquarters",
+   "UN General Assembly",
+   "UN Security Council",
+   "New York skyline",
+   "UN peacekeepers",
+   "UN flag",
+   "UNRWA",
+   "food aid",
+   "UN convoy"
+  ],
+  "search": {
+   "en": "Guterres farewell UN",
+   "zh": "古特雷斯 卸任 联合国"
+  }
+ }
+]

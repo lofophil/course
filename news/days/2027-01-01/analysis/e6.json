@@ -1,0 +1,434 @@
+{
+ "id": "e6",
+ "facts": [
+  {
+   "en": "Early on December 31, 2026, drones hit the Al-Rabwa hotel in Gedaref, eastern Sudan. The Sudan Doctors Network counted three civilians killed, including Al Jazeera cameraman Eltayib Hassan, and 18 injured. Al Jazeera says a second drone struck about 10 minutes after the first, while colleagues were trying to evacuate him.",
+   "zh": "2026年12月31日凌晨，无人机袭击了苏丹东部加达里夫市的拉布瓦酒店。苏丹医生网络统计，三名平民死亡，其中包括半岛电视台摄像师埃尔塔伊卜·哈桑，另有18人受伤。半岛电视台称，第一架无人机击中约10分钟后，同事正设法转移他时，第二架又击中酒店。",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan",
+    "https://www.radiotamazuj.org/en/news/article/al-jazeera-cameraman-among-three-killed-in-rsf-drone-strike-in-gedaref",
+    "https://www.myjoyonline.com/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-sudan/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Sudan's Foreign Ministry spokesman Ahmed Omar Taboul said on December 31 that the attack was launched from Ethiopian territory. The claim has not been independently verified. Ethiopia did not immediately respond to it, but has repeatedly denied letting its territory be used for attacks on Sudan.",
+   "zh": "苏丹外交部发言人艾哈迈德·奥马尔·塔布勒12月31日称，这次袭击从埃塞俄比亚境内发起。这一说法尚未得到独立核实。埃塞俄比亚没有立即回应，但此前多次否认允许他人利用其领土袭击苏丹。",
+   "sources": [
+    "https://thedefensepost.com/2026/12/31/ethiopia-sudan-metema-shelling/",
+    "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan"
+   ],
+   "status": "disputed"
+  },
+  {
+   "en": "On December 27, 2026, Sudan's Security and Defence Council declared Ethiopia an \"aggressor state\". Sudan also recalled its ambassador and closed the Gallabat-Metema border crossing.",
+   "zh": "2026年12月27日，苏丹安全与防务委员会宣布埃塞俄比亚为“侵略国”。苏丹同时召回大使，并关闭加拉巴特—梅特马口岸。",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+    "https://wtop.com/world/2026/12/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "On December 29, 2026, Arab League ministers unanimously adopted a resolution condemning what they called Ethiopian aggression against Sudan and reaffirming Sudan's right to defend its sovereignty. The coverage we read mentions no sanctions. Ethiopia rejected it on December 30, saying \"no such attacks have occurred\".",
+   "zh": "2026年12月29日，阿拉伯国家联盟部长级会议一致通过决议，谴责其所称的埃塞俄比亚对苏丹的“侵略”，并重申苏丹有权捍卫主权。我们查阅的报道都没有提到制裁措施。埃塞俄比亚12月30日全盘否认，称“从未发生过此类袭击”。",
+   "sources": [
+    "https://www.africanews.com/2026/12/30/arab-league-unanimously-condemns-ethiopian-aggression-in-sudan/",
+    "https://allafrica.com/stories/202612310033.html",
+    "https://capitalethiopia.com/2026/12/30/ethiopia-rejects-arab-league-resolution-denies-attacks-against-sudan/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Ethiopia says Sudan's army shelled its border town of Metema on December 27, killing \"scores\" of civilians. An adviser to Sudan's Sovereign Council told Reuters the claim was baseless, and AP could not verify the casualties.",
+   "zh": "埃塞俄比亚称，苏丹军队12月27日炮击其边境城镇梅特马，造成“数十名”平民死亡。苏丹主权委员会一名顾问对路透社说，这一指控毫无根据；美联社也无法核实伤亡情况。",
+   "sources": [
+    "https://www.cnbcafrica.com/2026/ethiopia-says-sudan-shelling-killed-scores-of-civilians-in-border-town",
+    "https://wtop.com/world/2026/12/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/"
+   ],
+   "status": "disputed"
+  },
+  {
+   "en": "On December 25, 2026, Sudan's army and the paramilitary Rapid Support Forces (RSF) fought near the Gallabat crossing. The army says the RSF attacked from Ethiopia and was repelled; the RSF claims it won. This came one day after Prime Minister Abiy Ahmed said no attacks on Sudan would be launched from Ethiopia.",
+   "zh": "2026年12月25日，苏丹军队与准军事组织“快速支援部队”在加拉巴特口岸附近交战。军方称对方从埃塞俄比亚境内进攻并被击退，“快速支援部队”则称自己获胜。就在前一天，埃塞俄比亚总理阿比刚表示不会有人从埃塞境内袭击苏丹。",
+   "sources": [
+    "https://www.securitycouncilreport.org/whatsinblue/2026/12/briefing-on-tensions-along-the-sudan-ethiopia-border.php",
+    "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war"
+   ],
+   "status": "disputed"
+  },
+  {
+   "en": "The International Organization for Migration counted 8,300 people displaced from Basunda locality since December 5 and 1,760 from Eastern Gallabat since December 11, 2026. The UN says 55,000 refugees and 150,000 displaced people already in Gedaref are at risk.",
+   "zh": "国际移民组织统计，巴松达地区自12月5日以来有8300人流离失所，东加拉巴特地区自12月11日以来有1760人。联合国说，原本就在加达里夫州的5.5万名难民和15万名流离失所者正面临危险。",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+    "https://wtop.com/world/2026/12/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The UN Security Council discussed the border on December 28 in a private meeting, after a planned open briefing was changed, and issued no statement. According to an unnamed diplomat cited in Sudanese media, Russia and China blocked a draft saying the RSF attacked from Ethiopia.",
+   "zh": "联合国安理会12月28日讨论边境局势，原定的公开通报改为闭门会议，会后没有发表声明。据苏丹媒体援引一名未具名外交官的说法，俄罗斯和中国阻止了一份写明“快速支援部队”从埃塞俄比亚发动袭击的声明草案。",
+   "sources": [
+    "https://www.securitycouncilreport.org/whatsinblue/2026/12/briefing-on-tensions-along-the-sudan-ethiopia-border.php",
+    "https://www.riotimesonline.com/sudan-security-council-russia-china-block-ethiopia-statement/",
+    "https://sudantribune.com/article/322886"
+   ],
+   "status": "single"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "Where the drones took off and who flew them: Sudan's Foreign Ministry says they came from Ethiopia, and Sudanese military sources say they belonged to the RSF. Ethiopia denies letting its land be used. The RSF had not commented on the hotel strike, though its spokesman said on December 25 that all its fighters were inside Sudan.",
+   "zh": "无人机从哪里起飞、由谁操控：苏丹外交部称来自埃塞俄比亚，苏丹军方消息人士称属于“快速支援部队”。埃塞俄比亚否认其领土被利用。“快速支援部队”尚未就酒店遇袭表态，但其发言人12月25日说，所有战斗人员都在苏丹境内。"
+  },
+  {
+   "en": "Whether journalists were the target: a Sudanese army source says there are signs the Al Jazeera team was deliberately hit, and Al Jazeera's correspondent says the first drone struck Hassan's room. No independent inquiry has established intent.",
+   "zh": "是否蓄意针对记者：苏丹军方一名消息人士称，有迹象表明半岛电视台团队是蓄意袭击的目标；该台记者说，第一架无人机直接击中哈桑的房间。目前没有独立调查证实袭击意图。"
+  },
+  {
+   "en": "The toll in Metema: Ethiopia's Foreign Ministry says scores of civilians were killed, while Foreign Minister Gedion Timothewos told the BBC that Sudanese attacks killed more than 20 Ethiopians. Sudan rejects the accusation.",
+   "zh": "梅特马的伤亡人数：埃塞俄比亚外交部称有数十名平民死亡，外长格迪翁则对英国广播公司说，苏丹的袭击造成20多名埃塞公民死亡。苏丹否认这一指控。"
+  },
+  {
+   "en": "Who shelters whose enemies: Sudan says Ethiopia hosts the RSF. Ethiopia says Sudan has armed Tigrayan rebels for years and now hosts Eritrean brigades and a Tigrayan force at Doka. Each denies the other's charge.",
+   "zh": "谁在收留对方的敌人：苏丹说埃塞俄比亚收留“快速支援部队”；埃塞俄比亚说苏丹多年来武装提格雷叛军，如今又让厄立特里亚部队和一支提格雷武装驻扎在杜卡。双方都否认对方的指控。"
+  }
+ ],
+ "background": {
+  "en": "Sudan's army and the RSF have been at war since April 2023; the BBC puts the dead at 150,000 or more, and Al Jazeera cites aid workers' estimates above 200,000. Gedaref, a farming state on the Ethiopian border, had been largely spared and became a refuge for displaced families. Sudan and Ethiopia also dispute the fertile al-Fashaga borderland, and each accuses the other of arming its rebels. In May 2026 Sudan had already recalled its ambassador over drones it said flew from Ethiopia's Bahir Dar airport.",
+  "zh": "苏丹军队与“快速支援部队”自2023年4月开战。英国广播公司称至少15万人死亡，半岛电视台援引援助人员估计称超过20万人。与埃塞俄比亚接壤的农业州加达里夫此前大体未受战火波及，成了流离失所家庭的避难地。两国还长期争夺肥沃的法沙加边境地带，并互相指责对方武装本国叛军。2026年5月，苏丹就曾因指称无人机从埃塞俄比亚巴赫达尔机场起飞而召回大使。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "The RSF opened a new front in Gedaref in December. Drone strikes on the city in mid-month were followed by the December 25 ground fighting at Gallabat, and the hotel strike came during that campaign.",
+    "zh": "“快速支援部队”12月在加达里夫开辟新战线。月中先有无人机袭击该市，12月25日又在加拉巴特爆发地面战斗，酒店遇袭就发生在这轮攻势之中。",
+    "sources": [
+     "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+     "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war"
+    ]
+   },
+   {
+    "en": "Khartoum had labelled Ethiopia an aggressor four days earlier and was asking for an international fact-finding mission. That may help explain why it blamed Ethiopia's territory the same day, before any inquiry had reported.",
+    "zh": "苏丹四天前刚把埃塞俄比亚定为“侵略国”，并正在要求国际社会派出事实调查团。这可能是它在调查得出结果之前、当天就指向埃塞俄比亚领土的原因之一。",
+    "sources": [
+     "https://www.cnbcafrica.com/2026/ethiopia-says-sudan-shelling-killed-scores-of-civilians-in-border-town",
+     "https://thedefensepost.com/2026/12/31/ethiopia-sudan-metema-shelling/"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "The two governments have long accused each other of backing rebels: Ethiopia points to Sudan's ties with Tigrayan fighters, Sudan to RSF bases in Ethiopia. Since September 2026 Ethiopia has again been fighting a Tigrayan-led alliance in its north, which makes Sudan's border a security question for both.",
+    "zh": "两国长期互相指责对方支持叛军：埃塞俄比亚指苏丹与提格雷武装有联系，苏丹指埃塞境内有“快速支援部队”基地。2026年9月以来，埃塞俄比亚又在北部与提格雷人主导的联盟交战，边境因此成了双方共同的安全难题。",
+    "sources": [
+     "https://www.aljazeera.com/news/2026/10/11/ethiopia-eritrea-ramp-up-rhetoric-are-they-inching-towards-war",
+     "https://wtop.com/world/2026/12/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/"
+    ]
+   },
+   {
+    "en": "Gedaref is worth fighting for. It grows sorghum and sesame, holds a substantial part of Sudan's strategic grain reserve, and its roads lead towards Kassala and Port Sudan.",
+    "zh": "加达里夫有很高的争夺价值。这里出产高粱和芝麻，储存着苏丹很大一部分战略储备粮，公路通往卡萨拉和苏丹港。",
+    "sources": [
+     "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war"
+    ]
+   },
+   {
+    "en": "The two states have never agreed on where their border runs in al-Fashaga, where fighting intensified from 2020.",
+    "zh": "两国从未就法沙加一带的边界划定达成一致，那里的冲突自2020年起加剧。",
+    "sources": [
+     "https://www.africanews.com/2022/06/27/sudan-recalls-its-ambassador-to-ethiopia/"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "security",
+   "en": "Harm is now reported on both sides of the border: drones in Gedaref, and shelling and drone strikes that Ethiopia blames on Sudan in Metema. A mistake or a mass-casualty strike could turn this into fighting between the two armies.",
+   "zh": "边境两侧都已传出伤亡：加达里夫遭无人机袭击，埃塞俄比亚则指责苏丹炮击并用无人机袭击梅特马。一次误判或一次重大伤亡，就可能演变成两军直接交战。"
+  },
+  {
+   "field": "society",
+   "en": "A city that sheltered displaced families is itself becoming unsafe, so many people there may have to flee a second time.",
+   "zh": "一座收容流离失所家庭的城市自身也变得不安全，许多人可能要第二次逃难。"
+  },
+  {
+   "field": "economy",
+   "en": "The Gallabat-Metema trade crossing is closed. If fighting reaches farms, silos or roads in Gedaref, food supplies could tighten across Sudan.",
+   "zh": "加拉巴特—梅特马贸易口岸已经关闭。如果战火波及加达里夫的农田、粮仓或公路，整个苏丹的粮食供应都可能趋紧。"
+  },
+  {
+   "field": "politics",
+   "en": "Political pressure on Ethiopia is growing, but governments are not speaking with one voice. The Arab League has condemned Ethiopian \"aggression\", which Addis Ababa denies outright. Britain says the RSF offensive comes from Ethiopian territory, six states voiced concern about fighters crossing from there, and Washington says only \"across international borders\". The Security Council has said nothing.",
+   "zh": "埃塞俄比亚承受的政治压力在上升，但各方口径并不一致。阿盟谴责埃塞俄比亚“侵略”，埃方全盘否认；英国直接说“快速支援部队”的攻势来自埃塞俄比亚境内；六个国家对武装人员从埃塞越境表示关切；美国只说“跨越国际边界”。安理会则没有表态。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "security",
+   "until": "2027-06-30",
+   "probability": 75,
+   "en": "By June 30, 2027, neither Sudan nor Ethiopia will have formally declared war on the other, and neither will have publicly acknowledged sending ground troops to fight on land it itself recognises as the other's. Deployments in disputed areas such as al-Fashaga that a government calls its own do not count, even if the other side calls them an invasion.",
+   "zh": "到2027年6月30日，苏丹和埃塞俄比亚都没有正式向对方宣战，也都没有公开承认派地面部队进入自己也承认属于对方的领土作战。在法沙加等争议地区，一国若称当地是本国领土而增兵，即使对方称之为入侵，也不算在内。",
+   "basis": {
+    "en": "Our four precedents contain five episodes, because al-Fashaga flared twice (2020-21 and 2022). Four did not lead to a declared war; Badme did, within a week. The closest match, the same two states in 2020-21, stayed undeclared even with regular troops on disputed land, which pushes the figure up. Two things pull it down: Chad openly admitted a raid into Sudan in 2009, which would break the second condition, and strikes are now reported on both sides of the border. Five episodes is a small sample.",
+    "zh": "四个先例包含五次事件，因为法沙加先后两次升温（2020—2021年和2022年）。其中四次没有走到宣战，只有巴德梅在一周内宣战。最接近的一次是2020—2021年：同样两个国家，正规军已进入争议土地，仍没有宣战，概率因此上调。下调的理由有两个：乍得2009年公开承认进入苏丹境内打击叛军，这种情况会使第二个条件落空；目前边境两侧又都传出袭击。五次事件样本很小。"
+   },
+   "signals": {
+    "en": "Movements of regular Ethiopian units towards Metema, any Sudanese or Ethiopian admission of a ground operation on the other's soil, and whether either side shuts its embassy. New troops in al-Fashaga would be a warning sign, though not a miss for this forecast.",
+    "zh": "埃塞俄比亚正规军是否向梅特马调动，任何一方是否承认在对方领土上展开地面行动，以及是否关闭使馆。法沙加若出现增兵，是危险信号，但不算预测落空。"
+   },
+   "against": {
+    "en": "A single strike that kills many civilians or senior officers, or an Ethiopian drive to clear Tigrayan fighters from Doka inside Sudan.",
+    "zh": "一次造成大量平民或高级军官死亡的袭击，或埃塞俄比亚出兵苏丹境内的杜卡清剿提格雷武装。"
+   },
+   "from": [
+    "S3"
+   ]
+  },
+  {
+   "field": "politics",
+   "until": "2027-03-31",
+   "probability": 7,
+   "en": "By March 31, 2027, the UN Security Council will have adopted a resolution, presidential statement or press statement that explicitly says attacks on Sudan were launched from Ethiopian territory.",
+   "zh": "到2027年3月31日，联合国安理会将通过决议、主席声明或新闻声明，明确写明对苏丹的袭击从埃塞俄比亚境内发起。",
+   "basis": {
+    "en": "Press and presidential statements need all 15 members to agree, and a resolution can be vetoed. The December 28 meeting produced nothing, and two permanent members reportedly objected to exactly this wording. We have not found a precedent in this dispute for the Council naming Ethiopia.",
+    "zh": "新闻声明和主席声明须15个成员国一致同意，决议则可能被否决。12月28日的会议没有产生任何文件，据报道有两个常任理事国反对的正是这一措辞。在这场争端中，我们没有找到安理会点名埃塞俄比亚的先例。"
+   },
+   "signals": {
+    "en": "Whether a new draft drops the origin wording, and whether the African Union agrees to send a fact-finding mission.",
+    "zh": "新草案是否删去袭击来源的表述，以及非洲联盟是否同意派出事实调查团。"
+   },
+   "against": {
+    "en": "Published radar data, wreckage analysis or satellite images that make the launch site hard to deny.",
+    "zh": "有人公布雷达数据、残骸分析或卫星图像，使发射地点难以否认。"
+   },
+   "from": [
+    "S4"
+   ]
+  },
+  {
+   "field": "society",
+   "until": "2027-02-28",
+   "probability": 85,
+   "en": "By February 28, 2027, the International Organization for Migration's count of people newly displaced inside Gedaref state since December 5, 2026 will exceed 20,000.",
+   "zh": "到2027年2月28日，国际移民组织统计的加达里夫州自2026年12月5日以来新增流离失所人数将超过2万。",
+   "basis": {
+    "en": "About 10,000 people were displaced from just two localities in roughly three weeks, 3,550 of them in two days. Even a slower pace would pass 20,000 in two more months, and the state capital is now being hit.",
+    "zh": "仅两个地区在大约三周内就有约1万人流离失所，其中3550人是在两天内逃离的。即使速度放慢，再过两个月也会超过2万，何况州府现在也遭到袭击。"
+   },
+   "signals": {
+    "en": "IOM updates from Basunda, Eastern Gallabat and Gedaref city.",
+    "zh": "国际移民组织关于巴松达、东加拉巴特和加达里夫市的更新数据。"
+   },
+   "against": {
+    "en": "A humanitarian truce that holds, or a clear RSF withdrawal from the border area.",
+    "zh": "人道主义停火得到遵守，或“快速支援部队”明确撤离边境地区。"
+   },
+   "from": [
+    "S5"
+   ]
+  },
+  {
+   "field": "economy",
+   "until": "2027-02-28",
+   "probability": 78,
+   "en": "On February 28, 2027, the Gallabat-Metema crossing between Sudan and Ethiopia will still be closed to regular commercial traffic.",
+   "zh": "2027年2月28日，苏丹与埃塞俄比亚之间的加拉巴特—梅特马口岸仍未对正常商业运输开放。",
+   "basis": {
+    "en": "After the 2022 crisis Sudan reopened the crossing within about a month, after the two leaders had met. The Chad-Sudan border stayed shut for seven years until their deal. This time there is active fighting at the crossing and no announced leaders' meeting, so we go higher than even odds.",
+    "zh": "2022年危机后，苏丹在大约一个月内重开了这个口岸，那是在两国领导人会面之后。乍得与苏丹的边界则关闭了七年，直到两国达成协议才重开。这次口岸附近正在交战，也没有宣布领导人会晤，所以概率明显高于一半。"
+   },
+   "signals": {
+    "en": "An announced Burhan-Abiy meeting, or Sudan's ambassador returning to Addis Ababa.",
+    "zh": "布尔汉与阿比宣布会晤，或苏丹大使返回亚的斯亚贝巴。"
+   },
+   "against": {
+    "en": "Saudi, African Union or UN mediation that produces a quick leaders' meeting like the one in July 2022.",
+    "zh": "沙特、非洲联盟或联合国斡旋，促成像2022年7月那样的快速会晤。"
+   },
+   "from": [
+    "S5"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "security",
+  "claim": {
+   "en": "Our view: the unproven launch site is not a loose end in this story but a main reason the war can go on cheaply. As long as nobody neutral says where the drones took off, condemnation is unlikely to turn into real costs, both governments can hurt each other without declaring war, and civilians in Gedaref and Metema will pay for months.",
+   "zh": "我们的观点：无人机究竟从哪里起飞，不是这件事里一个没查清的细节，而是这场战争能以低代价打下去的主要原因。只要没有中立方说清起飞地点，谴责就很难变成实际代价，两国政府就能不宣战而互相伤害，加达里夫和梅特马的平民则要为此付出数月代价。"
+  },
+  "evidence": [
+   {
+    "en": "Every official statement leaves an exit. Sudan's ministry named Ethiopia's territory but offered no specific evidence and did not name an operator; its army sources named the RSF. Ethiopia says it will not be a launch pad, yet blames \"porous borders\" for the RSF's past presence. Statements like these let each side accuse without being bound to act.",
+    "zh": "各方的正式表态都留了退路。苏丹外交部点名埃塞俄比亚领土，却没有给出具体证据，也没有说是谁操控；军方消息人士则指向“快速支援部队”。埃塞俄比亚说不会充当发射场，又把“快速支援部队”过去在其境内出现归因于“边境漏洞多”。这样的说法让双方可以指责对方，又不必被迫采取行动。",
+    "sources": [
+     "https://clashreport.com/world/articles/sudan-says-drone-from-ethiopia-kills-al-jazeera-cameraman-father-of-2-54lntfb35zg",
+     "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+    ]
+   },
+   {
+    "en": "There is enough evidence to suspect and not enough to convict. In April 2026 Yale's Humanitarian Research Lab said satellite images of an Ethiopian army base at Asosa were consistent with military assistance to the RSF. But the UN fact-finding mission, which wrote to Ethiopia on June 11 and got no substantive reply, made no specific finding in September that the government had armed or funded the RSF. That gap is where deniability lives.",
+    "zh": "证据足以令人怀疑，却不足以定论。2026年4月，耶鲁大学人道主义研究实验室说，埃塞俄比亚阿索萨军事基地的卫星图像与“向快速支援部队提供军事援助”相符。但联合国事实调查团6月11日致函埃塞俄比亚，没有得到实质答复；其9月的报告也没有具体认定该国政府向“快速支援部队”提供武器或资金。否认的空间就在这道缺口里。",
+    "sources": [
+     "https://thedefensepost.com/2026/04/09/ethiopia-army-base-sudan-paramilitary/",
+     "https://capitalethiopia.com/2026/09/06/un-mission-reports-ethiopian-nationals-among-rsf-foreign-fighters-urges-addis-abeba-to-engage/"
+    ]
+   },
+   {
+    "en": "Neither army can easily afford an open war. Sudan's has been fighting the RSF since April 2023. Ethiopia's has been fighting a Tigrayan-led alliance since September 23, 2026, and told the UN in October that Eritrean troops had pushed up to 60 km into Tigray. That makes cheap, deniable strikes more attractive than tanks.",
+    "zh": "两国军队都很难承受公开战争。苏丹军队自2023年4月起与“快速支援部队”作战。埃塞俄比亚军队自2026年9月23日起与提格雷人主导的联盟交战，10月还向联合国表示，厄立特里亚部队深入提格雷达60公里。因此，便宜又可以否认的袭击，比出动坦克更有吸引力。",
+    "sources": [
+     "https://www.aljazeera.com/news/2026/10/11/ethiopia-eritrea-ramp-up-rhetoric-are-they-inching-towards-war",
+     "https://wtop.com/world/2026/12/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2025-05",
+    "en": "On May 6, 2025, after three days of drone strikes on Port Sudan, Sudan declared the United Arab Emirates an \"aggressor state\" and cut ties, a day after the International Court of Justice dismissed its case for lack of jurisdiction. The UAE denied backing the RSF. No war between the two states followed, and RSF drones were still hitting Sudanese cities in December 2026.",
+    "zh": "2025年5月6日，苏丹港连续三天遭无人机袭击后，苏丹宣布阿联酋为“侵略国”并断交；前一天，国际法院刚以没有管辖权为由驳回了苏丹的起诉。阿联酋否认支持“快速支援部队”。此后两国没有开战，而到2026年12月，“快速支援部队”的无人机仍在袭击苏丹城市。",
+    "alike": {
+     "en": "The same label, issued by the same government after drone strikes on a city that had been a refuge, against a state that denies involvement.",
+     "zh": "同一个政府，在一座避难城市遭无人机袭击后，对一个否认介入的国家使用了同样的称号。"
+    },
+    "differs": {
+     "en": "The UAE is across the Red Sea. Ethiopia shares a border of nearly 750 km, so shells and fighters can cross it, which makes escalation easier this time.",
+     "zh": "阿联酋与苏丹隔着红海，埃塞俄比亚则与苏丹有近750公里的共同边界，炮弹和武装人员都能越过，这次更容易升级。"
+    },
+    "sources": [
+     "https://thedefensepost.com/2025/05/07/sudan-cuts-ties-uae/",
+     "https://www.middleeastmonitor.com/20250513-sudan-labels-uae-an-aggressor-state-as-drone-strikes-target-port-sudan-airport/",
+     "https://www.arabnews.pk/world/drones-hit-hotel-in-eastern-sudan-near-ethiopian-border-security-source-3011551"
+    ]
+   },
+   {
+    "when": "2005-12-23",
+    "en": "Chad declared a \"state of belligerence\" with Sudan after rebels based in Darfur attacked the town of Adré on December 18, 2005. The two mostly fought through each other's rebels, who reached N'Djamena in 2006 and 2008 and Omdurman in May 2008. In May 2009 Chad admitted its forces had cleared rebel bases up to 40 km inside Sudan. Several accords failed before a January 15, 2010 deal and a 3,000-strong joint border force ended it.",
+    "zh": "2005年12月18日，以达尔富尔为基地的叛军袭击乍得边城阿德雷，乍得随后于12月23日宣布与苏丹处于“交战状态”。双方主要靠对方的叛军作战：叛军2006年和2008年打到恩贾梅纳，2008年5月又打到恩图曼。2009年5月，乍得承认其部队清剿了苏丹境内纵深达40公里的叛军基地。多份协议先后失败，直到2010年1月15日达成新协议并组建3000人的联合边境部队，冲突才告结束。",
+    "alike": {
+     "en": "Two neighbours each accuse the other of sheltering rebels, and an attack from across the border triggers warlike language without a declaration of war.",
+     "zh": "两个邻国互相指责对方收留叛军，一次来自边境另一侧的袭击引出近似开战的措辞，却没有宣战。"
+    },
+    "differs": {
+     "en": "In 2005 rebels had to drive hundreds of kilometres to hurt a capital. Drones now reach cities in hours, so the harm comes faster and is harder to trace.",
+     "zh": "2005年，叛军要驱车数百公里才能威胁首都。如今无人机几小时就能打到城市，伤害来得更快，也更难追查。"
+    },
+    "sources": [
+     "https://www.hrw.org/legacy/backgrounder/africa/chad0206/chad0206.htm",
+     "https://www.everycrsreport.com/reports/RS22798.html",
+     "https://en.wikipedia.org/wiki/Chadian_Civil_War_(2005–2010)",
+     "https://www.hrw.org/world-report/2011/country-chapters/chad",
+     "https://www.aljazeera.com/news/2009/5/18/chad-admits-raid-on-rebels-in-sudan"
+    ]
+   },
+   {
+    "when": "2020-11",
+    "en": "In November-December 2020 Sudan's army moved into al-Fashaga, in the same Gedaref state, and took most of the disputed land. Ethiopia called it an invasion; Sudan said the land was its own. Dozens had died by June 2021, and Burhan later counted 96 Sudanese soldiers killed, yet the accounts we checked record no declaration of war. It flared again in June 2022, when Sudan accused Ethiopia's army of executing seven soldiers and a civilian and recalled its ambassador. Burhan and Abiy met on July 5, and Sudan reopened the Gallabat crossing on July 17.",
+    "zh": "2020年11月至12月，苏丹军队进入同属加达里夫州的法沙加，控制了大部分争议土地。埃塞俄比亚称之为入侵，苏丹则说那是本国领土。到2021年6月已有数十人死亡，布尔汉后来称有96名苏丹士兵阵亡，但我们查阅的资料都没有宣战的记载。2022年6月局势再度升温：苏丹指责埃塞俄比亚军队处决七名士兵和一名平民，并召回大使。7月5日布尔汉与阿比会面，7月17日苏丹重开加拉巴特口岸。",
+    "alike": {
+     "en": "The same two states, the same leaders in charge of Sudan's army and Ethiopia's government, and the same border state. In late 2020, as now, Ethiopia was also fighting in Tigray, which gave it reason to avoid a second war.",
+     "zh": "同样两个国家、同一个边境州，掌管苏丹军队和埃塞俄比亚政府的也是同样两个人。2020年底和现在一样，埃塞俄比亚正在提格雷作战，有理由避免再打一场战争。"
+    },
+    "differs": {
+     "en": "That fight was over farmland both claim, so Sudan could call its advance a recovery, and its army was not yet at war with the RSF. Today's flashpoint, Gallabat-Metema, is a border crossing rather than mainly a land dispute, and an RSF campaign is under way. Troops crossing there would be harder to explain away, and a leaders' handshake alone would not stop the attacks.",
+     "zh": "当年争的是双方都声称拥有的农田，苏丹可以把进兵说成收复领土，苏丹军队也还没有与“快速支援部队”开战。如今的焦点加拉巴特—梅特马是边境口岸，主要不是领土之争，“快速支援部队”的攻势又仍在持续。军队若在那里越境，更难自圆其说；仅靠领导人握手，也无法让袭击停下来。"
+    },
+    "sources": [
+     "https://thedefensepost.com/2026/12/28/why-al-fashaga-matters-to-sudan-and-ethiopia/",
+     "https://en.wikipedia.org/wiki/Al-Fashaga_conflict",
+     "https://www.cmi.no/publications/8191-the-sudan-ethiopia-border-needs-a-soft-border-solution",
+     "https://www.africanews.com/2022/06/27/sudan-recalls-its-ambassador-to-ethiopia/",
+     "https://www.africanews.com/2022/07/05/abiy-sudans-burhan-hold-talks-in-nairobi-after-border-clash/",
+     "https://addisstandard.com/news-sudan-reopens-gallabat-border-crossing-with-ethiopia/"
+    ]
+   },
+   {
+    "when": "1998-05",
+    "en": "The opposite outcome: on May 6, 1998, a clash around the disputed village of Badme brought Eritrean armour in, and on May 13 Ethiopia's parliament declared war. Estimates of the dead commonly run from 70,000 to 100,000. The war ended with the Algiers agreement of December 12, 2000.",
+    "zh": "结果相反的先例：1998年5月6日，争议村庄巴德梅附近发生冲突，厄立特里亚装甲部队进入该地区；5月13日，埃塞俄比亚议会宣战。常见的死亡人数估计为7万至10万。战争以2000年12月12日的《阿尔及尔协议》告终。",
+    "alike": {
+     "en": "Ethiopia, an unsettled border, and a local clash that each side described differently.",
+     "zh": "同样涉及埃塞俄比亚、一段未定边界，以及一次双方说法不一的局部冲突。"
+    },
+    "differs": {
+     "en": "In 1998 Eritrean armour moved into the contested area and Ethiopia chose to answer with full war. Today the reported attacker is a third force and the weapon is a drone. Al-Fashaga in 2020 shows that even regular troops taking disputed land need not lead there. Badme becomes the better guide only if a government decides it can afford to fight back in full.",
+     "zh": "1998年，厄立特里亚装甲部队进入争议地区，埃塞俄比亚选择以全面战争回应。如今据称发动袭击的是第三方武装，用的是无人机。2020年的法沙加说明，即使正规军占领争议土地，也未必走到那一步。只有当一国政府认定自己打得起全面反击时，巴德梅才更有参考价值。"
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Eritrean%E2%80%93Ethiopian_War",
+     "https://scholarship.law.gwu.edu/cgi/viewcontent.cgi?article=2492&context=faculty_publications"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "Because Sudan names a launch site without publishing proof, and Ethiopia denies it without opening its bases to inspection, the accusation can be neither settled nor withdrawn.",
+    "zh": "因为苏丹点名发射地却不公布证据，埃塞俄比亚否认却不开放基地接受核查，所以这项指控既无法坐实，也不会撤回。",
+    "rests_on": [
+     "F2",
+     "E1",
+     "E2"
+    ]
+   },
+   {
+    "en": "Because the accusation stays open and both armies are tied down at home, each government gains more from limited, deniable blows than from a declared war it would have to win.",
+    "zh": "因为指控悬而未决，两国军队又都困在国内战事中，所以对两国政府来说，有限而可以否认的打击，比一场必须打赢的正式战争更划算。",
+    "rests_on": [
+     "S1",
+     "E3",
+     "F5"
+    ]
+   },
+   {
+    "en": "Because \"aggressor\" or \"belligerence\" language did not lead to a declared war in 2025 or 2005, the December 27 label most likely serves to win outside pressure, not to announce an invasion. Even regular troops on disputed land do not settle the matter: Badme became a declared war in a week, while al-Fashaga in 2020, between these same two states, did not. The difference may be whether the state that loses ground can afford to answer in full. With both armies tied down, the al-Fashaga path is more likely, though not certain.",
+    "zh": "因为2025年和2005年使用“侵略国”或“交战状态”的措辞后都没有宣战，所以12月27日的定性很可能是为了争取外部施压，而不是预告出兵。即使正规军进入争议土地，结局也不是只有一种：巴德梅一周内就宣战，2020年同样这两个国家在法沙加却没有。差别可能在于，失地的一方有没有余力全面反击。如今两国军队都被国内战事拖住，所以更可能走法沙加那条路，但并不确定。",
+    "rests_on": [
+     "S2",
+     "F3",
+     "P1",
+     "P2",
+     "P3",
+     "P4"
+    ]
+   },
+   {
+    "en": "Because the Arab League has condemned Ethiopia, political pressure already exists. But the coverage we read mentions no sanctions, Ethiopia rejects the charge outright, and the Security Council, the body that could impose binding measures, issued nothing on December 28. So the cost of continuing will probably stay limited for now: reputational rather than material.",
+    "zh": "因为阿盟已经谴责埃塞俄比亚，所以政治压力已经出现。但我们查阅的报道没有提到制裁，埃塞俄比亚全盘否认指控，而有权采取强制措施的安理会12月28日没有形成任何认定。所以，继续下去的代价短期内可能有限，更多是名誉上的，而不是实际损失。",
+    "rests_on": [
+     "S3",
+     "F4",
+     "F8"
+    ]
+   },
+   {
+    "en": "Because that cost is probably too small to change either side's calculation soon, and the RSF campaign is still under way, the strikes will probably go on, people will keep leaving Gedaref and the crossing will stay shut. In both past cases that calmed down, the leaders met face to face, and with Chad it also took a signed deal and a joint force watching the border.",
+    "zh": "因为这样的代价可能还不足以很快改变双方的盘算，“快速支援部队”的攻势又仍在继续，所以袭击很可能持续，加达里夫的居民会继续外逃，口岸也会继续关闭。过去两次平息下来的冲突，领导人都见了面；与乍得那次，还要靠签署协议和联合部队看守边境。",
+    "rests_on": [
+     "S4",
+     "F6",
+     "F7",
+     "P2",
+     "P3"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "A critic would say we are treating the two sides as equals. On this view the facts are already clear enough: the Arab League condemned Ethiopia unanimously, Britain says the offensive comes from Ethiopian territory, six states voiced concern about RSF fighters crossing from Ethiopia, and Yale has the satellite images. Calling the origin \"unproven\" gives Addis Ababa cover, and the pressure may bite sooner than we think. Others would object from the opposite side: shells are already landing in Metema, Tigrayan fighters are said to be at Doka, and Badme shows how fast this can become a full war.",
+   "zh": "批评者会说，我们把双方放在了同等位置。在他们看来，事实已经够清楚：阿盟一致谴责埃塞俄比亚，英国说攻势来自埃塞俄比亚境内，六个国家对“快速支援部队”人员从埃塞进入苏丹表示关切，耶鲁也有卫星图像；再说来源“未经证实”，等于替亚的斯亚贝巴打掩护，而且压力见效可能比我们想的更快。也有人会从相反方向反驳：炮弹已经落在梅特马，据称提格雷武装已到杜卡，而巴德梅说明局势可以多快变成全面战争。"
+  },
+  "answer": {
+   "en": "The first objection is strong on the RSF's presence in Ethiopia, and we think that presence is probable. But a political condemnation is not an investigation: none of this shows where these particular drones took off or who ordered them, and that is exactly the finding a neutral inquiry could supply. If the condemnations turn into sanctions or aid cuts, our view weakens. The second objection makes us discount our forecast: we put the chance of no declared war and no admitted ground operation on the other's soil by mid-2027 at about 75%, not 90%.",
+   "zh": "就“快速支援部队”在埃塞俄比亚的存在而言，第一种反对意见很有力，我们也认为这种存在很可能属实。但政治谴责不等于调查：这些都没有说明这几架无人机从哪里起飞、由谁下令，而这正是中立调查可以给出的答案。如果谴责变成制裁或削减援助，我们的观点就要打折扣。第二种意见让我们下调了预测：到2027年年中，双方既不宣战、也不承认在对方领土上展开地面行动的概率，我们定为约75%，而不是90%。"
+  },
+  "outlook": {
+   "en": "The most likely path is an undeclared war of drones and proxies: no formal declaration, no Security Council finding against Ethiopia, more people displaced and the crossing still shut at the end of February. The turning point to watch is whether Burhan and Abiy meet and accept outside monitors on the border.",
+   "zh": "最可能的走向是一场不宣而战的无人机与代理人战争：没有正式宣战，安理会也不会认定责任在埃塞俄比亚，流离失所者继续增加，口岸到2月底仍然关闭。要看的转折点是：布尔汉与阿比是否会面，并接受外部力量监督边境。"
+  },
+  "confidence": "medium"
+ }
+}
