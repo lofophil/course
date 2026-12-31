@@ -1,5 +1,5 @@
 """Tests without network, AI or real accounts: python -I -B -X utf8 test_news.py"""
-import os, sys, json, tempfile, shutil, unittest, wave, hashlib, base64, copy
+import os, re, sys, json, tempfile, shutil, unittest, wave, hashlib, base64, copy
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 TMP = Path(tempfile.mkdtemp(prefix='ainews-'))
@@ -618,6 +618,15 @@ class Voice(unittest.TestCase):
         class F:
             getlength = staticmethod(len)
         self.assertEqual(draw.wrap('上涨3.7%。', F, 6), ['上涨', '3.7%。'])
+        f = draw.font(44, True)
+        for text in ('特朗普在信中称空袭“有限、克制、有计划”，但没有说明美军的戒备会持续多久。', 'The Foreign Minister said its forces are “loaded and locked” to confront any new aggression now.'):
+            rows, plain = draw.even(text, f, 1400), draw.wrap(text, f, 1400)
+            self.assertEqual((len(rows), re.sub(r'\s', '', ''.join(rows))), (len(plain), re.sub(r'\s', '', ''.join(plain))))
+            self.assertLessEqual(max(map(f.getlength, rows)), 1400)
+            self.assertGreater(f.getlength(rows[-1]), 300)
+        import material
+        self.assertEqual([material.maker(x) for x in ('This file comes from the website of the President of the Russian Federation and ', '[null Courtesy]', 'http://www.president.gov.ua/', 'Anonymous Unknown author', 'The Presidential Press and Information Office .', 'J. Cook for US National Park Service')],
+                         ['kremlin.ru', 'Wikimedia Commons', 'president.gov.ua', 'Unknown author', 'The Presidential Press and Information Office', 'J. Cook for US National Park Service'])
 
     def test_pace(self):
         self.assertAlmostEqual(clone.weight('停火延长到2027年', 'zh'), 10)

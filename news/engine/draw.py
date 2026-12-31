@@ -20,6 +20,8 @@ def font(size, bold=False):
 
 def wrap(text, f, width):
     """Lines that fit. Chinese may break anywhere except before punctuation, other text at spaces."""
+    if not re.search(r'[\u2e80-\u9fff]', text):  # the font draws curly quotes as wide as a Chinese character
+        text = text.translate({0x201c: '"', 0x201d: '"', 0x2018: "'", 0x2019: "'"})
     parts, lines, line = re.findall(r'[\u2e80-\u9fff\uff00-\uffef][，。！？；：、”）》」]*|[^\s\u2e80-\u9fff\uff00-\uffef]+[，。！？；：、”）》」]*\s*|\s+', text), [], ''
     for p in parts:
         if line and f.getlength((line + p).rstrip()) > width:
@@ -28,6 +30,16 @@ def wrap(text, f, width):
         else:
             line += p
     return lines + ([line.rstrip()] if line.strip() else [])
+
+
+def even(text, f, width):
+    """The same number of lines, as equally long as possible, so that no line has a single word or character."""
+    rows = wrap(text, f, width)
+    low, high = width // max(len(rows), 1), width
+    while len(rows) > 1 and high - low > 8:
+        mid = (low + high) // 2
+        low, high = (low, mid) if len(wrap(text, f, mid)) == len(rows) and max(map(f.getlength, wrap(text, f, mid))) <= mid else (mid, high)
+    return wrap(text, f, high)
 
 
 def area(size):
@@ -100,7 +112,10 @@ def map_frames(size, place, lang, seconds, fps=25):
     move = min(2.4, seconds * 0.45)
     names, flat = sources()['countries'], {}
     label, sub = place[lang], names[codes[0]][lang]
-    f1, f2 = font(54 if not tall else 58, True), font(32 if not tall else 36)
+    n = 54 if not tall else 58
+    while n > 30 and font(n, True).getlength(label) > size[0] - 120:
+        n -= 2  # a long name stays in the picture
+    f1, f2 = font(n, True), font(32 if not tall else 36)
     total, still = max(int(round(seconds * fps)), 1), None
     for n in range(total):
         s = min(n / fps / move, 1)
@@ -125,7 +140,7 @@ def map_frames(size, place, lang, seconds, fps=25):
             tw = max(f1.getlength(label), f2.getlength(sub)) + 48
             bx = x + 34 if x + 34 + tw < size[0] - 40 else x - 34 - tw
             bx = max(min(bx, size[0] - tw - 30), 30)
-            by = y - 60 if abs(bx - x) >= 30 or tall is False else y + 40
+            by = y + 40 if bx - 24 < x < bx + tw + 24 else y - 60  # never on the marker
             same = sub.lower() in label.lower()
             d.rounded_rectangle([bx, by, bx + tw, by + (84 if same else 128)], 12, fill=(11, 22, 38, 225))
             d.text((bx + 24, by + 6), label, font=f1, fill=INK)
@@ -365,6 +380,7 @@ def subtitle(size, text):
         if len(rows) <= (4 if tall else 2) or n <= 30:
             break
         n -= 2
+    rows = even(text, f, size[0] - (140 if tall else 360))
     step = int(n * 1.38)
     wide, high = max(f.getlength(r) for r in rows) + 56, step * len(rows) + 26
     x, y = (size[0] - wide) / 2, (size[1] - 330 - high) if tall else size[1] - 42 - high

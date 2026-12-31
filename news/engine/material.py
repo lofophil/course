@@ -48,6 +48,18 @@ PROVEN = re.compile(r'PD[ -](US|NASA|self|old|author|user|scan|UK|Australia)|CC[
 CAMERA = re.compile(r'CCTV|security camera|surveillance|dash ?cam|c.maras? de seguridad|webcam', re.I)
 
 
+def maker(text):
+    """The name to show for who made a picture, without the phrases and links that Commons pages wrap it in."""
+    text = re.sub(r'\[?\bnull\b\s*(courtesy)?\]?', '', text, flags=re.I)
+    if re.search(r'website of the President of the Russian Federation', text):
+        return 'kremlin.ru'
+    text = re.sub(r'https?://(?:www\.)?([^/\s]+)\S*', r'\1', text)
+    text = re.sub(r'\s+([.,;])', r'\1', text).strip(' .,;[]')
+    if re.search(r'\bunknown\b', text, re.I):
+        return 'Unknown author'
+    return text or 'Wikimedia Commons'
+
+
 def proven(a, categories):
     """'Public domain' on a video of these years needs a reason: work of the US government, given away by its author, or a camera
     that films by itself. Broadcasts of state television and clips from social media that only claim it are left out."""
@@ -92,9 +104,7 @@ def search(words, kind, count=50, newest=False):
             src = max(mp4, key=lambda x: (x['height'], 'webm' in x.get('type', ''))).get('src') if mp4 else src
         elif i.get('width', 0) > 1920 and re.search(r'/\d+px-', i.get('thumburl') or ''):
             src = re.sub(r'/\d+px-', '/1920px-', i['thumburl'])  # a standard size, as the servers ask
-        author = m.get('Artist') or m.get('Credit') or 'Wikimedia Commons'
-        if re.match(r'unknown', author, re.I):
-            author = 'Unknown author'
+        author = maker(m.get('Artist') or m.get('Credit') or '')
         a = dict(kind=kind, name=re.sub(r'^File:|\.\w{3,4}$', '', p['title']), about=m.get('ImageDescription', '')[:300], src=src if src.startswith('http') else 'https:' + src, page=i.get('descriptionurl'), thumb=i.get('thumburl'), width=i.get('width'), height=i.get('height'), seconds=seconds,
                         author=author[:80], license=lic, taken=taken.strftime('%Y-%m-%d') if taken else None, uploaded=str(i.get('timestamp'))[:10], query=closest(words, p['title'] + ' ' + m.get('ImageDescription', '')))
         if kind == 'image' or proven(a, m.get('Categories', '')):
