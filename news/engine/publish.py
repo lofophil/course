@@ -531,7 +531,7 @@ def clear(day):
     if load(day)['status'] != 'PUBLISHED' or not plan or any(x != 'ONLINE' for x in plan['state'].values()):
         return False
     size = 0
-    for name in ('raw', 'work', 'voice', 'strips', 'review', 'items.json', 'vectors.npy', 'social.json', 'search.json'):
+    for name in ('raw', 'work', 'voice', 'strips', 'review', 'items.json', 'vectors.npy', 'social', 'social.json', 'search.json'):
         p = d / name
         if p.is_symlink() or not p.exists():
             continue

@@ -78,8 +78,9 @@ function home() {
   const t = D.days.find(x => x.day === D.today);
   return `<div class="hero"><h1>${esc(D.today)}</h1><p>${t ? `${STATUS[t.status]}${t.now ? '：' + esc(t.now) : ''}（${t.done}/${t.total}）` : `今天还没有开始。${D.options.review_topics ? '选好大事后会先请你审核。' : '选题不审核，直接制作。'}`}</p>
     <div class="row" style="margin-top:14px">${!t || ['STOPPED', 'BLOCKED', 'QUEUED'].includes(t.status) ? `<button class="primary" data-act="start" data-day="${esc(D.today)}">${t ? '继续制作' : '开始制作今天的新闻'}</button>` : `<button class="primary" data-go="day" data-day="${esc(t.day)}">打开今天</button>`}
-    <button data-act="reader" data-day="${esc(D.today)}">读取社交媒体</button></div>
-    <p class="small" style="margin-top:10px">${Object.keys(D.signed).length ? '今天已读取：' + Object.entries(D.signed).map(([k, v]) => esc(k) + ' ' + esc(v)).join('，') : '微博、X、抖音等需要登录的平台，请在开始制作之前点「读取社交媒体」。不读取也能制作。'}</p></div>
+    <button data-act="readNow" data-day="${esc(D.today)}">读取社交媒体</button></div>
+    <p class="small" style="margin-top:10px">${Object.keys(D.signed).length ? '今天已读取：' + Object.entries(D.signed).map(([k, v]) => esc(k) + ' ' + esc(v)).join('，') : D.options.omnideck && D.linked.found ? '每天开始制作时，自动和六大洲的新闻媒体一起检索。' : '没有使用 OmniDeck 的登录，只读取公开内容。'}</p>
+    ${D.linked.found ? `<p class="small">使用 OmniDeck 里的登录：${D.linked.have.map(esc).join('、')}</p>${D.linked.miss.length ? `<p class="small">OmniDeck 里没有登录：${D.linked.miss.map(esc).join('、')}。在 OmniDeck 里添加并登录后会自动包括${D.linked.miss.includes('Reddit') ? '；Reddit 目前读公开内容' : ''}。</p>` : ''}` : '<p class="small">没有找到 OmniDeck 的账号。</p>'}</div>
   <div class="card list" style="padding:0">${D.days.map(x => `<div class="item" data-go="day" data-day="${esc(x.day)}"><b>${esc(x.day)}</b><div>${esc(x.title || x.events.slice(0, 3).join('；') || x.now || '')}${x.held && x.status === 'WAITING' ? `<div class="small" style="color:var(--warn)">没有自动发布：${esc(x.held)}</div>` : ''}${x.error && x.status !== 'PUBLISHED' ? `<div class="small" style="color:var(--bad)">${esc(x.error)}</div>` : ''}</div><span class="st ${x.status}">${STATUS[x.status]}</span></div>`).join('') || '<p class="empty">还没有记录</p>'}</div>`;
 }
 
@@ -182,6 +183,7 @@ function settings() {
       <div class="row" style="margin-top:8px"><button data-act="accounts">读取账号</button>${conns ? `<span class="small">${conns.youtube.ok ? 'YouTube 频道：' + esc(conns.youtube.channel) : esc(conns.youtube.error || '')}　${conns.social.ok ? `Socialync 今天还能发 ${esc(conns.social.remaining ?? '')} 条` : esc(conns.social.error || '')}</span>` : ''}</div>
       <div class="grid g2"><div><label>Socialync 资料组（TikTok、Instagram、Facebook、X）</label><select id="profile">${prof.length ? `<option value="">不使用</option>` + prof.map(p => `<option value="${esc(p.id)}" ${p.id === o.profile ? 'selected' : ''}>${esc(p.name || p.id)}（${Object.keys(p.accounts).join('、') || '没有连接平台'}）</option>`).join('') : `<option>${o.profile ? '已选择：' + esc(Object.keys(o.accounts).join('、')) : '先点「读取账号」'}</option>`}</select></div>
       <div><label>TikTok 谁可以看</label><select data-save="tiktok_privacy">${[['PUBLIC_TO_EVERYONE', '所有人'], ['MUTUAL_FOLLOW_FRIENDS', '互相关注的朋友'], ['FOLLOWER_OF_CREATOR', '关注者'], ['SELF_ONLY', '只有自己']].map(([k, t]) => `<option value="${k}" ${o.tiktok_privacy === k ? 'selected' : ''}>${t}</option>`).join('')}</select></div></div></div>
+    <h2>社交媒体</h2><div class="card"><label class="inline"><input type="checkbox" data-save="omnideck" ${o.omnideck ? 'checked' : ''}>每天自动使用 OmniDeck 里的登录读取社交媒体</label><p class="small muted">只打开热点页和当天大事的搜索页，不发帖、不点赞、不关注，也不读取或复制密码和 cookie。OmniDeck 开着或关着都可以。平台可能限制自动读取，每个平台每天只读约 4 页。</p><button data-act="reader">改用单独的窗口登录其他平台</button></div>
     <h2>代码同步</h2><div class="card"><p>每天制作结束后，程序、配置和说明同步到 GitHub 的 ${esc(S.publishing.repo)}/${esc(S.publishing.repo_folder)}。已经发布的日子，还上传当天的分析、统计数字、脚本和来源（days/日期/）。录音、视频、下载的素材、运行记录和密钥不上传。</p><label class="inline"><input type="checkbox" data-save="repo_sync" ${o.repo_sync ? 'checked' : ''}>每天自动同步</label> <button data-act="sync">现在同步</button>${S.sync ? `<p class="small ${S.sync.error ? '' : 'muted'}">${S.sync.error ? '没有成功：' + esc(S.sync.error) : `上次同步 ${esc(String(S.sync.last_ok).slice(0, 16).replace('T', ' '))}，共 ${S.sync.files} 个文件 <a data-url="${esc(S.sync.url)}">打开</a>`}</p>` : ''}</div>
     <h2>新闻媒体</h2><div class="card"><p>${Object.entries(S.outlets).map(([k, n]) => `${CONT[k]} ${n} 家`).join('，')}</p><p class="small muted">名单在 config/sources.json。</p></div>`;
 }
@@ -205,6 +207,7 @@ document.addEventListener('click', async e => {
     const s = await request({cmd: 'setup'}).catch(() => null), known = D.days.some(x => x.day === d), x = known ? await request({cmd: 'day', day: d}).catch(() => null) : null;
     if (s) request({cmd: 'reader', day: d, sites: s.platforms, events: (x ? x.events : []).map(v => v.search)}).catch(() => 0);
   }
+  else if (a === 'readNow') act({cmd: 'readNow', day: d}, t);
   else if (a === 'folder') request({cmd: 'show', what: 'day', day: dayId}).catch(() => 0);
   else if (a === 'voicebox') request({cmd: 'show', what: 'voice'}).catch(() => 0);
   else if (['pause', 'retry', 'look', 'recall'].includes(a)) act({cmd: a, day: dayId}, t);

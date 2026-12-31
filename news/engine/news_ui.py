@@ -3,7 +3,7 @@ import sys, shutil, subprocess, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from core import *
-import news, keys, agent_cli as cli
+import news, keys, omnideck, agent_cli as cli
 
 TASK, TASK_OUT = 'AI News', 'AI News Publish'
 FOOTAGE = {'.mp4', '.mov', '.webm', '.mkv', '.jpg', '.jpeg', '.png', '.webp'}
@@ -47,7 +47,7 @@ def signed(day):
 
 
 def state(q):
-    return dict(today=today(), days=days(), options=options(), auto=auto(), signed=signed(today()))
+    return dict(today=today(), days=days(), options=options(), auto=auto(), signed=signed(today()), linked=omnideck.linked())
 
 
 def day(q):
@@ -114,6 +114,18 @@ def pause(q):
     with edit(q['day']) as r:
         r['pause'] = True
     return dict(message='已请求暂停，当前这一小步做完就停')
+
+
+def read_now(q):
+    """One click: the platforms that are signed in in OmniDeck."""
+    d = news.create(q.get('day') or None)
+    ev = get(d, 'events.json') if load(d)['steps']['select']['status'] == 'done' else None
+    rows = omnideck.read(d, (ev or {}).get('events') or [])
+    need(rows, 'OmniDeck 里没有找到登录的账号，请先在 OmniDeck 里登录')
+    import collect
+    seen = {x['platform'] for x in collect.read_pages(d)[1] if x['ok']}
+    bad = [r['name'] for r in rows if r['name'] not in seen]
+    return dict(message=f'已读取 {len(rows) - len(bad)} 个平台' + (f'；没有读到内容：{"、".join(bad)}，请在 OmniDeck 里打开看看是否要登录或验证' if bad else ''))
 
 
 def redo(q):
@@ -250,7 +262,7 @@ def save(q):
         change['voice_zh'] = q['voice_zh']
     if q.get('lens') in ('auto', *__import__('tasks').LENSES):
         change['lens'] = q['lens']
-    for k in ('my_voice', 'repo_sync', 'review_topics'):
+    for k in ('my_voice', 'repo_sync', 'review_topics', 'omnideck'):
         if k in q:
             change[k] = bool(q[k])
     if q.get('tiktok_privacy') in ('PUBLIC_TO_EVERYONE', 'MUTUAL_FOLLOW_FRIENDS', 'FOLLOWER_OF_CREATOR', 'SELF_ONLY'):
@@ -369,7 +381,7 @@ def show(q):
     return {}
 
 
-CALLS = dict(state=state, day=day, start=start, pause=pause, redo=redo, approve=approve, retry=retry, look=look, footage=footage, drop=drop, setup=setup, save=save, accounts=accounts, role=role, script=script, sample=sample, schedule=schedule, topics=topics, again=again, recall=recall, rolesDefault=roles_default, sync=sync, show=show)
+CALLS = dict(state=state, day=day, start=start, pause=pause, redo=redo, approve=approve, retry=retry, look=look, footage=footage, drop=drop, setup=setup, save=save, accounts=accounts, role=role, script=script, sample=sample, schedule=schedule, topics=topics, again=again, recall=recall, readNow=read_now, rolesDefault=roles_default, sync=sync, show=show)
 
 
 def answer(q):

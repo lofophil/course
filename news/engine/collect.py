@@ -164,17 +164,34 @@ def read_pages(day):
         lines = list(dict.fromkeys(x for l in str(d.get('text') or '').splitlines() if 12 <= len(x := l.strip()) <= 600 or 5 <= len(x) and re.search(r'[\u4e00-\u9fff]{5}', x)))
         lines = [l for l in lines if not JUNK.match(l)][:150]
         posts += [dict(platform=names.get(d.get('site'), d.get('site')), text=l[:400], heat=0, url=d.get('url')) for l in lines]
-        report.append(dict(platform=names.get(d.get('site'), d.get('site')), items=len(lines), ok=bool(lines), why='' if lines else '页面上没有可读的内容，可能需要登录', signed=True, what=d.get('what')))
+        gate = 'captcha' in str(d.get('url')).lower()  # only Phil answers such a question
+        if gate:
+            posts, lines = posts[:len(posts) - len(lines)], []
+        report.append(dict(platform=names.get(d.get('site'), d.get('site')), items=len(lines), ok=bool(lines), why='' if lines else '平台要求人工验证，请在 OmniDeck 里打开一次' if gate else '页面上没有可读的内容，可能需要登录', signed=True, what=d.get('what')))
     return posts, report
+
+
+def signed_in(day, events=()):
+    """The platforms where Phil is signed in, through OmniDeck. The day goes on without them when that fails, and says so."""
+    if not options()['omnideck']:
+        return ''
+    import omnideck
+    try:
+        rows = omnideck.read(day, events)
+    except Exception as e:
+        return str(e) or type(e).__name__
+    return '' if rows else 'OmniDeck 里没有找到登录的账号'
 
 
 def run(day, note=lambda t: None):
     cfg, end = config(), datetime.now(timezone.utc)
     start = end - timedelta(hours=cfg['window_hours'])
-    note('读取新闻媒体')
-    items, feeds = media(start, end + timedelta(minutes=30), options()['off'])
-    note('读取社交媒体的公开内容')
-    posts, places = social(cfg)
+    note('同时读取六大洲的新闻媒体和社交媒体')
+    with ThreadPoolExecutor(3) as pool:
+        papers, public, own = pool.submit(media, start, end + timedelta(minutes=30), options()['off']), pool.submit(social, cfg), pool.submit(signed_in, day)
+        (items, feeds), (posts, places), trouble = papers.result(), public.result(), own.result()
+    mine, pages = read_pages(day)
+    places = places + pages
     if len(items) < 200:
         raise ValueError(f'只读到 {len(items)} 条新闻，请检查网络后重试')
     put(day, 'items.json', items)
@@ -182,6 +199,6 @@ def run(day, note=lambda t: None):
     per = {c: sum(f['items'] > 0 for f in feeds if f['continent'] == c) for c in CONT}
     answered = {c: sum(f['ok'] for f in feeds if f['continent'] == c) for c in CONT}
     out = dict(start=start.isoformat(), end=end.isoformat(), items=len(items), outlets=sum(f['items'] > 0 for f in feeds), asked=len(feeds), answered=sum(f['ok'] for f in feeds), continents=per, continents_answered=answered,
-               low=[c for c in CONT if answered[c] < cfg['min_outlets_per_continent']], social=places, failed=[f for f in feeds if not f['ok']])
+               low=[c for c in CONT if answered[c] < cfg['min_outlets_per_continent']], social=places, omnideck=trouble, failed=[f for f in feeds if not f['ok']])
     put(day, 'collect.json', out)
-    return f'{out["outlets"]} 家媒体的 {len(items)} 条新闻，{len(posts)} 条社交媒体内容' + (f'；{"、".join(out["low"])} 读到的媒体少于 10 家' if out['low'] else '')
+    return f'{out["outlets"]} 家媒体的 {len(items)} 条新闻，{len(posts) + len(mine)} 条社交媒体内容（{len({p["platform"] for p in mine})} 个登录的平台）' + (f'；{trouble}' if trouble else '') + (f'；{"、".join(out["low"])} 读到的媒体少于 10 家' if out['low'] else '')

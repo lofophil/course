@@ -274,6 +274,10 @@ class Runner:
         return '你已确认' if load(self.day).get('topics_ok') else '不审核，直接制作'
 
     def do_measure(self, note):
+        note('在你登录的社交媒体上检索这几件大事')
+        if self.invoke is cli.invoke and (trouble := collect.signed_in(self.day, get(self.day, 'events.json')['events'])):
+            with edit(self.day) as r:
+                say(r, '登录的社交媒体：' + trouble)
         return analyse.measure(self.day, note)
 
     # ------------------------------------------------ the lines

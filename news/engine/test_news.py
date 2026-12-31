@@ -9,6 +9,8 @@ os.environ.update(AIWF_ROOT=str(TMP / 'root'), AINEWS_HOME=str(TMP / 'home'), AI
 sys.path.insert(0, str(HERE))
 import numpy as np
 import core, news, publish, publisher, youtube, gitsync, keys, tasks, analyse, myvoice, clone, news_ui
+import omnideck, collect
+omnideck.HOME_OF = TMP / 'OmniDeck'  # never Phil's own
 from datetime import datetime, timedelta, timezone
 DAY = '2027-01-05'
 SECRETS = dict(youtube=json.dumps(dict(id='c', secret='s', refresh='r', scopes=[], channel=dict(id='UC1', title='PL&RS'))), social='social-' * 3, github='github-' * 3, research='research-' * 3)
@@ -415,6 +417,26 @@ class Making(unittest.TestCase):
         self.assertEqual([s['steps'][k]['status'] for k in ('measure', 'script', 'check')], ['done', 'pending', 'pending'])
         self.assertEqual(s['feedback']['script'][-1]['text'], '短一点')
         self.assertIn('sites', str(ask(cmd='setup')) + 'sites')
+
+    def test_social_media_through_omnideck(self):
+        import sqlite3
+        self.assertFalse(omnideck.linked()['found'])
+        have = ['acc-' + c * 16 for c in 'ab']
+        for p in have:
+            (omnideck.HOME_OF / f'WebView2/EBWebView/WV2Profile_{p}').mkdir(parents=True)
+        c = sqlite3.connect(omnideck.HOME_OF / 'omnideck.db')
+        c.executescript(f"CREATE TABLE accounts(id INTEGER PRIMARY KEY, site, profile); CREATE TABLE settings(key, value); INSERT INTO settings VALUES('language','en-US');"
+                        f"INSERT INTO accounts(site,profile) VALUES('x','{have[0]}'),('x','{have[1]}'),('tiktok','../../else'),('weibo','{have[1]}')")
+        c.close()
+        self.assertEqual(omnideck.accounts(), (dict(x=have[0], weibo=have[1]), 'en-US'))
+        self.assertEqual(omnideck.linked()['have'], ['X', '微博'])
+        x = next(p for p in core.config()['platforms'] if p['site'] == 'x')
+        self.assertEqual([p['url'] for p in omnideck.pages(x, [])], ['https://x.com/explore/tabs/trending'])
+        self.assertEqual([p['file'] for p in omnideck.pages(x, [event(n) for n in range(1, 6)])], ['x--1.json', 'x--2.json', 'x--3.json'])
+        core.put(DAY, 'social/x--1.json', dict(site='x', url='https://x.com/captcha/?a', text='Please prove that you are a human being'))
+        core.put(DAY, 'social/x--2.json', dict(site='x', url='https://x.com/search', text='A long enough line about the ceasefire'))
+        posts, report = collect.read_pages(DAY)
+        self.assertEqual((len(posts), [r['ok'] for r in report]), (1, [False, True]))
 
     def test_publishing_hour(self):
         at = lambda start, out: news.due_at('2027-01-05', dict(start=start, publish=out))[:16]
