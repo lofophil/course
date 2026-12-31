@@ -6,6 +6,7 @@ Course videos made with the AI Course workflow: scripts, voices, people and pict
 
 | Course | What it teaches | Files |
 |---|---|---|
+| [From Idea to App: A Software Workflow You Can Check](https://ozatlas.github.io/courses/from-idea-to-app/) | Eight short episodes on making small software with a chat AI and checking that it works. Turn an idea into criteria that can pass or fail, write tests before you see the code, run the build yourself, and say what nobody has checked yet. No programming needed. | [`courses/from-idea-to-app/`](courses/from-idea-to-app/) |
 | [From Question to Paper: A Research Workflow You Can Check](https://ozatlas.github.io/courses/from-question-to-paper/) | Eight short episodes on using AI from a first question to a paper draft. Each step leaves a file, each number has a source, and a person makes the two key decisions. The worked example uses simulated data. | [`courses/from-question-to-paper/`](courses/from-question-to-paper/) |
 | [One Person, Two Decisions — Designing an AI Workflow](https://ozatlas.github.io/courses/designing-an-ai-workflow/) | Two short episodes for people who use chat AI but have never built a workflow. Split a project into 5–7 steps you can check, place your two decisions, write a complete AI call, and choose the right response to three common failures. No coding needed. | [`courses/designing-an-ai-workflow/`](courses/designing-an-ai-workflow/) |
 
