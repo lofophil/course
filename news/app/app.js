@@ -1,6 +1,6 @@
 'use strict';
 /* AI News. Talks to news_ui.py through the WebView2 host (one JSON request per message). */
-let D = null, page = 'home', dayId = '', X = null, S = null, conns = null, seq = 0, last = '', busy = new Set(), openEv = new Set();
+let D = null, page = 'today', dayId = '', X = null, S = null, conns = null, seq = 0, last = '', busy = new Set(), openEv = new Set();
 const pending = new Map();
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
@@ -10,7 +10,10 @@ const EXEC = {claude: 'Claude Code', codex: 'Codex'};
 const FILMS = {'full-zh': '完整版 · 中文', 'full-en': '完整版 · 英文', 'short-zh': 'Shorts · 中文', 'short-en': 'Shorts · 英文'};
 const CONT = {EU: '欧洲', AF: '非洲', AS: '亚洲', OC: '大洋洲', NA: '北美洲', SA: '南美洲'};
 const TREND = {rising: '热度上升', falling: '热度回落', steady: '热度平稳'};
-const PAGES = {home: '每一天', day: '当天详情', schedule: '每天定时', roles: '角色', settings: '声音和设置'};
+const PAGES = {today: '今天', past: '往期', schedule: '每天定时', roles: '角色', settings: '声音和账号'};
+const MENU = [['制作', ['today', 'past']], ['设置', ['schedule', 'roles', 'settings']]];
+const PHASES = [['找新闻', ['collect', 'cluster', 'select', 'topics', 'measure']], ['分析和写稿', ['analyse', 'verify', 'material', 'pick', 'script', 'proof', 'frame']], ['做视频', ['voice', 'film', 'check']], ['审片和发布', ['screen']]];
+const isDay = () => page === 'today' || page === 'day';
 const CROSSES = {off: () => '不交叉验证，只用所选平台', fix: o => `出错时由 ${o} 修改`, check: o => `完成后由 ${o} 复核`};
 const LINES = ['analyse', 'verify', 'material', 'pick', 'script', 'proof'], CELL = {pending: '', running: '进行中', done: '完成', back: '退回修改', failed: '没有完成'};
 const LENS = k => S && S.lenses[k] ? S.lenses[k].split('：')[0] : ({geopolitics: '地缘政治', economy: '经济账', history: '历史对照', security: '军事与安全', law: '法律与制度', people: '普通人的代价', technology: '技术与产业', doubt: '拆解说法'})[k] || k;
@@ -48,12 +51,12 @@ async function act(q, button) {
 }
 async function load(quiet) {
   try {
-    const at = page + dayId, d = await request({cmd: 'state'});
-    if (!dayId) dayId = d.days.length ? d.days[0].day : d.today;
+    const at = page, was = dayId, d = await request({cmd: 'state'});
+    if (page === 'today' || page === 'roles' || !dayId) dayId = d.today;
     const known = d.days.some(x => x.day === dayId);
-    const x = page === 'day' && known ? await request({cmd: 'day', day: dayId}) : null;
+    const x = (isDay() || page === 'roles') && known ? await request({cmd: 'day', day: dayId}) : null;
     const s = ['settings', 'roles', 'schedule'].includes(page) && (!quiet || !S) ? await request({cmd: 'setup'}) : S;
-    if (at !== page + dayId && at !== page) return;
+    if (at !== page || page === 'day' && was !== dayId) return;
     D = d; X = x; S = s;
   } catch (e) { return; }
   const now = JSON.stringify([D, X, ['settings', 'roles', 'schedule'].includes(page) ? S : 0], (k, v) => k === 'req' || k === 'updated' || k === 'heartbeat' ? undefined : v);
@@ -62,26 +65,37 @@ async function load(quiet) {
   last = now; render();
   document.body.dataset.ready = 'yes';
 }
-function go(p, id) { page = p; if (id) dayId = id; $('#content').scrollTop = 0; if (D && (p === 'home' || p !== 'day' && S)) render(); else $('#content').innerHTML = '<p class="muted">正在读取…</p>'; load(); }
+function go(p, id) {
+  if (p === 'home' || p === 'day' && D && (id || dayId) === D.today) p = 'today';
+  page = p;
+  if (id) dayId = id;
+  if (p === 'today' && D) dayId = D.today;
+  $('#content').scrollTop = 0;
+  if (D && (p === 'past' || !isDay() && S)) render(); else $('#content').innerHTML = '<p class="muted">正在读取…</p>';
+  return load();
+}
 
 function render() {
-  const wait = D.days.filter(x => ['WAITING', 'REVIEW'].includes(x.status)).length;
-  $('#side').innerHTML = `<div class="brand">AI News<span>每日世界大事</span></div>` + Object.entries(PAGES).map(([k, t]) => [k, t, k === 'home' ? wait : 0]).map(([k, t, n]) => `<button class="${page === k ? 'on' : ''}" data-go="${k}">${t}${n ? `<span class="count">${n}</span>` : ''}</button>`).join('') + `<div class="foot">${D.auto ? `每天 ${esc(D.auto)} 开始制作<br>${D.options.schedule.mode === 'auto' ? `${esc(D.options.schedule.publish)} 自动发布` : '发布前等你批准'}` : '没有开启每天定时'}</div>`;
+  const now = D.days.find(x => x.day === D.today), left = D.days.filter(x => x.day !== D.today && ['WAITING', 'REVIEW'].includes(x.status)).length;
+  const mark = {today: now && ['WAITING', 'REVIEW'].includes(now.status) ? '等你' : now && now.status === 'RUNNING' ? `${now.done}/${now.total}` : '', past: left || ''};
+  $('#side').innerHTML = `<div class="brand">AI News<span>每日世界大事</span></div>` + MENU.map(([g, ks]) => `<div class="group">${g}</div>` + ks.map(k => `<button class="${page === k || page === 'day' && k === 'past' ? 'on' : ''}" data-go="${k}">${PAGES[k]}${mark[k] ? `<span class="${k === 'today' && now.status === 'RUNNING' ? 'prog' : 'count'}">${mark[k]}</span>` : ''}</button>`).join('')).join('') + `<div class="foot">${D.auto ? `每天 ${esc(D.auto)} 开始制作<br>${D.options.schedule.mode === 'auto' ? `${esc(D.options.schedule.publish)} 自动发布` : '发布前等你批准'}` : '没有开启每天定时'}</div>`;
   const c = $('#content'), y = c.scrollTop;
-  $('#bar').innerHTML = `<div class="title">${page === 'day' ? esc(dayId) : PAGES[page]}</div>`;
-  c.innerHTML = {home, day, schedule, roles, settings}[page]();
+  $('#bar').innerHTML = `<div class="title">${page === 'day' ? `<a data-go="past">往期</a> › ${esc(dayId)}` : page === 'today' ? `今天 · ${esc(D.today)}` : PAGES[page]}</div>`;
+  c.innerHTML = {today: day, day, past, schedule, roles, settings}[page]();
   c.scrollTop = y;
   c.classList.remove('x');
 }
 
-function home() {
-  const t = D.days.find(x => x.day === D.today);
-  return `<div class="hero"><h1>${esc(D.today)}</h1><p>${t ? `${STATUS[t.status]}${t.now ? '：' + esc(t.now) : ''}（${t.done}/${t.total}）` : `今天还没有开始。${D.options.review_topics ? '选好大事后会先请你审核。' : '选题不审核，直接制作。'}`}</p>
-    <div class="row" style="margin-top:14px">${!t || ['STOPPED', 'BLOCKED', 'QUEUED'].includes(t.status) ? `<button class="primary" data-act="start" data-day="${esc(D.today)}">${t ? '继续制作' : '开始制作今天的新闻'}</button>` : `<button class="primary" data-go="day" data-day="${esc(t.day)}">打开今天</button>`}
-    <button data-act="readNow" data-day="${esc(D.today)}">读取社交媒体</button></div>
-    <p class="small" style="margin-top:10px">${Object.keys(D.signed).length ? '今天已读取：' + Object.entries(D.signed).map(([k, v]) => esc(k) + ' ' + esc(v)).join('，') : D.options.omnideck && D.linked.found ? '每天开始制作时，自动和六大洲的新闻媒体一起检索。' : '没有使用 OmniDeck 的登录，只读取公开内容。'}</p>
-    ${D.linked.found ? `<p class="small">使用 OmniDeck 里的登录：${D.linked.have.map(esc).join('、')}</p>${D.linked.miss.length ? `<p class="small">OmniDeck 里没有登录：${D.linked.miss.map(esc).join('、')}。在 OmniDeck 里添加并登录后会自动包括${D.linked.miss.includes('Reddit') ? '；Reddit 目前读公开内容' : ''}。</p>` : ''}` : '<p class="small">没有找到 OmniDeck 的账号。</p>'}</div>
-  <div class="card list" style="padding:0">${D.days.map(x => `<div class="item" data-go="day" data-day="${esc(x.day)}"><b>${esc(x.day)}</b><div>${esc(x.title || x.events.slice(0, 3).join('；') || x.now || '')}${x.held && x.status === 'WAITING' ? `<div class="small" style="color:var(--warn)">没有自动发布：${esc(x.held)}</div>` : ''}${x.error && x.status !== 'PUBLISHED' ? `<div class="small" style="color:var(--bad)">${esc(x.error)}</div>` : ''}</div><span class="st ${x.status}">${STATUS[x.status]}</span></div>`).join('') || '<p class="empty">还没有记录</p>'}</div>`;
+function fresh() {   // today, before anything was started
+  return `<div class="hero"><h1>${esc(D.today)}</h1><p>今天还没有开始。${D.auto ? `每天 ${esc(D.auto)} 自动开始。` : ''}${D.options.review_topics ? '选好大事后会先请你审核。' : '选题不审核，直接制作。'}</p>
+    <div class="row" style="margin-top:14px"><button class="primary" data-act="start" data-day="${esc(D.today)}">开始制作今天的新闻</button></div></div>${media()}`;
+}
+function media() {
+  return `<h2>社交媒体</h2><div class="card">${D.options.omnideck && D.linked.found ? `<p>使用 OmniDeck 里的登录：${D.linked.have.map(esc).join('、')}</p>${D.linked.miss.length ? `<p class="small muted">OmniDeck 里没有登录：${D.linked.miss.map(esc).join('、')}。在 OmniDeck 里添加并登录后会自动包括${D.linked.miss.includes('Reddit') ? '；Reddit 目前读公开内容' : ''}。</p>` : ''}` : '<p>没有使用 OmniDeck 的登录，只读取公开内容。</p>'}</div>`;
+}
+function past() {
+  const rows = D.days.filter(x => x.day !== D.today);
+  return `<div class="card list" style="padding:0">${rows.map(x => `<div class="item" data-go="day" data-day="${esc(x.day)}"><b>${esc(x.day)}</b><div>${esc(x.title || x.events.slice(0, 3).join('；') || x.now || '')}${x.held && x.status === 'WAITING' ? `<div class="small" style="color:var(--warn)">没有自动发布：${esc(x.held)}</div>` : ''}${x.error && x.status !== 'PUBLISHED' ? `<div class="small" style="color:var(--bad)">${esc(x.error)}</div>` : ''}</div><span class="st ${x.status}">${STATUS[x.status]}</span></div>`).join('') || '<p class="empty">还没有往期</p>'}</div>`;
 }
 
 const both = (rows, k = 'zh') => `<ul>${rows.map(x => `<li>${esc(x[k])}${x.status && x.status !== 'confirmed' ? ` <span class="tag">${x.status === 'single' ? '单一来源' : '有争议'}</span>` : ''}${(x.sources || []).map((u, n) => ` <a data-url="${esc(u)}">[${n + 1}]</a>`).join('')}</li>`).join('')}</ul>`;
@@ -120,15 +134,39 @@ function review() {
     <div class="row" style="margin-top:10px"><button class="primary" data-act="topics">确认，开始制作</button></div>
     <label>想换选题就写明要求</label><textarea id="againNote" style="min-height:60px" placeholder="例如：加入某某国家的选举；不要体育"></textarea><button data-act="again" style="margin-top:8px">按要求重新选</button></div>`;
 }
+function who(k) {
+  const p = (X.people || {})[k];
+  if (!p) return '';
+  if (!p.id) return `<em>${esc(k === 'voice' ? '程序 · 你的声音' : p.name)}</em>`;
+  return `<em class="role" data-role-go="${p.id}" title="${esc(`${EXEC[p.platform]} · ${p.model || '最强模型'}，点一下看角色设置`)}">${p.id} ${esc(p.name)}</em>`;
+}
+function step(k) {
+  const s = X.steps[k];
+  return `<div class="sp ${s.status}" data-step="${k}" title="${esc(s.summary || '')}"><b>${esc(X.titles[k])}</b>${who(k)}<span>${esc(s.status === 'running' ? s.doing || '进行中' : s.summary || {pending: '未开始', failed: '没有完成', done: '完成'}[s.status])}</span></div>`;
+}
+function release() {
+  const p = X.publish, st = p ? Object.values(p.state) : [], ok = st.filter(x => x === 'ONLINE').length, auto = p ? p.by === 'auto' : X.auto && D.options.schedule.mode === 'auto' && D.options.schedule.on;
+  return `<div class="sp ${p ? st.includes('FAILED') ? 'failed' : ok === st.length ? 'done' : 'running' : 'pending'}"><b>发布</b><em>${auto ? '程序 · 自动' : '你批准'}</em><span>${p ? `${ok}/${st.length} 个渠道已上线` : X.status === 'WAITING' ? '等你决定' : X.held ? '等你决定' : '未开始'}</span></div>`;
+}
+const mins = t => { const n = t ? Math.max(0, Math.round((Date.now() - new Date(t)) / 60000)) : -1; return n < 0 ? '' : n < 1 ? '刚开始' : `${n} 分钟`; };
+function working() {
+  if (!['RUNNING', 'PAUSED'].includes(X.status) || !X.people) return '';
+  const names = Object.fromEntries(X.events.map(e => [e.id, e.title.zh])), rows = [];
+  for (const k of X.order) {
+    const cells = LINES.concat('frame').includes(k) ? Object.entries(X.lines || {}).filter(([, r]) => (r[k] || {}).status === 'running').map(([id, r]) => [names[id] || '全片', mins(r[k].since)]) : X.steps[k].status === 'running' ? [[X.steps[k].doing || '进行中', mins(X.steps[k].started)]] : [];
+    if (cells.length) rows.push(`<div class="wk">${who(k)}<b>${esc(X.titles[k])}${cells.length > 1 ? ` · ${cells.length} 件同时` : ''}</b><div>${cells.map(([n, t]) => `<span>${esc(n)}${t ? `<i>${t}</i>` : ''}</span>`).join('')}</div></div>`);
+  }
+  return rows.length ? `<div class="works"><h3>正在工作的角色</h3>${rows.join('')}</div>` : '';
+}
 function day() {
-  if (!X) return `<div class="card"><p>${esc(dayId)} 还没有记录。</p></div>`;
+  if (!X || X.day !== dayId) return page === 'today' && !D.days.some(x => x.day === D.today) ? fresh() : `<div class="card"><p>${esc(dayId)} 还没有记录。</p></div>`;
   const live = ['RUNNING', 'PAUSED', 'QUEUED', 'REVIEW'].includes(X.status), done = X.status === 'WAITING', src = n => `../days/${X.day}/video/${n}`;
-  const steps = X.order.map(k => { const s = X.steps[k]; return `<div class="sp ${s.status}" title="${esc(s.summary || '')}"><b>${esc(X.titles[k])}</b><span>${esc(s.status === 'running' ? s.doing || '进行中' : s.summary || {pending: '未开始', failed: '没有完成', done: '完成'}[s.status])}</span></div>`; }).join('');
+  const steps = PHASES.map(([t, ks], n) => { const mine = ks.filter(k => X.order.includes(k)); return mine.length ? `<div class="phase">${n + 1}　${t}${n === 1 && X.lines && Object.keys(X.lines).length ? '<span>各件大事同时进行</span>' : ''}</div><div class="steps">${mine.map(step).join('')}${n === 3 ? release() : ''}</div>` : ''; }).join('');
   const v = X.videos && Object.entries(FILMS).map(([k, t]) => { const x = X.videos[k], [kind, lang] = k.split('-'); return [kind, `<div><h3>${t} <span class="muted small">${Math.floor(x.seconds / 60)}:${String(Math.floor(x.seconds % 60)).padStart(2, '0')}</span></h3><video controls preload="metadata" src="${src(k)}.mp4#t=1"></video><p class="small">${esc(X.posts[kind][lang].title)}</p></div>`]; });
   const p = X.publish;
   return `<div class="card"><div class="row spread"><div class="row"><span class="st ${X.status}">${STATUS[X.status]}</span><span class="muted small">AI 工作 ${X.usage.calls} 次，${Math.round(X.usage.seconds / 60)} 分钟</span></div><div class="row">
       ${live ? '<button data-act="pause">暂停</button>' : ''}${['STOPPED', 'BLOCKED'].includes(X.status) ? '<button class="primary" data-act="start">继续</button>' : ''}<button data-act="folder">打开文件夹</button></div></div>
-      ${X.error && !p ? `<p style="color:var(--bad)">${esc(X.error)}</p>` : ''}${X.resume_at ? `<p class="small">${esc(X.resume_at.slice(5, 16).replace('T', ' '))} 自动继续</p>` : ''}<div class="steps" style="margin-top:12px">${steps}</div>${board()}</div>${review()}
+      ${X.error && !p ? `<p style="color:var(--bad)">${esc(X.error)}</p>` : ''}${X.resume_at ? `<p class="small">${esc(X.resume_at.slice(5, 16).replace('T', ' '))} 自动继续</p>` : ''}${working()}${steps}${board()}</div>${review()}
     ${v ? `<h2>视频</h2><div class="card"><div class="films">${v.filter(x => x[0] === 'full').map(x => x[1]).join('')}</div><div class="shorts" style="margin-top:16px">${v.filter(x => x[0] === 'short').map(x => x[1]).join('')}</div>
       <p class="small muted">配音：${['zh', 'en'].map(l => `${l === 'zh' ? '中文' : '英文'}用${(X.voice || {})[l] === 'mine' ? '你的声音' : '通用声音'}`).join('，')}</p>${X.unsure.length ? `<details><summary class="small">有 ${X.unsure.length} 句配音，机器听到的和原文不同，请留意（多半是人名、地名）</summary>${X.unsure.map(u => `<div class="issue">原文：${esc(u.text)}<br>听到：${esc(u.heard)}</div>`).join('')}</details>` : ''}</div>` : ''}
     ${X.open_issues.length && done ? `<h2>核查员留下的意见</h2><div class="card">${X.open_issues.map(i => `<div class="issue ${esc(i.severity)}">${esc(i.detail)}</div>`).join('')}</div>` : ''}
@@ -158,13 +196,29 @@ function schedule() {
       <button class="primary" data-act="planOn" style="margin-top:10px">${on ? '保存' : '开启每天定时'}</button></div>
     <h2>选题审核</h2><div class="card"><label class="inline"><input type="checkbox" data-save="review_topics" ${S.options.review_topics ? 'checked' : ''}>选好大事后，先给我审核再制作</label><p class="small muted">${S.options.review_topics ? '开启时，每天会停在这一步，等你确认才继续。想让自动发布全程无人值守，请关闭。' : '不审核，选好后直接制作。'}</p></div>`;
 }
+function today(r) {   // what a role has done today: [state, words]
+  const x = X && X.day === D.today ? X : null, steps = (r.steps || []).map(s => s[0]);
+  if (!x || !x.steps) return ['', '还没有开始'];
+  const back = (...ks) => Object.entries(x.rounds || {}).filter(([k]) => ks.some(p => k.startsWith(p))).reduce((n, [, v]) => n + v, 0);
+  const parts = [], on = steps.some(k => x.steps[k] && (x.steps[k].status === 'running' && !LINES.concat('frame').includes(k) || Object.values(x.lines || {}).some(l => (l[k] || {}).status === 'running')));
+  for (const k of steps) {
+    const s = x.steps[k]; if (!s) continue;
+    const n = Object.entries(x.lines || {}).filter(([id, l]) => id !== 'all' && (l[k] || {}).status === 'done').length;
+    parts.push((steps.length > 1 ? x.titles[k] + ' ' : '') + (LINES.includes(k) ? `完成 ${n}/${x.events.length || '?'} 件` : {pending: '等待', running: '进行中', done: '完成', failed: '没有完成'}[s.status]));
+  }
+  const times = {N2: back('verify:'), N3: back('verify:', 'proof:'), N5: back('proof:e'), N6: back('proof:all'), N7: back('screen:')}[r.id] || 0;
+  if (times) parts.push(['N3', 'N7'].includes(r.id) ? `退回 ${times} 次` : `被退回 ${times} 次`);
+  return [on && x.status === 'RUNNING' ? '正在工作' : steps.every(k => (x.steps[k] || {}).status === 'done') ? '已完成' : '等待', parts.join('，')];
+}
 function roles() {
   if (!S) return '';
   const opt = (v, t, now) => `<option value="${esc(v)}" ${v === now ? 'selected' : ''}>${esc(t)}</option>`, changed = S.roles.filter(r => r.pick || r.cross).length;
   return `<div class="row spread"><p class="small muted">默认全部用 Claude Code 最强模型，不交叉验证。每件大事各走一条线，同时制作；“最强”会自动换成最新模型。</p>${changed ? `<button data-act="rolesDefault">全部恢复默认（已改 ${changed} 个）</button>` : ''}</div>
     <div class="card" style="margin-top:10px"><label style="margin-top:0">评论视角</label><select data-save="lens"><option value="auto">自动：每件大事选最能解释它的视角</option>${Object.entries(S.lenses).map(([k, t]) => opt(k, t, S.options.lens)).join('')}</select></div>
     <div class="grid g3" style="margin-top:12px;align-items:start">${S.roles.map(r => { const own = (r.pick || r.executor).split(':')[0], other = EXEC[own === 'claude' ? 'codex' : 'claude'];
-    return `<div class="card role-card"><h3>${r.id} ${esc(r.name)}</h3><p class="small muted">${esc(r.mission)}</p>
+    const [state, text] = today(r);
+    return `<div class="card role-card" id="role-${r.id}"><div class="row spread"><h3>${r.id} ${esc(r.name)}</h3>${state ? `<span class="st ${state === '正在工作' ? 'RUNNING' : state === '已完成' ? 'PUBLISHED' : ''}">${state}</span>` : ''}</div><p class="small muted">${esc(r.mission)}</p>
+      <p class="small">负责步骤：${(r.steps || []).map(([k, t]) => `<a data-go="today" data-to="${k}">${esc(t)}</a>`).join('、')}</p><p class="small">今天：${text}</p>
       <label>平台和模型</label><select data-role="${r.id}" data-pick="pick">${opt('', `默认：${EXEC[r.executor]} 最强模型`, r.pick)}${S.models.map(m => opt(m.value, `${EXEC[m.platform]} · ${m.label}`, r.pick)).join('')}</select>
       <label>交叉验证</label><select data-role="${r.id}" data-pick="cross">${opt('', '默认：' + CROSSES[r.usual](other), r.cross)}${Object.entries(CROSSES).map(([k, f]) => opt(k, f(other), r.cross)).join('')}</select>
       <details><summary>职责、禁止事项与我的长期要求${r.note ? '（已填写）' : ''}</summary>${r.duties.map(x => `<p class="small">· ${esc(x)}</p>`).join('')}<p class="small"><b>禁止</b></p>${r.forbidden.map(x => `<p class="small">· ${esc(x)}</p>`).join('')}
@@ -183,7 +237,7 @@ function settings() {
       <div class="row" style="margin-top:8px"><button data-act="accounts">读取账号</button>${conns ? `<span class="small">${conns.youtube.ok ? 'YouTube 频道：' + esc(conns.youtube.channel) : esc(conns.youtube.error || '')}　${conns.social.ok ? `Socialync 今天还能发 ${esc(conns.social.remaining ?? '')} 条` : esc(conns.social.error || '')}</span>` : ''}</div>
       <div class="grid g2"><div><label>Socialync 资料组（TikTok、Instagram、Facebook、X）</label><select id="profile">${prof.length ? `<option value="">不使用</option>` + prof.map(p => `<option value="${esc(p.id)}" ${p.id === o.profile ? 'selected' : ''}>${esc(p.name || p.id)}（${Object.keys(p.accounts).join('、') || '没有连接平台'}）</option>`).join('') : `<option>${o.profile ? '已选择：' + esc(Object.keys(o.accounts).join('、')) : '先点「读取账号」'}</option>`}</select></div>
       <div><label>TikTok 谁可以看</label><select data-save="tiktok_privacy">${[['PUBLIC_TO_EVERYONE', '所有人'], ['MUTUAL_FOLLOW_FRIENDS', '互相关注的朋友'], ['FOLLOWER_OF_CREATOR', '关注者'], ['SELF_ONLY', '只有自己']].map(([k, t]) => `<option value="${k}" ${o.tiktok_privacy === k ? 'selected' : ''}>${t}</option>`).join('')}</select></div></div></div>
-    <h2>社交媒体</h2><div class="card"><label class="inline"><input type="checkbox" data-save="omnideck" ${o.omnideck ? 'checked' : ''}>每天自动使用 OmniDeck 里的登录读取社交媒体</label><p class="small muted">只打开热点页和当天大事的搜索页，不发帖、不点赞、不关注，也不读取或复制密码和 cookie。OmniDeck 开着或关着都可以。平台可能限制自动读取，每个平台每天只读约 4 页。</p><button data-act="reader">改用单独的窗口登录其他平台</button></div>
+    <h2>社交媒体</h2><div class="card"><label class="inline"><input type="checkbox" data-save="omnideck" ${o.omnideck ? 'checked' : ''}>每天自动使用 OmniDeck 里的登录读取社交媒体</label><p class="small muted">只打开热点页和当天大事的搜索页，不发帖、不点赞、不关注，也不读取或复制密码和 cookie。OmniDeck 开着或关着都可以。平台可能限制自动读取，每个平台每天只读约 4 页。</p><div class="row"><button data-act="readNow" data-day="${esc(D.today)}">现在读取一次</button><button data-act="reader">改用单独的窗口登录其他平台</button></div></div>
     <h2>代码同步</h2><div class="card"><p>每天制作结束后，程序、配置和说明同步到 GitHub 的 ${esc(S.publishing.repo)}/${esc(S.publishing.repo_folder)}。已经发布的日子，还上传当天的分析、统计数字、脚本和来源（days/日期/）。录音、视频、下载的素材、运行记录和密钥不上传。</p><label class="inline"><input type="checkbox" data-save="repo_sync" ${o.repo_sync ? 'checked' : ''}>每天自动同步</label> <button data-act="sync">现在同步</button>${S.sync ? `<p class="small ${S.sync.error ? '' : 'muted'}">${S.sync.error ? '没有成功：' + esc(S.sync.error) : `上次同步 ${esc(String(S.sync.last_ok).slice(0, 16).replace('T', ' '))}，共 ${S.sync.files} 个文件 <a data-url="${esc(S.sync.url)}">打开</a>`}</p>` : ''}</div>
     <h2>新闻媒体</h2><div class="card"><p>${Object.entries(S.outlets).map(([k, n]) => `${CONT[k]} ${n} 家`).join('，')}</p><p class="small muted">名单在 config/sources.json。</p></div>`;
 }
@@ -197,10 +251,11 @@ document.addEventListener('change', e => {
   else if (t.id === 'profile' && conns) { const p = (conns.social.profiles || []).find(x => x.id === t.value); act({cmd: 'save', profile: t.value, accounts: p ? Object.fromEntries(Object.entries(p.accounts).filter(([, a]) => a.ok).map(([k, a]) => [k, a.id])) : {}}); }
 });
 document.addEventListener('click', async e => {
-  const t = e.target.closest('[data-go],[data-act],[data-url]');
+  const t = e.target.closest('[data-role-go],[data-go],[data-act],[data-url]');
   if (!t) return;
   if (t.dataset.url) return void request({cmd: 'show', what: 'url', url: t.dataset.url}).catch(() => 0);
-  if (t.dataset.go) return go(t.dataset.go, t.dataset.day);
+  if (t.dataset.roleGo) { await go('roles'); return show('#role-' + t.dataset.roleGo); }
+  if (t.dataset.go) { await go(t.dataset.go, t.dataset.day); if (t.dataset.to) show(`[data-step="${t.dataset.to}"]`); return; }
   const a = t.dataset.act, d = t.dataset.day || dayId;
   if (a === 'start') { const r = await act({cmd: 'start', day: d}, t); if (r) go('day', r.day); }
   else if (a === 'reader') {
@@ -236,6 +291,7 @@ document.addEventListener('click', async e => {
   else if (a === 'accounts') { t.disabled = true; t.textContent = '请稍等…'; try { conns = await request({cmd: 'accounts'}); } catch (x) { /* shown */ } render(); }
   else if (a === 'note') act({cmd: 'role', role: t.dataset.role, note: $(`textarea[data-note="${t.dataset.role}"]`).value}, t);
 });
+function show(q) { const x = $(q); if (x) { x.scrollIntoView({block: 'center'}); x.classList.add('flash'); setTimeout(() => x.classList.remove('flash'), 1800); } }
 function twice(t, text) {
   const old = t.textContent;
   t.dataset.sure = 1; t.textContent = text;
@@ -244,7 +300,7 @@ function twice(t, text) {
 function selfTest() {
   const bad = [];
   if (!D) bad.push('no state');
-  if (page === 'day' && (!X || $$('.sp').length !== X.order.length)) bad.push('day');
+  if (isDay() && X && $$('.sp[data-step]').length !== X.order.length) bad.push('day');
   const v = $$('video').map(x => [x.readyState, Math.round(x.duration), x.videoWidth]);
   const wide = $('#content').scrollWidth > $('#content').clientWidth + 2;
   if (wide) bad.push('too wide');

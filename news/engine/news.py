@@ -113,7 +113,7 @@ class Runner:
         """Where an event stands in the lines, for the window; the step is done when all of them are."""
         with edit(self.day) as r:
             row = r['lines'].setdefault(key, {})
-            row[step] = dict(status=state, **(dict(text=str(text)[:300]) if text else {}))
+            row[step] = dict(status=state, **(dict(text=str(text)[:300]) if text else {}), **(dict(since=now()) if state == 'running' else {}))
             names = self.keys(step)
             done, x = sum((r['lines'].get(k, {}).get(step) or {}).get('status') == 'done' for k in names), r['steps'][step]
             if done == len(names):
@@ -600,8 +600,16 @@ def tidy():
 
 
 if __name__ == '__main__':
-    sys.stdout.reconfigure(encoding='utf-8')
     cmd, day = (sys.argv + ['', ''])[1:3]
+    if sys.stdout is None or sys.stderr is None:  # started by Windows without a window: there is nowhere to print, so it goes to a file
+        p = HOME / 'logs/schedule.log'
+        p.parent.mkdir(exist_ok=True)
+        if p.is_file() and p.stat().st_size > 1_000_000:
+            p.unlink()
+        sys.stdout = sys.stderr = open(p, 'a', encoding='utf-8', buffering=1)
+        print(now(), cmd, day)
+    else:
+        sys.stdout.reconfigure(encoding='utf-8')
     if cmd in ('run', 'daily', 'publish', 'due'):  # the computer does not go to sleep over it
         import ctypes
         ctypes.windll.kernel32.SetThreadExecutionState(0x80000001)

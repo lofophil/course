@@ -1,7 +1,7 @@
 {
  "schema": "ai-news/1",
  "name": "AI News",
- "version": "1.1.0",
+ "version": "1.1.1",
  "file": "10_AI_News/config/news.json",
  "every_day": {"since": "2027-01-01", "rule": "每天同时检索六大洲的新闻媒体和 Phil 在 OmniDeck 里登录的全部社交媒体，再用两边的内容选大事、做新闻。", "continents": ["EU", "AF", "AS", "OC", "NA", "SA"], "social_media": "omnideck"},
  "own_voice_only": true,

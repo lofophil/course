@@ -421,6 +421,29 @@ class Making(unittest.TestCase):
         self.assertIn('P（往事）', wrong(lambda b: [x.update(rests_on=['F1']) for x in b['view']['reasoning']]))
         self.assertIn('forecasts 第 2 条的 from', wrong(lambda b: b['forecasts'][1].update({'from': ['S7']})))
 
+    def test_the_window_says_who_does_what(self):
+        make_day()
+        with core.edit(DAY) as r:
+            r['lines'] = dict(e1=dict(analyse=dict(status='running'), verify=dict(status='done')))
+        p = core.folder(DAY) / 'logs/analyse-e1.1.prompt.md'
+        p.parent.mkdir(exist_ok=True)
+        p.write_text('x')
+        x = news_ui.answer(dict(cmd='day', day=DAY, req=1))
+        self.assertEqual(set(x['people']), {s[0] for s in news.STEPS})
+        self.assertEqual((x['people']['analyse']['id'], x['people']['topics']['name'], x['people']['voice']['name']), ('N2', '你', '程序'))
+        self.assertTrue(x['lines']['e1']['analyse']['since'])
+        self.assertNotIn('since', x['lines']['e1']['verify'])
+        roles = news_ui.answer(dict(cmd='setup', req=1))['roles']
+        self.assertEqual([k for k, _ in next(r for r in roles if r['id'] == 'N3')['steps']], ['verify', 'proof'])
+
+    def test_started_by_windows_without_a_window(self):
+        import subprocess
+        w = Path(sys.executable).with_name('pythonw.exe')
+        for cmd in ('status', 'due'):
+            r = subprocess.Popen([str(w), '-I', '-B', '-X', 'utf8', str(core.HERE / 'news.py'), cmd], creationflags=0x00000008, close_fds=True, env=dict(os.environ, AINEWS_HOME=str(core.HOME)))
+            self.assertEqual(r.wait(50), 0, (core.HOME / 'logs/schedule.log').read_text('utf-8') if (core.HOME / 'logs/schedule.log').is_file() else 'no log')
+        self.assertIn(' due', (core.HOME / 'logs/schedule.log').read_text('utf-8'))
+
     def test_only_the_voice_of_phil(self):
         import film
         make_day()
