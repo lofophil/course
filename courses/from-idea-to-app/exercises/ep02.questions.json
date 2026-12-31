@@ -1,0 +1,35 @@
+{"questions": [
+  {"id": "Q1", "objective": "O4", "type": "choice",
+   "question": "Which sentence is an acceptance criterion?",
+   "options": [
+     "A The tool handles large files well and never keeps the user waiting.",
+     "B Given a file with one missing date, when you open it, that date is listed.",
+     "C When you open a file, the tool responds in a friendly and helpful way.",
+     "D The tool is stable, even when the file has mistakes in it."
+   ]},
+  {"id": "Q2", "objective": "O4", "type": "short",
+   "question": "A friend's plan says: \"The photo app must save pictures fast.\" Rewrite this wish as one acceptance criterion. You may choose your own example values. Label the condition, the action and the result."},
+  {"id": "Q3", "objective": "O4", "type": "true-false",
+   "question": "Ethan removed \"fast\" from the plan, so he can now tell people that the tool is fast.",
+   "options": ["A True", "B False"]},
+  {"id": "Q4", "objective": "O5", "type": "blank",
+   "question": "Complete the link for this criterion: \"Every date that appears more than once is listed, with all its line numbers.\" Feature number: ____  Criterion number: ____"},
+  {"id": "Q5", "objective": "O5", "type": "choice",
+   "question": "In the plan for Station Log Checker, which two criteria need a person as well as an automatic check?",
+   "options": [
+     "A AC2 (missing dates) and AC3 (repeated dates)",
+     "B AC4 (temperatures outside the limits) and AC5 (different units)",
+     "C AC6 (the report equals the list) and AC9 (the tool starts in an empty folder)",
+     "D AC7 (the original file is unchanged) and AC8 (a message for a bad file)"
+   ]},
+  {"id": "Q6", "objective": "O6", "type": "short",
+   "question": "Write the two open decisions in the plan for Station Log Checker. Give two options for each."},
+  {"id": "Q7", "objective": "O6", "type": "choice",
+   "question": "The plan does not say which temperature limits to use. What should happen next?",
+   "options": [
+     "A The AI chooses sensible limits and continues.",
+     "B The criterion about temperatures is removed.",
+     "C The limits are chosen after the software is finished.",
+     "D The question goes into the plan with options, and a person chooses."
+   ]}
+]}

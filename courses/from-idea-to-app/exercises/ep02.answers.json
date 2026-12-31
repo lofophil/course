@@ -1,0 +1,46 @@
+{
+ "answers": [
+  {
+   "id": "Q1",
+   "answer": "B",
+   "why": "It has a condition (a file with one missing date), an action (you open it) and a result that can pass or fail (that date is listed). Words such as \"well\", \"friendly\" and \"stable\" let two people reach different verdicts.",
+   "shot": "s10"
+  },
+  {
+   "id": "Q2",
+   "answer": "Example: Condition: given a photo of 5 MB. Action: when you press Save. Result: the message \"Saved\" appears within 2 seconds. Other values are fine if the sentence has all three parts and the result has a number.",
+   "why": "\"Fast\" needs a number, and the condition must say how big the file is. Then anyone can time it and reach the same verdict. The values here are only an example.",
+   "shot": "s12"
+  },
+  {
+   "id": "Q3",
+   "answer": "B False",
+   "why": "Dropping a criterion means that nobody checks it. The speed was never measured, so there is no evidence for the word \"fast\".",
+   "shot": "s14"
+  },
+  {
+   "id": "Q4",
+   "answer": "F2, AC3",
+   "why": "F2 is the feature that finds missing and repeated dates. AC3 is its criterion for repeated dates. The numbers link the criterion to the feature it serves.",
+   "shot": "s18"
+  },
+  {
+   "id": "Q5",
+   "answer": "C",
+   "why": "For AC6, a person opens the report in their own spreadsheet program. For AC9, a person starts the tool on their own computer. The other seven criteria are planned with automatic checks only.",
+   "shot": "s20"
+  },
+  {
+   "id": "Q6",
+   "answer": "D1, temperature limits: −10 to 45 °C, or limits you set for your own station. D2, main unit of a mixed file: the unit most lines use, or always Celsius.",
+   "why": "Both choices change what the tool reports as a problem. The AI can suggest options, but the person who has to trust the answer decides.",
+   "shot": "s25"
+  },
+  {
+   "id": "Q7",
+   "answer": "D",
+   "why": "If the plan leaves the limits open, the AI has to guess, and you might never notice. Writing the question down with options makes the choice visible.",
+   "shot": "s26"
+  }
+ ]
+}

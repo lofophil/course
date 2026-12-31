@@ -1,0 +1,66 @@
+{
+  "id": "ep05",
+  "title": "Reproduce It, Then Fix It",
+  "lexicon": {"AI": "A I", "T3": "T three", "OmniDeck": "Omni Deck", "OmniDeck.Tests": "Omni Deck dot Tests", "build.json": "build dot jason"},
+  "chapters": [
+    {
+      "title": "A Warm Day Gets Flagged",
+      "shots": [
+        {"id": "s01", "kind": "talk", "who": "ethan", "set": "lab", "say": ["The code is here, and it works!", "It found seven impossible temperatures."], "show": "Ethan 在实验室长桌旁，近景，兴奋地报喜，看向画面右侧外的 Claire"},
+        {"id": "s02", "kind": "talk", "who": "claire", "set": "lab", "say": ["Seven? Read me one of them."], "show": "Claire 近景，眉毛微抬，语气轻松，看向画面左侧外的 Ethan"},
+        {"id": "s03", "kind": "talk", "who": "ethan", "set": "lab", "say": ["Line 35: 77 degrees Fahrenheit.", {"pause": 0.6}, "That's just a nice warm day."], "show": "Ethan 近景，第一句自信，停顿时愣住，第二句声音放低"},
+        {"id": "s04", "kind": "talk", "who": "claire", "set": "lab", "say": ["So the tool is wrong.", "I don't think it's the weather."], "show": "Claire 近景，忍住笑，看向画面左侧外"},
+        {"id": "s05", "kind": "talk", "who": "claire", "set": "lab", "say": ["Ethan's tool checks a station's daily temperature log.", "An AI writes the code, and we check what it really does."], "show": "Claire 在实验室，中近景，正对镜头，向观众说明这个工具做什么"}
+      ]
+    },
+    {
+      "title": "One Task at a Time",
+      "shots": [
+        {"id": "s06", "kind": "talk", "who": "claire", "set": "lab", "say": ["Did you ask for all the code in one message?"], "show": "Claire 中景，双手自然放在桌边，真的想知道"},
+        {"id": "s07", "kind": "talk", "who": "ethan", "set": "lab", "say": ["No, one task at a time, from our task list."], "show": "Ethan 近景，有点得意，看向画面右侧外的 Claire"},
+        {"id": "s08", "kind": "board", "who": "ethan", "say": ["This is T3, the temperature range.", "I also want a unit test: a small program that checks one small piece of code.", "Run it, show me the output, and stop."], "show": "左侧窄栏为任务清单 T1 到 T7，右侧为给 AI 的指令。第 1 句：目标框锁定 T3 和它旁边的功能编号 F3，右侧出现指令第 1、2 行。第 2 句：出现 Write a unit test for it.。第 3 句：最后两行依次出现", "text": ["Task list", "T1", "T2", "T3", "F3", "T4", "T5", "T6", "T7", "Message to the AI", "Do task T3 only: the temperature range.", "Limits: −10 to 45 °C, after conversion to °C.", "Write a unit test for it.", "Run the tests. Show the complete output.", "Stop and wait for me.", "Fig. 5-1  Teaching example"]},
+        {"id": "s09", "kind": "talk", "who": "claire", "set": "lab", "say": ["Good. Should that chat see our test cases from last time?"], "show": "Claire 近景，像在核对一件要紧的事，看向画面左侧外"},
+        {"id": "s10", "kind": "talk", "who": "ethan", "set": "lab", "say": ["No, only the plan, the design and our decisions.", "Anyway, all ten unit tests passed!"], "show": "Ethan 近景，第一句肯定，第二句有点不服气"},
+        {"id": "s11", "kind": "talk", "who": "claire", "set": "lab", "say": ["A test only answers the question you ask.", "Did any of them ask if 77 Fahrenheit is in range?"], "show": "Claire 近景，放慢语速，温和地反问"}
+      ]
+    },
+    {
+      "title": "Make It Fail First",
+      "shots": [
+        {"id": "s12", "kind": "talk", "who": "ethan", "set": "hall", "say": ["No. Okay, I'll just tell the AI to fix it."], "show": "观测大厅，Ethan 中景站在白色控制台前，急着动手，看向画面右侧外"},
+        {"id": "s13", "kind": "talk", "who": "claire", "set": "hall", "say": ["Not yet. How would you know it's fixed?", "First, reproduce it: make it fail again, on purpose."], "show": "Claire 近景，背后是柔和的蓝色地球，抬起一只手轻轻示意先停"},
+        {"id": "s14", "kind": "board", "who": "ethan", "say": ["So we add one test, and we don't touch the code.", "Input: 77 Fahrenheit. Expected: in range.", "Eleven tests ran, and the new one failed.", {"pause": 0.5}], "show": "左侧测试卡，右侧程序输出。第 1 句：测试名称出现，旁边标验收标准编号 AC4 和 Code: unchanged。第 2 句：Input 和 Expected 两行依次出现。第 3 句：右侧出现两行真实输出，下方出现 fail 状态（不通过的颜色和图标）。停顿时：目标框锁定 FAILED (failures=1)", "text": ["New unit test", "test_77_f_is_in_range", "AC4", "Input: 77.0 F", "Expected: in range", "Code: unchanged", "Output", "Ran 11 tests", "FAILED (failures=1)", "fail", "Fig. 5-2  Teaching example. This early error was left in on purpose"]},
+        {"id": "s15", "kind": "talk", "who": "ethan", "set": "hall", "say": ["Or we change the expected result.", "One small edit, and every test passes!"], "show": "Ethan 近景，灵机一动，半开玩笑半当真"},
+        {"id": "s16", "kind": "talk", "who": "claire", "set": "hall", "say": ["And the tool still calls a nice warm day impossible."], "show": "Claire 近景，平静地看着他，等他自己反应过来"},
+        {"id": "s17", "kind": "talk", "who": "ethan", "set": "hall", "say": [{"pause": 0.4}, "Right. I'd be hiding the bug, not fixing it."], "show": "Ethan 近景，先停一下，笑容收住，点头承认"},
+        {"id": "s18", "kind": "talk", "who": "claire", "set": "hall", "say": ["Good. Now find the cause.", "What unit are our limits in?"], "show": "Claire 近景，赞许地点头，然后把问题抛回给他"},
+        {"id": "s19", "kind": "talk", "who": "ethan", "set": "hall", "say": ["Celsius. And the code never converted the 77!"], "show": "Ethan 近景，眼睛一亮，自己想通了"},
+        {"id": "s20", "kind": "board", "who": "claire", "say": ["It compared 77 with our upper limit, 45.", "But 77 Fahrenheit is 25 Celsius, well inside the limits."], "show": "一条横向摄氏温度刻度线，−10 到 45 的允许区间一开始就高亮。第 1 句：标记 77 落在区间右侧之外，标 What the code saw。第 2 句：出现换算式，标记移到区间内的 25", "text": ["Limits: −10 to 45 °C", "−10", "45", "77", "What the code saw", "25", "(77 − 32) × 5/9 = 25", "77 °F = 25 °C", "Fig. 5-3  Teaching example"]},
+        {"id": "s21", "kind": "board", "who": "ethan", "say": ["So we convert to Celsius first, and then compare.", "Same test, same expected result, and now all eleven pass.", {"pause": 0.5}], "show": "上半部分是代码对照，下半部分是输出。第 1 句：Before 一行出现，随后 After 一行出现，目标框锁定 to_celsius(value, unit)。第 2 句：测试名称和 Test: unchanged 出现，随后两行真实输出和 pass 状态出现，停顿时保持不动。代码字要大", "text": ["Before", "if not LOW_C <= value <= HIGH_C:", "After", "if not LOW_C <= to_celsius(value, unit) <= HIGH_C:", "test_77_f_is_in_range", "Test: unchanged", "Output", "Ran 11 tests", "OK", "pass", "Fig. 5-4  Teaching example"]},
+        {"id": "s22", "kind": "board", "who": "claire", "say": ["Before the fix, the tool flagged seven lines in our log, four of them in Fahrenheit.", "Now it flags three, and all three really are out of range."], "show": "七行列表，标题和七行一开始就出现。第 1 句：Before: 7 出现，四行 F 同时加亮。第 2 句：四行 F 变暗并划去，剩下三行 C 保持明亮，After: 3 出现", "text": ["station_log.csv: out of range", "line 28   99.9 C", "line 35   77.0 F", "line 36   86.9 F", "line 46   −40.0 C", "line 70   78.1 F", "line 71   88.2 F", "line 79   58.2 C", "Before: 7", "After: 3", "Fig. 5-5  Teaching example, simulated data"]}
+      ]
+    },
+    {
+      "title": "When May a Test Change?",
+      "shots": [
+        {"id": "s23", "kind": "talk", "who": "ethan", "set": "hall", "say": ["But what if the test itself is wrong?", "So I can never change it?"], "show": "Ethan 近景，认真追问，看向画面右侧外的 Claire"},
+        {"id": "s24", "kind": "talk", "who": "claire", "set": "hall", "say": ["You can, if you can prove it.", "It happened with OmniDeck, a real program, in a two-hour memory test."], "show": "Claire 近景，点头认可这个问题"},
+        {"id": "s25", "kind": "board", "who": "claire", "say": ["The limit was 110 percent of the early level. Memory reached 111.", "The cause was mainly the web page used in the test, not the software.", "With a corrected page and the same limit, it was 101.4."], "show": "两根柱和一条水平上限线。第 1 句：坐标和 110% 上限线出现，左柱升到 111.0%，略高于上限线，标 fail。第 2 句：左柱下方出现 Cause: mainly the web page。第 3 句：右柱升到 101.4%，低于上限线，标 pass，上限线旁出现 Limit unchanged，图下方出现 Reason written, person told。纵轴从 90% 开始并标明", "text": ["OmniDeck: memory in a 2-hour test", "% of early level", "Axis starts at 90%", "Limit 110%", "111.0%", "Old web page", "Cause: mainly the web page", "101.4%", "New web page", "Limit unchanged", "Reason written, person told", "fail", "pass", "Fig. 5-6  Redrawn example, from the project's records"]},
+        {"id": "s26", "kind": "board", "who": "claire", "say": ["To change a test, you need evidence, a written reason, and a person who knows about it.", "If one is missing, the test stays."], "show": "三个并排的模块。第 1 句：标题出现，三个模块随旁白依次写入 Evidence、Written reason、A person knows，第三个用需人确认的图标。第 2 句：下方出现 One missing? Keep the test", "text": ["Change a test?", "1  Evidence", "2  Written reason", "3  A person knows", "One missing? Keep the test", "Fig. 5-7"]},
+        {"id": "s27", "kind": "talk", "who": "ethan", "set": "hall", "say": ["OmniDeck had all three.", "My little edit had none."], "show": "Ethan 近景，第一句认真，第二句自嘲地笑，轻轻摇头"},
+        {"id": "s28", "kind": "board", "who": "claire", "say": ["OmniDeck's own tests are on GitHub, in the folder OmniDeck.Tests.", "The name says what this test asks: unknown values count as defaults."], "show": "重绘的文件夹树，不仿 GitHub 界面。第 1 句：顶部仓库路径，逐层展开到 OmniDeck.Tests。第 2 句：展开 Settings 和 SettingsRuleTests.cs，测试名称放大出现，目标框锁定它。句末保持不动", "text": ["github.com/lofophil/software", "omnideck/tests/OmniDeck.Tests/", "Settings", "SettingsRuleTests.cs", "Settings_UnknownValuesCountAsDefaults", "Fig. 5-8  Redrawn folder view"]}
+      ]
+    },
+    {
+      "title": "Your Turn",
+      "shots": [
+        {"id": "s29", "kind": "board", "who": "claire", "say": ["Before you hand over, check four things.", "One task at a time, and a unit test for each core feature.", "A failing test before every fix, and no test changed just to pass."], "show": "检查清单四行。第 1 句：标题和四个空方框。第 2 句：前两行依次出现。第 3 句：后两行依次出现，方框不打勾；底部出现 One missing? Keep correcting", "text": ["Development checklist", "One task at a time", "A unit test for each core feature", "A failing test before every fix", "No test changed just to pass", "One missing? Keep correcting", "Fig. 5-9"]},
+        {"id": "s30", "kind": "talk", "who": "claire", "set": "deck", "say": ["Now you try, with one bug, real or imagined.", "Write the steps that show it, and the result you expect."], "show": "夜晚观景台，Claire 近景，直接看着镜头对观众说，语气鼓励"},
+        {"id": "s31", "kind": "talk", "who": "claire", "set": "deck", "say": ["Ask the AI for a test that fails.", "Only then, ask for the fix."], "show": "Claire 中景，仍看着镜头，两句之间稍停"},
+        {"id": "s32", "kind": "board", "who": "ethan", "say": ["We hand over the source code, its unit tests, and build.json, the commands for the next step.", "The unit tests pass. The whole tool is still not verified."], "show": "当集的工程图版。第 1 句：三组产出依次落入图版的三个格子：代码和单元测试两格归在路径 04_Code/log-checker/src/ 下，build.json 一格单独归在上一级 04_Code/log-checker/ 下，两个路径分开写；下方小字写模板路径。第 2 句：标题栏出现 Unit tests: 11 pass，用通过的颜色和图标；下一行 Software: not verified，用未验证的颜色和图标", "text": ["Sheet 05  Station Log Checker", "04_Code/log-checker/src/", "log_core.py, app.py", "test_log_core.py", "04_Code/log-checker/", "build.json", "Template: workflow/templates/04_develop.md", "Unit tests: 11 pass", "Software: not verified", "Teaching example"]},
+        {"id": "s33", "kind": "talk", "who": "ethan", "set": "deck", "say": ["The AI says it's ready to package.", "Do we believe it?"], "show": "观景台，Ethan 近景，已经猜到答案，带笑看向画面右侧外的 Claire"},
+        {"id": "s34", "kind": "talk", "who": "claire", "set": "deck", "say": ["That's a promise.", "Next time, we run the commands ourselves and keep the output."], "show": "Claire 近景，微笑，看向画面左侧外的 Ethan"}
+      ]
+    }
+  ]
+}

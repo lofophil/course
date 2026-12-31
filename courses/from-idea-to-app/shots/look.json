@@ -1,0 +1,24 @@
+{
+  "style": "Photorealistic cinematic live action with clean near-future realism, shot on a 40mm lens with shallow depth of field, natural skin texture and very fine film grain. Cool blue and teal ambient light with a few small warm orange accents, soft and even light on faces, clear mid-tones, never murky.",
+  "people": {
+    "claire": {
+      "look": "A white woman of 27 with a soft oval face, high cheekbones, fair skin with a few light freckles, bright grey-green eyes and a warm, attentive expression. She has light brown, slightly wavy shoulder-length hair tied loosely in a low ponytail with two loose strands beside her face, natural make-up and a slim, upright build.",
+      "wear": "A plain slate-blue zip-up research jacket with a short stand-up collar, worn open over a cream crew-neck top, with dark navy straight trousers and plain white trainers; no jewellery, no badges, no logos."
+    },
+    "ethan": {
+      "look": "An East Asian man of 26 with a clean-shaven, softly angular face, straight dark eyebrows, lively dark brown eyes and an open, expressive smile. He has short black hair, slightly tousled on top and neat at the sides, and a lean, well-proportioned build, a little taller than average.",
+      "wear": "A plain charcoal-grey button-front research jacket with a flat fold-down collar, worn open over a black crew-neck T-shirt, with dark grey trousers and plain black trainers; no glasses, no badges, no logos."
+    }
+  },
+  "sets": {
+    "hall": {
+      "prompt": "The empty observation hall of a near-future research station, seen at eye level. One tall curved display wall fills the back of the hall and shows only a large softly glowing blue Earth with white cloud bands, with no text, no numbers and no interface. In front of it runs one waist-high curved white console with a smooth, completely blank top. Smooth pale grey floor, dark blue side walls with one thin warm orange light strip at floor level on each side. Evening; broad soft white light falls from the ceiling at the front left onto the open floor in front of the console, bright enough for clear faces; the Earth adds a cool blue glow. No chairs, no computers, no phones, no signs, no people."
+    },
+    "lab": {
+      "prompt": "An empty glass-walled data laboratory in a near-future research station, seen at eye level from the doorway. One long pale worktable stands across the centre of the room with one closed plain grey folder on it and two simple white stools behind it. On the left wall hangs one wide display that shows only abstract white and blue cloud patterns, with no text, no numbers and no interface. The back wall is clear glass with a dim blue corridor behind it; the right wall has plain white cupboards and a narrow shelf with one small warm orange lamp. Daytime; large soft white ceiling panels light the whole room brightly and evenly. No computers, no phones, no other screens, no signs, no people."
+    },
+    "deck": {
+      "prompt": "An empty open-air rooftop observation deck at night, seen at eye level. A chest-high clear glass railing runs straight across the back of the deck, and far below it a wide city glows with soft, blurred blue and warm orange lights under a clear deep blue sky. One slim white weather mast with small spinning wind cups stands at the far right corner of the railing. Pale stone floor, one plain built-in bench along the left side. A soft bright lamp on the wall behind the viewer, slightly to the left, lights the middle of the deck so that faces are clear and natural, with a thin warm orange light strip under the railing. No screens, no displays, no monitors, no computers, no signs, no people."
+    }
+  }
+}

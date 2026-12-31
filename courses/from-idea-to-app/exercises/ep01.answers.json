@@ -1,0 +1,46 @@
+{
+  "answers": [
+    {
+      "id": "Q1",
+      "answer": "B",
+      "why": "B says who is doing what and what goes wrong. A describes a tool, not a problem. C names no particular user or task. D is a wish that nobody can check.",
+      "shot": "s14"
+    },
+    {
+      "id": "Q2",
+      "answer": "Sample answer. Core problem: The school librarian reads the loan list by hand every week to find late books, and can miss some. User: the librarian who checks the loan list.",
+      "why": "A good answer has three parts: who, doing what, and what goes wrong. It names one kind of user and does not mention buttons, screens or other parts of the app.",
+      "shot": "s14"
+    },
+    {
+      "id": "Q3",
+      "answer": "C",
+      "why": "Ask of each feature: does it help solve the core problem? Suggesting experiments does not help to find an item that is out of date. A, B and D open the list, find the items and report them.",
+      "shot": "s17"
+    },
+    {
+      "id": "Q4",
+      "answer": "False",
+      "why": "Each extra feature is one more thing to prove. Ethan's three new ideas gave him three more things to prove, while he could not yet prove the first one.",
+      "shot": "s09"
+    },
+    {
+      "id": "Q5",
+      "answer": "Sample answer. F1 Open the loan list. F2 Find late books. F3 Show who has each late book. F4 Export the list of late books. Removed: recommend new novels, and play music.",
+      "why": "The list has at most five features, each with a number. The two removed ideas do not help the librarian to find a late book. You may also remove F3 if you can explain why it does not serve your core problem.",
+      "shot": "s17"
+    },
+    {
+      "id": "Q6",
+      "answer": "B",
+      "why": "Somebody can check whether the tool sends e-mail. Words such as \"too complicated\", \"slow\" and \"unnecessary\" are vague, just like \"keep it simple\", so nobody can check A, C or D as they are written.",
+      "shot": "s19"
+    },
+    {
+      "id": "Q7",
+      "answer": "Sample answer. (1) It will not change the loan list. (2) It will not draw charts. \"It will stay simple\" is not clear, because nobody can check it.",
+      "why": "Each clear statement names one thing that the tool either does or does not do, so somebody can check it. \"Simple\" means different things to different people. Extra, not needed for a correct answer: to check (1), compare the file before and after using the tool; to check (2), open every screen and the exported list, and look for a chart. If you wrote \"It will not use the internet\", be careful with the check: turning the connection off shows only that the tool works without the internet, not that it never uses it.",
+      "shot": "s19"
+    }
+  ]
+}

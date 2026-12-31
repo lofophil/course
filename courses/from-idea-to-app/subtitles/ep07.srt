@@ -1,0 +1,360 @@
+1
+00:00:00,250 --> 00:00:01,809
+All eleven unit tests pass!
+
+2
+00:00:02,089 --> 00:00:03,716
+So my log checker is tested, right?
+
+3
+00:00:04,330 --> 00:00:06,293
+Those only check small pieces of code.
+
+4
+00:00:06,573 --> 00:00:08,448
+Has anyone used the packaged tool
+
+5
+00:00:08,448 --> 00:00:09,441
+like a user would?
+
+6
+00:00:10,050 --> 00:00:10,822
+Nobody had.
+
+7
+00:00:11,102 --> 00:00:13,575
+So a test script ran our cases on build two
+
+8
+00:00:13,575 --> 00:00:14,924
+and one came back wrong.
+
+9
+00:00:15,530 --> 00:00:16,762
+In case AT3-02
+
+10
+00:00:16,762 --> 00:00:20,130
+January second is on lines three and six.
+
+11
+00:00:20,410 --> 00:00:22,931
+We expect that date, with both line numbers.
+
+12
+00:00:23,211 --> 00:00:24,482
+The tool listed nothing.
+
+13
+00:00:24,762 --> 00:00:25,631
+So it's a fail
+
+14
+00:00:25,631 --> 00:00:27,774
+and the saved output is our evidence.
+
+15
+00:00:28,410 --> 00:00:30,517
+But my unit test for repeated dates passed!
+
+16
+00:00:30,797 --> 00:00:31,795
+How can it miss one?
+
+17
+00:00:32,410 --> 00:00:34,781
+I bet the two dates in your test were right next
+
+18
+00:00:34,781 --> 00:00:35,473
+to each other.
+
+19
+00:00:36,090 --> 00:00:38,244
+They were, and this line only groups neighbours.
+
+20
+00:00:38,524 --> 00:00:40,480
+When the date changes, a new group begins.
+
+21
+00:00:40,760 --> 00:00:42,075
+So our two dates never meet.
+
+22
+00:00:42,690 --> 00:00:44,324
+We left this error in on purpose.
+
+23
+00:00:44,604 --> 00:00:46,248
+You just watched a test case catch it.
+
+24
+00:00:46,850 --> 00:00:47,789
+Okay, one fail.
+
+25
+00:00:48,069 --> 00:00:49,817
+I'll mark the other twenty-four as pass.
+
+26
+00:00:50,450 --> 00:00:53,398
+Case AT1-03 needs clicks in the window.
+
+27
+00:00:53,678 --> 00:00:54,371
+Who clicked?
+
+28
+00:00:55,010 --> 00:00:55,868
+Well, nobody.
+
+29
+00:00:56,148 --> 00:00:57,437
+The test script can't click.
+
+30
+00:00:57,717 --> 00:00:58,951
+But it would probably work!
+
+31
+00:00:59,570 --> 00:01:01,094
+Probably isn't a result.
+
+32
+00:01:01,374 --> 00:01:02,334
+There are only four.
+
+33
+00:01:02,970 --> 00:01:04,639
+Pass means it ran, it matched
+
+34
+00:01:04,639 --> 00:01:05,808
+and we kept evidence.
+
+35
+00:01:06,089 --> 00:01:07,824
+Fail means the result was wrong.
+
+36
+00:01:08,104 --> 00:01:10,027
+Not verified means nobody ran it
+
+37
+00:01:10,027 --> 00:01:11,601
+or the evidence is missing.
+
+38
+00:01:11,881 --> 00:01:15,110
+Needs a person means the plan gave that case to a human.
+
+39
+00:01:15,730 --> 00:01:17,971
+Then AT1-03 is not verified.
+
+40
+00:01:18,251 --> 00:01:19,781
+And so are two more window cases.
+
+41
+00:01:20,410 --> 00:01:23,095
+Nineteen pass, one fails, three are not verified
+
+42
+00:01:23,095 --> 00:01:24,301
+and two need a person.
+
+43
+00:01:24,581 --> 00:01:25,648
+That makes twenty-five
+
+44
+00:01:25,648 --> 00:01:27,086
+the same as the cases we wrote.
+
+45
+00:01:27,690 --> 00:01:30,138
+Before you fix that check, you need a second list.
+
+46
+00:01:30,418 --> 00:01:32,431
+A separate reviewer has to read the code.
+
+47
+00:01:33,050 --> 00:01:34,775
+Why not ask the AI chat that wrote it?
+
+48
+00:01:35,055 --> 00:01:36,230
+It knows the code best!
+
+49
+00:01:36,850 --> 00:01:38,460
+It would be marking its own homework.
+
+50
+00:01:38,740 --> 00:01:41,155
+Open a new chat, and ask it for problems
+
+51
+00:01:41,155 --> 00:01:41,803
+not praise.
+
+52
+00:01:42,410 --> 00:01:44,331
+Take a real project, OmniDeck.
+
+53
+00:01:44,611 --> 00:01:47,198
+Its first review found no failed criterion
+
+54
+00:01:47,198 --> 00:01:48,582
+but it did find a trap.
+
+55
+00:01:49,210 --> 00:01:51,155
+If the main database went missing
+
+56
+00:01:51,155 --> 00:01:53,729
+an empty one would overwrite the only backup.
+
+57
+00:01:54,330 --> 00:01:56,349
+So your data is gone, and no test failed.
+
+58
+00:01:56,629 --> 00:01:58,645
+Okay, the reviewer has to be someone else.
+
+59
+00:01:59,250 --> 00:02:01,115
+Both lists go back to development
+
+60
+00:02:01,115 --> 00:02:02,267
+with the full output.
+
+61
+00:02:02,547 --> 00:02:05,221
+First comes a unit test that fails, then the fix.
+
+62
+00:02:05,501 --> 00:02:07,434
+Then build, test and review again.
+
+63
+00:02:07,713 --> 00:02:09,605
+After two rounds without success
+
+64
+00:02:09,605 --> 00:02:12,242
+look for the root cause: the code, the design
+
+65
+00:02:12,242 --> 00:02:13,503
+the plan, or the test.
+
+66
+00:02:14,130 --> 00:02:16,313
+One round later, AT3-02 passes
+
+67
+00:02:16,313 --> 00:02:20,116
+and the station log shows all twelve planted problems.
+
+68
+00:02:20,396 --> 00:02:22,865
+Twenty pass, zero fail, three not verified
+
+69
+00:02:22,865 --> 00:02:23,899
+two need a person.
+
+70
+00:02:24,530 --> 00:02:25,300
+Zero fails!
+
+71
+00:02:25,580 --> 00:02:26,831
+Now can I say it's tested?
+
+72
+00:02:27,450 --> 00:02:29,249
+OmniDeck had zero fails too
+
+73
+00:02:29,249 --> 00:02:30,984
+in its first hands-on test.
+
+74
+00:02:31,264 --> 00:02:33,332
+Guess how many cases were not verified.
+
+75
+00:02:33,970 --> 00:02:35,456
+Twenty, out of thirty-four.
+
+76
+00:02:35,736 --> 00:02:39,028
+The main reason was a remote desktop that disconnected.
+
+77
+00:02:40,650 --> 00:02:42,990
+So zero fails can also mean that nobody looked.
+
+78
+00:02:43,610 --> 00:02:46,260
+The test template on GitHub ends with three checks.
+
+79
+00:02:46,540 --> 00:02:48,418
+Do the four results add up to the total?
+
+80
+00:02:48,698 --> 00:02:51,107
+Did you open three pieces of evidence yourself?
+
+81
+00:02:51,387 --> 00:02:53,839
+And did you read the unverified cases first?
+
+82
+00:02:54,450 --> 00:02:55,257
+Now you try.
+
+83
+00:02:55,537 --> 00:02:57,606
+List five things your own app should do
+
+84
+00:02:57,606 --> 00:02:59,002
+and give each one a result.
+
+85
+00:02:59,610 --> 00:03:01,528
+Here's what we hand over: every result
+
+86
+00:03:01,528 --> 00:03:02,512
+with nothing hidden.
+
+87
+00:03:02,792 --> 00:03:04,808
+No case fails, but five are still open.
+
+88
+00:03:05,410 --> 00:03:07,153
+And we still need that separate review.
+
+89
+00:03:07,433 --> 00:03:09,221
+At least I know exactly what's missing!
+
+90
+00:03:09,850 --> 00:03:12,657
+Good, because next, a person has to sign it off.
+

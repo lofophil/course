@@ -1,0 +1,17 @@
+{"questions": [
+  {"id": "Q1", "objective": "O7", "type": "choice",
+   "question": "A user opens a file that has nothing in it. Which drawing should show what the window does?",
+   "options": ["A  The normal state", "B  The empty state", "C  The error state", "D  No drawing is needed"]},
+  {"id": "Q2", "objective": "O7", "type": "short",
+   "question": "Think of a small app that opens a list of book loans and shows the overdue ones. For its main window, write one line for each of the three states: what does the user see?"},
+  {"id": "Q3", "objective": "O8", "type": "choice",
+   "question": "In Station Log Checker, the date checks are in log_core.py and the buttons are in app.py. What does this split make possible?",
+   "options": ["A  The tool needs no tests", "B  A program can test the checks without clicking in the window", "C  The AI can start coding before anyone approves the design", "D  The window can change the original file"]},
+  {"id": "Q4", "objective": "O8", "type": "short",
+   "question": "Someone adds this line to the task list of Station Log Checker: \"T8  Play a sound when the window opens\". There is no feature number next to it. What does that tell you, and what would you do?"},
+  {"id": "Q5", "objective": "O9", "type": "choice",
+   "question": "Which entry in decisions.md is the most useful Gate 1 record?",
+   "options": ["A  Approved. It looks professional.", "B  Approved. The AI says that the design is complete.", "C  Returned. I am not happy with it.", "D  Returned. Task T5 has no feature number."]},
+  {"id": "Q6", "objective": "O9", "type": "short",
+   "question": "You receive a design with a normal drawing and an error drawing. The checks are apart from the window, every task has a feature number, and every open decision is answered. Write your Gate 1 decision in one or two sentences."}
+]}

@@ -1,0 +1,137 @@
+{
+  "id": "ep03",
+  "shots": [
+    {
+      "id": "s01",
+      "size": "medium close-up",
+      "frame": "ethan stands alone in the laboratory from the picture, slightly left of centre, framed from the chest up with clear space above the head. His body and face are turned three-quarters towards the right side of the picture, and he looks just past the right edge; both eyes and the whole mouth are clearly visible. His eyebrows are raised in an excited, open smile, and his arms are relaxed at his sides. The worktable is below the frame and out of view. Behind the person are only the glass back wall, the cloud display and the white cupboards, softly out of focus; no table, no chairs, no stools. Bright, even white light from above and in front gives a natural skin tone.",
+      "motion": "He speaks quickly and happily towards the right side, leans forward a little on his last words and lifts his eyebrows, waiting for a yes. Static camera."
+    },
+    {
+      "id": "s02",
+      "size": "close-up",
+      "frame": "claire stands alone in the laboratory from the picture, slightly right of centre, framed from the shoulders up with clear space above the head. Her body and face are turned three-quarters towards the left side of the picture, and she looks just past the left edge; both eyes and the whole mouth are clearly visible. She has a light, friendly look with a trace of curiosity. The worktable is below the frame and out of view. Behind the person are only the glass back wall, the cloud display and the white cupboards, softly out of focus; no table, no chairs, no stools. Bright, even white light from above and in front gives a natural skin tone.",
+      "motion": "She speaks calmly towards the left side and tilts her head slightly as she asks. Static camera."
+    },
+    {
+      "id": "s03",
+      "size": "medium close-up",
+      "frame": "ethan stands alone in the laboratory from the picture, slightly left of centre, framed from the chest up with clear space above the head. His body and face are turned three-quarters towards the right side of the picture, and he looks just past the right edge; both eyes and the whole mouth are clearly visible. He has a careless half smile and relaxed shoulders. The worktable is below the frame and out of view. Behind the person are only the glass back wall, the cloud display and the white cupboards, softly out of focus; no table, no chairs, no stools. Bright, even white light from above and in front gives a natural skin tone.",
+      "motion": "He answers with a small shrug, then stops; his smile fades and he looks down for a moment before he looks up again and speaks more slowly. Static camera."
+    },
+    {
+      "id": "s04",
+      "size": "medium shot",
+      "frame": "claire stands alone in the laboratory from the picture, inside the room, slightly right of centre, framed from the waist up with clear space above the head. Her body and face are turned three-quarters towards the left side of the picture, and she looks just past the left edge, not into the lens; both eyes and the whole mouth are clearly visible. Her expression is calm and patient, and her arms are relaxed at her sides. The one worktable from the picture is behind her; nothing stands between her and the camera. Behind her are only the glass back wall, the cloud display and the white cupboards, softly out of focus; no door frame, no second table. Bright, even white light from above and in front gives a natural skin tone.",
+      "motion": "She speaks evenly towards the left side, pauses briefly with a steady gaze, then goes on with one small nod. Her arms stay at her sides. Static camera."
+    },
+    {
+      "id": "s05",
+      "size": "close-up",
+      "frame": "ethan stands alone in the laboratory from the picture, framed from the shoulders up with clear space above the head. He is on the left half of the picture. His nose, chest and eyes point to the right edge, and the empty space is on the right. Both eyes and the whole mouth are clearly visible, and he does not look into the lens. His eyebrows are drawn together in a worried frown. The worktable is below the frame and out of view. Behind the person are only the glass back wall, the cloud display and the white cupboards, softly out of focus; no table, no chairs, no stools. Bright, even white light from above and in front gives a natural skin tone.",
+      "motion": "He speaks slowly towards the right side, frowning, and breathes out at the end as his shoulders sink a little. Slow push-in.",
+      "take": 3
+    },
+    {
+      "id": "s06",
+      "size": "medium close-up",
+      "frame": "claire stands alone in the laboratory from the picture, slightly right of centre, framed from the chest up with clear space above the head. Her body and face are turned three-quarters towards the left side of the picture, and she looks just past the left edge, not into the lens; both eyes and the whole mouth are clearly visible. She has a calm, serious and friendly look, and her arms are relaxed at her sides. The worktable is below the frame and out of view. Behind the person are only the glass back wall, the cloud display and the white cupboards, softly out of focus; no table, no chairs, no stools. Bright, even white light from above and in front gives a natural skin tone.",
+      "motion": "She speaks calmly towards the left side and gives one small nod at the end. Static camera.",
+      "take": 4
+    },
+    {
+      "id": "s09",
+      "size": "medium close-up",
+      "frame": "ethan stands alone in the laboratory from the picture, slightly left of centre, framed from the chest up with clear space above the head. He is on the left half of the picture. His nose, chest and eyes point to the right edge, and the empty space is on the right. Both eyes and the whole mouth are clearly visible. He looks honestly puzzled, with one eyebrow raised. His right hand is raised at chest height with the palm facing away from him, fingers up, in a wait gesture, well below his chin. The worktable is below the frame and out of view. Behind the person are only the glass back wall, the cloud display and the white cupboards, softly out of focus; no table, no chairs, no stools. Bright, even white light from above and in front gives a natural skin tone.",
+      "motion": "He speaks towards the right side, keeps his raised hand still in a small wait gesture and narrows his eyes, confused. Static camera."
+    },
+    {
+      "id": "s10",
+      "size": "close-up",
+      "frame": "claire stands alone in the laboratory from the picture, slightly right of centre, framed from the shoulders up with clear space above the head. Her body and face are turned three-quarters towards the left side of the picture, and she looks just past the left edge; both eyes and the whole mouth are clearly visible. The eyes look past the edge of the picture, not into the lens. She has a warm, patient smile. The worktable is below the frame and out of view. Behind the person are only the glass back wall, the cloud display and the white cupboards, softly out of focus; no table, no chairs, no stools. Bright, even white light from above and in front gives a natural skin tone.",
+      "motion": "She explains slowly and kindly towards the left side, with one small shake of the head at the start and one small nod at the end. Slow push-in."
+    },
+    {
+      "id": "s11",
+      "size": "medium shot",
+      "frame": "ethan stands alone on the open floor of the hall, in front of the white console from the picture, slightly left of centre, framed from the waist up with clear space above the head. His body and face are turned three-quarters towards the right side of the picture, and he looks just past the right edge; both eyes and the whole mouth are clearly visible. He looks eager and impatient to go on, and both hands are held loosely at waist height, empty. The rest of the hall is empty; the Earth behind is only a soft blue blur, and soft white light from the front left keeps the face bright.",
+      "motion": "He speaks quickly towards the right side and opens both hands a little wider once. Static camera."
+    },
+    {
+      "id": "s12",
+      "size": "medium close-up",
+      "frame": "claire stands alone on the open floor of the hall, in front of the white console from the picture, slightly right of centre, framed from the chest up with clear space above the head. Her body and face are turned three-quarters towards the left side of the picture, and she looks just past the left edge; both eyes and the whole mouth are clearly visible. She has a calm, questioning look with slightly raised eyebrows, and her arms are relaxed at her sides. The rest of the hall is empty; the Earth behind is only a soft blue blur, and soft white light from the front left keeps the face bright.",
+      "motion": "She asks towards the left side, holds her gaze, then goes on with a slight tilt of the head. Static camera."
+    },
+    {
+      "id": "s14",
+      "size": "close-up",
+      "frame": "ethan stands alone on the open floor of the hall, in front of the white console from the picture, slightly left of centre, framed from the shoulders up with clear space above the head. His body and face are turned three-quarters towards the right side of the picture, and he looks just past the right edge; both eyes and the whole mouth are clearly visible. His eyes are wide and bright and a smile is just beginning. The rest of the hall is empty; the Earth behind is only a soft blue blur, and soft white light from the front left keeps the face bright.",
+      "motion": "He speaks towards the right side with growing excitement; his eyebrows lift and his smile opens. Slow push-in.",
+      "take": 2
+    },
+    {
+      "id": "s16",
+      "size": "medium close-up",
+      "frame": "claire stands alone on the open floor of the hall, in front of the white console from the picture, slightly right of centre, framed from the chest up with clear space above the head. Her body and face are turned three-quarters towards the left side of the picture, and she looks just past the left edge; both eyes and the whole mouth are clearly visible. She has a playful half smile, and her arms are relaxed at her sides. The rest of the hall is empty; the Earth behind is only a soft blue blur, and soft white light from the front left keeps the face bright.",
+      "motion": "She speaks lightly towards the left side and raises her eyebrows at the end, keeping her half smile. Static camera."
+    },
+    {
+      "id": "s17",
+      "size": "close-up",
+      "frame": "ethan stands alone on the open floor of the hall, in front of the white console from the picture, slightly left of centre, framed from the shoulders up with clear space above the head. His body and face are turned three-quarters towards the right side of the picture, and he looks just past the right edge; both eyes and the whole mouth are clearly visible. His face is serious and curious, with slightly narrowed eyes. The rest of the hall is empty; the Earth behind is only a soft blue blur, and soft white light from the front left keeps the face bright.",
+      "motion": "He asks towards the right side with a steady look, then tilts his head slightly on the second question. Static camera."
+    },
+    {
+      "id": "s19",
+      "size": "medium shot",
+      "frame": "ethan stands alone on the open floor of the hall, in front of the white console from the picture, slightly left of centre, framed from the waist up with clear space above the head. His body and face are turned three-quarters towards the right side of the picture, and he looks just past the right edge; both eyes and the whole mouth are clearly visible. He has a broad, satisfied smile, and both hands are open at waist height, palms up, empty. The rest of the hall is empty; the Earth behind is only a soft blue blur, and soft white light from the front left keeps the face bright.",
+      "motion": "He speaks proudly towards the right side, spreads both hands a little wider once and gives a short nod. Static camera."
+    },
+    {
+      "id": "s20",
+      "size": "close-up",
+      "frame": "claire stands alone on the open floor of the hall, in front of the white console from the picture, slightly right of centre, framed from the shoulders up with clear space above the head. Her body and face are turned three-quarters towards the left side of the picture, and she looks just past the left edge; both eyes and the whole mouth are clearly visible. Her look is friendly but firm, with a very slight smile. The rest of the hall is empty; the Earth behind is only a soft blue blur, and soft white light from the front left keeps the face bright.",
+      "motion": "She speaks quietly towards the left side, then holds her gaze without moving and waits for an answer. Static camera."
+    },
+    {
+      "id": "s21",
+      "size": "medium close-up",
+      "frame": "ethan stands alone on the open floor of the hall, in front of the white console from the picture, slightly left of centre, framed from the chest up with clear space above the head. His body and face are turned three-quarters towards the right side of the picture, and he looks just past the right edge; both eyes and the whole mouth are clearly visible. His face is serious and thoughtful, and his arms are relaxed at his sides. The rest of the hall is empty; the Earth behind is only a soft blue blur, and soft white light from the front left keeps the face bright.",
+      "motion": "He speaks slowly and seriously towards the right side, with a short pause after each question. Static camera.",
+      "take": 6
+    },
+    {
+      "id": "s23",
+      "size": "medium shot",
+      "frame": "claire stands alone on the open floor of the hall, in front of the white console from the picture, slightly right of centre, framed from the waist up with clear space above the head. Her body and face are turned three-quarters towards the left side of the picture, and she looks just past the left edge; both eyes and the whole mouth are clearly visible. Her expression is calm and certain, and her hands are loosely joined in front of her at waist height, empty. The rest of the hall is empty; the Earth behind is only a soft blue blur, and soft white light from the front left keeps the face bright.",
+      "motion": "She speaks steadily towards the left side and gives one firm nod. Slow push-in."
+    },
+    {
+      "id": "s25",
+      "size": "medium close-up",
+      "frame": "claire stands alone on the open floor of the hall, in front of the white console from the picture, slightly right of centre, framed from the chest up with clear space above the head. Her body and face are turned three-quarters towards the left side of the picture, and she looks just past the left edge; both eyes and the whole mouth are clearly visible. She has a warm, proud smile, and her arms are relaxed at her sides. The rest of the hall is empty; the Earth behind is only a soft blue blur, and soft white light from the front left keeps the face bright.",
+      "motion": "She speaks warmly towards the left side, pauses briefly between her sentences, and gives a small nod at the end. Slow push-in."
+    },
+    {
+      "id": "s27",
+      "size": "medium close-up",
+      "frame": "claire stands alone on the open deck at night, in the centre, framed from the chest up with clear space above her head. She faces the camera directly and looks straight into the lens with an encouraging smile; her whole face and mouth are clearly visible and her arms are relaxed at her sides. The glass railing from the picture is far behind her. The rest of the deck is empty; the city lights are large soft blue and orange blurs under the open night sky, and the soft lamp from the front left keeps the face bright.",
+      "motion": "She speaks to the camera in a friendly, encouraging way and gives one small nod, while a loose strand of hair moves slightly in the wind. Slow push-in."
+    },
+    {
+      "id": "s29",
+      "size": "close-up",
+      "frame": "ethan stands alone in the middle of the open deck at night, framed from the shoulders up with clear space above the head. He is on the left half of the picture. His nose, chest and eyes point to the right edge, and the empty space is on the right. Both eyes and the whole mouth are clearly visible. He looks thoughtful, with slightly drawn eyebrows. The floor around him is open and empty. The only railing is the straight glass one from the picture, far behind him along the edge of the deck. The sky is deep blue, not black, and the city lights are soft blue and orange blurs. Soft warm light from the front left keeps the face bright; its source is outside the picture, no lamp is visible.",
+      "motion": "He speaks slowly towards the right side, thinking, and tilts his head slightly at the end. Static camera.",
+      "take": 3
+    },
+    {
+      "id": "s30",
+      "size": "medium close-up",
+      "frame": "claire stands alone on the open deck at night, with the glass railing from the picture far behind, slightly right of centre, framed from the chest up with clear space above the head. Her body and face are turned three-quarters towards the left side of the picture, and she looks just past the left edge; both eyes and the whole mouth are clearly visible. She has a small, confident smile, and her arms are relaxed at her sides. The rest of the deck is empty; the city lights are large soft blue and orange blurs under the open night sky, and the soft lamp from the front left keeps the face bright.",
+      "motion": "She speaks calmly towards the left side, then holds her gaze with a small smile, while a loose strand of hair moves slightly in the wind. Slow push-in.",
+      "take": 2
+    }
+  ]
+}

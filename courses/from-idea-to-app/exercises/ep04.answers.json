@@ -1,0 +1,25 @@
+{
+  "answers": [
+    {"id": "Q1", "answer": "B",
+     "why": "A test written from the code is a mirror: it shows what the code does, not what was asked for. If the code stays silent on an empty file, the test expects silence and passes, although the plan asks for a message.",
+     "shot": "s04"},
+    {"id": "Q2", "answer": "C",
+     "why": "The limits are included, so -10.0 and 45.0 are allowed. The values just outside, -10.1 and 45.1, must be listed. A boundary case checks both sides of a limit.",
+     "shot": "s07"},
+    {"id": "Q3", "answer": "Example. AT1-01 (normal, AC1): enter 25 and start; the timer starts with 25 minutes. AT1-02 (boundary, AC1): enter 60 and start, then enter 61 and start; 60 is accepted, and 61 gives a message and the timer does not start. AT1-03 (error, AC1): leave the field empty and start; a message appears and the timer does not start.",
+     "why": "Other values are fine if each case has a number that points to AC1, exact steps and one clear expected result. The boundary case must use a value at a limit (1 or 60), best together with the value just outside it (0 or 61). The error case must use wrong input, such as nothing or a word.",
+     "shot": "s07"},
+    {"id": "Q4", "answer": "C",
+     "why": "Coverage comes before the number of cases. Every criterion needs at least one case, and wrong and boundary input must be included. A and B leave criteria without a case, and D only repeats what the code does.",
+     "shot": "s16"},
+    {"id": "Q5", "answer": "Missing: 2026-05-03. Repeated: 2026-05-01, on lines 2 and 5.",
+     "why": "The dates run from 1 May to 5 May, and only 3 May does not appear. 1 May appears twice, on lines that are not neighbours, as in AT3-02. A small file lets you find the answer by eye before any program runs.",
+     "shot": "s10"},
+    {"id": "Q6", "answer": "B",
+     "why": "The planted problems are the known answer: 3 missing dates, 2 repeated dates, 3 temperatures out of range and 4 lines with a different unit. The tool's list can later be compared with them. Planting problems does not make the tool pass.",
+     "shot": "s13"},
+    {"id": "Q7", "answer": "(a) same time, (b) wait, (c) same time, (d) wait.",
+     "why": "After Gate 1, both test cases and development have what they need. The build needs the code. After the build, the hands-on test and the code review can run together. The manual waits until both are finished and passed.",
+     "shot": "s19"}
+  ]
+}

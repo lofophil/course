@@ -1,0 +1,22 @@
+{
+  "questions": [
+    {"id": "Q1", "objective": "O10", "type": "choice",
+     "question": "Ethan wants to read the code first and then write a test for whatever it does. What is the main problem with these tests?",
+     "options": ["A They take too long to write", "B They can pass even when the code does not do what the plan asks", "C They can only be run by a programmer", "D They always fail the first time"]},
+    {"id": "Q2", "objective": "O10", "type": "choice",
+     "question": "In the plan of Station Log Checker, the limits are -10 to 45 °C, and the limits themselves are allowed. A test file contains -10.1, -10.0, 45.0 and 45.1 °C. Which values should the tool list as out of range?",
+     "options": ["A All four values", "B -10.0 and 45.0", "C -10.1 and 45.1", "D Only 45.1"]},
+    {"id": "Q3", "objective": "O10", "type": "short",
+     "question": "A small timer app has this criterion. AC1: The user can enter a whole number of minutes from 1 to 60; anything else gives a message and the timer does not start. Write one normal, one boundary and one error test case. Give each one a number, steps and an expected result."},
+    {"id": "Q4", "objective": "O10", "type": "choice",
+     "question": "A plan has 3 criteria. Which set of test cases is the better check of this plan?",
+     "options": ["A 30 cases, all with normal input for AC1", "B 12 cases with normal input for AC1 and AC2", "C 7 cases that include all three criteria, limits and wrong input", "D 20 cases copied from what the code does"]},
+    {"id": "Q5", "objective": "O11", "type": "short",
+     "question": "You prepare this small test file. Line 1 is the header.\nLine 2: 2026-05-01\nLine 3: 2026-05-02\nLine 4: 2026-05-04\nLine 5: 2026-05-01\nLine 6: 2026-05-05\nWrite down the known answer: which date is missing between the first and the last date, and which date is repeated, on which lines?"},
+    {"id": "Q6", "objective": "O11", "type": "choice",
+     "question": "The three-month test log is made by a program. Why did the team plant the 12 problems themselves?",
+     "options": ["A To make the file larger", "B To know the correct answer before the tool is run", "C To make sure that the tool passes", "D To avoid writing expected results"]},
+    {"id": "Q7", "objective": "O12", "type": "short",
+     "question": "Draw the workflow from Gate 1 to the manual. For each pair, write \"same time\" or \"wait\": (a) test cases and development, (b) development and build, (c) hands-on test and code review, (d) code review and manual."}
+  ]
+}

@@ -1,0 +1,595 @@
+{
+ "id": "ep08",
+ "title": "A Person Signs It Off",
+ "lexicon": {
+  "AI": "A I",
+  "SHA-256": "shah two fifty-six",
+  "H2": "H two",
+  "F2": "F two",
+  "AC3": "A C three",
+  "OmniDeck": "Omni Deck",
+  "OzAtlas": "Oz Atlas",
+  "GitHub": "Git Hub",
+  "PL&RS": "P L and R S",
+  "1.3.0": "one point three point zero",
+  "1.3.1": "one point three point one",
+  "README": "read me"
+ },
+ "chapters": [
+  {
+   "title": "Have You Used It?",
+   "shots": [
+    {
+     "id": "s01",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "lab",
+     "say": [
+      "No failed tests!",
+      "Let's publish it tonight."
+     ],
+     "show": "Ethan 近景，站在长桌后，手按着合上的灰色文件夹，兴奋地看向画面左侧外的 Claire"
+    },
+    {
+     "id": "s02",
+     "kind": "talk",
+     "who": "claire",
+     "set": "lab",
+     "say": [
+      "Have you used the package yourself?"
+     ],
+     "show": "Claire 近景，微微歪头，语气轻松但认真，看向画面右侧外的 Ethan"
+    },
+    {
+     "id": "s03",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "lab",
+     "say": [
+      "No.",
+      {
+       "pause": 0.5
+      },
+      "Nobody has clicked through it.",
+      "But the report looks great!"
+     ],
+     "show": "Ethan 笑容停住，老实承认，随后又努力辩解；说 No 之后有短暂停顿"
+    },
+    {
+     "id": "s04",
+     "kind": "talk",
+     "who": "claire",
+     "set": "lab",
+     "say": [
+      "The report only covers what we thought of testing.",
+      "Does the tool solve your problem?",
+      "Only a person using it can tell."
+     ],
+     "show": "Claire 中近景，平静解释，第 2 句略微前倾发问"
+    }
+   ]
+  },
+  {
+   "title": "Look Before You Publish",
+   "shots": [
+    {
+     "id": "s05",
+     "kind": "talk",
+     "who": "claire",
+     "set": "hall",
+     "say": [
+      "And before anything goes public, look inside it.",
+      "Once people have downloaded a file, you can't take it back."
+     ],
+     "show": "观测大厅，Claire 中景，站在白色控制台前，对画面右侧外的 Ethan 说话"
+    },
+    {
+     "id": "s06",
+     "kind": "board",
+     "who": "claire",
+     "say": [
+      "Look for keys and passwords.",
+      "Look for personal information: names, e-mail addresses, and folder paths from your own computer.",
+      "Then check the licence of every part that someone else made.",
+      {
+       "pause": 1
+      }
+     ],
+     "show": "一张三行检查表，每句点亮一行。第 1 句：第 1 行。第 2 句：第 2 行。第 3 句：第 3 行。停顿时三行全部点亮。不写检查结果",
+     "text": [
+      "Before you publish",
+      "1  Keys and passwords",
+      "2  Personal information",
+      "names, e-mail addresses, folder paths",
+      "3  Third-party licences",
+      "Fig. 1"
+     ]
+    },
+    {
+     "id": "s07",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "hall",
+     "say": [
+      "Our tool has no third-party parts.",
+      "And a program can search for the rest.",
+      "If it finds nothing, we're clean, right?"
+     ],
+     "show": "Ethan 近景，自信地说完，看向画面左侧外的 Claire 等她点头"
+    },
+    {
+     "id": "s08",
+     "kind": "talk",
+     "who": "claire",
+     "set": "hall",
+     "say": [
+      "Not always.",
+      "A search can miss something, so open the files too."
+     ],
+     "show": "Claire 近景，轻轻摇头，语气友好"
+    },
+    {
+     "id": "s09",
+     "kind": "talk",
+     "who": "claire",
+     "set": "hall",
+     "say": [
+      "It can also raise a false alarm.",
+      "In OmniDeck, a real project, it suspected a key in the manual.",
+      "It turned out to be harmless."
+     ],
+     "show": "Claire 换中景，讲真实例子，最后一句微笑"
+    }
+   ]
+  },
+  {
+   "title": "Gate 2: Accept or Return",
+   "shots": [
+    {
+     "id": "s10",
+     "kind": "board",
+     "who": "ethan",
+     "say": [
+      "Feature F2 finds missing and repeated dates.",
+      "It leads to criterion AC3, and to one test case.",
+      "That case failed in build two, and passed in build three.",
+      "Overall, five criteria pass, none fail, and four are not verified.",
+      {
+       "pause": 1.2
+      }
+     ],
+     "show": "本屏只用目标框一种效果，其余内容直接出现，不展开、不扫描。开场已显示表头 summary.md。第 1–2 句：F2、AC3、AT3-02 从左到右依次直接出现，用静态连线相连。第 3 句：AT3-02 下方先出现 Build 2 fail，再出现 Build 3 pass，用各自的状态颜色和图标。第 4 句：下方直接出现三个大计数，说到 not verified 时目标框锁定它",
+     "text": [
+      "summary.md",
+      "F2",
+      "Find missing and repeated dates",
+      "AC3",
+      "Every repeated date is listed",
+      "AT3-02",
+      "Build 2: fail",
+      "Build 3: pass",
+      "9 criteria",
+      "5 pass",
+      "0 fail",
+      "4 not verified",
+      "Fig. 2  Illustration. Teaching example, simulated data"
+     ]
+    },
+    {
+     "id": "s11",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "deck",
+     "say": [
+      "Four not verified.",
+      "That means some of the evidence is missing.",
+      "So who decides if that's good enough?"
+     ],
+     "show": "夜晚观景台，Ethan 近景，收起笑容，认真发问，看向画面左侧外的 Claire"
+    },
+    {
+     "id": "s12",
+     "kind": "talk",
+     "who": "claire",
+     "set": "deck",
+     "say": [
+      "A person does, at Gate 2.",
+      "The repository calls it H2.",
+      "You use the package for its real purpose, not just for the test cases."
+     ],
+     "show": "观景台，Claire 近景，沉稳地回答，看向画面右侧外的 Ethan"
+    },
+    {
+     "id": "s13",
+     "kind": "talk",
+     "who": "claire",
+     "set": "deck",
+     "say": [
+      "Accept it if it solves the problem, no case that matters to you fails, and you can live with what's not verified."
+     ],
+     "show": "Claire 中景，放慢语速，每个条件轻轻点一下头"
+    },
+    {
+     "id": "s14",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "deck",
+     "say": [
+      "And if not, I return it.",
+      "What I did, what happened, what I expected, and which step to repeat."
+     ],
+     "show": "Ethan 近景，边想边一项一项说出来，越说越肯定"
+    },
+    {
+     "id": "s15",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "deck",
+     "say": [
+      "But we haven't used ours for real work, so I can't sign it off for that.",
+      "Here's my decision."
+     ],
+     "show": "Ethan 近景，自己想明白，坦然地说出结论"
+    },
+    {
+     "id": "s16",
+     "kind": "board",
+     "who": "ethan",
+     "say": [
+      "Released as a teaching example.",
+      "No case failed.",
+      "Five cases are open and listed.",
+      "Do them yourself before you use it for real work.",
+      {
+       "pause": 2
+      }
+     ],
+     "show": "一张决定单。第 1–2 句：逐行写出决定。第 3 句：写出第三行，下方列出 5 条用例，前 3 条用 not verified 的颜色和图标，后 2 条用 needs a person 的颜色和图标；再下一行用普通文字写明没有做过独立代码审查，不使用状态颜色。第 4 句：写出最后一行并用目标框锁定。停顿时全部保持不动",
+     "text": [
+      "Gate 2 decision",
+      "Released as a teaching example.",
+      "No case failed.",
+      "Five cases are open and listed.",
+      "Do them yourself before you use it for real work.",
+      "not verified: AT1-03, AT6-02, AT8-05",
+      "needs a person: AT6-03, AT9-02",
+      "not done: separate code review",
+      "Fig. 3  Teaching example"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Release It, Then Repair It",
+   "shots": [
+    {
+     "id": "s17",
+     "kind": "talk",
+     "who": "claire",
+     "set": "lab",
+     "say": [
+      "Good.",
+      "Say that in the README, too.",
+      "Then the release needs a new version number, a checksum, and a changelog: a list of what changed."
+     ],
+     "show": "实验室，Claire 中近景，满意地点头，看向画面右侧外的 Ethan"
+    },
+    {
+     "id": "s18",
+     "kind": "board",
+     "who": "claire",
+     "say": [
+      "A SHA-256 checksum is a fingerprint of a file.",
+      "If the file changes, the fingerprint changes.",
+      "You publish it, and users calculate it again after the download.",
+      "A match means it's the same file.",
+      {
+       "pause": 1
+      }
+     ],
+     "show": "第 1 句：左侧出现 zip 文件，连线到右侧分两行显示的 64 位校验值。第 2 句：示意文件上一个小格变色，指纹图形随之改变，不显示另一串数字。第 3 句：下方出现 PowerShell 命令。命令下方同时出现 Capital or small letters: no difference（命令输出大写，SHA256SUMS.txt 是小写）。第 4 句：两个指纹图形对齐，出现 Match = same file",
+     "text": [
+      "log-checker-1.0.0.zip",
+      "SHA256SUMS.txt",
+      "08e7280ec464b682ae5f3e45e1052b9f",
+      "b8f65d7daea1c774a174b874ab1546f4",
+      "PowerShell",
+      "Get-FileHash log-checker-1.0.0.zip",
+      "Capital or small letters: no difference",
+      "Match = same file",
+      "Fig. 4  Teaching example"
+     ]
+    },
+    {
+     "id": "s19",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "lab",
+     "say": [
+      "So if it matches, the file is safe?"
+     ],
+     "show": "Ethan 近景，抢先下结论，看向画面左侧外的 Claire"
+    },
+    {
+     "id": "s20",
+     "kind": "talk",
+     "who": "claire",
+     "set": "lab",
+     "say": [
+      "No, it's only the same file we published.",
+      "It could still have a mistake in it."
+     ],
+     "show": "Claire 近景，摇头微笑，看向画面右侧外的 Ethan"
+    },
+    {
+     "id": "s21",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "lab",
+     "say": [
+      "So we publish it.",
+      "Then we're finished?"
+     ],
+     "show": "Ethan 近景，满怀希望地问，眉毛扬起"
+    },
+    {
+     "id": "s22",
+     "kind": "talk",
+     "who": "claire",
+     "set": "lab",
+     "say": [
+      "Until somebody uses it for real."
+     ],
+     "show": "Claire 近景，会心一笑，转头示意"
+    },
+    {
+     "id": "s23",
+     "kind": "board",
+     "who": "claire",
+     "say": [
+      "On GitHub, open the changelog of Subtitle Display.",
+      "A person accepted version 1.3.0, and it was released.",
+      "Then, in real use, no captions appeared when direct reading was on.",
+      "It went back to development.",
+      "1.3.0 was already public, so the fix became 1.3.1.",
+      "Even then, seven cases were not verified.",
+      {
+       "pause": 1.2
+      }
+     ],
+     "show": "本屏只用目标框一种效果，其余内容直接出现，不展开、不扫描。第 1 句：顶部出现仓库路径。第 2–5 句：静态时间线上从左到右依次直接出现 1.3.0、真实使用中的问题、退回开发、1.3.1。第 6 句：时间线下方直接出现修订后的四个计数和更新记录中的一句引文，目标框锁定 7 not verified",
+     "text": [
+      "github.com/lofophil/software",
+      "subtitle-display/CHANGELOG.md",
+      "1.3.0 released",
+      "Real use: no captions with direct reading on",
+      "Back to development",
+      "1.3.1 released",
+      "After the revision: 114 cases",
+      "93 pass",
+      "0 fail",
+      "7 not verified",
+      "14 needs a person",
+      "\"live speech is untested\"",
+      "Fig. 5  Redrawn example. Counts from the project's records"
+     ]
+    },
+    {
+     "id": "s24",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "lab",
+     "say": [
+      "And the changelog says so: live speech is untested.",
+      "Nobody quietly swapped the old file."
+     ],
+     "show": "Ethan 近景，恍然大悟，语气带着佩服"
+    },
+    {
+     "id": "s25",
+     "kind": "board",
+     "who": "claire",
+     "say": [
+      "First, reproduce the problem, and add a test case.",
+      "Fix it on a copy.",
+      "Then build, test, and review again.",
+      "Publish it under a new number, and write down what was wrong.",
+      {
+       "pause": 1
+      }
+     ],
+     "show": "五个编号步骤从上到下展开。第 1 句：第 1、2 步。第 2 句：第 3 步。第 3 句：第 4 步。第 4 句：第 5 步，并从它连线到 New release；最后出现 Keep the old download",
+     "text": [
+      "After a reported problem",
+      "1  Reproduce it",
+      "2  Add a test case",
+      "3  Develop on a copy",
+      "4  Build, test, review",
+      "5  New version number + changelog",
+      "New release",
+      "Keep the old download",
+      "Fig. 6"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Where to Find Everything",
+   "shots": [
+    {
+     "id": "s26",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "hall",
+     "say": [
+      "I want to try this with my next idea.",
+      "Where do I find everything?"
+     ],
+     "show": "观测大厅，Ethan 中景，跃跃欲试，看向画面左侧外的 Claire"
+    },
+    {
+     "id": "s27",
+     "kind": "board",
+     "who": "claire",
+     "say": [
+      "Start with the software repository on GitHub.",
+      "The workflow folder has the guide and nine task templates.",
+      "OmniDeck and Subtitle Display are real Windows programs, with their source code.",
+      "Their installers are under Releases, next to the checksums.",
+      {
+       "pause": 0.8
+      }
+     ],
+     "show": "重绘的文件夹树。第 1 句：顶部地址。第 2 句：workflow 展开，下面用小一号的字写模板的使用条件（CC BY 4.0 和署名），台词不念。第 3 句：两个软件文件夹。第 4 句：Releases 和 SHA256SUMS.txt；随后旁边出现未签名提示，停顿时保持",
+     "text": [
+      "github.com/lofophil/software",
+      "workflow/",
+      "guide + 9 task templates",
+      "CC BY 4.0: credit AI App by lofophil",
+      "omnideck/",
+      "subtitle-display/",
+      "source code",
+      "Releases",
+      "installers + SHA256SUMS.txt",
+      "Not digitally signed: Windows may show an unknown publisher",
+      "Fig. 7  Redrawn"
+     ]
+    },
+    {
+     "id": "s28",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "hall",
+     "say": [
+      "Has anyone built a complete program by hand with those templates?"
+     ],
+     "show": "Ethan 近景，好奇地追问，已经学会先要证据"
+    },
+    {
+     "id": "s29",
+     "kind": "talk",
+     "who": "claire",
+     "set": "hall",
+     "say": [
+      "Not yet, as of December 2026.",
+      "The program that runs this software workflow automatically is private.",
+      "The templates are the version you do by hand."
+     ],
+     "show": "Claire 近景，坦率回答，被他问得笑了一下"
+    },
+    {
+     "id": "s30",
+     "kind": "board",
+     "who": "claire",
+     "say": [
+      "The course repository is for handouts, exercises, subtitles, and scripts.",
+      "The videos are on YouTube, on the PL&RS channel.",
+      "On the OzAtlas website, open these three sections.",
+      "Tools has free Windows programs, and Courses has video courses like this one.",
+      "Research shows projects and their progress.",
+      {
+       "pause": 0.8
+      }
+     ],
+     "show": "第 1–2 句：上半部出现 course 仓库的地址和内容，再出现 YouTube 频道名，不用平台标志。第 3 句：上半部变暗，下半部出现 OzAtlas 地址和三个栏目框。第 4 句：依次点亮 Tools、Courses。第 5 句：点亮 Research。不出现数量和任何人的姓名",
+     "text": [
+      "github.com/lofophil/course",
+      "handouts, exercises, subtitles, scripts",
+      "YouTube: PL&RS",
+      "ozatlas.github.io",
+      "English and Chinese",
+      "Tools",
+      "free Windows programs",
+      "Courses",
+      "video courses",
+      "Research",
+      "projects and their progress",
+      "Fig. 8  Redrawn"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Your Turn to Sign",
+   "shots": [
+    {
+     "id": "s31",
+     "kind": "board",
+     "who": "claire",
+     "say": [
+      "The files from the first seven steps go in.",
+      "AI writes the manual, a program calculates the checksum, and a person decides.",
+      "If the answer is no, name the step it goes back to.",
+      {
+       "pause": 1.5
+      }
+     ],
+     "show": "一张工程图版。第 1 句：左侧出现输入。第 2 句：中间依次出现三个角色，Person 下方紧跟 Check 一行；右侧展开产出清单，五个文件在 Out 下，zip 单独一行写在 Package 后。第 3 句：从 Person 画一条线退回左侧，线上标 If not: name the step。停顿时完整显示图版",
+     "text": [
+      "Step 8  Accept and release",
+      "In: files from steps 1 to 7",
+      "AI: writes the manual",
+      "Program: calculates the checksum",
+      "Person: accepts or returns",
+      "Check: use it for its real purpose",
+      "If not: name the step",
+      "Out (files named in the templates):",
+      "manual.md",
+      "README.md",
+      "CHANGELOG.md",
+      "summary.md",
+      "SHA256SUMS.txt",
+      "Package: log-checker-1.0.0.zip",
+      "Templates: 08_docs.md, 09_release.md",
+      "Plate 8"
+     ]
+    },
+    {
+     "id": "s32",
+     "kind": "talk",
+     "who": "claire",
+     "set": "deck",
+     "say": [
+      "Your turn.",
+      "Write a Gate 2 decision for your own software idea.",
+      "Accept or return, and name everything nobody has checked."
+     ],
+     "show": "观景台，Claire 中近景，正对镜头，邀请观众动手"
+    },
+    {
+     "id": "s33",
+     "kind": "talk",
+     "who": "claire",
+     "set": "deck",
+     "say": [
+      "So, Ethan.",
+      "The AI said it was done.",
+      "How do you know it works?"
+     ],
+     "show": "Claire 近景，转向画面右侧外的 Ethan，带着笑意重问第 1 集的问题"
+    },
+    {
+     "id": "s34",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "deck",
+     "say": [
+      "I can show which cases passed, which failed and were fixed, and which nobody has checked yet."
+     ],
+     "show": "Ethan 近景，不再急着报喜，平静而笃定地回答"
+    },
+    {
+     "id": "s35",
+     "kind": "talk",
+     "who": "claire",
+     "set": "deck",
+     "say": [
+      "AI can say it's done.",
+      "A person uses it, checks the evidence, and decides."
+     ],
+     "show": "夜晚观景台，Claire 单人中景，正对镜头，平静而肯定地说出全课结论，最后微笑"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{"answers": [
+  {"id": "Q1", "answer": "C  The error state",
+   "why": "The file is open, but there is nothing in it to check, so the window must say that and why. The empty state is different: it is the window before any file is opened.", "shot": "s10"},
+  {"id": "Q2", "answer": "Example. Normal: the overdue loans are listed. Empty: \"Open a list of book loans.\" Error: \"Cannot read this file. The file is empty.\"",
+   "why": "Other wording is fine. Normal shows the result for a valid file, empty tells the user what to do first, and error says that the file cannot be checked and why.", "shot": "s08"},
+  {"id": "Q3", "answer": "B  A program can test the checks without clicking in the window",
+   "why": "The core knows the checks and the window only asks for the answer, so the checks can be tested on their own. They still have to be tested (not A), and code still waits for approval at Gate 1 (not C). The split has nothing to do with changing the original file (not D).", "shot": "s14"},
+  {"id": "Q4", "answer": "The task serves no planned feature, so nobody asked for it. Return the design with that reason, so that the task is removed.",
+   "why": "Every task should carry the number of the feature it serves, as T2 does with F2. If you really want the sound, it must first become a numbered feature in the plan.", "shot": "s16"},
+  {"id": "Q5", "answer": "D  Returned. Task T5 has no feature number.",
+   "why": "It gives the decision and a reason that another person can check. A is about looks, B repeats a claim, and C does not say what to change.", "shot": "s24"},
+  {"id": "Q6", "answer": "Example: \"Returned. Reason: the empty state has no drawing, so the design does not show what the user sees before a file is opened.\"",
+   "why": "Three of the four checks are met, but one of the three states is missing. If one check is missing, return the design with a written reason.", "shot": "s26"}
+]}

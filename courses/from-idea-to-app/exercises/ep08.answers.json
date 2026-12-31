@@ -1,0 +1,32 @@
+{
+  "answers": [
+    {"id": "Q1",
+     "answer": "1. Keys and passwords. 2. Personal information, for example a name, an e-mail address, or a folder path from your own computer. 3. The licences of third-party parts.",
+     "why": "Once people have downloaded a file, you cannot take it back, so you look before you publish. Any one of the three examples is correct for the second kind.",
+     "shot": "s06"},
+    {"id": "Q2",
+     "answer": "B",
+     "why": "A search can miss something, so no warning does not prove that the release is clean. Running the same search again would miss the same thing.",
+     "shot": "s08"},
+    {"id": "Q3",
+     "answer": "C",
+     "why": "A report covers only what somebody thought of testing. Only a person who uses the package can tell whether it solves the problem.",
+     "shot": "s12"},
+    {"id": "Q4",
+     "answer": "Example: \"Accepted. I used the package for my real work and it solved the problem. No case failed. Three cases are not verified: T-04, T-11 and T-15.\"",
+     "why": "A good decision says accept or return, says that you used the package, and names every open case. \"All tests passed\" would be wrong, because three cases have no result yet.",
+     "shot": "s13"},
+    {"id": "Q5",
+     "answer": "False",
+     "why": "A match shows only that you have the same file that was published. That file can still have a mistake in it.",
+     "shot": "s20"},
+    {"id": "Q6",
+     "answer": "D",
+     "why": "A published number is never used again. In the real example, 1.3.0 was already public, so the correction became 1.3.1, and the changelog tells users about it.",
+     "shot": "s23"},
+    {"id": "Q7",
+     "answer": "c, e, d, a, b",
+     "why": "First you see the problem yourself and record it as a test case. Then you fix it on a copy, and build, test and review again. Only then do you publish it under a new number.",
+     "shot": "s25"}
+  ]
+}

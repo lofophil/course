@@ -1,0 +1,509 @@
+{
+ "id": "ep02",
+ "title": "Turn Wishes into Pass or Fail",
+ "lexicon": {
+  "AI": "A I",
+  "F2": "F two",
+  "AC3": "A C three",
+  "AC4": "A C four",
+  "AC6": "A C six",
+  "AC9": "A C nine",
+  "D1": "D one",
+  "D2": "D two",
+  "JSON": "jay-son",
+  "GitHub": "git hub",
+  "OmniDeck": "omni deck",
+  "1.0.0": "one point oh point oh"
+ },
+ "chapters": [
+  {
+   "title": "One Result, Two Verdicts",
+   "shots": [
+    {
+     "id": "s01",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "hall",
+     "say": [
+      "My plan for the log checker is done!",
+      "It must be fast and stable."
+     ],
+     "show": "Ethan 中近景，站在观测大厅，得意地向画面左侧外的 Claire 宣布"
+    },
+    {
+     "id": "s02",
+     "kind": "talk",
+     "who": "claire",
+     "set": "hall",
+     "say": [
+      "Say you open an empty file, and the window just stays blank.",
+      "Is that stable?"
+     ],
+     "show": "Claire 中近景，看向画面右侧外的 Ethan，好奇地追问，语气轻松"
+    },
+    {
+     "id": "s03",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "hall",
+     "say": [
+      "Sure it is!",
+      "It didn't crash, so that's a pass."
+     ],
+     "show": "Ethan 近景，不假思索，笑着点头"
+    },
+    {
+     "id": "s04",
+     "kind": "talk",
+     "who": "claire",
+     "set": "hall",
+     "say": [
+      "But I have no idea what went wrong.",
+      "For me, that's a fail."
+     ],
+     "show": "Claire 近景，摇头，语气坚定但不严厉"
+    },
+    {
+     "id": "s05",
+     "kind": "scene",
+     "who": "ethan",
+     "set": "hall",
+     "people": [
+      "claire",
+      "ethan"
+     ],
+     "say": [
+      "Same blank window, and two opposite verdicts."
+     ],
+     "show": "两人在控制台前面对面站着，Claire 在左、Ethan 在右；Ethan 的笑容慢慢收起，露出困惑"
+    },
+    {
+     "id": "s06",
+     "kind": "talk",
+     "who": "claire",
+     "set": "lab",
+     "say": [
+      "That's because stable is only a wish.",
+      "If two people can disagree about the result, you can't check it."
+     ],
+     "show": "Claire 中景，站在实验室长桌后，看向画面右侧外的 Ethan，平静地点明原因"
+    },
+    {
+     "id": "s07",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "lab",
+     "say": [
+      "So when the AI says done, I can't prove it wrong."
+     ],
+     "show": "Ethan 近景，恍然大悟，有点懊恼地自嘲"
+    }
+   ]
+  },
+  {
+   "title": "Condition, Action, Result",
+   "shots": [
+    {
+     "id": "s08",
+     "kind": "talk",
+     "who": "claire",
+     "set": "lab",
+     "say": [
+      "Let's write one sentence we can't argue about.",
+      "What does the user do, and what should happen?"
+     ],
+     "show": "Claire 近景，身体微微前倾，鼓励 Ethan 自己说"
+    },
+    {
+     "id": "s09",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "lab",
+     "say": [
+      "They open an empty file.",
+      "Then a message appears, and nothing crashes."
+     ],
+     "show": "Ethan 近景，先慢慢想，第二句越说越有把握"
+    },
+    {
+     "id": "s10",
+     "kind": "board",
+     "who": "claire",
+     "say": [
+      "The condition: given an empty file.",
+      "The action: when you open it.",
+      "The result: a message appears, and the program does not crash.",
+      "This is an acceptance criterion: a statement that can pass or fail.",
+      "The software must meet it to be accepted.",
+      {
+       "pause": 0.5
+      },
+      "Now a blank window is a fail, for both of us."
+     ],
+     "show": "开始：顶部显示被划掉的 Stable，下方是标着 AC8 的空框，分为三格。第 1、2、3 句：Condition、Action、Result 三格依次展开并填入文字。第 4、5 句：三格合成一整条，上方出现术语 Acceptance criterion。最后一句：底部左侧出现一个空白窗口简图，右侧两个人形图标旁同时出现 fail（固定颜色＋图标＋文字）",
+     "text": [
+      "Stable",
+      "AC8",
+      "Acceptance criterion",
+      "Condition",
+      "Given an empty file",
+      "Action",
+      "When you open it",
+      "Result",
+      "A message appears and the program does not crash",
+      "Blank window",
+      "Claire: fail",
+      "Ethan: fail",
+      "Fig. 1  Teaching example"
+     ]
+    },
+    {
+     "id": "s11",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "lab",
+     "say": [
+      "My turn: it must be really, really fast."
+     ],
+     "show": "Ethan 中近景，跃跃欲试，说完自己也觉得哪里不对"
+    },
+    {
+     "id": "s12",
+     "kind": "talk",
+     "who": "claire",
+     "set": "lab",
+     "say": [
+      "Try this: given a thousand lines, when you open the file, the list appears within two seconds.",
+      "That, you can time."
+     ],
+     "show": "Claire 近景，忍住笑，按条件、操作、结果的节奏慢慢示范，每部分略停顿"
+    },
+    {
+     "id": "s13",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "lab",
+     "say": [
+      "But I'm not in a hurry.",
+      "Speed isn't my problem, so I'm dropping it."
+     ],
+     "show": "Ethan 近景，想了想，自己做出决定，语气干脆"
+    },
+    {
+     "id": "s14",
+     "kind": "talk",
+     "who": "claire",
+     "set": "lab",
+     "say": [
+      "Good: give it a number, or drop it.",
+      "Just don't call it fast, because nobody measured it."
+     ],
+     "show": "Claire 近景，满意地点头，第二句认真提醒"
+    }
+   ]
+  },
+  {
+   "title": "Every Criterion Has a Feature and a Check",
+   "shots": [
+    {
+     "id": "s15",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "lab",
+     "say": [
+      "Next: it finds repeated dates.",
+      "That one's clear, right?"
+     ],
+     "show": "Ethan 中近景，自信地看向画面左侧外的 Claire"
+    },
+    {
+     "id": "s16",
+     "kind": "talk",
+     "who": "claire",
+     "set": "lab",
+     "say": [
+      "Say three dates repeat, and it finds two.",
+      "Is that a pass?"
+     ],
+     "show": "Claire 近景，平静地抛出反例，等他回答"
+    },
+    {
+     "id": "s17",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "lab",
+     "say": [
+      "No, list every date that appears more than once, with all its line numbers."
+     ],
+     "show": "Ethan 近景，马上改口，边想边把话说准确"
+    },
+    {
+     "id": "s18",
+     "kind": "board",
+     "who": "claire",
+     "say": [
+      "Now it can pass or fail, so it gets a number: AC3.",
+      "It belongs to F2, the feature that finds missing and repeated dates.",
+      "Do this for all five features, and the plan has nine criteria.",
+      {
+       "pause": 1
+      }
+     ],
+     "show": "第 1 句：中间出现 AC3 和它的短句。第 2 句：左侧出现 F2，连线到 AC3。第 3 句：F1–F5 在左侧排成一列，AC1–AC9 按所属功能在右侧逐个展开，每条只配短语；最后 F2 到 AC3 的连线用目标框锁定。末尾停顿时整张图保持不动，让观众看清",
+     "text": [
+      "F1 Open and list",
+      "F2 Missing and repeated dates",
+      "F3 Out of range",
+      "F4 Mixed units",
+      "F5 Export report",
+      "AC1 Problems are listed",
+      "AC8 Bad file: message, no crash",
+      "AC9 Starts in an empty folder",
+      "AC2 Every missing date",
+      "AC3 Every repeated date, all line numbers",
+      "AC4 Every temperature outside the limits",
+      "AC5 Every line in a different unit",
+      "AC6 Report equals the list",
+      "AC7 Original file unchanged",
+      "Fig. 2  Teaching example"
+     ]
+    },
+    {
+     "id": "s19",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "lab",
+     "say": [
+      "Great, so a script can check all nine?"
+     ],
+     "show": "Ethan 中近景，以为找到了省事的办法，满怀期待地问"
+    },
+    {
+     "id": "s20",
+     "kind": "board",
+     "who": "claire",
+     "say": [
+      "Not so fast: the plan also says how we'll check each one.",
+      "All nine get automatic checks, but two also need a person.",
+      "For AC6, open the report in your own spreadsheet program.",
+      "For AC9, start the tool on your own computer."
+     ],
+     "show": "第 1 句：AC1–AC9 排成一列编号卡，右侧出现 How to check 栏。第 2 句：九张卡都亮起 automatic 图标，AC6 和 AC9 再加上人形图标和 person。第 3 句：目标框锁定 AC6 并出现说明。第 4 句：目标框移到 AC9 并出现说明。这里显示的是计划怎样检查，不出现任何测试结果",
+     "text": [
+      "How to check",
+      "automatic",
+      "person",
+      "AC1",
+      "AC2",
+      "AC3",
+      "AC4",
+      "AC5",
+      "AC6",
+      "AC7",
+      "AC8",
+      "AC9",
+      "Open the report in your spreadsheet program",
+      "Start the tool on your own computer",
+      "Fig. 3  Teaching example: planned checks, no results yet"
+     ]
+    },
+    {
+     "id": "s21",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "lab",
+     "say": [
+      "Does real, published software need people too?"
+     ],
+     "show": "Ethan 近景，收起玩笑，认真地问"
+    },
+    {
+     "id": "s22",
+     "kind": "board",
+     "who": "claire",
+     "say": [
+      "Yes: OmniDeck 1.0.0, made with this workflow, had twelve criteria and forty-one test cases.",
+      "Thirty-four were automatic, and seven needed a person."
+     ],
+     "show": "第 1 句：左侧出现大数字 12 criteria，箭头指向 41 test cases。第 2 句：41 分成两段横条，长度按 34 和 7 的比例，分别标 automatic 和 person",
+     "text": [
+      "OmniDeck 1.0.0",
+      "12 criteria",
+      "41 test cases",
+      "34 automatic",
+      "7 person",
+      "Fig. 4  Redrawn example, from the project's records"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What Only You Can Decide",
+   "shots": [
+    {
+     "id": "s23",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "deck",
+     "say": [
+      "AC4 lists every temperature outside the limits.",
+      "But who sets the limits?"
+     ],
+     "show": "夜晚观景台，Ethan 中近景，想了想，再转向画面左侧外的 Claire"
+    },
+    {
+     "id": "s24",
+     "kind": "talk",
+     "who": "claire",
+     "set": "deck",
+     "say": [
+      "The AI can suggest some.",
+      "But you have to trust the answer, so you decide."
+     ],
+     "show": "Claire 近景，温和而认真，看向画面右侧外的 Ethan"
+    },
+    {
+     "id": "s25",
+     "kind": "board",
+     "who": "claire",
+     "say": [
+      "So the plan lists each open decision, with options.",
+      "D1: minus ten to forty-five degrees Celsius, or your own limits?",
+      "D2: when units are mixed, is the main one the unit most lines use, or always Celsius?"
+     ],
+     "show": "第 1 句：出现标题 Decisions for a person 和两张空的决定卡。第 2 句：D1 卡展开，A、B 两个选项依次出现，选择框都空着。第 3 句：D2 卡展开，A、B 依次出现，选择框也空着；两张卡右上角都有 needs a person 图标和文字",
+     "text": [
+      "Decisions for a person",
+      "D1  Temperature limits",
+      "A  −10 to 45 °C, limits included",
+      "B  Your own limits",
+      "D2  Main unit of the file",
+      "A  The unit most lines use; if equal, C",
+      "B  Always C",
+      "needs a person",
+      "Fig. 5  Teaching example. These limits are not a standard."
+     ]
+    },
+    {
+     "id": "s26",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "deck",
+     "say": [
+      "If I leave that out, the AI has to guess.",
+      "And I might never notice."
+     ],
+     "show": "Ethan 近景，语气放低，意识到问题的分量"
+    }
+   ]
+  },
+  {
+   "title": "Check the Plan, Then Try It",
+   "shots": [
+    {
+     "id": "s27",
+     "kind": "board",
+     "who": "claire",
+     "say": [
+      "Here's the real template for this step, on GitHub.",
+      "Your requirement card goes in, the AI drafts, and you decide.",
+      "Out come a plan to read, and the same plan as JSON, a format for programs."
+     ],
+     "show": "第 1 句：顶部出现仓库地址和路径 workflow/templates/01_plan.md，底部出现模板原句并一直保留到镜头结束。第 2 句：中部左侧 requirement_card.md 沿箭头进入中间，中间写 AI drafts, you decide。第 3 句：中部右侧依次出现 plan.md 和 plan.json；最后目标框锁定原句中的 a number or an observable result",
+     "text": [
+      "github.com/lofophil/software",
+      "workflow/templates/01_plan.md",
+      "\"Words such as fast, stable or easy need a number or an observable result.\"",
+      "Input: requirement_card.md",
+      "AI drafts, you decide",
+      "Output: plan.md, plan.json",
+      "Fig. 6  Quoted from AI App by lofophil, CC BY 4.0"
+     ]
+    },
+    {
+     "id": "s28",
+     "kind": "talk",
+     "who": "claire",
+     "set": "lab",
+     "say": [
+      "Then ask of every criterion: could two people disagree about whether it passed?"
+     ],
+     "show": "Claire 中近景，站在实验室长桌后，看向画面右侧外的 Ethan"
+    },
+    {
+     "id": "s29",
+     "kind": "board",
+     "who": "ethan",
+     "say": [
+      "If they could, I change the plan.",
+      "I also check for twelve criteria at most, a feature number and a check for each, and options for every open decision."
+     ],
+     "show": "第 1 句：出现标题、检查项 Same verdict from two people 和底部的 If not: change the plan。第 2 句：其余三行随台词依次出现；每行左侧是空的方框",
+     "text": [
+      "Checklist: plan",
+      "Same verdict from two people",
+      "At most 12 criteria",
+      "Feature number + how to check",
+      "Every open decision has options",
+      "If not: change the plan",
+      "Fig. 7"
+     ]
+    },
+    {
+     "id": "s30",
+     "kind": "talk",
+     "who": "claire",
+     "set": "lab",
+     "say": [
+      "Your turn: write three wishes for your own app.",
+      "Turn each one into a condition, an action and a result."
+     ],
+     "show": "Claire 近景，直视镜头，邀请观众动手"
+    },
+    {
+     "id": "s31",
+     "kind": "board",
+     "who": "ethan",
+     "say": [
+      "So here's our plan: five features, nine criteria, and a check for each one.",
+      "Two decisions are still waiting for a person."
+     ],
+     "show": "工程图版：plan.md 和 plan.json 两份文件并排放在带图框的图版上。第 1 句：图版上依次出现 F1–F5、AC1–AC9 和 How to check。第 2 句：D1、D2 出现，标 needs a person；右下角图签写 Sheet 2  Plan 和 Station Log Checker",
+     "text": [
+      "plan.md",
+      "plan.json",
+      "F1–F5",
+      "AC1–AC9",
+      "How to check",
+      "D1, D2",
+      "needs a person",
+      "Station Log Checker",
+      "Sheet 2  Plan"
+     ]
+    },
+    {
+     "id": "s32",
+     "kind": "talk",
+     "who": "ethan",
+     "set": "deck",
+     "say": [
+      "Now I can say what done means.",
+      "Can we build it?"
+     ],
+     "show": "夜晚观景台，Ethan 近景，重新兴奋起来，看向画面左侧外的 Claire"
+    },
+    {
+     "id": "s33",
+     "kind": "talk",
+     "who": "claire",
+     "set": "deck",
+     "say": [
+      "Not just yet.",
+      "First, show me what the user will see."
+     ],
+     "show": "Claire 近景，微笑着卖个关子，引出下一集"
+    }
+   ]
+  }
+ ]
+}

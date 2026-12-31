@@ -1,0 +1,25 @@
+{
+  "questions": [
+    {"id": "Q1", "objective": "O22", "type": "short",
+     "question": "You are about to publish a small tool. Name the three kinds of things to look for before it goes public, and give one example of the second kind.",
+     "options": []},
+    {"id": "Q2", "objective": "O22", "type": "choice",
+     "question": "A program searches your release for keys and personal information and reports nothing. What should you do next?",
+     "options": ["A  Publish: the release is clean", "B  Open the files and look at them yourself", "C  Run the same search again", "D  Delete the manual"]},
+    {"id": "Q3", "objective": "O23", "type": "choice",
+     "question": "What does the person do at Gate 2?",
+     "options": ["A  Reads the test report and signs it", "B  Asks the AI whether everything is finished", "C  Uses the package for its real purpose, then accepts or returns it", "D  Runs the unit tests one more time"]},
+    {"id": "Q4", "objective": "O23", "type": "short",
+     "question": "A tool has 20 test cases: 17 pass, none fail, and 3 are not verified (T-04, T-11 and T-15). You used it for your real work, it solved the problem, and you can live with the open cases. Write the Gate 2 decision in two to four sentences.",
+     "options": []},
+    {"id": "Q5", "objective": "O24", "type": "true-false",
+     "question": "The checksum of your download is the same as the one in SHA256SUMS.txt. This shows that the program has no mistakes.",
+     "options": ["True", "False"]},
+    {"id": "Q6", "objective": "O24", "type": "choice",
+     "question": "Version 2.0.0 of your tool is public. A user reports a problem and you correct it. How do you publish the correction?",
+     "options": ["A  Replace the 2.0.0 file and tell nobody", "B  Replace the 2.0.0 file and its checksum", "C  Publish it as 2.0.0 again, with a longer manual", "D  Publish it under a new number and describe the problem in the changelog"]},
+    {"id": "Q7", "objective": "O24", "type": "short",
+     "question": "Put these steps in order after a user reports a problem: (a) build, test and review; (b) publish under a new version number; (c) reproduce the problem; (d) fix it on a copy; (e) add a test case.",
+     "options": []}
+  ]
+}

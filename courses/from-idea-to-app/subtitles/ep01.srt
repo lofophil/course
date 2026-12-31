@@ -1,0 +1,384 @@
+1
+00:00:00,250 --> 00:00:01,102
+Good news, Claire!
+
+2
+00:00:01,382 --> 00:00:03,208
+The AI says my log checker is done.
+
+3
+00:00:03,810 --> 00:00:04,653
+That was quick.
+
+4
+00:00:04,933 --> 00:00:06,066
+How do you know it works?
+
+5
+00:00:06,690 --> 00:00:09,091
+Well, because the AI sounded very sure about it?
+
+6
+00:00:09,730 --> 00:00:10,996
+Being sure isn't proof.
+
+7
+00:00:11,276 --> 00:00:12,571
+What is it supposed to do?
+
+8
+00:00:13,210 --> 00:00:15,634
+Every day, the station sends a temperature log.
+
+9
+00:00:15,914 --> 00:00:18,054
+I search it by hand for missing dates
+
+10
+00:00:18,054 --> 00:00:18,898
+repeated dates
+
+11
+00:00:18,898 --> 00:00:21,151
+impossible temperatures and mixed units
+
+12
+00:00:21,151 --> 00:00:22,446
+Celsius and Fahrenheit.
+
+13
+00:00:23,050 --> 00:00:24,911
+So I asked the AI to make a good tool.
+
+14
+00:00:25,191 --> 00:00:26,377
+That was my whole request.
+
+15
+00:00:27,010 --> 00:00:30,010
+You asked for a good tool, and the AI answered: done.
+
+16
+00:00:30,290 --> 00:00:32,448
+Now, what can we check that answer against?
+
+17
+00:00:33,728 --> 00:00:34,135
+Nothing
+
+18
+00:00:34,135 --> 00:00:36,271
+because nobody wrote down what good means.
+
+19
+00:00:36,890 --> 00:00:38,134
+Then I'll make it even better.
+
+20
+00:00:38,414 --> 00:00:40,657
+Let's add charts, a forecast and phone alerts!
+
+21
+00:00:41,290 --> 00:00:42,947
+That's three more things to prove.
+
+22
+00:00:43,227 --> 00:00:44,886
+And you can't prove the first one yet.
+
+23
+00:00:45,490 --> 00:00:46,651
+Forget the tool for now.
+
+24
+00:00:46,931 --> 00:00:48,516
+What goes wrong when you check the log?
+
+25
+00:00:49,130 --> 00:00:50,162
+I read it line by line
+
+26
+00:00:50,162 --> 00:00:51,554
+and I can still miss something.
+
+27
+00:00:52,170 --> 00:00:53,224
+There's your problem.
+
+28
+00:00:53,504 --> 00:00:54,916
+And who has that problem?
+
+29
+00:00:55,530 --> 00:00:57,631
+Just me, the one person who checks the log.
+
+30
+00:00:58,250 --> 00:01:00,806
+The person who checks the log looks by hand for
+
+31
+00:01:00,806 --> 00:01:03,090
+four kinds of problems, and can miss some.
+
+32
+00:01:03,370 --> 00:01:05,585
+That is a core problem: who is doing what
+
+33
+00:01:05,585 --> 00:01:06,640
+and what goes wrong.
+
+34
+00:01:07,250 --> 00:01:09,929
+Our problem doesn't say a word about buttons or charts.
+
+35
+00:01:10,209 --> 00:01:11,756
+Can I have my features back now?
+
+36
+00:01:12,370 --> 00:01:14,228
+Five at most, each with a number.
+
+37
+00:01:14,508 --> 00:01:15,497
+For each one, ask:
+
+38
+00:01:15,497 --> 00:01:17,256
+does it help solve this problem?
+
+39
+00:01:17,890 --> 00:01:21,133
+F1 opens a CSV file, which is a plain-text table
+
+40
+00:01:21,133 --> 00:01:22,655
+and lists the problems.
+
+41
+00:01:22,935 --> 00:01:24,855
+F2 finds missing and repeated dates.
+
+42
+00:01:25,135 --> 00:01:27,336
+F3 finds temperatures out of range
+
+43
+00:01:27,336 --> 00:01:28,908
+and F4 finds mixed units.
+
+44
+00:01:29,188 --> 00:01:30,614
+F5 exports a report.
+
+45
+00:01:30,894 --> 00:01:32,595
+Charts, a forecast, phone alerts:
+
+46
+00:01:32,595 --> 00:01:34,142
+do they help solve my problem?
+
+47
+00:01:35,922 --> 00:01:36,763
+No, so they go.
+
+48
+00:01:37,370 --> 00:01:39,505
+Now build the fence: what will it not do?
+
+49
+00:01:39,785 --> 00:01:41,954
+If you don't say it, the AI has to guess.
+
+50
+00:01:42,570 --> 00:01:44,156
+It will not change the original file.
+
+51
+00:01:44,436 --> 00:01:45,607
+It will not draw charts
+
+52
+00:01:45,607 --> 00:01:47,315
+make forecasts or use the internet.
+
+53
+00:01:47,595 --> 00:01:49,188
+But "keep it simple" is no fence
+
+54
+00:01:49,188 --> 00:01:50,540
+because nobody can check it.
+
+55
+00:01:51,170 --> 00:01:52,446
+There's a public guide
+
+56
+00:01:52,446 --> 00:01:54,442
+written from real software projects.
+
+57
+00:01:54,722 --> 00:01:55,623
+Let's open it.
+
+58
+00:01:56,250 --> 00:01:58,821
+It's on GitHub, a website for sharing code.
+
+59
+00:01:59,101 --> 00:02:00,627
+The guide asks our question:
+
+60
+00:02:00,627 --> 00:02:01,827
+when the AI says done
+
+61
+00:02:01,827 --> 00:02:04,007
+how do you know that the software works?
+
+62
+00:02:04,287 --> 00:02:06,640
+Course files go in the course repository
+
+63
+00:02:06,640 --> 00:02:08,018
+a shared project folder.
+
+64
+00:02:08,298 --> 00:02:10,291
+The OzAtlas website has Tools
+
+65
+00:02:10,291 --> 00:02:11,686
+Courses and Research.
+
+66
+00:02:12,290 --> 00:02:14,454
+So I press one button, and it builds my app?
+
+67
+00:02:15,090 --> 00:02:15,272
+No
+
+68
+00:02:15,272 --> 00:02:18,178
+the program that automates the software workflow
+
+69
+00:02:18,178 --> 00:02:18,965
+isn't public.
+
+70
+00:02:19,245 --> 00:02:21,612
+You get the guide and nine task templates:
+
+71
+00:02:21,612 --> 00:02:23,922
+written instructions for you and your AI.
+
+72
+00:02:24,530 --> 00:02:26,088
+Ethan and I are fictional
+
+73
+00:02:26,088 --> 00:02:27,647
+and our data is simulated.
+
+74
+00:02:27,927 --> 00:02:29,362
+The checker is real code
+
+75
+00:02:29,362 --> 00:02:31,715
+with early mistakes left in for teaching.
+
+76
+00:02:32,330 --> 00:02:34,035
+So all of this goes on one page
+
+77
+00:02:34,035 --> 00:02:35,047
+a requirement card.
+
+78
+00:02:35,327 --> 00:02:36,889
+Who fills it in, me or the AI?
+
+79
+00:02:37,490 --> 00:02:39,186
+You do, because it's your problem.
+
+80
+00:02:39,466 --> 00:02:41,071
+The AI can ask you questions.
+
+81
+00:02:41,690 --> 00:02:43,511
+Your one-sentence idea goes in
+
+82
+00:02:43,511 --> 00:02:45,450
+and a requirement card comes out.
+
+83
+00:02:45,730 --> 00:02:47,592
+Check it: one problem, one user
+
+84
+00:02:47,592 --> 00:02:48,872
+five features at most
+
+85
+00:02:48,872 --> 00:02:51,141
+and at least two things it will not do.
+
+86
+00:02:51,421 --> 00:02:53,412
+If a feature doesn't serve the problem
+
+87
+00:02:53,412 --> 00:02:54,229
+change the card.
+
+88
+00:02:54,509 --> 00:02:55,974
+Now try it with your own idea.
+
+89
+00:02:56,610 --> 00:02:57,962
+So before I ask if it works
+
+90
+00:02:57,962 --> 00:02:59,313
+I have to say what it's for.
+
+91
+00:02:59,930 --> 00:03:01,075
+And here is our card.
+
+92
+00:03:01,355 --> 00:03:03,582
+One problem, one user, five features
+
+93
+00:03:03,582 --> 00:03:05,447
+and four things it will not do.
+
+94
+00:03:06,050 --> 00:03:08,200
+Great, now it just has to be fast and stable!
+
+95
+00:03:08,810 --> 00:03:09,978
+How fast is fast?
+
+96
+00:03:10,258 --> 00:03:11,586
+That's our next episode.
+

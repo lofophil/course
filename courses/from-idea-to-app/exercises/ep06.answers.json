@@ -1,0 +1,8 @@
+{"answers": [
+  {"id": "Q1", "answer": "B Failure", "why": "Zero means success. Any other number means failure, whatever the text says.", "shot": "s08"},
+  {"id": "Q2", "answer": "The date, each command, and the exit code of each command. The complete output also counts as one of the three.", "why": "The AI can write that sentence without running anything. A dated record of commands, exit codes and output can be checked by someone else.", "shot": "s11"},
+  {"id": "Q3", "answer": "C Stop, and do not run the package command", "why": "The commands run in order, and you stop at the first failure. The failed run goes back to development with its complete output.", "shot": "s10"},
+  {"id": "Q4", "answer": "Unpacking the zip in an empty folder outside the project and starting it there. The project folder contains every file, so a file missing from the zip is not noticed.", "why": "The empty folder contains only what the user gets, so a missing file shows up there.", "shot": "s16"},
+  {"id": "Q5", "answer": "False", "why": "The run proves that the software starts, and nothing more. Nobody clicked a button, so the button is not verified.", "shot": "s17"},
+  {"id": "Q6", "answer": "C Everything the command printed, together with the exit code", "why": "The complete output names the test and shows what went wrong. With a summary, the AI has to guess.", "shot": "s21"}
+]}

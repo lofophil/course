@@ -1,0 +1,508 @@
+1
+00:00:00,250 --> 00:00:01,240
+No failed tests!
+
+2
+00:00:01,520 --> 00:00:02,624
+Let's publish it tonight.
+
+3
+00:00:03,250 --> 00:00:04,913
+Have you used the package yourself?
+
+4
+00:00:05,530 --> 00:00:06,000
+No.
+
+5
+00:00:06,780 --> 00:00:07,966
+Nobody has clicked through it.
+
+6
+00:00:08,246 --> 00:00:09,477
+But the report looks great!
+
+7
+00:00:10,090 --> 00:00:12,632
+The report only covers what we thought of testing.
+
+8
+00:00:12,912 --> 00:00:14,493
+Does the tool solve your problem?
+
+9
+00:00:14,773 --> 00:00:16,486
+Only a person using it can tell.
+
+10
+00:00:17,090 --> 00:00:19,650
+And before anything goes public, look inside it.
+
+11
+00:00:19,930 --> 00:00:21,779
+Once people have downloaded a file
+
+12
+00:00:21,779 --> 00:00:22,994
+you can't take it back.
+
+13
+00:00:23,610 --> 00:00:25,193
+Look for keys and passwords.
+
+14
+00:00:25,473 --> 00:00:27,776
+Look for personal information: names
+
+15
+00:00:27,776 --> 00:00:28,834
+e-mail addresses
+
+16
+00:00:28,834 --> 00:00:31,323
+and folder paths from your own computer.
+
+17
+00:00:31,603 --> 00:00:34,111
+Then check the licence of every part that someone
+
+18
+00:00:34,111 --> 00:00:34,623
+else made.
+
+19
+00:00:36,250 --> 00:00:37,994
+Our tool has no third-party parts.
+
+20
+00:00:38,274 --> 00:00:40,040
+And a program can search for the rest.
+
+21
+00:00:40,320 --> 00:00:41,983
+If it finds nothing, we're clean, right?
+
+22
+00:00:42,610 --> 00:00:43,410
+Not always.
+
+23
+00:00:43,690 --> 00:00:45,139
+A search can miss something
+
+24
+00:00:45,139 --> 00:00:46,277
+so open the files too.
+
+25
+00:00:46,890 --> 00:00:48,558
+It can also raise a false alarm.
+
+26
+00:00:48,838 --> 00:00:50,672
+In OmniDeck, a real project
+
+27
+00:00:50,672 --> 00:00:52,833
+it suspected a key in the manual.
+
+28
+00:00:53,113 --> 00:00:54,589
+It turned out to be harmless.
+
+29
+00:00:55,210 --> 00:00:57,506
+Feature F2 finds missing and repeated dates.
+
+30
+00:00:57,786 --> 00:01:00,945
+It leads to criterion AC3, and to one test case.
+
+31
+00:01:01,225 --> 00:01:02,779
+That case failed in build two
+
+32
+00:01:02,779 --> 00:01:04,125
+and passed in build three.
+
+33
+00:01:04,405 --> 00:01:06,635
+Overall, five criteria pass, none fail
+
+34
+00:01:06,635 --> 00:01:08,122
+and four are not verified.
+
+35
+00:01:09,930 --> 00:01:10,966
+Four not verified.
+
+36
+00:01:11,246 --> 00:01:13,144
+That means some of the evidence is missing.
+
+37
+00:01:13,424 --> 00:01:14,982
+So who decides if that's good enough?
+
+38
+00:01:15,610 --> 00:01:17,269
+A person does, at Gate 2.
+
+39
+00:01:17,549 --> 00:01:19,346
+The repository calls it H2.
+
+40
+00:01:19,626 --> 00:01:21,900
+You use the package for its real purpose
+
+41
+00:01:21,900 --> 00:01:23,453
+not just for the test cases.
+
+42
+00:01:24,090 --> 00:01:26,092
+Accept it if it solves the problem
+
+43
+00:01:26,092 --> 00:01:28,037
+no case that matters to you fails
+
+44
+00:01:28,037 --> 00:01:30,440
+and you can live with what's not verified.
+
+45
+00:01:31,050 --> 00:01:32,232
+And if not, I return it.
+
+46
+00:01:32,512 --> 00:01:34,662
+What I did, what happened, what I expected
+
+47
+00:01:34,662 --> 00:01:35,912
+and which step to repeat.
+
+48
+00:01:36,530 --> 00:01:38,504
+But we haven't used ours for real work
+
+49
+00:01:38,504 --> 00:01:40,124
+so I can't sign it off for that.
+
+50
+00:01:40,404 --> 00:01:41,346
+Here's my decision.
+
+51
+00:01:41,970 --> 00:01:43,445
+Released as a teaching example.
+
+52
+00:01:43,725 --> 00:01:44,621
+No case failed.
+
+53
+00:01:44,901 --> 00:01:46,462
+Five cases are open and listed.
+
+54
+00:01:46,742 --> 00:01:48,967
+Do them yourself before you use it for real work.
+
+55
+00:01:51,570 --> 00:01:52,073
+Good.
+
+56
+00:01:52,353 --> 00:01:53,763
+Say that in the README, too.
+
+57
+00:01:54,043 --> 00:01:56,563
+Then the release needs a new version number
+
+58
+00:01:56,563 --> 00:01:58,166
+a checksum, and a changelog:
+
+59
+00:01:58,166 --> 00:01:59,483
+a list of what changed.
+
+60
+00:02:00,090 --> 00:02:03,426
+A SHA-256 checksum is a fingerprint of a file.
+
+61
+00:02:03,706 --> 00:02:06,244
+If the file changes, the fingerprint changes.
+
+62
+00:02:06,524 --> 00:02:07,363
+You publish it
+
+63
+00:02:07,363 --> 00:02:10,047
+and users calculate it again after the download.
+
+64
+00:02:10,327 --> 00:02:11,865
+A match means it's the same file.
+
+65
+00:02:13,490 --> 00:02:15,105
+So if it matches, the file is safe?
+
+66
+00:02:15,730 --> 00:02:17,908
+No, it's only the same file we published.
+
+67
+00:02:18,188 --> 00:02:19,789
+It could still have a mistake in it.
+
+68
+00:02:20,410 --> 00:02:21,339
+So we publish it.
+
+69
+00:02:21,619 --> 00:02:22,513
+Then we're finished?
+
+70
+00:02:23,130 --> 00:02:24,929
+Until somebody uses it for real.
+
+71
+00:02:25,530 --> 00:02:28,771
+On GitHub, open the changelog of Subtitle Display.
+
+72
+00:02:29,051 --> 00:02:31,678
+A person accepted version 1.3.0
+
+73
+00:02:31,678 --> 00:02:33,320
+and it was released.
+
+74
+00:02:33,600 --> 00:02:34,696
+Then, in real use
+
+75
+00:02:34,696 --> 00:02:37,617
+no captions appeared when direct reading was on.
+
+76
+00:02:37,897 --> 00:02:39,235
+It went back to development.
+
+77
+00:02:39,515 --> 00:02:44,606
+1.3.0 was already public, so the fix became 1.3.1.
+
+78
+00:02:44,886 --> 00:02:47,457
+Even then, seven cases were not verified.
+
+79
+00:02:49,290 --> 00:02:50,754
+And the changelog says so:
+
+80
+00:02:50,754 --> 00:02:52,105
+live speech is untested.
+
+81
+00:02:52,385 --> 00:02:54,096
+Nobody quietly swapped the old file.
+
+82
+00:02:54,730 --> 00:02:57,562
+First, reproduce the problem, and add a test case.
+
+83
+00:02:57,842 --> 00:02:58,912
+Fix it on a copy.
+
+84
+00:02:59,192 --> 00:03:01,200
+Then build, test, and review again.
+
+85
+00:03:01,480 --> 00:03:02,981
+Publish it under a new number
+
+86
+00:03:02,981 --> 00:03:04,482
+and write down what was wrong.
+
+87
+00:03:06,090 --> 00:03:07,946
+I want to try this with my next idea.
+
+88
+00:03:08,226 --> 00:03:09,355
+Where do I find everything?
+
+89
+00:03:09,970 --> 00:03:12,496
+Start with the software repository on GitHub.
+
+90
+00:03:12,776 --> 00:03:15,459
+The workflow folder has the guide and nine task
+
+91
+00:03:15,459 --> 00:03:16,030
+templates.
+
+92
+00:03:16,310 --> 00:03:19,666
+OmniDeck and Subtitle Display are real Windows programs
+
+93
+00:03:19,666 --> 00:03:21,045
+with their source code.
+
+94
+00:03:21,325 --> 00:03:23,281
+Their installers are under Releases
+
+95
+00:03:23,281 --> 00:03:24,476
+next to the checksums.
+
+96
+00:03:25,890 --> 00:03:28,495
+Has anyone built a complete program by hand with
+
+97
+00:03:28,495 --> 00:03:29,363
+those templates?
+
+98
+00:03:29,970 --> 00:03:32,517
+Not yet, as of December 2026.
+
+99
+00:03:32,797 --> 00:03:35,343
+The program that runs this software workflow
+
+100
+00:03:35,343 --> 00:03:36,790
+automatically is private.
+
+101
+00:03:37,070 --> 00:03:39,335
+The templates are the version you do by hand.
+
+102
+00:03:39,970 --> 00:03:43,109
+The course repository is for handouts, exercises
+
+103
+00:03:43,109 --> 00:03:44,582
+subtitles, and scripts.
+
+104
+00:03:44,862 --> 00:03:48,138
+The videos are on YouTube, on the PL&RS channel.
+
+105
+00:03:48,418 --> 00:03:51,515
+On the OzAtlas website, open these three sections.
+
+106
+00:03:51,795 --> 00:03:53,699
+Tools has free Windows programs
+
+107
+00:03:53,699 --> 00:03:56,318
+and Courses has video courses like this one.
+
+108
+00:03:56,598 --> 00:03:58,810
+Research shows projects and their progress.
+
+109
+00:04:00,250 --> 00:04:02,391
+The files from the first seven steps go in.
+
+110
+00:04:02,671 --> 00:04:04,045
+AI writes the manual
+
+111
+00:04:04,045 --> 00:04:06,269
+a program calculates the checksum
+
+112
+00:04:06,269 --> 00:04:07,643
+and a person decides.
+
+113
+00:04:07,923 --> 00:04:09,032
+If the answer is no
+
+114
+00:04:09,032 --> 00:04:10,696
+name the step it goes back to.
+
+115
+00:04:12,810 --> 00:04:13,446
+Your turn.
+
+116
+00:04:13,726 --> 00:04:16,471
+Write a Gate 2 decision for your own software idea.
+
+117
+00:04:16,751 --> 00:04:17,716
+Accept or return
+
+118
+00:04:17,716 --> 00:04:19,930
+and name everything nobody has checked.
+
+119
+00:04:20,530 --> 00:04:21,321
+So, Ethan.
+
+120
+00:04:21,601 --> 00:04:22,938
+The AI said it was done.
+
+121
+00:04:23,218 --> 00:04:24,351
+How do you know it works?
+
+122
+00:04:24,970 --> 00:04:26,432
+I can show which cases passed
+
+123
+00:04:26,432 --> 00:04:27,797
+which failed and were fixed
+
+124
+00:04:27,797 --> 00:04:29,405
+and which nobody has checked yet.
+
+125
+00:04:30,010 --> 00:04:31,238
+AI can say it's done.
+
+126
+00:04:31,518 --> 00:04:33,832
+A person uses it, checks the evidence
+
+127
+00:04:33,832 --> 00:04:34,563
+and decides.
+

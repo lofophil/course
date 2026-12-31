@@ -1,0 +1,70 @@
+{
+  "questions": [
+    {
+      "id": "Q1",
+      "objective": "O19",
+      "type": "choice",
+      "question": "A tester runs a case on a packaged app that sorts photos by date. Which record is complete?",
+      "options": [
+        "A  Sorting: works fine, pass",
+        "B  Expected: oldest photo first. Pass, because the unit tests pass",
+        "C  Expected: oldest photo first. Actual: newest photo first. Result: fail. Evidence: saved output",
+        "D  Actual: newest photo first. The code looks correct, so pass"
+      ]
+    },
+    {
+      "id": "Q2",
+      "objective": "O19",
+      "type": "short",
+      "question": "In build 2, the unit test for repeated dates passed, but AT3-02 failed. What was different about the dates in the two sets of test data?"
+    },
+    {
+      "id": "Q3",
+      "objective": "O20",
+      "type": "choice",
+      "question": "A case says: \"Click Export report and check the message.\" The plan does not give this case to a person. The test script cannot click, and nobody has tried it. Which result do you record?",
+      "options": [
+        "A  pass",
+        "B  not verified",
+        "C  fail",
+        "D  needs a person"
+      ]
+    },
+    {
+      "id": "Q4",
+      "objective": "O20",
+      "type": "calculation",
+      "question": "Your plan has 30 test cases. The report says: 21 pass, 2 fail, 4 not verified, 1 needs a person. Does the report cover every case? Show the sum."
+    },
+    {
+      "id": "Q5",
+      "objective": "O20",
+      "type": "short",
+      "question": "A report says: 14 pass, 0 fail, 20 not verified. A friend says, \"No failures, so it is tested.\" What do you answer, and which cases do you look at first?"
+    },
+    {
+      "id": "Q6",
+      "objective": "O21",
+      "type": "true-false",
+      "question": "The AI chat that wrote the code should also do the code review, because it knows the code best."
+    },
+    {
+      "id": "Q7",
+      "objective": "O21",
+      "type": "choice",
+      "question": "The first test run finds one failed case, and the review finds one serious problem. What happens next?",
+      "options": [
+        "A  The tester changes the expected result, and the review waits",
+        "B  Only the failed case goes back; the review is for the next version",
+        "C  Both go to the person who signs off the release",
+        "D  Both lists go back to development together, with the full output"
+      ]
+    },
+    {
+      "id": "Q8",
+      "objective": "O21",
+      "type": "short",
+      "question": "The same case still fails after two rounds of corrections. What should you do now, and which four places could the problem come from?"
+    }
+  ]
+}

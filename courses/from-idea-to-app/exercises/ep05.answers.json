@@ -1,0 +1,8 @@
+{"answers": [
+  {"id": "Q1", "answer": "B", "why": "It names one task, asks for a unit test, asks for the real output and tells the AI to stop. A and D ask for everything at once, and C gives you no output to check.", "shot": "s08"},
+  {"id": "Q2", "answer": "None of the ten tests asked whether 77 °F is in range. A test only answers the question it asks, so the bug stayed invisible.", "why": "Passing tests say something only about the cases they contain. The bug appeared in the test results when an eleventh test asked about 77 °F.", "shot": "s11"},
+  {"id": "Q3", "answer": "C", "why": "Add the test, see it fail, change the code, then see the same test pass. In D the code changes before anyone has seen the test fail, so you do not know whether the test can catch the bug.", "shot": "s14"},
+  {"id": "Q4", "answer": "(86.9 − 32) × 5/9 = 30.5 °C. Expected result: in range.", "why": "The limits are in Celsius, so convert first and then compare. 30.5 is between −10 and 45. Without the conversion, the code would compare 86.9 with 45 and flag a normal day.", "shot": "s20"},
+  {"id": "Q5", "answer": "C", "why": "It has all three things: evidence, a written reason and a person who knows. The limit does not move. A and B only make the failure disappear. D has no written reason, and nobody is told.", "shot": "s26"},
+  {"id": "Q6", "answer": "Not yet. Ask for evidence that the test was wrong and for a written reason. The AI has told you about the change, but you still have to check both. If one of them is missing, put the old expected result back and correct the code.", "why": "\"Now all tests pass\" is not evidence that the test was wrong. The edit may hide a bug, as Ethan's idea would have done.", "shot": "s26"}
+]}

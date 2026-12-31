@@ -1,0 +1,64 @@
+{
+  "questions": [
+    {
+      "id": "Q1",
+      "objective": "O1",
+      "type": "choice",
+      "question": "A teacher asks an AI: \"Make a smart tool for my quizzes.\" Which sentence is the best core problem to write instead?",
+      "options": [
+        "A Build a modern quiz tool with charts, colours and a clear menu.",
+        "B A teacher adds up quiz scores by hand and can get a total wrong.",
+        "C Schools everywhere need better technology for tests and quizzes.",
+        "D The quiz tool must work well and be easy to use for everyone."
+      ]
+    },
+    {
+      "id": "Q2",
+      "objective": "O1",
+      "type": "short",
+      "question": "A school librarian asks an AI: \"Make a nice app for my library.\" In fact, the librarian reads the loan list by hand every week to find late books, and sometimes misses one. Rewrite the request as one core problem, and name the user."
+    },
+    {
+      "id": "Q3",
+      "objective": "O2",
+      "type": "choice",
+      "question": "Core problem: \"A lab manager reads the chemicals list by hand to find items that are out of date, and can miss some.\" Which feature should be removed from the card?",
+      "options": [
+        "A Open the chemicals list and show the items that need attention.",
+        "B Find every item that is past its use-by date.",
+        "C Suggest new experiments that use the chemicals.",
+        "D Export the items found as a report."
+      ]
+    },
+    {
+      "id": "Q4",
+      "objective": "O2",
+      "type": "true-false",
+      "question": "True or false: if you cannot yet show that a tool works, adding more features makes this easier."
+    },
+    {
+      "id": "Q5",
+      "objective": "O2",
+      "type": "short",
+      "question": "The librarian from Q2 has these ideas: open the loan list, find late books, recommend new novels, show who has each late book, play music, export the list of late books. Write the numbered feature list for the requirement card. Say which ideas you removed and why."
+    },
+    {
+      "id": "Q6",
+      "objective": "O3",
+      "type": "choice",
+      "question": "Which statement belongs in the \"Will not do\" part of a requirement card?",
+      "options": [
+        "A It will not be too complicated for people.",
+        "B It will not send any e-mail.",
+        "C It will not feel slow or old-fashioned.",
+        "D It will not have unnecessary things."
+      ]
+    },
+    {
+      "id": "Q7",
+      "objective": "O3",
+      "type": "short",
+      "question": "Write two clear statements of what the librarian's tool will not do. Then explain why \"It will stay simple\" is not a clear statement."
+    }
+  ]
+}

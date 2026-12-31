@@ -1,0 +1,340 @@
+1
+00:00:00,250 --> 00:00:01,551
+The code is here, and it works!
+
+2
+00:00:01,831 --> 00:00:03,960
+It found seven impossible temperatures.
+
+3
+00:00:04,570 --> 00:00:06,070
+Seven? Read me one of them.
+
+4
+00:00:06,690 --> 00:00:09,289
+Line 35: 77 degrees Fahrenheit.
+
+5
+00:00:10,169 --> 00:00:11,470
+That's just a nice warm day.
+
+6
+00:00:12,090 --> 00:00:13,201
+So the tool is wrong.
+
+7
+00:00:13,481 --> 00:00:14,735
+I don't think it's the weather.
+
+8
+00:00:15,370 --> 00:00:18,506
+Ethan's tool checks a station's daily temperature log.
+
+9
+00:00:18,786 --> 00:00:20,024
+An AI writes the code
+
+10
+00:00:20,024 --> 00:00:21,882
+and we check what it really does.
+
+11
+00:00:22,490 --> 00:00:24,624
+Did you ask for all the code in one message?
+
+12
+00:00:25,250 --> 00:00:27,463
+No, one task at a time, from our task list.
+
+13
+00:00:28,090 --> 00:00:29,938
+This is T3, the temperature range.
+
+14
+00:00:30,218 --> 00:00:31,605
+I also want a unit test:
+
+15
+00:00:31,605 --> 00:00:34,611
+a small program that checks one small piece of code.
+
+16
+00:00:34,891 --> 00:00:36,589
+Run it, show me the output, and stop.
+
+17
+00:00:37,210 --> 00:00:40,102
+Good. Should that chat see our test cases from last time?
+
+18
+00:00:40,730 --> 00:00:43,143
+No, only the plan, the design and our decisions.
+
+19
+00:00:43,423 --> 00:00:45,249
+Anyway, all ten unit tests passed!
+
+20
+00:00:45,850 --> 00:00:48,202
+A test only answers the question you ask.
+
+21
+00:00:48,482 --> 00:00:51,760
+Did any of them ask if 77 Fahrenheit is in range?
+
+22
+00:00:52,370 --> 00:00:54,473
+No. Okay, I'll just tell the AI to fix it.
+
+23
+00:00:55,090 --> 00:00:56,895
+Not yet. How would you know it's fixed?
+
+24
+00:00:57,175 --> 00:00:59,555
+First, reproduce it: make it fail again
+
+25
+00:00:59,555 --> 00:01:00,210
+on purpose.
+
+26
+00:01:00,850 --> 00:01:03,064
+So we add one test, and we don't touch the code.
+
+27
+00:01:03,344 --> 00:01:06,384
+Input: 77 Fahrenheit. Expected: in range.
+
+28
+00:01:06,664 --> 00:01:08,570
+Eleven tests ran, and the new one failed.
+
+29
+00:01:09,690 --> 00:01:11,337
+Or we change the expected result.
+
+30
+00:01:11,617 --> 00:01:13,628
+One small edit, and every test passes!
+
+31
+00:01:14,250 --> 00:01:17,121
+And the tool still calls a nice warm day impossible.
+
+32
+00:01:18,130 --> 00:01:20,098
+Right. I'd be hiding the bug, not fixing it.
+
+33
+00:01:20,730 --> 00:01:22,071
+Good. Now find the cause.
+
+34
+00:01:22,351 --> 00:01:23,941
+What unit are our limits in?
+
+35
+00:01:24,570 --> 00:01:27,635
+Celsius. And the code never converted the 77!
+
+36
+00:01:28,250 --> 00:01:31,423
+It compared 77 with our upper limit, 45.
+
+37
+00:01:31,703 --> 00:01:34,368
+But 77 Fahrenheit is 25 Celsius
+
+38
+00:01:34,368 --> 00:01:36,284
+well inside the limits.
+
+39
+00:01:36,890 --> 00:01:39,392
+So we convert to Celsius first, and then compare.
+
+40
+00:01:39,672 --> 00:01:41,607
+Same test, same expected result
+
+41
+00:01:41,607 --> 00:01:43,059
+and now all eleven pass.
+
+42
+00:01:44,170 --> 00:01:45,020
+Before the fix
+
+43
+00:01:45,020 --> 00:01:47,288
+the tool flagged seven lines in our log
+
+44
+00:01:47,288 --> 00:01:48,819
+four of them in Fahrenheit.
+
+45
+00:01:49,099 --> 00:01:50,114
+Now it flags three
+
+46
+00:01:50,114 --> 00:01:52,144
+and all three really are out of range.
+
+47
+00:01:52,770 --> 00:01:54,388
+But what if the test itself is wrong?
+
+48
+00:01:54,668 --> 00:01:55,905
+So I can never change it?
+
+49
+00:01:56,530 --> 00:01:58,068
+You can, if you can prove it.
+
+50
+00:01:58,348 --> 00:02:00,969
+It happened with OmniDeck, a real program
+
+51
+00:02:00,969 --> 00:02:02,592
+in a two-hour memory test.
+
+52
+00:02:03,210 --> 00:02:06,824
+The limit was 110 percent of the early level.
+
+53
+00:02:06,824 --> 00:02:08,350
+Memory reached 111.
+
+54
+00:02:08,630 --> 00:02:11,457
+The cause was mainly the web page used in the test
+
+55
+00:02:11,457 --> 00:02:12,399
+not the software.
+
+56
+00:02:12,679 --> 00:02:15,728
+With a corrected page and the same limit
+
+57
+00:02:15,728 --> 00:02:16,695
+it was 101.4.
+
+58
+00:02:17,330 --> 00:02:19,296
+To change a test, you need evidence
+
+59
+00:02:19,296 --> 00:02:22,026
+a written reason, and a person who knows about it.
+
+60
+00:02:22,306 --> 00:02:24,184
+If one is missing, the test stays.
+
+61
+00:02:24,810 --> 00:02:26,075
+OmniDeck had all three.
+
+62
+00:02:26,355 --> 00:02:27,454
+My little edit had none.
+
+63
+00:02:28,090 --> 00:02:30,506
+OmniDeck's own tests are on GitHub
+
+64
+00:02:30,506 --> 00:02:32,507
+in the folder OmniDeck.Tests.
+
+65
+00:02:32,787 --> 00:02:34,907
+The name says what this test asks:
+
+66
+00:02:34,907 --> 00:02:36,965
+unknown values count as defaults.
+
+67
+00:02:37,570 --> 00:02:39,601
+Before you hand over, check four things.
+
+68
+00:02:39,881 --> 00:02:40,952
+One task at a time
+
+69
+00:02:40,952 --> 00:02:43,095
+and a unit test for each core feature.
+
+70
+00:02:43,375 --> 00:02:45,390
+A failing test before every fix
+
+71
+00:02:45,390 --> 00:02:47,468
+and no test changed just to pass.
+
+72
+00:02:48,090 --> 00:02:50,791
+Now you try, with one bug, real or imagined.
+
+73
+00:02:51,071 --> 00:02:52,564
+Write the steps that show it
+
+74
+00:02:52,564 --> 00:02:53,903
+and the result you expect.
+
+75
+00:02:54,530 --> 00:02:56,392
+Ask the AI for a test that fails.
+
+76
+00:02:56,672 --> 00:02:58,348
+Only then, ask for the fix.
+
+77
+00:02:58,970 --> 00:03:01,510
+We hand over the source code, its unit tests
+
+78
+00:03:01,510 --> 00:03:04,163
+and build.json, the commands for the next step.
+
+79
+00:03:04,443 --> 00:03:07,009
+The unit tests pass. The whole tool is still not
+
+80
+00:03:07,009 --> 00:03:07,490
+verified.
+
+81
+00:03:08,090 --> 00:03:09,753
+The AI says it's ready to package.
+
+82
+00:03:10,033 --> 00:03:10,943
+Do we believe it?
+
+83
+00:03:11,570 --> 00:03:12,529
+That's a promise.
+
+84
+00:03:12,809 --> 00:03:13,360
+Next time
+
+85
+00:03:13,360 --> 00:03:16,113
+we run the commands ourselves and keep the output.
+

@@ -1,0 +1,348 @@
+1
+00:00:00,250 --> 00:00:01,418
+The window design is done!
+
+2
+00:00:01,698 --> 00:00:03,819
+Two buttons, and a table with every problem.
+
+3
+00:00:04,099 --> 00:00:05,361
+Can the AI start coding?
+
+4
+00:00:05,970 --> 00:00:07,197
+One question first.
+
+5
+00:00:07,477 --> 00:00:09,473
+What happens if I open an empty file?
+
+6
+00:00:10,090 --> 00:00:11,703
+It shows an empty table, I guess?
+
+7
+00:00:12,583 --> 00:00:13,969
+Okay, I only drew the good day.
+
+8
+00:00:14,570 --> 00:00:16,771
+An empty table could mean no problems.
+
+9
+00:00:17,051 --> 00:00:18,727
+Or it could mean nothing was checked.
+
+10
+00:00:19,330 --> 00:00:21,452
+So I'd trust a file that the tool never checked.
+
+11
+00:00:21,732 --> 00:00:23,277
+That's worse than searching by hand.
+
+12
+00:00:23,890 --> 00:00:26,556
+Our tool looks for problems in a station's daily
+
+13
+00:00:26,556 --> 00:00:27,444
+temperature log.
+
+14
+00:00:27,724 --> 00:00:29,469
+If we don't draw the bad days
+
+15
+00:00:29,469 --> 00:00:30,924
+the AI has to guess them.
+
+16
+00:00:31,530 --> 00:00:33,359
+So draw one window in three states.
+
+17
+00:00:33,639 --> 00:00:37,027
+Normal covers criterion AC1: a valid file opens
+
+18
+00:00:37,027 --> 00:00:39,004
+and its problems are listed.
+
+19
+00:00:41,610 --> 00:00:43,245
+Empty: no file is open yet
+
+20
+00:00:43,245 --> 00:00:45,425
+so the window says what to do first.
+
+21
+00:00:45,705 --> 00:00:47,502
+Error: the file can't be checked
+
+22
+00:00:47,502 --> 00:00:48,809
+and the window says why.
+
+23
+00:00:49,089 --> 00:00:51,899
+That covers AC8: a message, not a crash.
+
+24
+00:00:52,530 --> 00:00:54,041
+Wait, if I open an empty file
+
+25
+00:00:54,041 --> 00:00:55,401
+that's not the empty state?
+
+26
+00:00:56,010 --> 00:00:57,458
+No, that's the error state.
+
+27
+00:00:57,738 --> 00:00:59,650
+Empty means you haven't opened anything.
+
+28
+00:00:59,930 --> 00:01:02,041
+An empty file is a file we can't check.
+
+29
+00:01:02,650 --> 00:01:04,879
+Great, so now the AI writes one big file
+
+30
+00:01:04,879 --> 00:01:06,129
+with everything inside.
+
+31
+00:01:06,730 --> 00:01:08,260
+Then how do you test one date?
+
+32
+00:01:08,540 --> 00:01:10,750
+You'd have to click through the window every time.
+
+33
+00:01:11,370 --> 00:01:13,935
+The checks go in one file, log_core.py.
+
+34
+00:01:14,215 --> 00:01:16,410
+The window goes in another, app.py.
+
+35
+00:01:16,690 --> 00:01:18,796
+The window asks, and the core answers.
+
+36
+00:01:19,410 --> 00:01:21,021
+So a program can test the checks
+
+37
+00:01:21,021 --> 00:01:22,143
+without a single click!
+
+38
+00:01:22,770 --> 00:01:25,307
+Next, we cut the work into small tasks, in order.
+
+39
+00:01:25,587 --> 00:01:27,065
+Each task has a feature number.
+
+40
+00:01:27,345 --> 00:01:29,592
+T2 finds missing and repeated dates
+
+41
+00:01:29,592 --> 00:01:30,591
+so it serves F2.
+
+42
+00:01:32,730 --> 00:01:35,454
+And if a task has no number, nobody asked for it.
+
+43
+00:01:36,090 --> 00:01:37,791
+Do real programs split it like that?
+
+44
+00:01:38,071 --> 00:01:39,444
+Or only teaching examples?
+
+45
+00:01:40,050 --> 00:01:43,107
+OmniDeck, a real program on GitHub, does the same.
+
+46
+00:01:43,387 --> 00:01:45,512
+Its logic is in OmniDeck.Core
+
+47
+00:01:45,512 --> 00:01:48,062
+and its windows are in OmniDeck.App.
+
+48
+00:01:48,342 --> 00:01:50,542
+It uses C# and .NET, not Python
+
+49
+00:01:50,542 --> 00:01:52,399
+but the steps don't change.
+
+50
+00:01:53,010 --> 00:01:55,058
+Three states, two files, seven tasks.
+
+51
+00:01:55,338 --> 00:01:56,729
+It looks great, so I approve!
+
+52
+00:01:57,330 --> 00:01:58,868
+Looking great isn't a reason.
+
+53
+00:01:59,148 --> 00:02:00,079
+What did you check?
+
+54
+00:02:00,690 --> 00:02:01,962
+Does every state have a drawing?
+
+55
+00:02:02,242 --> 00:02:03,666
+Are these the features we planned?
+
+56
+00:02:03,946 --> 00:02:05,559
+Do I agree with the temperature limits?
+
+57
+00:02:06,170 --> 00:02:09,155
+This is Gate 1. The repository calls it H1.
+
+58
+00:02:09,435 --> 00:02:12,265
+The AI drafts the design. A person looks at the
+
+59
+00:02:12,265 --> 00:02:14,673
+drawings first, and then reads the text.
+
+60
+00:02:14,953 --> 00:02:17,344
+Approve it, or return it with written comments.
+
+61
+00:02:17,970 --> 00:02:19,875
+No code is written before you approve.
+
+62
+00:02:20,155 --> 00:02:22,405
+So write down your decision, and your reason.
+
+63
+00:02:23,010 --> 00:02:24,580
+My first design: returned
+
+64
+00:02:24,580 --> 00:02:26,572
+because AC8 has no error drawing.
+
+65
+00:02:26,851 --> 00:02:28,012
+The new one: approved
+
+66
+00:02:28,012 --> 00:02:29,859
+because all three states are there
+
+67
+00:02:29,859 --> 00:02:31,759
+and every task has a feature number.
+
+68
+00:02:32,039 --> 00:02:33,786
+I also answer the open decisions
+
+69
+00:02:33,786 --> 00:02:35,269
+on limits and the main unit.
+
+70
+00:02:35,890 --> 00:02:38,390
+Now anyone can see what you decided, and why.
+
+71
+00:02:38,670 --> 00:02:40,281
+You didn't approve a pretty picture.
+
+72
+00:02:40,561 --> 00:02:43,067
+You approved features, criteria and limits.
+
+73
+00:02:43,690 --> 00:02:45,546
+Before you approve, check four things.
+
+74
+00:02:45,826 --> 00:02:47,570
+Three states, separate checks
+
+75
+00:02:47,570 --> 00:02:49,372
+a feature number on every task
+
+76
+00:02:49,372 --> 00:02:51,291
+and every open decision answered.
+
+77
+00:02:51,930 --> 00:02:53,395
+Now try it with your own idea.
+
+78
+00:02:53,675 --> 00:02:57,138
+Draw the main window three times: normal, empty, error.
+
+79
+00:02:57,418 --> 00:03:00,026
+Then write one Gate 1 decision, with your reason.
+
+80
+00:03:00,650 --> 00:03:02,548
+We hand over the drawings
+
+81
+00:03:02,548 --> 00:03:04,520
+design.md and decisions.md.
+
+82
+00:03:04,801 --> 00:03:06,122
+It's a plan you can look at
+
+83
+00:03:06,122 --> 00:03:07,301
+not working software yet.
+
+84
+00:03:07,930 --> 00:03:08,883
+When the code arrives
+
+85
+00:03:08,883 --> 00:03:10,573
+how do we know it matches the drawings?
+
+86
+00:03:11,210 --> 00:03:13,739
+We write the tests first, before we see any code.
+
+87
+00:03:14,019 --> 00:03:15,171
+That's our next step.
+

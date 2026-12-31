@@ -1,0 +1,142 @@
+{
+  "id": "ep01",
+  "title": "Say What Problem It Solves",
+  "lexicon": {
+    "AI": "A I",
+    "CSV": "C S V",
+    "F1": "F one",
+    "F2": "F two",
+    "F3": "F three",
+    "F4": "F four",
+    "F5": "F five",
+    "GitHub": "Git Hub",
+    "OzAtlas": "Oz Atlas"
+  },
+  "chapters": [
+    {
+      "title": "Done, but Is It?",
+      "shots": [
+        {"id": "s01", "kind": "talk", "who": "ethan", "set": "hall",
+         "say": ["Good news, Claire!", "The AI says my log checker is done."],
+         "show": "Ethan 中景，站在观测大厅，兴奋地向画面左侧外的 Claire 报喜，双手微微张开"},
+        {"id": "s02", "kind": "talk", "who": "claire", "set": "hall",
+         "say": ["That was quick.", "How do you know it works?"],
+         "show": "Claire 近景，好奇、友好，看向画面右侧外的 Ethan"},
+        {"id": "s03", "kind": "talk", "who": "ethan", "set": "hall",
+         "say": ["Well, because the AI sounded very sure about it?"],
+         "show": "Ethan 近景，话说到一半笑容变得心虚，眉毛抬起"},
+        {"id": "s04", "kind": "talk", "who": "claire", "set": "hall",
+         "say": ["Being sure isn't proof.", "What is it supposed to do?"],
+         "show": "Claire 近景，微微摇头，语气温和，等他回答"},
+        {"id": "s05", "kind": "talk", "who": "ethan", "set": "lab",
+         "say": ["Every day, the station sends a temperature log.", "I search it by hand for missing dates, repeated dates, impossible temperatures and mixed units, Celsius and Fahrenheit."],
+         "show": "Ethan 在实验室，近景，看向画面左侧外的 Claire，有点疲惫地说出每天要手工查找的四类问题"},
+        {"id": "s06", "kind": "talk", "who": "ethan", "set": "lab",
+         "say": ["So I asked the AI to make a good tool.", "That was my whole request."],
+         "show": "Ethan 中景，站在长桌后，看向画面左侧外的 Claire，耸一下肩"},
+        {"id": "s07", "kind": "board", "who": "claire",
+         "say": ["You asked for a good tool, and the AI answered: done.", "Now, what can we check that answer against?", {"pause": 1}, "Nothing, because nobody wrote down what good means."],
+         "show": "第 1 句：左侧方框写需求，箭头连到右侧方框，框内是 AI 的回答。第 2 句：两框下方出现一个虚线空框，标 Check against，框内一个问号；停顿时保持不动。第 3 句：目标框锁定空框，问号换成 Nothing written down。不展示任何早期草稿的运行结果",
+         "text": ["Request", "Make a good tool.", "AI answer", "Done.", "Check against", "?", "Nothing written down", "Fig. 1  A claim with nothing to check it against"]}
+      ]
+    },
+    {
+      "title": "One Problem, One User",
+      "shots": [
+        {"id": "s08", "kind": "talk", "who": "ethan", "set": "lab",
+         "say": ["Then I'll make it even better.", "Let's add charts, a forecast and phone alerts!"],
+         "show": "Ethan 近景，重新兴奋起来，眼睛发亮，越说越快；只用表情和语速表现，手不入画"},
+        {"id": "s09", "kind": "talk", "who": "claire", "set": "lab",
+         "say": ["That's three more things to prove.", "And you can't prove the first one yet."],
+         "show": "Claire 近景，忍住笑，看向画面右侧外的 Ethan"},
+        {"id": "s10", "kind": "talk", "who": "claire", "set": "lab",
+         "say": ["Forget the tool for now.", "What goes wrong when you check the log?"],
+         "show": "Claire 中景，站在长桌旁，换成认真倾听的神情"},
+        {"id": "s11", "kind": "talk", "who": "ethan", "set": "lab",
+         "say": ["I read it line by line, and I can still miss something."],
+         "show": "Ethan 近景，收起笑容，坦白地说"},
+        {"id": "s12", "kind": "talk", "who": "claire", "set": "lab",
+         "say": ["There's your problem.", "And who has that problem?"],
+         "show": "Claire 近景，眼睛一亮，轻轻点头"},
+        {"id": "s13", "kind": "talk", "who": "ethan", "set": "lab",
+         "say": ["Just me, the one person who checks the log."],
+         "show": "Ethan 近景，先想一下，再肯定地回答"},
+        {"id": "s14", "kind": "board", "who": "claire",
+         "say": ["The person who checks the log looks by hand for four kinds of problems, and can miss some.", "That is a core problem: who is doing what, and what goes wrong."],
+         "show": "第 1 句：顶部小字显示旧需求并划掉，下方出现完整的核心问题，说到 four kinds of problems 时四类问题依次点亮。第 2 句：三个标注依次指向句子的对应部分：Who 指向 The person who checks the log，Doing what 指向 looks by hand，What goes wrong 指向 can miss some，之后保持亮起",
+         "text": ["Before", "Make a good tool.", "Core problem", "The person who checks the daily temperature log looks by hand for", "missing dates", "repeated dates", "impossible temperatures", "mixed units", "and can miss some.", "Who", "Doing what", "What goes wrong", "Fig. 2  Teaching example, simulated data"]}
+      ]
+    },
+    {
+      "title": "Five Features and a Fence",
+      "shots": [
+        {"id": "s15", "kind": "talk", "who": "ethan", "set": "lab",
+         "say": ["Our problem doesn't say a word about buttons or charts.", "Can I have my features back now?"],
+         "show": "Ethan 近景，先有点意外，再半开玩笑地恳求，眉毛抬起"},
+        {"id": "s16", "kind": "talk", "who": "claire", "set": "lab",
+         "say": ["Five at most, each with a number.", "For each one, ask: does it help solve this problem?"],
+         "show": "Claire 近景，微笑但坚持"},
+        {"id": "s17", "kind": "board", "who": "ethan",
+         "say": ["F1 opens a CSV file, which is a plain-text table, and lists the problems.", "F2 finds missing and repeated dates.", "F3 finds temperatures out of range, and F4 finds mixed units.", "F5 exports a report.", "Charts, a forecast, phone alerts: do they help solve my problem?", {"pause": 1.5}, "No, so they go."],
+         "show": "左侧为编号清单，右侧为 Ideas 栏，三项想法从一开始就在。第 1 到 4 句：F1、F2、F3 和 F4、F5 随台词逐行出现。第 5 句：目标框移到右侧三项，下方出现检查问题；停顿时不动。第 6 句：三项划掉、变暗并标 Deleted",
+         "text": ["Features", "F1  Open a CSV file and list the problems", "F2  Find missing and repeated dates", "F3  Find temperatures out of range", "F4  Find mixed units", "F5  Export a report", "Ideas", "Charts", "Forecast", "Phone alerts", "Does it help solve the core problem?", "Deleted", "Fig. 3  Teaching example, simulated data"]},
+        {"id": "s18", "kind": "talk", "who": "claire", "set": "lab",
+         "say": ["Now build the fence: what will it not do?", "If you don't say it, the AI has to guess."],
+         "show": "Claire 中景，站在长桌旁，平静地提出下一步"},
+        {"id": "s19", "kind": "board", "who": "ethan",
+         "say": ["It will not change the original file.", "It will not draw charts, make forecasts or use the internet.", "But \"keep it simple\" is no fence, because nobody can check it."],
+         "show": "第 1、2 句：左侧四行逐条出现，每行前有禁止图标。第 3 句：右侧出现 Too vague 一栏和 Keep it simple，随后划掉",
+         "text": ["Will not do", "Change the original file", "Draw charts", "Make forecasts", "Use the internet", "Too vague", "Keep it simple", "Fig. 4  Teaching example, simulated data"]}
+      ]
+    },
+    {
+      "title": "Where to Find the Real Files",
+      "shots": [
+        {"id": "s20", "kind": "talk", "who": "claire", "set": "hall",
+         "say": ["There's a public guide, written from real software projects.", "Let's open it."],
+         "show": "回到观测大厅，Claire 中景，微笑，向画面右侧外的 Ethan 点头"},
+        {"id": "s21", "kind": "board", "who": "claire",
+         "say": ["It's on GitHub, a website for sharing code.", "The guide asks our question: when the AI says done, how do you know that the software works?", "Course files go in the course repository, a shared project folder.", "The OzAtlas website has Tools, Courses and Research."],
+         "show": "重绘示意图，不用平台标志。第 1 句：文件路径 workflow/README.md 和它的地址。第 2 句：下方显示引文。第 3 句：换成地址卡，software 卡先在，course 卡随台词出现。第 4 句：OzAtlas 卡出现，卡内列出三个栏目",
+         "text": ["workflow/README.md", "When the AI says \"done\", how do you know that the software works?", "github.com/lofophil/software", "Guide, 9 task templates, real software", "github.com/lofophil/course", "Course files", "ozatlas.github.io", "Tools  |  Courses  |  Research", "Fig. 5  Redrawn illustration"]},
+        {"id": "s22", "kind": "talk", "who": "ethan", "set": "hall",
+         "say": ["So I press one button, and it builds my app?"],
+         "show": "Ethan 近景，满怀期待地看向画面左侧外的 Claire"},
+        {"id": "s23", "kind": "talk", "who": "claire", "set": "hall",
+         "say": ["No, the program that automates the software workflow isn't public.", "You get the guide and nine task templates: written instructions for you and your AI."],
+         "show": "Claire 近景，笑着摇头，如实说明，看向画面右侧外的 Ethan"},
+        {"id": "s24", "kind": "talk", "who": "claire", "set": "deck",
+         "say": ["Ethan and I are fictional, and our data is simulated.", "The checker is real code, with early mistakes left in for teaching."],
+         "show": "夜晚观景台，Claire 近景，直接看向镜头，坦诚地说明"}
+      ]
+    },
+    {
+      "title": "Your Requirement Card",
+      "shots": [
+        {"id": "s25", "kind": "talk", "who": "ethan", "set": "deck",
+         "say": ["So all of this goes on one page, a requirement card.", "Who fills it in, me or the AI?"],
+         "show": "夜晚观景台，Ethan 近景，看向画面左侧外的 Claire"},
+        {"id": "s26", "kind": "talk", "who": "claire", "set": "deck",
+         "say": ["You do, because it's your problem.", "The AI can ask you questions."],
+         "show": "Claire 近景，肯定而温和，看向画面右侧外的 Ethan"},
+        {"id": "s27", "kind": "board", "who": "claire",
+         "say": ["Your one-sentence idea goes in, and a requirement card comes out.", "Check it: one problem, one user, five features at most, and at least two things it will not do.", "If a feature doesn't serve the problem, change the card.", "Now try it with your own idea."],
+         "show": "第 1 句：上方流程 Input → Who → Output 逐个出现。第 2 句：下方四项检查清单随台词逐条出现方框。第 3 句：从清单引出一条返回箭头指向 Output，标 If not: change the card。第 4 句：标题换成 Your turn，清单保持空框",
+         "text": ["Input", "Your idea in one sentence", "Who", "You (the AI may ask questions)", "Output", "requirement_card.md", "One core problem", "One kind of user", "At most 5 features, all serve the problem", "At least 2 things it will not do", "If not: change the card", "Your turn", "Fig. 6  Card made for this course"]},
+        {"id": "s28", "kind": "talk", "who": "ethan", "set": "deck",
+         "say": ["So before I ask if it works, I have to say what it's for."],
+         "show": "Ethan 近景，恍然大悟，语气比开场沉稳"},
+        {"id": "s29", "kind": "board", "who": "claire",
+         "say": ["And here is our card.", "One problem, one user, five features, and four things it will not do."],
+         "show": "当集产出的“工程图版”：扫描线扫过后显示一张带标题栏的需求卡。第 2 句：四个区块随台词依次点亮",
+         "text": ["requirement_card.md", "Station Log Checker", "Problem", "Problems in the log are found by hand, and some can be missed", "User", "The one person who checks the log", "Features", "F1  F2  F3  F4  F5", "Will not do", "Change the file, charts, forecasts, internet", "Sheet 1 of 8", "Made for this course"]},
+        {"id": "s30", "kind": "talk", "who": "ethan", "set": "deck",
+         "say": ["Great, now it just has to be fast and stable!"],
+         "show": "Ethan 近景，又恢复了冲劲，笑着说"},
+        {"id": "s31", "kind": "talk", "who": "claire", "set": "deck",
+         "say": ["How fast is fast?", "That's our next episode."],
+         "show": "Claire 近景，挑一下眉，微笑收尾"}
+      ]
+    }
+  ]
+}

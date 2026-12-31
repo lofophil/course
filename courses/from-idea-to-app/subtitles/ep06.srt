@@ -1,0 +1,376 @@
+1
+00:00:00,250 --> 00:00:02,330
+Good news! The AI says all tests passed.
+
+2
+00:00:02,930 --> 00:00:04,251
+Nice. When did they run?
+
+3
+00:00:04,531 --> 00:00:05,689
+And where's the output?
+
+4
+00:00:06,290 --> 00:00:07,215
+I looked everywhere.
+
+5
+00:00:07,495 --> 00:00:09,164
+All I have is one cheerful sentence.
+
+6
+00:00:09,770 --> 00:00:11,623
+Then you have a promise, not a result.
+
+7
+00:00:11,903 --> 00:00:13,143
+Let's run it ourselves.
+
+8
+00:00:13,770 --> 00:00:15,955
+But maybe the AI really did run the tests.
+
+9
+00:00:16,570 --> 00:00:17,403
+Maybe it did.
+
+10
+00:00:17,683 --> 00:00:20,352
+But it can write that sentence without running anything
+
+11
+00:00:20,352 --> 00:00:21,972
+and you can't tell the difference.
+
+12
+00:00:22,610 --> 00:00:24,200
+So let a program do the checking.
+
+13
+00:00:24,480 --> 00:00:27,535
+I mean code that follows the same rules every time
+
+14
+00:00:27,535 --> 00:00:28,194
+without AI.
+
+15
+00:00:28,810 --> 00:00:31,086
+When a command ends, it returns a number
+
+16
+00:00:31,086 --> 00:00:32,251
+called the exit code.
+
+17
+00:00:32,531 --> 00:00:33,770
+Zero means success.
+
+18
+00:00:34,050 --> 00:00:35,671
+Any other number means failure
+
+19
+00:00:35,671 --> 00:00:36,873
+whatever the text says.
+
+20
+00:00:37,153 --> 00:00:37,620
+To see it
+
+21
+00:00:37,620 --> 00:00:39,724
+type one of these straight after the command.
+
+22
+00:00:41,850 --> 00:00:42,417
+Last time
+
+23
+00:00:42,417 --> 00:00:44,910
+the code came with a file called build.json.
+
+24
+00:00:45,190 --> 00:00:46,513
+It lists the commands to run.
+
+25
+00:00:47,130 --> 00:00:48,625
+Read them before you run them.
+
+26
+00:00:48,905 --> 00:00:51,346
+Then go in order, and stop at the first failure.
+
+27
+00:00:51,970 --> 00:00:54,245
+The first command checks that the code compiles.
+
+28
+00:00:54,525 --> 00:00:55,549
+It prints nothing
+
+29
+00:00:55,549 --> 00:00:58,051
+so the exit code is the only answer you get.
+
+30
+00:00:58,331 --> 00:01:00,423
+The second runs eleven unit tests
+
+31
+00:01:00,423 --> 00:01:02,946
+the small checks on small pieces of code.
+
+32
+00:01:03,226 --> 00:01:05,338
+The third packs four files into one zip.
+
+33
+00:01:05,618 --> 00:01:08,038
+Three commands, three zeros: write them down
+
+34
+00:01:08,038 --> 00:01:08,791
+with the date.
+
+35
+00:01:10,930 --> 00:01:12,346
+Eleven tests, all passed.
+
+36
+00:01:12,626 --> 00:01:13,457
+So now it works!
+
+37
+00:01:14,090 --> 00:01:15,461
+The tested pieces work.
+
+38
+00:01:15,741 --> 00:01:17,977
+That doesn't mean a person can use the software.
+
+39
+00:01:18,610 --> 00:01:19,509
+Then I'll start it
+
+40
+00:01:19,509 --> 00:01:21,022
+right here in my project folder.
+
+41
+00:01:21,650 --> 00:01:23,065
+Your folder has everything.
+
+42
+00:01:23,345 --> 00:01:25,051
+What if the zip is missing a file?
+
+43
+00:01:25,331 --> 00:01:26,484
+You'd never notice.
+
+44
+00:01:27,090 --> 00:01:29,284
+So unpack the zip in an empty folder
+
+45
+00:01:29,284 --> 00:01:30,470
+outside the project.
+
+46
+00:01:30,750 --> 00:01:31,989
+Then start it from there.
+
+47
+00:01:32,610 --> 00:01:34,357
+Now there are only four files:
+
+48
+00:01:34,357 --> 00:01:35,929
+exactly what the user gets.
+
+49
+00:01:36,209 --> 00:01:39,358
+In our run, a program saw the window title
+
+50
+00:01:39,358 --> 00:01:42,946
+Station Log Checker 1.0.0, and closed the window.
+
+51
+00:01:43,226 --> 00:01:44,517
+The exit code was zero.
+
+52
+00:01:44,797 --> 00:01:46,978
+This proves that it starts, and nothing more.
+
+53
+00:01:48,610 --> 00:01:49,399
+So it starts.
+
+54
+00:01:49,679 --> 00:01:51,277
+But nobody has clicked a button yet.
+
+55
+00:01:51,890 --> 00:01:53,075
+And if a command fails?
+
+56
+00:01:53,355 --> 00:01:54,537
+I'd just tell the AI
+
+57
+00:01:54,537 --> 00:01:56,170
+one test has a small problem.
+
+58
+00:01:56,770 --> 00:01:57,584
+Which test?
+
+59
+00:01:57,864 --> 00:01:58,674
+What went wrong?
+
+60
+00:01:58,954 --> 00:02:00,394
+Now the AI has to guess.
+
+61
+00:02:01,010 --> 00:02:02,780
+Look at the failed run from last time.
+
+62
+00:02:03,060 --> 00:02:05,790
+The output names the test, counts the failures
+
+63
+00:02:05,790 --> 00:02:07,242
+and the exit code is one.
+
+64
+00:02:07,522 --> 00:02:09,005
+These are only the key lines.
+
+65
+00:02:09,285 --> 00:02:11,303
+Send development the complete output
+
+66
+00:02:11,303 --> 00:02:12,230
+every line of it.
+
+67
+00:02:13,850 --> 00:02:15,930
+Then build again, from the first command.
+
+68
+00:02:16,210 --> 00:02:18,204
+After four failures in a row, stop
+
+69
+00:02:18,204 --> 00:02:19,799
+and look for the root cause.
+
+70
+00:02:20,410 --> 00:02:21,922
+Do real projects need this too?
+
+71
+00:02:22,530 --> 00:02:23,776
+In one real project
+
+72
+00:02:23,776 --> 00:02:26,955
+the AI had no permission to run the installer tool
+
+73
+00:02:26,955 --> 00:02:28,762
+so the coding step got stuck.
+
+74
+00:02:29,370 --> 00:02:31,420
+Now a program builds the package
+
+75
+00:02:31,420 --> 00:02:33,408
+and the AI gets the real output.
+
+76
+00:02:34,010 --> 00:02:35,885
+The task template is on GitHub
+
+77
+00:02:35,885 --> 00:02:38,607
+in the software repository: file five, build.
+
+78
+00:02:38,887 --> 00:02:41,291
+It starts with the code and build.json.
+
+79
+00:02:41,571 --> 00:02:44,234
+You and your computer do this step, not the AI.
+
+80
+00:02:44,514 --> 00:02:46,351
+You get a report, a results file
+
+81
+00:02:46,351 --> 00:02:47,520
+and a release folder.
+
+82
+00:02:49,130 --> 00:02:49,781
+Your turn.
+
+83
+00:02:50,061 --> 00:02:53,089
+Run one command, even just python --version.
+
+84
+00:02:53,369 --> 00:02:54,279
+Write down the date
+
+85
+00:02:54,279 --> 00:02:55,643
+the command and the exit code.
+
+86
+00:02:56,250 --> 00:02:57,283
+And here's my report
+
+87
+00:02:57,283 --> 00:02:58,710
+which is also your checklist.
+
+88
+00:02:58,990 --> 00:03:01,283
+The date, every command, and every exit code.
+
+89
+00:03:01,563 --> 00:03:02,888
+The complete output, saved.
+
+90
+00:03:03,168 --> 00:03:04,634
+One start from an empty folder.
+
+91
+00:03:06,770 --> 00:03:08,457
+Now that's output, not a promise.
+
+92
+00:03:08,737 --> 00:03:10,643
+But does it find every repeated date?
+
+93
+00:03:11,250 --> 00:03:11,743
+Next time
+
+94
+00:03:11,743 --> 00:03:13,766
+we test the package the way a user would.
+

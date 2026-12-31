@@ -1,0 +1,52 @@
+{
+  "answers": [
+    {
+      "id": "Q1",
+      "answer": "C",
+      "why": "It gives the expected result, what really happened, the result and the evidence, like the record of AT3-02. A has no evidence. B uses unit tests, which check small pieces of code, not the packaged tool. D judges the code and ignores what the tool did.",
+      "shot": "s04"
+    },
+    {
+      "id": "Q2",
+      "answer": "In the unit test, the two equal dates were on neighbouring lines. In AT3-02, they were on lines 3 and 6, with other dates between them.",
+      "why": "Build 2 grouped only neighbouring lines. When the date changed, a new group began, so the two equal dates were never compared.",
+      "shot": "s07"
+    },
+    {
+      "id": "Q3",
+      "answer": "B",
+      "why": "Nobody ran it, so there is no evidence for pass or for fail. \"Needs a person\" is only for cases that the plan gave to a human. This is the same situation as AT1-03.",
+      "shot": "s13"
+    },
+    {
+      "id": "Q4",
+      "answer": "No. 21 + 2 + 4 + 1 = 28, so 2 of the 30 cases have no result.",
+      "why": "The four counts must add up to the number of cases in the plan. Find the two missing cases and give each one a result; if nobody ran them, that is not verified.",
+      "shot": "s15"
+    },
+    {
+      "id": "Q5",
+      "answer": "It is not fully tested: 20 of the 34 cases were never verified. Look at the not verified cases first.",
+      "why": "Zero fails can also mean that nobody looked. In OmniDeck's first hands-on test, the main reason was a remote desktop that disconnected.",
+      "shot": "s26"
+    },
+    {
+      "id": "Q6",
+      "answer": "False",
+      "why": "It would be marking its own homework. Use a separate reviewer, for example a new AI chat, and ask it for problems, not praise.",
+      "shot": "s18"
+    },
+    {
+      "id": "Q7",
+      "answer": "D",
+      "why": "Development gets the test results and the review together, writes a failing unit test, corrects the code, and then build, test and review run again. Changing the expected result (A) would only hide the error.",
+      "shot": "s22"
+    },
+    {
+      "id": "Q8",
+      "answer": "Stop correcting and look for the root cause. It can be in the code, the design, the plan or the test. The work then goes back to that step.",
+      "why": "Two rounds is the limit. If the correction does not work twice, the real problem may not be in the code.",
+      "shot": "s22"
+    }
+  ]
+}

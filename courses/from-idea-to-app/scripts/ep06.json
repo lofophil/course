@@ -1,0 +1,67 @@
+{
+  "id": "ep06",
+  "title": "Output, Not Promises",
+  "lexicon": {"AI": "A I", "build.json": "build dot jason", "GitHub": "Git Hub", "1.0.0": "one point zero point zero", "PowerShell": "Power Shell", "python --version": "python dash dash version"},
+  "chapters": [
+    {
+      "title": "All Tests Passed?",
+      "shots": [
+        {"id": "s01", "kind": "talk", "who": "ethan", "set": "hall", "say": ["Good news! The AI says all tests passed."], "show": "Ethan 中近景，站在观测大厅，兴奋地向画面左侧外的 Claire 报喜"},
+        {"id": "s02", "kind": "talk", "who": "claire", "set": "hall", "say": ["Nice. When did they run?", "And where's the output?"], "show": "Claire 近景，微笑但认真，看向画面右侧外的 Ethan"},
+        {"id": "s03", "kind": "talk", "who": "ethan", "set": "hall", "say": ["I looked everywhere.", "All I have is one cheerful sentence."], "show": "Ethan 近景，笑容慢慢收起，有点尴尬地承认"},
+        {"id": "s04", "kind": "talk", "who": "claire", "set": "hall", "say": ["Then you have a promise, not a result.", "Let's run it ourselves."], "show": "Claire 近景，语气轻松而坚定，说完朝实验室方向微微侧头"}
+      ]
+    },
+    {
+      "title": "A Sentence Is Not a Record",
+      "shots": [
+        {"id": "s05", "kind": "talk", "who": "ethan", "set": "lab", "say": ["But maybe the AI really did run the tests."], "show": "Ethan 站在长桌后，中近景，不服气地替 AI 辩护"},
+        {"id": "s06", "kind": "talk", "who": "claire", "set": "lab", "say": ["Maybe it did.", "But it can write that sentence without running anything, and you can't tell the difference."], "show": "Claire 近景，点头承认，再平静地指出问题"},
+        {"id": "s07", "kind": "talk", "who": "claire", "set": "lab", "say": ["So let a program do the checking.", "I mean code that follows the same rules every time, without AI."], "show": "Claire 换成中景，手轻放在长桌上，解释 program 的意思"},
+        {"id": "s08", "kind": "board", "who": "claire", "say": ["When a command ends, it returns a number, called the exit code.", "Zero means success.", "Any other number means failure, whatever the text says.", "To see it, type one of these straight after the command.", {"pause": 1.5}], "show": "第 1 句：左侧出现 AI 的一句话 All tests passed，标 not verified；右侧方框 Command 引出箭头指向大字 Exit code。第 2 句：出现 0 = success。第 3 句：出现 not 0 = failure。第 4 句：底部出现两行查看退出码的命令，停顿让学员看清。0 和 not 0 只用文字，不用 pass、fail 的颜色", "text": ["AI message", "All tests passed", "not verified", "Command", "Exit code", "0 = success", "not 0 = failure", "PowerShell", "$LASTEXITCODE", "bash", "echo $?", "Fig. 1  A sentence and an exit code"]}
+      ]
+    },
+    {
+      "title": "Three Commands, Three Exit Codes",
+      "shots": [
+        {"id": "s09", "kind": "talk", "who": "ethan", "set": "lab", "say": ["Last time, the code came with a file called build.json.", "It lists the commands to run."], "show": "Ethan 站在实验室长桌前，中景，看向画面左侧外的 Claire，平静地说明代码附带了 build.json"},
+        {"id": "s10", "kind": "talk", "who": "claire", "set": "lab", "say": ["Read them before you run them.", "Then go in order, and stop at the first failure."], "show": "Claire 中近景，像在交代安全事项，看向画面右侧外的 Ethan"},
+        {"id": "s11", "kind": "board", "who": "claire", "say": ["The first command checks that the code compiles.", "It prints nothing, so the exit code is the only answer you get.", "The second runs eleven unit tests, the small checks on small pieces of code.", "The third packs four files into one zip.", "Three commands, three zeros: write them down, with the date.", {"pause": 1.5}], "show": "一张四行表，列为 Command、Output、Exit code。第 1 句：出现第一行命令。第 2 句：Output 显示 (nothing)，目标框锁定退出码 0。第 3 句：第二行和 Ran 11 tests、OK、0。第 4 句：第三行和 Packaged 4 files、0。第 5 句：三个 0 同时被目标框锁定，说到 date 时表格上方出现日期 30 December 2026。命令和输出为真实运行结果，用等宽字体；宽度不够时命令和输出分两行写", "text": ["30 December 2026", "Command", "Output", "Exit code", "python -m py_compile app.py log_core.py", "(nothing)", "python -m unittest -v", "Ran 11 tests, OK", "python package.py", "Packaged 4 files: log-checker-1.0.0.zip", "0", "0", "0", "Fig. 2  Teaching example, simulated data"]},
+        {"id": "s12", "kind": "talk", "who": "ethan", "set": "lab", "say": ["Eleven tests, all passed.", "So now it works!"], "show": "Ethan 近景，又兴奋起来，几乎要庆祝"},
+        {"id": "s13", "kind": "talk", "who": "claire", "set": "lab", "say": ["The tested pieces work.", "That doesn't mean a person can use the software."], "show": "Claire 近景，忍不住微笑，轻轻摇头"}
+      ]
+    },
+    {
+      "title": "The Empty Folder",
+      "shots": [
+        {"id": "s14", "kind": "talk", "who": "ethan", "set": "lab", "say": ["Then I'll start it, right here in my project folder."], "show": "Ethan 中近景，马上想动手，觉得理所当然"},
+        {"id": "s15", "kind": "talk", "who": "claire", "set": "lab", "say": ["Your folder has everything.", "What if the zip is missing a file?", "You'd never notice."], "show": "Claire 近景，微微前倾，用反问点破"},
+        {"id": "s16", "kind": "talk", "who": "claire", "set": "lab", "say": ["So unpack the zip in an empty folder, outside the project.", "Then start it from there."], "show": "Claire 中近景，给出做法，语气干脆"},
+        {"id": "s17", "kind": "board", "who": "claire", "say": ["Now there are only four files: exactly what the user gets.", "In our run, a program saw the window title, Station Log Checker 1.0.0, and closed the window.", "The exit code was zero.", "This proves that it starts, and nothing more.", {"pause": 1}], "show": "第 1 句：左侧 Project folder 文件清单保持暗色，右侧 Empty folder 逐层展开 zip 中的四个文件。第 2 句：清单让位给只有标题栏的窗口线框，标题 Station Log Checker 1.0.0。第 3 句：窗口旁出现 Exit code 0。第 4 句：出现 AT9-01 和 It starts，标 pass；下一行 The buttons work，标 not verified，停顿让学员看清。整屏只用逐层展开一种效果", "text": ["Project folder", "app.py", "log_core.py", "test_log_core.py", "package.py", "build.json", "README.txt", "station_log.csv", "Empty folder", "log-checker-1.0.0.zip", "Station Log Checker 1.0.0", "Exit code 0", "AT9-01", "It starts", "pass", "The buttons work", "not verified", "Fig. 3  Illustration. Teaching example, simulated data"]},
+        {"id": "s18", "kind": "talk", "who": "ethan", "set": "lab", "say": ["So it starts.", "But nobody has clicked a button yet."], "show": "Ethan 近景，这次忍住了庆祝，自己说出还缺什么"}
+      ]
+    },
+    {
+      "title": "When a Command Fails",
+      "shots": [
+        {"id": "s19", "kind": "talk", "who": "ethan", "set": "deck", "say": ["And if a command fails?", "I'd just tell the AI, one test has a small problem."], "show": "夜晚观景台，Ethan 近景，随口说出自己的习惯做法"},
+        {"id": "s20", "kind": "talk", "who": "claire", "set": "deck", "say": ["Which test?", "What went wrong?", "Now the AI has to guess."], "show": "Claire 近景，连续追问，语气友好"},
+        {"id": "s21", "kind": "board", "who": "claire", "say": ["Look at the failed run from last time.", "The output names the test, counts the failures, and the exit code is one.", "These are only the key lines.", "Send development the complete output, every line of it.", {"pause": 1}], "show": "第 1 句：左侧出现上一集失败运行的关键几行（真实输出节选）。第 2 句：目标框依次锁定测试名、failures=1、Exit code 1。第 3 句：输出框上方标 Key lines only。第 4 句：右侧出现流程 Build → Development，箭头上写 complete output，再出现返回 Build 的箭头", "text": ["Key lines only", "FAIL: test_77_f_is_in_range", "Ran 11 tests", "FAILED (failures=1)", "Exit code 1", "Build", "Development", "complete output", "Fig. 4  Teaching example, simulated data"]},
+        {"id": "s22", "kind": "talk", "who": "claire", "set": "deck", "say": ["Then build again, from the first command.", "After four failures in a row, stop, and look for the root cause."], "show": "Claire 中近景，伸出手掌做一个停的手势，动作小而慢"},
+        {"id": "s23", "kind": "talk", "who": "ethan", "set": "deck", "say": ["Do real projects need this too?"], "show": "Ethan 近景，好奇地转头看向画面左侧外的 Claire"},
+        {"id": "s24", "kind": "talk", "who": "claire", "set": "deck", "say": ["In one real project, the AI had no permission to run the installer tool, so the coding step got stuck."], "show": "Claire 近景，像讲一个真实的教训，身后是虚化的城市灯光"},
+        {"id": "s25", "kind": "talk", "who": "claire", "set": "deck", "say": ["Now a program builds the package, and the AI gets the real output."], "show": "换成 Claire 中景，站在玻璃栏杆前，语气转为肯定"}
+      ]
+    },
+    {
+      "title": "Your Turn",
+      "shots": [
+        {"id": "s26", "kind": "board", "who": "claire", "say": ["The task template is on GitHub, in the software repository: file five, build.", "It starts with the code and build.json.", "You and your computer do this step, not the AI.", "You get a report, a results file, and a release folder.", {"pause": 1}], "show": "第 1 句：顶部显示仓库地址和路径，扫描线展开。第 2 至 4 句：下面三行依次出现 Input、Who、Output 和对应的文件。只用扫描线一种效果", "text": ["github.com/lofophil/software", "workflow/templates/05_build.md", "Input", "04_Code/log-checker/  +  build.json", "Who", "You and your computer", "Output", "report.md", "result.json", "release/", "Fig. 5  Redrawn from the public repository"]},
+        {"id": "s27", "kind": "talk", "who": "ethan", "set": "hall", "say": ["Your turn.", "Run one command, even just python --version.", "Write down the date, the command and the exit code."], "show": "Ethan 中近景，回到观测大厅，对着镜头，热情地邀请观众动手"},
+        {"id": "s28", "kind": "board", "who": "ethan", "say": ["And here's my report, which is also your checklist.", "The date, every command, and every exit code.", "The complete output, saved.", "One start from an empty folder.", {"pause": 1.5}], "show": "工程图版：标题 Build report，图签写 Episode 6 和 report.md。第 1 句：图版出现。第 2 至 4 句：对应的行依次出现；最后停住，让学员看清", "text": ["Build report", "30 December 2026", "3 commands: exit codes 0, 0, 0", "Complete output: saved", "Empty folder: it starts, exit code 0", "Episode 6", "report.md", "Fig. 6  Teaching example, simulated data"]},
+        {"id": "s29", "kind": "talk", "who": "claire", "set": "hall", "say": ["Now that's output, not a promise.", "But does it find every repeated date?"], "show": "Claire 近景，满意地点头，然后抛出新问题"},
+        {"id": "s30", "kind": "scene", "who": "ethan", "set": "hall", "people": ["claire", "ethan"], "say": ["Next time, we test the package the way a user would."], "show": "两人并肩站在发光的地球前，Claire 在左、Ethan 在右；Ethan 转头看向 Claire，两人微笑"}
+      ]
+    }
+  ]
+}
