@@ -14,7 +14,7 @@ DAY = '2027-01-05'
 SECRETS = dict(youtube=json.dumps(dict(id='c', secret='s', refresh='r', scopes=[], channel=dict(id='UC1', title='PL&RS'))), social='social-' * 3, github='github-' * 3, research='research-' * 3)
 keys.secret = lambda k: SECRETS[k] if k in SECRETS else (_ for _ in ()).throw(ValueError('尚未绑定'))
 keys.bound = lambda k: k in SECRETS
-youtube.WAIT = lambda s: None
+youtube.WAIT = publish.PAUSE = lambda s: None
 two = lambda a, b: dict(en=a, zh=b)
 
 
@@ -26,7 +26,8 @@ def event(n):
 def analysis(n):
     s = ['https://a.example/x?a=1&b=2', 'https://b.example/y']
     return dict(id=f'e{n}', facts=[dict(two('F', '事实'), sources=s, status='confirmed') for _ in range(4)], disputes=[], background=two('B', '背景'), causes=dict(direct=[dict(two('C', '因'), sources=s)], deep=[dict(two('D', '因'), sources=s)]),
-                effects=[dict(two('E', '果'), field='economy')], forecasts=[dict(two('P', '预测'), field=f, until='2027-06-01', probability=40, basis=two('b', '依据'), signals=two('s', '观察'), against=two('a', '反')) for f in ('economy', 'politics')])
+                effects=[dict(two('E', '果'), field='economy')], forecasts=[dict(two('P', '预测'), field=f, until='2027-06-01', probability=40, basis=two('b', '依据'), signals=two('s', '观察'), against=two('a', '反')) for f in ('economy', 'politics')],
+                view=dict(lens='economy', claim=two('Claim <i>', '观点'), evidence=[dict(two('E1', '证据'), sources=[u]) for u in s], counter=two('c', '反对'), answer=two('a', '回应'), outlook=two('o', '判断'), confidence='medium'))
 
 
 def make_day(day=DAY, short=100.0):
@@ -38,7 +39,7 @@ def make_day(day=DAY, short=100.0):
     core.put(day, 'events.json', dict(events=ev))
     for n in range(1, 6):
         core.put(day, f'analysis/e{n}.json', analysis(n))
-    core.put(day, 'metrics.json', dict(events=[dict(id=e['id'], title=e['title'], outlets=5, countries=dict(CU=5), continents=dict(NA=5), influence=3, social={}, trend=dict(hours=[0] * 23 + [4], state='rising')) for e in ev],
+    core.put(day, 'metrics.json', dict(events=[dict(id=e['id'], title=e['title'], reports=5, posts=[], first=[], links=[], languages={}, outlets=5, countries=dict(CU=5), continents=dict(NA=5), influence=3, social={}, trend=dict(hours=[0] * 23 + [4], state='rising')) for e in ev],
                                        network=dict(nodes=[dict(id='a:cuba', kind='actor', name=two('Cuba', '古巴'), influence=9)], ties=[], groups=[])))
     core.put(day, 'assets.json', [dict(id='a01', kind='image', name='Pic', author='Ann <b>', license='CC0', page='https://commons.wikimedia.org/x', fresh=False)])
     post = lambda t: dict(title=t, text='Text <b>', tags=['news'])
@@ -183,6 +184,8 @@ class Publishing(unittest.TestCase):
             self.assertNotIn('<script>alert', t)
             self.assertEqual(t.count('youtube-nocookie.com/embed/video'), 2)
             self.assertIn('data-section="news"', t)
+            self.assertEqual(t.count('class="nw-view"'), 5)
+            self.assertIn('approved by a person' if t is en else '由人批准', t)
             self.assertEqual(t.count('class="nw-event"'), 5)
         self.assertIn('href="https://a.example/x?a=1&amp;b=2"', en)
         self.assertIn(f'href="{DAY}/index.html"', self.web.files['news/index.html'].decode())
@@ -237,10 +240,63 @@ class Publishing(unittest.TestCase):
         self.assertIn('news/engine/publish.py', files)
         for p in files:
             self.assertNotRegex(p, r'我的声音|days/|options|\.(wav|mp4|exe|safetensors)$|clone/(model|ref|env)')
+        core.put(DAY, 'publish.json', dict(by='Phil', state={}, films={}))
         r = publish.sync_repo()
         self.assertIsNone(r['error'])
+        self.assertFalse(any(f'news/days/{DAY}/' in p for p in self.web.next))  # not published yet
         self.assertIn('index.html', self.web.files)
         self.assertTrue(all(p.startswith('news/') for p in self.web.next))
+
+    def test_a_published_day_goes_to_github_as_data(self):
+        self.go('youtube')
+        self.assertNotIn('ozatlas.github.io', self.tube.videos[0]['snippet']['description'])
+        self.assertEqual({p for p in publish.public_days() if DAY in p}, set())
+        make_day()
+        self.go('youtube', 'website')
+        files = publish.code_files()
+        files.update(publish.public_days())
+        mine = {p for p in files if p.startswith(f'news/days/{DAY}/')}
+        self.assertEqual({p.split('/', 3)[3] for p in mine}, {'README.md', 'events.json', 'metrics.json', 'script.json', *(f'analysis/e{n}.json' for n in range(1, 6))})
+        self.assertIn('youtube.com/watch?v=', files[f'news/days/{DAY}/README.md'].decode())
+        a = analysis(1)
+        a['background']['en'] = 'write to someone' + chr(64) + 'mail.example.com'
+        core.put(DAY, 'analysis/e1.json', a)
+        self.assertEqual({p for p in publish.public_days() if DAY in p}, set())
+
+    def automatic(self, **change):
+        core.save_options(channels=['youtube', 'website', 'x'], schedule=dict(on=True, start='07:00', publish='19:00', mode=change.get('mode', 'auto')))
+        with core.edit(DAY) as r:
+            r.update(auto=True, publish_at=(datetime.now().astimezone() - timedelta(hours=change.get('late', 1))).isoformat(), open_issues=change.get('issues', []))
+        if change.get('unsure'):
+            core.put(DAY, 'timing.json', dict(core.get(DAY, 'timing.json'), unsure=change['unsure']))
+        return publish.decide(DAY)
+
+    def test_automatic_publishing(self):
+        self.assertEqual(self.automatic(), 'PUBLISHED')
+        plan = core.get(DAY, 'publish.json')
+        self.assertEqual((plan['by'], sorted(plan['state'])), ('auto', ['website', 'x', 'youtube']))
+        self.assertNotIn('approved by a person', self.tube.videos[0]['snippet']['description'] + self.web.files[f'news/{DAY}/index.html'].decode())
+
+    def test_automatic_publishing_waits_for_phil_when_something_is_doubtful(self):
+        for bad in (dict(issues=[dict(severity='major', detail='x')]), dict(unsure=[dict(alike=.2)]), dict(late=20), dict(mode='manual')):
+            make_day()
+            self.assertEqual(self.automatic(**bad), 'WAITING', bad)
+            self.assertFalse(self.tube.videos)
+            self.assertEqual(bool(core.load(DAY).get('held')), 'mode' not in bad)
+
+    def test_a_day_that_was_not_planned_automatic_is_never_sent(self):
+        core.save_options(schedule=dict(on=True, start='07:00', publish='19:00', mode='auto'))
+        self.assertEqual((publish.decide(DAY), publish.due(), self.tube.videos), ('WAITING', {DAY: 'WAITING', **{d: s for d, s in publish.due().items() if d != DAY}}, []))
+
+    def test_approved_for_an_hour_and_taken_back(self):
+        at = (datetime.now().astimezone() + timedelta(hours=3)).isoformat(timespec='seconds')
+        publish.approve(DAY, ['youtube'], at=at)
+        self.assertEqual(core.get(DAY, 'publish.json')['at'], at)
+        publish.recall(DAY)
+        self.assertEqual(core.load(DAY)['status'], 'WAITING')
+        self.assertEqual(publish.finish(DAY), 'WAITING')
+        self.go('youtube')
+        self.assertRaises(ValueError, publish.recall, DAY)
 
     def test_real_connections_refuse_here(self):
         self.assertRaises(RuntimeError, publisher._transport, 'GET', 'https://api.github.com', None, None, {})
@@ -275,22 +331,62 @@ class Making(unittest.TestCase):
     def test_the_other_platform_goes_on_when_quota_ends(self):
         good = core.get(DAY, 'events.json')
         r, calls = self.runner([news.cli.Limit('x', datetime.now().astimezone() + timedelta(hours=2)), lambda: core.put(DAY, 'events.json', good)])
-        self.assertEqual(r.do_select(print)['provider'], 'codex')
-        self.assertEqual([p for p, _ in calls], ['claude', 'codex'])
+        waited = []
+        def wait(until, step, why=''):
+            waited.append(step)
+            with core.edit(DAY) as x:
+                x['limited'] = {}
+        r.wait = wait
+        self.assertEqual(r.do_select(print)['provider'], 'codex+claude')  # and Claude looks at the work of Codex as soon as it can
+        self.assertEqual(([p for p, _ in calls], waited), (['claude', 'codex', 'claude'], ['select']))
 
     def test_checker_sends_back_twice_then_phil_decides(self):
         bad = dict(verdict='revise', summary='x', issues=[dict(event='e2', severity='major', where='f', detail='错')])
-        r, calls = self.runner([lambda: core.put(DAY, 'verdicts/analysis.json', bad)])
+        r, calls = self.runner([lambda: core.put(DAY, 'verdicts/analysis-e2.json', bad)])
+        r.ids = [f'e{n}' for n in range(1, 6)]
         for n in (1, 2):
             with self.assertRaises(news.Back) as e:
-                r.judge('verify', 'analyse', 'analysis', 'p', ['claude'])
-            self.assertEqual((e.exception.step, core.load(DAY)['rounds']['verify']), ('analyse', n))
+                r.judge('verify', 'analyse', 'e2', 'analysis-e2', 'p', ['claude'])
+            self.assertEqual((e.exception.step, core.load(DAY)['rounds']['verify:e2']), ('analyse', n))
         self.assertEqual(r.notes('analyse', 'e1'), [])
         self.assertEqual(len(r.notes('analyse', 'e2')), 1)
-        r.judge('verify', 'analyse', 'analysis', 'p', ['claude'])
+        r.judge('verify', 'analyse', 'e2', 'analysis-e2', 'p', ['claude'])
         self.assertEqual(core.load(DAY)['open_issues'][0]['detail'], '错')
         bad['issues'][0]['severity'] = 'blocker'
-        self.assertRaises(ValueError, r.judge, 'verify', 'analyse', 'analysis', 'p', ['claude'])
+        self.assertRaises(ValueError, r.judge, 'verify', 'analyse', 'e2', 'analysis-e2', 'p', ['claude'])
+        self.assertEqual({p for p, _ in calls}, {'claude'})
+
+    def test_cross_validation(self):
+        good = core.get(DAY, 'events.json')
+        write, faulty = lambda: core.put(DAY, 'events.json', good), lambda: core.put(DAY, 'events.json', dict(events=[]))
+        for st, does, want in ((dict(), [write], ['claude']), (dict(role_cross=dict(N1='check')), [write], ['claude', 'codex']), (dict(role_cross=dict(N1='fix')), [faulty, write], ['claude', 'codex']),
+                               (dict(role_cross=dict(N1='fix')), [write], ['claude']), (dict(role_provider=dict(N1='codex')), [write], ['codex', 'claude']), (dict(role_cross=dict(N1='off')), [faulty, write], ['claude', 'claude'])):
+            core.save_settings(dict(dict(role_cross={}, role_provider={}), **st))
+            r, calls = self.runner(does)
+            r.do_select(print)
+            self.assertEqual([p for p, _ in calls], want, st)
+        core.save_settings(dict(role_cross={}, role_provider={}))
+
+    def test_review_of_the_choice(self):
+        import threading, time
+        core.save_options(review_topics=True)
+        with core.edit(DAY) as r:
+            r['steps']['topics'] = dict(status='pending')
+        r, _ = self.runner([])
+        t = threading.Thread(target=lambda: out.append(r.do_topics(print)))
+        out = []
+        t.start()
+        time.sleep(1.5)
+        self.assertEqual(core.load(DAY)['status'], 'REVIEW')
+        ask = lambda **q: news_ui.answer(dict(q, day=DAY, req=1))
+        self.assertIn('error', ask(cmd='topics', keep=['e1']))
+        self.assertNotIn('error', ask(cmd='topics', keep=['e1', 'e3', 'e4']))
+        t.join(5)
+        self.assertEqual((out, [e['id'] for e in core.get(DAY, 'events.json')['events']]), (['你已确认'], ['e1', 'e3', 'e4']))
+        core.save_options(review_topics=False)
+        with core.edit(DAY) as x:
+            x.pop('topics_ok')
+        self.assertEqual(r.do_topics(print), '不审核，直接制作')
 
     def test_analysis_rules(self):
         cfg, e = core.config(), event(1)
@@ -300,20 +396,144 @@ class Making(unittest.TestCase):
         a['forecasts'][0]['until'] = '2020-01-01'
         core.put(DAY, 'analysis/e1.json', a)
         self.assertEqual(len(tasks.analyse_problems(DAY, cfg, e)), 2)
+        a = analysis(1)
+        a['view']['evidence'] = a['view']['evidence'][:1]
+        core.put(DAY, 'analysis/e1.json', a)
+        self.assertIn('view.evidence', tasks.analyse_problems(DAY, cfg, e)[0])
 
     def test_window(self):
         ask = lambda **q: news_ui.answer(dict(q, req=1))
-        self.assertEqual(ask(cmd='state')['days'][0]['done'], 12)
+        self.assertEqual(ask(cmd='state')['days'][0]['done'], len(news.ORDER))
         self.assertIn('error', ask(cmd='day', day='../../x'))
         self.assertIn('error', ask(cmd='show', what='url', url='file:///c:/x'))
-        self.assertIn('error', ask(cmd='autostart', at='25:00'))
+        self.assertIn('error', ask(cmd='schedule', on=True, start='25:00', publish='19:00', mode='auto'))
+        self.assertIn('error', ask(cmd='schedule', on=True, start='07:00', publish='19:00', mode='both'))
         self.assertIn('error', ask(cmd='footage', day=DAY, credit=''))
         r = ask(cmd='redo', day=DAY, step='script', note='短一点')
         self.assertNotIn('error', r)
         s = core.load(DAY)
-        self.assertEqual([s['steps'][k]['status'] for k in ('material', 'script', 'check')], ['done', 'pending', 'pending'])
+        self.assertEqual([s['steps'][k]['status'] for k in ('measure', 'script', 'check')], ['done', 'pending', 'pending'])
         self.assertEqual(s['feedback']['script'][-1]['text'], '短一点')
         self.assertIn('sites', str(ask(cmd='setup')) + 'sites')
+
+    def test_publishing_hour(self):
+        at = lambda start, out: news.due_at('2027-01-05', dict(start=start, publish=out))[:16]
+        self.assertEqual((at('07:00', '19:00'), at('22:00', '07:30')), ('2027-01-05T19:00', '2027-01-06T07:30'))
+
+    def test_a_day_of_version_1_0(self):
+        with core.edit(DAY) as r:
+            for k in ('topics', 'pick', 'frame', 'screen'):
+                r['steps'].pop(k)
+            r['status'] = 'WAITING'
+        self.assertEqual(self.runner([])[0].run(), 'WAITING')
+        self.assertEqual(news_ui.answer(dict(cmd='day', day=DAY, req=1))['order'], [k for k in news.ORDER if k not in ('topics', 'pick', 'frame', 'screen')])
+        with core.edit(DAY) as r:
+            news.reset(r, 'voice')
+        s = core.load(DAY)['steps']
+        self.assertEqual([k for k in news.ORDER if s[k]['status'] == 'pending'], ['voice', 'film', 'check', 'screen'])
+
+
+def script_of(i, k, n=5):
+    """A script that passes the checks."""
+    share, kinds = tasks.share(n, k), {}
+    for kind in ('full', 'short'):
+        parts = ['news', 'causes', 'view', 'forecast'] if kind == 'full' else ['news']
+        a, b, c, d = share[kind]
+        w, z = round((a + b) / 2 / len(parts) / 3), round((c + d) / 2 / len(parts) / 3)
+        kinds[kind] = [dict(id=f'{i}{kind[0]}{m}', event=i, part=p, head=two('Head', '标题'), en=['word ' * w] * 3, zh=['字' * z] * 3, visuals=[dict(type='image', asset=f'{i}a01') if m == 1 else dict(type='map', event=i)]) for m, p in enumerate(parts, 1)]
+    return kinds
+
+
+class Lines(unittest.TestCase):
+    """A whole day with a made-up AI: what runs side by side, what is kept, what is repeated."""
+    def setUp(self):
+        import material, film
+        self.kept = [(material, 'hunt', material.hunt)] + [(film, x, getattr(film, x)) for x in ('speak', 'make', 'check', 'screen')]
+        make_day()
+        for d in ('parts', 'picks', 'analysis'):
+            shutil.rmtree(core.folder(DAY) / d, ignore_errors=True)
+        with core.edit(DAY) as r:
+            r.update(status='QUEUED', topics_ok='x')
+            for k in news.ORDER[news.ORDER.index('analyse'):]:
+                r['steps'][k] = dict(status='pending')
+        self.calls, self.now, self.most, self.broken, self.refuse, self.lock = [], 0, 0, set(), {}, __import__('threading').Lock()
+
+        def hunt(day, events, ready, *a, **kw):
+            for e in events:
+                core.put(day, f'assets/{e["id"]}.json', [dict(id=e['id'] + 'a01', kind='image', src=e['id'], event=e['id'], seconds=0, fresh=True)])
+                ready(e, 'ok')
+        material.hunt, film.make, film.check, film.screen = hunt, lambda d, n: 'film', lambda d, n: 'check', lambda d, n: None
+        film.speak = lambda day, *a: ('voice', '')
+
+    def tearDown(self):
+        for m, name, f in self.kept:
+            setattr(m, name, f)
+
+    def ai(self, p, text, cwd, log=None, **kw):
+        import time
+        name = Path(log).name.split('.')[0]
+        with self.lock:
+            self.calls.append(name)
+            self.now += 1
+            self.most = max(self.most, self.now)
+        time.sleep(0.2)
+        with self.lock:
+            self.now -= 1
+        if name in self.broken:
+            raise news.cli.ServiceError(p, 'login', 'x')
+        step, _, i = name.partition('-')
+        if name in ('screen', 'script-frame') or step == 'analysis' or step == 'script' and '核查一件大事的脚本' in text:
+            bad = self.refuse.pop(('screen' if name == 'screen' else 'review-' + name), None)
+            core.put(DAY, f'verdicts/{name}.json', dict(verdict='revise' if bad else 'pass', summary='s', issues=[dict(event=bad, severity='major', where='w', detail='d')] if bad else []))
+        elif step == 'analyse':
+            core.put(DAY, f'analysis/{i}.json', dict(analysis(int(i[1:])), again=len(self.calls)))
+        elif step == 'pick':
+            core.put(DAY, f'picks/{i}.json', dict(id=i, picks=[dict(asset=i + 'a01', **{'from': 0, 'to': 0}, shows='x', use='both')]))
+        elif step == 'script':
+            core.put(DAY, f'parts/{i}.json', dict(script_of(i, int(i[1:]) - 1), again=len(self.calls)))
+        elif step == 'frame':
+            shot = lambda **v: dict(head=two('H', '标'), en=['One.'], zh=['一。'], visuals=[v])
+            post = lambda: dict(title='Title', text='Text', tags=[])
+            core.put(DAY, 'frame.json', dict(open=shot(type='map', event='e1'), links=shot(type='chart', chart='network'), close=shot(type='card', title=two('a', '一'), lines=[two('b', '二')]), posts={k: two(post(), post()) for k in ('full', 'short')}))
+        return dict(usage={}, seconds=1)
+
+    def go(self):
+        self.calls = []
+        out = news.Runner(DAY, self.ai).run()
+        return out, core.load(DAY)
+
+    def test_side_by_side_and_only_once(self):
+        out, r = self.go()
+        self.assertEqual((out, r['error']), ('WAITING', None))
+        self.assertGreaterEqual(self.most, 5)
+        self.assertEqual(len(self.calls), 5 * 5 + 2 + 1)
+        self.assertTrue(all(x['status'] == 'done' for x in r['steps'].values()))
+        t = news_ui.answer(dict(cmd='day', day=DAY, req=1))['texts']
+        self.assertEqual((sorted(t), [s['part'] for s in t['e1']['full']]), (['all', 'e1', 'e2', 'e3', 'e4', 'e5'], ['news', 'causes', 'view', 'forecast']))
+        film = core.get(DAY, 'film.json')
+        self.assertEqual((film['full'][0]['part'], film['full'][-1]['part'], len(film['full']), len(film['short'])), ('open', 'close', 5 * 4 + 3, 5))
+        with core.edit(DAY) as x:  # Phil wants another script for one event
+            news.reset(x, 'script', '短一点', event='e2')
+        out, r = self.go()
+        self.assertEqual((out, self.calls), ('WAITING', ['script-e2', 'script-e2', 'screen']))
+
+    def test_a_fault_stops_only_its_own_line(self):
+        self.broken = {'analyse-e3'}
+        out, r = self.go()
+        self.assertEqual((out, r['lines']['e1']['proof']['status'], r['lines']['e3']['analyse']['status']), ('BLOCKED', 'done', 'failed'))
+        self.broken = set()
+        out, r = self.go()
+        self.assertEqual((out, sorted(self.calls)), ('WAITING', ['analyse-e3', 'analysis-e3', 'frame', 'screen', 'script-e3', 'script-e3', 'script-frame']))
+
+    def test_the_screening_editor_sends_one_event_back(self):
+        self.refuse = {'screen': 'e4', 'review-analysis-e1': 'e1'}
+        out, r = self.go()
+        self.assertEqual(out, 'WAITING')
+        self.assertEqual([self.calls.count(x) for x in ('analyse-e1', 'analysis-e1', 'analyse-e2', 'script-e4', 'script-e5', 'screen', 'pick-e4')], [2, 2, 1, 4, 2, 2, 1])
+
+
+class Rest(unittest.TestCase):
+    setUp = Making.setUp
 
     def test_trend(self):
         end = datetime(2027, 1, 5, tzinfo=timezone.utc)

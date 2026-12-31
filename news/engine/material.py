@@ -102,24 +102,20 @@ def search(words, kind, count=50, newest=False):
     return out
 
 
-def strip(asset, target):
-    """Four moments of a video side by side, with their times, so that the editor can choose where to begin."""
+def strip(src, seconds, target):
+    """A whole video at a glance: 12 or 24 moments with their times, so that the picture editor sees what comes when."""
     from PIL import ImageDraw, ImageFont
-    frames = []
-    for n in range(4):
-        t = asset['seconds'] * (n + 0.4) / 4
-        r = subprocess.run([str(FFMPEG), '-v', 'error', *(['-user_agent', AGENT['User-Agent']] if asset['src'].startswith('http') else []), '-ss', f'{t:.1f}', '-i', asset['src'], '-frames:v', '1', '-vf', 'scale=480:270:force_original_aspect_ratio=decrease,pad=480:270:-1:-1', '-f', 'image2pipe', '-c:v', 'mjpeg', '-'], capture_output=True, timeout=60, creationflags=NO_WINDOW)
-        if r.returncode or not r.stdout:
-            continue
-        im = Image.open(io.BytesIO(r.stdout)).convert('RGB')
-        ImageDraw.Draw(im).text((8, 6), f'{t:.0f}s', fill='white', font=ImageFont.truetype('C:/Windows/Fonts/arialbd.ttf', 26), stroke_width=3, stroke_fill='black')
-        frames.append(im)
-    if len(frames) < 2:
+    n = 24 if seconds > 40 else 12
+    r = subprocess.run([str(FFMPEG), '-v', 'error', '-threads', '4', '-i', str(src), '-vf', f'fps={n}/{seconds:.2f}:round=down,scale=320:180:force_original_aspect_ratio=decrease,pad=320:180:-1:-1', '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, timeout=300, creationflags=NO_WINDOW)
+    size = 320 * 180 * 3
+    pictures = [Image.frombytes('RGB', (320, 180), r.stdout[k * size:(k + 1) * size]) for k in range(len(r.stdout) // size)]
+    if len(pictures) < 2:
         return False
-    sheet = Image.new('RGB', (960, 540))
-    for n, im in enumerate(frames):
-        sheet.paste(im, (480 * (n % 2), 270 * (n // 2)))
-    sheet.save(target, quality=82)
+    sheet, letters = Image.new('RGB', (1920, 180 * -(-len(pictures) // 6))), ImageFont.truetype('C:/Windows/Fonts/arialbd.ttf', 24)
+    for k, im in enumerate(pictures):
+        ImageDraw.Draw(im).text((6, 4), f'{(k + 0.5) * seconds / n:.1f}s', fill='white', font=letters, stroke_width=3, stroke_fill='black')
+        sheet.paste(im, (320 * (k % 6), 180 * (k // 6)))
+    sheet.save(target, quality=80)
     return True
 
 
@@ -161,90 +157,104 @@ def probe(p):
     return json.loads(r.stdout)
 
 
-def gather(day, note=lambda t: None):
-    root, events, notes = folder(day), get(day, 'events.json')['events'], []
-    for d in ('raw', 'thumbs'):
+def best(e, rows, most):
+    """In turn from every search word, so that one word does not fill the list: recent, then to the point, then new."""
+    groups, year = {}, lambda a: int((a['taken'] or '1990')[:4])
+    for a in rows:
+        a['query'], a['fit'] = fit(e['footage'][:10], a)
+        if a['fit']:
+            groups.setdefault(a['query'], []).append(a)
+    for g in groups.values():
+        g.sort(key=lambda a: (not a['fresh'], year(a) < 2000, -a['fit'], -year(a)))
+    order = [a for turn in itertools.zip_longest(*(groups[w] for w in e['footage'][:10] if w in groups)) for a in turn if a]
+    return sorted(order, key=lambda a: (not a['fresh'], year(a) < 2000 and bool(a['taken'])))[:most]
+
+
+def picture(root, a):
+    """The small picture of an asset for the lists; False when it cannot be had."""
+    target = root / f'thumbs/{a["id"]}.jpg'
+    try:
+        if a['src'].startswith('http'):
+            for n in range(3):
+                r = SITE.get(a['thumb'], timeout=40)
+                if r.status_code != 429:
+                    break
+                time_.sleep(5 * (n + 1))
+            r.raise_for_status()
+            im = Image.open(io.BytesIO(r.content))
+        elif a['kind'] == 'video':
+            subprocess.run([str(FFMPEG), '-y', '-v', 'error', '-ss', f'{a["seconds"] / 2:.1f}', '-i', a['src'], '-frames:v', '1', '-vf', 'scale=640:-2', str(target)], check=True, capture_output=True, timeout=60, creationflags=NO_WINDOW)
+            return True
+        else:
+            im = Image.open(a['src'])
+        im = im.convert('RGB')
+        im.thumbnail((640, 640))
+        im.save(target, quality=82)
+        if a['kind'] == 'video':
+            a['seen'] = round(a['seconds'] / 2, 1)  # Commons shows the middle of a video
+        return True
+    except Exception:
+        return False
+
+
+LOOKED = 4  # videos of an event that are fetched and looked at from beginning to end
+
+
+def hunt(day, events, ready, note=lambda t: None, stop=lambda: False, minutes=15):
+    """Real pictures for these events, one after the other as the servers ask. ready(event, text) is called as soon as an event has its own.
+    The search service is often too busy for a while; after `minutes` the films are made with what is there."""
+    import film
+    root, begin = folder(day), time_.time()
+    late = lambda: time_.time() - begin > minutes * 60
+    for d in ('raw', 'thumbs', 'strips', 'assets'):
         (root / d).mkdir(exist_ok=True)
     limit = (datetime.fromisoformat(day) - timedelta(days=FRESH)).strftime('%Y-%m-%d')
-
-    # The search service is often too busy for a while. What was found is kept, and what was refused is asked again later.
-    known, key = get(day, 'search.json', {}), lambda e, kind: kind + '|' + '|'.join(e['footage'][:10])
-    todo = [(e, kind) for e in events for kind in ('video', 'image') if key(e, kind) not in known]
-    for turn in range(3):
-        for e, kind in list(todo):
-            note(f'找素材，还有 {len(todo)} 次检索')
-            try:
-                found = search(e['footage'][:10], kind)
-                known[key(e, kind)] = (search(e['footage'][:10], kind, newest=True) if kind == 'video' else []) + found  # the latest uploads are often the scenes of these weeks
-            except ValueError:
-                continue
-            todo.remove((e, kind))
-            put(day, 'search.json', known)
-    if len(todo) > len(events) // 2:
-        raise ValueError(f'维基共享资源现在太忙，还有 {len(todo)} 次检索没有回答。请过一会儿点「继续」，已找到的素材会保留')
-
-    def one(e):
-        found, seen = dict(video=[], image=[]), set()
-        for kind in ('video', 'image'):
-            for a in known.get(key(e, kind)) or []:
+    known, asks = get(day, 'search.json', {}), (('video', True), ('video', False), ('image', False))
+    key = lambda e, kind, new: f'{kind}{"+" if new else ""}|' + '|'.join(e['footage'][:10])
+    mine = [dict(a, fresh=bool(a.get('taken') and a['taken'] >= limit)) for a in imported(day)]
+    queue, turns = list(events), {}
+    while queue:  # an event whose searches were refused goes to the end of the line and is asked again
+        e = queue.pop(0)
+        note(f'找「{e["title"]["zh"]}」的素材')
+        for a in asks:
+            if key(e, *a) not in known and not late() and not stop():
+                try:
+                    known[key(e, *a)] = search(e['footage'][:10], a[0], newest=a[1])
+                    put(day, 'search.json', known)
+                except ValueError:
+                    pass
+        if stop():
+            return
+        turns[e['id']] = turns.get(e['id'], 0) + 1
+        if any(key(e, *a) not in known for a in asks) and turns[e['id']] < 4 and not late():
+            queue.append(e)
+            continue
+        rows, seen = dict(video=[], image=[]), set()
+        for kind, new in asks:
+            for a in known.get(key(e, kind, new)) or []:
                 if a['page'] not in seen:
                     seen.add(a['page'])
-                    found[kind].append(dict(a, event=e['id'], fresh=bool(a['taken'] and a['taken'] >= limit)))
-        def best(rows, n):
-            """In turn from every search word, so that one word does not fill the list: recent, then to the point, then new."""
-            groups = {}
-            for a in rows:
-                a['query'], a['fit'] = fit(e['footage'][:10], a)
-                if a['fit']:
-                    groups.setdefault(a['query'], []).append(a)
-            year = lambda a: int((a['taken'] or '1990')[:4])
-            for g in groups.values():
-                g.sort(key=lambda a: (not a['fresh'], year(a) < 2000, -a['fit'], -year(a)))
-            order = [a for turn in itertools.zip_longest(*(groups[w] for w in e['footage'][:10] if w in groups)) for a in turn if a]
-            return sorted(order, key=lambda a: (not a['fresh'], year(a) < 2000 and bool(a['taken'])))[:n]
-        out = best(found['video'], VIDEOS) + best(found['image'], IMAGES)
+                    rows[kind].append(dict(a, event=e['id'], fresh=bool(a['taken'] and a['taken'] >= limit)))
+        out = [dict(a) for a in mine if a.get('event') in (None, e['id'])] + best(e, rows['video'], VIDEOS) + best(e, rows['image'], IMAGES)
         if e['category'] == 'nature':
             try:
                 if sat := satellite(day, e):
                     out.insert(0, dict(sat, fresh=True))
-            except Exception as x:
-                notes.append(f'卫星图 {e["id"]}：{type(x).__name__}')
-        return out
-    assets = [dict(a, fresh=bool(a.get('taken') and a['taken'] >= limit)) for a in imported(day)]
-    with ThreadPoolExecutor(3) as pool:
-        for n, rows in enumerate(pool.map(one, events), 1):
-            assets += rows
-            note(f'找素材 {n}/{len(events)}')
-    for n, a in enumerate(assets, 1):
-        a['id'] = f'a{n:02d}'
-
-    def picture(a):
-        target = root / f'thumbs/{a["id"]}.jpg'
-        try:
-            if a['kind'] == 'video' and not a['src'].startswith('http'):
-                return a, strip(a, target)
-            if a['src'].startswith('http'):
-                for n in range(3):
-                    r = SITE.get(a['thumb'], timeout=40)
-                    if r.status_code != 429:
-                        break
-                    time_.sleep(5 * (n + 1))
-                r.raise_for_status()
-                im = Image.open(io.BytesIO(r.content))
-            else:
-                im = Image.open(a['src'])
-            im = im.convert('RGB')
-            im.thumbnail((640, 640))
-            im.save(target, quality=82)
-            if a['kind'] == 'video':
-                a['seen'] = round(a['seconds'] / 2, 1)  # Commons shows the middle of a video
-            return a, True
-        except Exception:
-            return a, False
-    note(f'查看 {len(assets)} 个素材')
-    with ThreadPoolExecutor(2) as pool:
-        assets = [a for a, ok in pool.map(picture, assets) if ok]
-    put(day, 'assets.json', assets)
-    v = sum(a['kind'] == 'video' for a in assets)
-    bare = [e['title']['zh'] for e in events if not any(a.get('event') == e['id'] for a in assets)]
-    return f'{v} 段视频，{len(assets) - v} 张照片和卫星图，其中近期的 {sum(a["fresh"] for a in assets)} 个' + (f'；没有找到素材、只用地图和图表：{"、".join(bare)}' if bare else '')
+            except Exception:
+                pass  # clouds, or the archive does not answer
+        for n, a in enumerate(out, 1):
+            a.update(id=f'{e["id"]}a{n:02d}', event=e['id'])
+        note(f'下载「{e["title"]["zh"]}」的素材')
+        with ThreadPoolExecutor(2) as pool:
+            out = [a for a, ok in zip(out, pool.map(lambda a: picture(root, a), out)) if ok]
+        for n, a in enumerate([a for a in out if a['kind'] == 'video']):
+            if (n < LOOKED or a.get('mine')) and not (late() and a['src'].startswith('http')) and not stop():
+                try:
+                    a['strip'] = strip(film.whole(day, a), a['seconds'], root / f'strips/{a["id"]}.jpg')
+                except (ValueError, OSError, subprocess.SubprocessError):
+                    a['strip'] = False
+        put(day, f'assets/{e["id"]}.json', out)
+        with file_lock(root / 'assets.lock'):
+            put(day, 'assets.json', [a for a in get(day, 'assets.json', []) or [] if a.get('event') != e['id'] and a.get('event')] + out)
+        v = sum(a['kind'] == 'video' for a in out)
+        ready(e, f'{v} 段视频，{len(out) - v} 张图片，近期的 {sum(a["fresh"] for a in out)} 个' if out else '没有找到素材，用地图和图表')

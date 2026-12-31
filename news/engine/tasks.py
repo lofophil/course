@@ -1,10 +1,13 @@
-"""What the four AI roles are asked, and the checks of what they hand in. Files are relative to the folder of the day."""
+"""What the seven AI roles are asked, and the checks of what they hand in. Files are relative to the folder of the day."""
 import re
 from core import *
 
 FIELDS = ('politics', 'security', 'economy', 'nature', 'technology', 'health', 'society')
-PARTS = ('open', 'news', 'sources', 'causes', 'forecast', 'close')
-CHARTS = ('trend', 'sources', 'network')
+PARTS = ('news', 'sources', 'causes', 'view', 'forecast')
+CHARTS = ('trend', 'sources')
+LENSES = dict(geopolitics='地缘政治：谁多了筹码，谁少了退路，下一步棋是什么', economy='经济账：谁付钱，谁受益，这笔账能撑多久', history='历史对照：和哪件往事最像，当时怎样收场，这次哪里不同',
+              security='军事与安全：能力、代价和升级的门槛', law='法律与制度：规则怎样写，谁在绕开它，有没有办法追究', people='普通人的代价：谁在承受后果，声音有没有被听见', technology='技术与产业：什么被卡住，什么会被替代',
+              doubt='拆解说法：各方说的和做的是否一致，数字从哪里来')
 
 
 def both(x, most=None):
@@ -16,6 +19,10 @@ def head(role, cfg, r, day):
                         '# 规则\n' + '\n'.join('- ' + x for x in cfg['rules']),
                         f'# 任务\n- 新闻日期：{day}（统计到 {str(get(day, "collect.json", {}).get("end"))[:16]} UTC 为止的 {cfg["window_hours"]} 小时）\n- 当前工作目录就是当天的文件夹，所有路径相对此目录\n- 文件一律 UTF-8 JSON。字符串里的英文双引号要转义，中文引用用“”'] +
                        ([f'# Phil 对本角色的长期要求\n{n}'] if (n := settings().get('role_notes', {}).get(role['id'])) else []))
+
+
+def site(u):
+    return re.sub(r'^https?://(www\.)?([^/]+).*', r'\2', str(u))
 
 
 def told(notes):
@@ -92,6 +99,8 @@ def facts_file(day, e):
 
 def analyse(day, cfg, e, notes):
     facts_file(day, e)
+    lens = options()['lens']
+    chosen = f'（Phil 指定用 {lens}）' if lens in LENSES else ''
     return f'''# 本步骤：分析一件大事 —— {e["id"]} {e["title"]["zh"]}
 先读 reports/{e["id"]}.json：各国媒体的报道、链接和程序算出的数字。再联网打开其中几篇主要报道，并查背景资料。至少核对来自两个不同国家的来源。社交媒体帖子（posts）只反映舆论，不能当作事实来源。
 把结果写到 analysis/{e["id"]}.json：
@@ -101,10 +110,14 @@ def analyse(day, cfg, e, notes):
 "background":{{"en":"3–4 句","zh":""}},
 "causes":{{"direct":[{{"en":"","zh":"","sources":["https://…"]}}],"deep":[{{"en":"","zh":"","sources":["https://…"]}}]}},
 "effects":[{{"field":"{'|'.join(FIELDS)}","en":"已经出现或很可能出现的影响","zh":""}}],
-"forecasts":[{{"field":"{'|'.join(FIELDS)}","until":"YYYY-MM-DD","probability":5到95,"en":"到期时能判断对错的一句话","zh":"","basis":{{"en":"依据：历史先例、数据、各方的动机","zh":""}},"signals":{{"en":"接下来观察什么","zh":""}},"against":{{"en":"什么情况会推翻它","zh":""}}}}]}}
+"forecasts":[{{"field":"{'|'.join(FIELDS)}","until":"YYYY-MM-DD","probability":5到95,"en":"到期时能判断对错的一句话","zh":"","basis":{{"en":"依据：历史先例、数据、各方的动机","zh":""}},"signals":{{"en":"接下来观察什么","zh":""}},"against":{{"en":"什么情况会推翻它","zh":""}}}}],
+"view":{{"lens":"{'|'.join(LENSES)}","claim":{{"en":"我们的观点，一句话，明确、可以被反驳","zh":""}},"evidence":[{{"en":"支持它的事实、数据或先例，并说明它怎样证明观点","zh":"","sources":["https://…"]}}],"counter":{{"en":"最有力的反对意见，站在对方的角度写","zh":""}},"answer":{{"en":"为什么仍然这样判断，或者观点要打什么折扣","zh":""}},"outlook":{{"en":"据此判断事情会怎样发展，看哪一个转折点","zh":""}},"confidence":"low|medium|high"}}}}
 - facts 4–8 条，按重要程度排列。status：confirmed = 两家以上独立媒体；single = 只有一家；disputed = 有争议。
 - direct 是触发原因，deep 是长期结构性原因，各 1–3 条。区分“先后发生”和“因果”，不确定就写“可能”。
 - forecasts 2–4 条，到期日从一周到一年，领域要不同：按这件事的性质写政治格局、经济、安全或自然环境的走向。概率要符合先例，不要都写 60–70。不写投资建议。
+- view 是评论，不是摘要。先从下面的视角中试两三个，选出最能解释这件事的一个{chosen}：
+{chr(10).join('  - ' + k + ' ' + v for k, v in LENSES.items())}
+  写法像优秀的时事评论节目：从一个具体的问题切入，摆出数字和各方的动机，得出明确的判断。读者看完要知道你认为“真正的原因或后果是什么”，不要写“有待观察”“各有道理”。evidence 2–4 条，合计至少两家不同网站，要能证明观点，不是重复新闻。outlook 要和 forecasts 一致。不模仿某位真实评论员本人，不照搬别人的原话；观点来自别人时写明是谁。
 - 中文和英文内容一致，各自自然通顺，不逐字翻译。''' + told(notes)
 
 
@@ -116,7 +129,7 @@ def analyse_problems(day, cfg, e):
     f = a.get('facts') or []
     if not 3 <= len(f) <= 10 or not all(both(x) and link(x) and x.get('status') in ('confirmed', 'single', 'disputed') for x in f):
         out.append('facts 要有 4–8 条，每条含 en、zh、sources（链接）、status')
-    if wrong := [n for n, x in enumerate(f, 1) if x.get('status') == 'confirmed' and len({re.sub(r'^https?://(www\.)?([^/]+).*', r'\2', u) for u in x.get('sources') or []}) < 2]:
+    if wrong := [n for n, x in enumerate(f, 1) if x.get('status') == 'confirmed' and len({site(u) for u in x.get('sources') or []}) < 2]:
         out.append(f'facts 第 {"、".join(map(str, wrong))} 条写了 confirmed，但没有两家不同网站的来源')
     if not both(a.get('background')):
         out.append('background 要有 en 和 zh')
@@ -131,6 +144,12 @@ def analyse_problems(day, cfg, e):
     for n, x in enumerate(p, 1):
         if not both(x) or not all(both(x.get(k)) for k in ('basis', 'signals', 'against')) or x.get('field') not in FIELDS or not isinstance(x.get('probability'), (int, float)) or not 5 <= x['probability'] <= 95 or not DAY.fullmatch(str(x.get('until'))) or x['until'] <= day:
             out.append(f'forecasts 第 {n} 条不完整，或到期日不在今天之后，或概率不在 5–95')
+    v = a.get('view') or {}
+    if not all(both(v.get(k)) for k in ('claim', 'counter', 'answer', 'outlook')) or v.get('lens') not in LENSES or v.get('confidence') not in ('low', 'medium', 'high'):
+        out.append('view 要有 lens、claim、evidence、counter、answer、outlook、confidence')
+    proof_ = v.get('evidence') or []
+    if not 2 <= len(proof_) <= 5 or not all(both(x) and link(x) for x in proof_) or len({site(u) for x in proof_ for u in x.get('sources') or []}) < 2:
+        out.append('view.evidence 要有 2–4 条，每条含 en、zh、sources（链接），合计至少两家不同网站')
     return out
 
 
@@ -141,16 +160,16 @@ VERDICT = '''写到 {path}：
 事实错误、来源不支持、偏袒、画面不属实是 major；会误导公众或伤害当事人的是 blocker；措辞是 minor。只有存在 blocker 或 major 时才判 revise。不修改被核查的文件。'''
 
 
-def verify(day, cfg, only=None):
-    ids = [e['id'] for e in get(day, 'events.json')['events'] if not only or e['id'] in only]
-    return f'''# 本步骤：核查分析
-核查 {"、".join(f"analysis/{i}.json" for i in ids)}，对照 reports/ 中同名的报道，并联网抽查。
-- 每件事至少打开 2 个来源，核对最重要的事实、日期和数字，看来源是否真的支持。
+def verify(day, cfg, e):
+    return f'''# 本步骤：核查一件大事的分析和评论 —— {e["id"]} {e["title"]["zh"]}
+核查 analysis/{e["id"]}.json，对照 reports/{e["id"]}.json，并联网抽查。
+- 至少打开 2 个来源，核对最重要的事实、日期和数字，看来源是否真的支持。
 - status 是否属实；有争议的地方有没有写出双方说法。
 - 原因是否把先后当成因果。
 - 预测到期时能否判断对错；依据是否成立；概率是否过高或过低；有没有投资建议或对个人的指控。
+- view 是评论，允许有鲜明的观点，不要因为你不同意就退回。只查：证据是否真实、来源是否支持、证据能不能推出观点、有没有遗漏足以推翻它的事实、反对意见写得是否公允、走势判断和 forecasts 是否矛盾、有没有替某一方宣传。
 - 中英文内容是否一致。
-''' + VERDICT.format(path='verdicts/analysis.json')
+''' + VERDICT.format(path=f'verdicts/analysis-{e["id"]}.json')
 
 
 PICTURES = '''# 画面标准
@@ -167,17 +186,36 @@ PICTURES = '''# 画面标准
 '''
 
 
-def proof(day, cfg):
-    return f'''# 本步骤：核查脚本和画面
-核查 film.json，对照 events.json、analysis/、metrics.json 和 assets.json。
-- 每句话都能在 analysis/ 或 metrics.json 中找到依据，数字和日期一致；预测带概率或“可能”，没有说成定论。
-- 争议内容写出了各方说法，语气中立。
-- 用 Read 打开 thumbs/ 中脚本用到的素材缩略图，按下面的画面标准检查。只有违反“不能用”的才提意见，并说明换成哪个现有素材；不要仅仅因为素材拍得早就要求换成文字卡。
+PROOF = '''- 每句话都能在 analysis/ 或 metrics.json 中找到依据，数字和日期一致；预测带概率或“可能”，没有说成定论。
+- 争议内容写出了各方说法。报道部分语气中立；评论部分要让观众听得出这是本频道的观点，不要求它中立。
 - 口语化的概括只要不改变意思就可以，不必要求每句写全所有限定条件；会让观众得出错误结论的才算 major。
-- 中英文内容一致。short 部分只讲新闻本身，没有分析和预测。
-- posts 的标题没有夸大，简介没有编造。
-issues 的 event 写对应的大事编号，整体问题写 all。
-''' + PICTURES + '\n' + VERDICT.format(path='verdicts/film.json')
+- 中英文内容一致。
+'''
+
+
+def proof(day, cfg, e):
+    return f'''# 本步骤：核查一件大事的脚本和画面 —— {e["id"]} {e["title"]["zh"]}
+核查 parts/{e["id"]}.json，对照 analysis/{e["id"]}.json、metrics.json 和 picks/{e["id"]}.json。
+''' + PROOF + f'''- 有 view 镜头，说清了观点、证据和反对意见。short 部分只讲新闻本身，没有分析、评论和预测。
+- 用 Read 打开脚本用到的素材（strips/ 或 thumbs/ 中同名的图），按下面的画面标准检查。只有违反“不能用”的才提意见，并说明换成 picks 中哪一个；不要仅仅因为素材拍得早就要求换成文字卡。
+''' + PICTURES + '\n' + VERDICT.format(path=f'verdicts/script-{e["id"]}.json')
+
+
+def proof_frame(day, cfg):
+    return '''# 本步骤：核查开头、联系、结尾和发布文字
+核查 frame.json，对照 events.json、analysis/ 和 metrics.json。
+''' + PROOF + '''- posts 的标题没有夸大，不把观点写成事实；简介没有编造。
+issues 的 event 一律写 all。
+''' + VERDICT.format(path='verdicts/script-frame.json')
+
+
+def recheck(prompt, maker, path):
+    """Cross-validation: the other platform goes over finished work and repairs it in place."""
+    return f'''# 交叉验证
+另一个 AI 平台（{dict(claude='Claude Code', codex='Codex')[maker]}）已经按下面的任务写好了 {path}。请你独立复核：对照任务逐条检查事实、逻辑和格式，需要时打开来源或图片。发现错误就直接在 {path} 上改正；没有错误就保持原样，不要为了改而改。
+
+# 原来的任务
+{prompt}'''
 
 
 def verdict_problems(day, name):
@@ -191,95 +229,178 @@ def verdict_problems(day, name):
 
 # ---------------------------------------------------------------- N4
 
+def pick(day, cfg, e, notes):
+    a = get(day, f'analysis/{e["id"]}.json')
+    return f'''# 本步骤：为一件大事挑选真实画面 —— {e["id"]} {e["title"]["zh"]}
+{e["summary"]["zh"]}
+assets/{e["id"]}.json 是找到的素材。视频有 strip=true 的，用 Read 打开 strips/<id>.jpg：整段视频按时间排列的小图，左上角是秒数。照片和没有 strip 的视频看 thumbs/<id>.jpg，视频的这张图是 seen 那一秒。逐个看过再选。
+写到 picks/{e["id"]}.json：
+{{"id":"{e["id"]}","picks":[{{"asset":"{e["id"]}a01","from":12.0,"to":24.0,"shows":"画面里看得到什么，一句话","use":"news|background|both","fits":"适合配哪类句子"}}],"note":"还缺什么画面，一句话"}}
+- 最多 8 个，按好用的程度排序。视频写 from 和 to（秒），这一段要连续、清楚、至少 5 秒；没有 strip 的视频只能选 seen 前后 8 秒以内。照片的 from 和 to 写 0。
+- 真实视频优先，近期的（fresh）优先。同一段视频可以选两个不同的片段。
+- use=news 只给确实拍到这件事、或当事人和地点本身的画面；其他写 background。
+- 没有合适的就写空列表，不要凑数。
+''' + PICTURES + told(notes)
+
+
+def pick_problems(day, cfg, e):
+    p, assets, out = get(day, f'picks/{e["id"]}.json'), {a['id']: a for a in get(day, f'assets/{e["id"]}.json', [])}, []
+    if not isinstance(p, dict) or not isinstance(p.get('picks'), list) or len(p['picks']) > 8:
+        return [f'picks/{e["id"]}.json 要有 picks，最多 8 个']
+    for n, x in enumerate(p['picks'], 1):
+        a = assets.get(x.get('asset'))
+        if not a or x.get('use') not in ('news', 'background', 'both') or not str(x.get('shows') or '').strip():
+            out.append(f'第 {n} 个：asset、use 或 shows 无效')
+        elif a['kind'] == 'video':
+            b, c = float(x.get('from') or 0), float(x.get('to') or 0)
+            if not (0 <= b and c - b >= 4 and c <= a['seconds'] + 0.5):
+                out.append(f'第 {n} 个：{a["id"]} 的 from、to 无效，至少 5 秒，全长 {a["seconds"]:.0f} 秒')
+            elif not a.get('strip') and a.get('seen') is not None and not (b >= a['seen'] - 9 and c <= a['seen'] + 9):
+                out.append(f'第 {n} 个：{a["id"]} 只看过第 {a["seen"]} 秒，只能选前后 8 秒以内')
+    return out
+
+
+# ---------------------------------------------------------------- N5
+
 def full_length(n):
     """Words and characters that Phil's voice reads in at most 14 minutes: about 137 words or 288 characters a minute, plus pauses."""
-    return 500 + 60 * n, 1000 + 80 * n, 1100 + 110 * n, 2100 + 160 * n
+    return 500 + 60 * n, min(1800, 1000 + 130 * n), 1100 + 110 * n, min(3700, 2100 + 260 * n)
 
 
-def script(day, cfg, notes):
-    v, ev = cfg['video'], get(day, 'events.json')['events']
-    return f'''# 本步骤：写新闻视频脚本
-依据 events.json、analysis/（已核查）、metrics.json（程序算出的数字）和 assets.json（可用的真实素材），写 film.json。它同时用于英文和中文视频：画面相同，配音和文字各用各的语言。
-素材的缩略图在 thumbs/，选用之前用 Read 打开看，确认内容相符。真实视频优先于照片：每件大事只要有相符的视频，就至少用一段。视频的缩略图是 assets.json 中 seen 那一秒的画面，其他时间的画面没有人看过，所以 from 要写在 seen 之前 0–6 秒。
+FRAME = dict(en=170, zh=330)  # what opening, connection and closing take of it
 
-**full**：完整版，新闻加分析，{v["full_minutes"][0]}–{v["full_minutes"][1]} 分钟，英文合计 {full_length(len(ev))[0]}–{full_length(len(ev))[1]} 个单词，中文合计 {full_length(len(ev))[2]}–{full_length(len(ev))[3]} 个字，程序会检查。
-- 第一个镜头 part=open：一句话说今天最重要的事，再说共有几件。最后一个镜头 part=close：提醒接下来观察什么，并说明预测是概率、不是定论。
-- 每件大事依次有：news（发生了什么，1–3 个镜头，第一个用地图）、sources（媒体怎样报道：用 metrics.json 的数字说明热度走势、各洲关注度或各方说法，1 个镜头，配图表）、causes（前因后果，1–2 个镜头）、forecast（走向和概率，1 个镜头，配 card）。最重要的 2–3 件写得详细，其余简短，可以省去 sources。
-- 至少有一个镜头用 network 图表，说明几件大事和主要角色怎样连在一起、谁处在中心。
-**short**：只讲新闻本身，不含分析和预测，每件大事 1–2 个镜头。总长 {v["short_seconds"][0]}–{v["short_seconds"][1]} 秒：英文合计 290–350 个单词，中文合计 480–620 个字。第一句直接说新闻，不寒暄。
-**每个镜头**：en 和 zh 各是句子数组，句数相同，1–4 句；一句一个意思，英文每句不超过 26 个单词，中文每句不超过 45 个字（字幕一次显示一句）。数字按正常写法。第一次出现的机构写全称。
-**画面 visuals**：每个镜头 1–3 个，平均分配时间。种类：
-- {{"type":"map","event":"e1"}}：程序绘制的地图，从世界推近到事发地
-- {{"type":"clip","asset":"a03","from":0}}：真实视频，from 是起始秒，剩余长度至少 4 秒
-- {{"type":"image","asset":"a07"}}：真实照片或卫星图
-- {{"type":"chart","event":"e1","chart":"trend 或 sources 或 network"}}
+
+def share(n, k):
+    """The length of event k of n: (least, most) English words and Chinese characters, for the full film and the short one. The first three get more."""
+    w = [1.3 if n > 5 and i < 3 else 1 for i in range(n)]
+    _, en, _, zh = full_length(n)
+    a, b = (en - FRAME['en']) * w[k] / sum(w), (zh - FRAME['zh']) * w[k] / sum(w)
+    return dict(full=(round(a * .65), round(a), round(b * .65), round(b)), short=(round(345 / n * .7), round(345 / n), round(600 / n * .7), round(600 / n)))
+
+
+def place(day, e):
+    ids = [x['id'] for x in get(day, 'events.json')['events']]
+    return len(ids), ids.index(e['id'])
+
+
+def script(day, cfg, e, notes):
+    n, k = place(day, e)
+    f, s, i = share(n, k)['full'], share(n, k)['short'], e['id']
+    return f'''# 本步骤：写一件大事的新闻脚本 —— {i} {e["title"]["zh"]}（今天第 {k + 1} 件，共 {n} 件）
+依据 analysis/{i}.json（已核查）、metrics.json 中 id 为 {i} 的数字和 picks/{i}.json（影像编辑挑好的真实画面），写 parts/{i}.json。同一份脚本用于英文和中文视频：画面相同，配音和文字各用各的语言。其他大事、片头和片尾由别人写，不要寒暄，不要提“第几件”。
+
+**full**：完整版，英文合计 {f[0]}–{f[1]} 个单词，中文合计 {f[2]}–{f[3]} 个字，程序会检查。依次是：
+- news：发生了什么，1–2 个镜头，第一个画面用地图
+- sources：媒体怎样报道，用 metrics.json 的数字说明热度、各洲关注度，配图表。{"0–1 个镜头" if k < 3 else "这件事省略这一段"}
+- causes：前因后果，1–2 个镜头
+- view：评论，1–2 个镜头。用 analysis 的 view：先亮明观点（英文用 “Our view:”，中文用“我们认为”一类的说法，让观众知道这是评论），再给一两条最强的证据，说出最有力的反对意见和回应。要像评论员说话，不像念报告
+- forecast：由观点推出走势，说清概率和接下来看什么，1 个镜头，配 card
+**short**：只讲新闻本身，不含分析、评论和预测，1 个镜头（最多 2 个），英文合计 {s[0]}–{s[1]} 个单词，中文合计 {s[2]}–{s[3]} 个字。第一句直接说新闻。part 都写 news。
+**每个镜头**：en 和 zh 各是句子数组，句数相同，1–4 句；一句一个意思，英文每句不超过 26 个单词，中文每句不超过 45 个字（字幕一次显示一句）。第一次出现的机构写全称。
+**画面 visuals**：每个镜头 1–3 个，平均分配时间，按先后对应各句。种类：
+- {{"type":"map","event":"{i}"}}：程序绘制的地图，从世界推近到事发地
+- {{"type":"clip","asset":"{i}a03","from":12.5}}：真实视频，只能用 picks 中的片段，from 在它的 from 和 to 之间，后面至少留 4 秒
+- {{"type":"image","asset":"{i}a07"}}：picks 中的照片或卫星图
+- {{"type":"chart","event":"{i}","chart":"trend 或 sources"}}
 - {{"type":"card","title":{{"en":"","zh":""}},"lines":[{{"en":"不超过 60 字符","zh":"不超过 26 字","value":35}}]}}：要点或预测，最多 4 行，value 是概率，没有就省略
-用真实素材优先于 card。full 中至少七成的大事、short 中至少一半的大事要有真实视频或照片。card 只用于预测、数字和各方说法。同一素材整片最多用 2 次。asset 的 fresh=false 表示不是近期拍摄，只能配背景说明，程序会标“资料画面”。竖屏 short 会自动裁切，避免只靠画面边缘的内容。一个镜头的多个画面按先后平均分到各句，把画面放在它对应的那句话上。
-**posts**：full 和 short 各有 en、zh 的标题和简介。标题不超过 90 字符，说清最重要的事，不夸张。简介 2–4 句；频道名写 {cfg["publishing"]["youtube_channel"]}。来源、素材署名和 AI 说明由程序自动加上，不用写。tags 3–8 个。short 的 text 不超过 260 字符，含 2–4 个话题标签。
+真实素材优先于 card。picks 不是空的，full 和 short 就都要用到。card 只用于观点、预测、数字和各方说法。同一素材在 full 中最多用 2 次。fresh=false 的素材程序会标“资料画面”。竖屏 short 会自动裁切，避免只靠画面边缘的内容。
 格式：
-{{"full":[{{"id":"f01","event":null,"part":"{'|'.join(PARTS)}","head":{{"en":"屏幕标题，不超过 48 字符","zh":"不超过 18 字"}},"en":["…"],"zh":["…"],"visuals":[…]}}],"short":[{{"id":"s01",…}}],
-"posts":{{"full":{{"en":{{"title":"","text":"","tags":[]}},"zh":{{…}}}},"short":{{"en":{{"title":"","text":"","tags":[]}},"zh":{{…}}}}}}}}
+{{"full":[{{"id":"{i}f1","event":"{i}","part":"{'|'.join(PARTS)}","head":{{"en":"屏幕标题，不超过 48 字符","zh":"不超过 18 字"}},"en":["…"],"zh":["…"],"visuals":[…]}}],"short":[{{"id":"{i}s1","event":"{i}","part":"news",…}}]}}
 写完用 Read 重新检查一遍。
 
 ''' + PICTURES + told(notes)
 
 
-def script_problems(day, cfg):
-    f, out = get(day, 'film.json'), []
+def lengths(shots):
+    return sum(len(x.split()) for s in shots for x in s.get('en') or []), sum(len(re.sub(r'\s', '', x)) for s in shots for x in s.get('zh') or [])
+
+
+def shot_problems(s, w):
+    out, en, zh = [], s.get('en'), s.get('zh')
+    if not both(s.get('head')):
+        out.append(f'{w}：head 要有 en 和 zh')
+    if not isinstance(en, list) or not isinstance(zh, list) or len(en) != len(zh) or not 1 <= len(en) <= 4 or not all(isinstance(x, str) and x.strip() for x in en + zh):
+        return out + [f'{w}：en 和 zh 要是句数相同的数组，1–4 句']
+    if any(len(x.split()) > 32 for x in en) or any(len(x) > 60 for x in zh):
+        out.append(f'{w}：有句子太长，英文最多 32 个单词，中文最多 60 字')
+    return out
+
+
+def card_ok(x):
+    return x.get('type') == 'card' and both(x.get('title')) and 1 <= len(x.get('lines') or []) <= 4 and all(both(l) for l in x['lines'])
+
+
+def script_problems(day, cfg, e):
+    i, out, used = e['id'], [], {}
+    f = get(day, f'parts/{i}.json')
     if not isinstance(f, dict) or not all(isinstance(f.get(k), list) and f[k] for k in ('full', 'short')):
-        return ['film.json 要有 full 和 short 两组镜头']
-    ev, assets, used = [e['id'] for e in get(day, 'events.json')['events']], {a['id']: a for a in get(day, 'assets.json', [])}, {}
+        return [f'parts/{i}.json 要有 full 和 short 两组镜头']
+    assets, picks = {a['id']: a for a in get(day, f'assets/{i}.json', []) or []}, (get(day, f'picks/{i}.json') or {}).get('picks') or []
+    n, k = place(day, e)
     for kind in ('full', 'short'):
-        if len({s.get('id') for s in f[kind]}) != len(f[kind]):
-            out.append(f'{kind}：镜头 id 重复')
-        for s in f[kind]:
-            w = f'{kind} {s.get("id")}'
-            if s.get('event') not in (None, *ev) or s.get('part') not in PARTS or not both(s.get('head')):
-                out.append(f'{w}：event、part 或 head 无效')
-            en, zh = s.get('en'), s.get('zh')
-            if not isinstance(en, list) or not isinstance(zh, list) or len(en) != len(zh) or not 1 <= len(en) <= 4 or not all(isinstance(x, str) and x.strip() for x in en + zh):
-                out.append(f'{w}：en 和 zh 要是句数相同的数组，1–4 句')
-                continue
-            if any(len(x.split()) > 32 for x in en) or any(len(x) > 60 for x in zh):
-                out.append(f'{w}：有句子太长，英文最多 32 个单词，中文最多 60 字')
+        for m, s in enumerate(f[kind], 1):
+            w = f'{kind} 第 {m} 个镜头'
+            if s.get('id') != f'{i}{kind[0]}{m}' or s.get('event') != i or s.get('part') not in (PARTS if kind == 'full' else ('news',)):
+                out.append(f'{w}：id 要是 {i}{kind[0]}{m}，event 要是 {i}，part 要有效' + ('（short 只能是 news）' if kind == 'short' else ''))
+            out += shot_problems(s, w)
             if not 1 <= len(s.get('visuals') or []) <= 3:
                 out.append(f'{w}：visuals 要有 1–3 个')
             for x in s.get('visuals') or []:
                 t, a = x.get('type'), assets.get(x.get('asset'))
-                if t == 'map' and x.get('event') in ev or t == 'chart' and x.get('chart') in CHARTS and (x.get('event') in ev or x['chart'] == 'network'):
+                mine = [p for p in picks if p['asset'] == x.get('asset')]
+                if t in ('map', 'chart') and x.get('event') == i and (t == 'map' or x.get('chart') in CHARTS) or card_ok(x):
                     continue
-                if t == 'card' and both(x.get('title')) and 1 <= len(x.get('lines') or []) <= 4 and all(both(l) for l in x['lines']):
+                if t in ('clip', 'image') and a and mine and a['kind'] == ('video' if t == 'clip' else 'image'):
+                    used.setdefault(kind, []).append(a['id'])
+                    if t == 'clip' and not any(p['from'] - 0.5 <= float(x.get('from') or 0) <= p['to'] - 3 for p in mine):
+                        out.append(f'{w}：{a["id"]} 的 from 要在 ' + '、'.join(f'{p["from"]}–{p["to"] - 4:.1f}' for p in mine) + ' 秒之间')
                     continue
-                if t in ('clip', 'image') and a and a['kind'] == ('video' if t == 'clip' else 'image'):
-                    if kind == 'full':
-                        used[a['id']] = used.get(a['id'], 0) + 1
-                    if t == 'clip' and a.get('seen') and not a['seen'] - 8 <= float(x.get('from') or 0) <= a['seen'] + 1:
-                        out.append(f'{w}：{a["id"]} 只看过第 {a["seen"]} 秒的画面，from 要在它之前 0–6 秒')
-                    if t == 'clip' and not 0 <= float(x.get('from') or 0) <= a['seconds'] - 3:
-                        out.append(f'{w}：{a["id"]} 从 {x.get("from")} 秒开始，剩余不足 3 秒（全长 {a["seconds"]:.0f} 秒）')
-                    continue
-                out.append(f'{w}：画面无效 {json.dumps(x, ensure_ascii=False)[:120]}')
-    full = {(s.get('event'), s.get('part')) for s in f['full']}
-    out += [f'full：{e} 缺少 {p}' for e in ev for p in ('news', 'causes', 'forecast') if (e, p) not in full]
-    out += [f'short：缺少 {e}' for e in ev if e not in {s.get('event') for s in f['short']}]
-    out += [f'short {s["id"]}：只讲新闻本身，不能有 {s["part"]}' for s in f['short'] if s.get('part') in ('sources', 'causes', 'forecast')]
-    out += [f'素材 {k} 用了 {n} 次，最多 2 次' for k, n in used.items() if n > 2]
-    for kind, share in (('full', 0.7), ('short', 0.5)):
-        real = {s.get('event') for s in f[kind] for x in s.get('visuals') or [] if x.get('type') in ('clip', 'image')} - {None}
-        able = {a['event'] for a in assets.values() if a.get('event')} & set(ev)
-        if len(real) < share * len(able):
-            out.append(f'{kind}：只有 {len(real)} 件大事用了真实视频或照片，至少要 {-int(-share * len(able) // 1)} 件')
-    if not any(x.get('chart') == 'network' for s in f['full'] for x in s.get('visuals') or []):
-        out.append('full：至少一个镜头用 network 图表')
-    words = sum(len(x.split()) for s in f['short'] for x in s.get('en') or [])
-    chars = sum(len(re.sub(r'\s', '', x)) for s in f['short'] for x in s.get('zh') or [])
-    if not 230 <= words <= 365 or not 380 <= chars <= 720:
-        out.append(f'short 的长度不对：英文 {words} 个单词（要 290–350），中文 {chars} 字（要 480–620）')
-    words = sum(len(x.split()) for s in f['full'] for x in s.get('en') or [])
-    chars = sum(len(re.sub(r'\s', '', x)) for s in f['full'] for x in s.get('zh') or [])
-    a, b, c, d = full_length(len(ev))
-    if not a <= words <= b + 50 or not c <= chars <= d + 250:
-        out.append(f'full 的长度不对：英文 {words} 个单词（要 {a}–{b}），中文 {chars} 字（要 {c}–{d}）')
+                out.append(f'{w}：画面无效，或不在 picks 中 {json.dumps(x, ensure_ascii=False)[:120]}')
+        a, b, c, d = share(n, k)[kind]
+        words, chars = lengths(f[kind])
+        if not a * .93 <= words <= b * 1.05 or not c * .93 <= chars <= d * 1.05:
+            out.append(f'{kind} 的长度不对：英文 {words} 个单词（要 {a}–{b}），中文 {chars} 字（要 {c}–{d}）')
+        if picks and not used.get(kind):
+            out.append(f'{kind} 没有用到 picks 中的真实画面')
+    parts = [s.get('part') for s in f['full']]
+    out += [f'full 缺少 {p}' for p in ('news', 'causes', 'view', 'forecast') if p not in parts]
+    if [PARTS.index(p) for p in parts if p in PARTS] != sorted(PARTS.index(p) for p in parts if p in PARTS):
+        out.append('full 的顺序要是 ' + '、'.join(PARTS))
+    out += [f'素材 {x} 在 full 中用了 {used["full"].count(x)} 次，最多 2 次' for x in set(used.get('full', [])) if used['full'].count(x) > 2]
+    return out[:20]
+
+
+# ---------------------------------------------------------------- N6
+
+def frame(day, cfg, notes):
+    n = len(get(day, 'events.json')['events'])
+    return f'''# 本步骤：写开头、联系、结尾和发布文字
+各件大事的脚本由编导同时在写，你不用等。依据 events.json、analysis/（已核查）和 metrics.json，写 frame.json：
+- open：一句话说今天最重要的事，再说今天有 {n} 件大事。英文 20–45 个单词，中文 40–90 个字。画面用第一件大事的地图 {{"type":"map","event":"…"}}
+- links：几件大事和主要角色怎样连在一起，谁处在中心，依据 metrics.json 的 network。英文 35–70 个单词，中文 65–140 个字。画面必须有 {{"type":"chart","chart":"network"}}
+- close：接下来最该观察什么，说明评论是本频道的观点，预测是概率、不是定论。英文 25–55 个单词，中文 45–100 个字。画面用 card
+- 每个镜头 en 和 zh 是句数相同的数组，1–4 句，英文每句不超过 26 个单词，中文每句不超过 45 个字。card：{{"type":"card","title":{{"en":"","zh":""}},"lines":[{{"en":"不超过 60 字符","zh":"不超过 26 字"}}]}}，最多 4 行
+- posts：full 和 short 各有 en、zh 的标题和简介。标题不超过 90 字符，说清最重要的事，不夸张。简介 2–4 句，full 的简介说明含评论；频道名写 {cfg["publishing"]["youtube_channel"]}。来源、素材署名和 AI 说明由程序自动加上，不用写。tags 3–8 个。short 的 text 不超过 260 字符，含 2–4 个话题标签
+格式：
+{{"open":{{"head":{{"en":"不超过 48 字符","zh":"不超过 18 字"}},"en":["…"],"zh":["…"],"visuals":[…]}},"links":{{…}},"close":{{…}},
+"posts":{{"full":{{"en":{{"title":"","text":"","tags":[]}},"zh":{{…}}}},"short":{{"en":{{"title":"","text":"","tags":[]}},"zh":{{…}}}}}}}}''' + told(notes)
+
+
+def frame_problems(day, cfg):
+    f, out, ev = get(day, 'frame.json'), [], [e['id'] for e in get(day, 'events.json')['events']]
+    if not isinstance(f, dict) or not all(isinstance(f.get(k), dict) for k in ('open', 'links', 'close')):
+        return ['frame.json 要有 open、links、close 和 posts']
+    for k, (words, chars) in dict(open=(50, 100), links=(80, 155), close=(62, 112)).items():
+        s = f[k]
+        out += shot_problems(s, k)
+        a, b = lengths([s])
+        if a > words or b > chars:
+            out.append(f'{k} 太长：英文 {a} 个单词，中文 {b} 字')
+        v = s.get('visuals') or []
+        if not 1 <= len(v) <= 3 or not all(card_ok(x) or x.get('type') == 'map' and x.get('event') in ev or x.get('type') == 'chart' and x.get('chart') == 'network' for x in v):
+            out.append(f'{k}：画面只能用 map、network 图表或 card，1–3 个')
+    if not any(x.get('chart') == 'network' for x in f['links'].get('visuals') or []):
+        out.append('links 要用 network 图表')
     p = f.get('posts') or {}
     for k in ('full', 'short'):
         for l in ('en', 'zh'):
@@ -288,4 +409,25 @@ def script_problems(day, cfg):
                 out.append(f'posts.{k}.{l}：要有 title（最多 95 字符）、text、tags，不能含尖括号')
             elif k == 'short' and len(x['text']) > 300:
                 out.append(f'posts.short.{l}：text 最多 300 字符')
-    return out[:25]
+    return out[:20]
+
+
+def assemble(day):
+    """The parts that were written side by side become one film."""
+    f, parts = get(day, 'frame.json'), [get(day, f'parts/{e["id"]}.json') for e in get(day, 'events.json')['events']]
+    own = lambda k: dict(f[k], id=k, event=None, part=k)
+    put(day, 'film.json', dict(full=[own('open'), *(s for p in parts for s in p['full']), own('links'), own('close')], short=[s for p in parts for s in p['short']], posts=f['posts']))
+
+
+# ---------------------------------------------------------------- N7
+
+def screen(day, cfg):
+    return f'''# 本步骤：审片
+4 个视频已经合成。review/ 中有每个视频的截图（full-en-1.jpg 等，每个画面一张，左下角是镜头编号和秒数）和台词（full-en.txt 等，每行：开始秒数、镜头编号、大事、标题、台词）。用 Read 打开全部截图，对照台词逐个镜头看。
+- 画面和正在说的内容是否相符，有没有误导；“拍摄于”“资料画面”的标注是否合理
+- 标题、字幕、来源标注是否看得清，有没有互相遮挡、出框、乱码、错误换行
+- 有没有黑屏、空白、明显变形、夹带宣传口号或别家台标大字的画面
+- 地图地点、图表数字是否和台词一致
+截图是缩小的，文字小属于正常；只有确实出错才提。
+issues 的 event 写大事编号，片头、联系和片尾写 all；where 写视频名、秒数和镜头编号。
+''' + PICTURES + '\n' + VERDICT.format(path='verdicts/screen.json')

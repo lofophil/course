@@ -1,4 +1,4 @@
-"""After Phil approved a day: four videos to YouTube, the short ones to the other platforms through Socialync, the page of the day to
+"""After Phil approved a day, or by itself when Phil chose automatic publishing and all checks passed: four videos to YouTube, the short ones to the other platforms through Socialync, the page of the day to
 OzAtlas, the programs to the course repository. What is done is written down at once and never sent twice.
 
 The shared programs do the sending: youtube (sign-in, channel), publisher (Socialync, GitHub access), gitsync (one commit with the differences)."""
@@ -9,12 +9,22 @@ import keys, publisher, youtube, gitsync
 from publisher import need
 
 NAMES = dict(youtube='YouTube（4 个视频）', website='OzAtlas 网站', tiktok='TikTok（短视频）', instagram='Instagram（短视频）', facebook='Facebook（短视频）', x='X（短视频）')
+PAUSE = time.sleep  # replaced in the tests
 SOCIAL = ('tiktok', 'instagram', 'facebook', 'x')
 FILMS = ('full-en', 'full-zh', 'short-en', 'short-zh')
 SPEAK = dict(en='en', zh='zh-Hans')
 FIELD = dict(politics=('Politics', '政治'), security=('Security', '安全'), economy=('Economy', '经济'), nature=('Environment', '自然环境'), technology=('Technology', '科技'), health=('Health', '健康'), society=('Society', '社会'))
-AI = dict(en='Maps, charts and real footage. The voice is synthesised by AI. The analysis was written with AI from the sources below, checked by a second AI, and approved by a person. Forecasts are probabilities, not certainties.',
-          zh='画面是地图、图表和真实影像。配音由 AI 合成。分析由 AI 依据下列来源撰写，经另一个 AI 核查，并由人批准。预测是概率，不是定论。')
+AI = dict(en='Maps, charts and real footage. The voice is synthesised by AI. The analysis was written with AI from the sources below and checked in a separate AI review{person}.{view} Forecasts are probabilities, not certainties.',
+          zh='画面是地图、图表和真实影像。配音由 AI 合成。分析由 AI 依据下列来源撰写，经单独的 AI 核查{person}。{view}预测是概率，不是定论。')
+VIEW = dict(en=' Parts marked as commentary are the opinion of this channel.', zh='标明“评论”的部分是本频道的观点。')
+PERSON = dict(en=', and approved by a person', zh='，并由人批准')
+
+
+def about(day, lang, by=None):
+    """What the viewer is told about how it was made. That a person approved it is said only when one did."""
+    by = by or (plan_of(day) or {}).get('by', 'Phil')
+    commented = any((get(day, f'analysis/{e["id"]}.json') or {}).get('view') for e in get(day, 'events.json')['events'])
+    return AI[lang].format(person=PERSON[lang] if by == 'Phil' else '', view=VIEW[lang] if commented else '')
 
 
 def plan_of(day):
@@ -40,14 +50,14 @@ def clock(x):
     return f'{int(x // 60)}:{int(x % 60):02d}'
 
 
-def text_of(day, name):
+def text_of(day, name, by='Phil', site=True):
     """Title, description and tags of one video on YouTube."""
     kind, lang = name.split('-')
     film, timing = get(day, 'film.json'), get(day, 'timing.json')['shots'][name]
     p, events = film['posts'][kind][lang], get(day, 'events.json')['events']
     clean = lambda t: re.sub(r'[<>]', '', str(t)).strip()
     title, w = clean(p['title'])[:100], dict(en=('Chapters', 'Sources', 'Footage', 'Full report, charts and forecasts: '), zh=('章节', '来源', '画面', '完整报道、图表和预测：'))[lang]
-    lines = [clean(p['text']), '', w[3] + page_url(day, lang), '', AI[lang]]
+    lines = [clean(p['text']), *(['', w[3] + page_url(day, lang)] if site else []), '', about(day, lang, by)]  # no link to a page that is not made
     if kind == 'full':
         rows, seen = [(0, dict(en='Today', zh='今日要闻')[lang])], set()
         for s in timing:
@@ -64,13 +74,13 @@ def text_of(day, name):
 
 def links(day, event):
     a = get(day, f'analysis/{event}.json')
-    return list(dict.fromkeys(u for x in [*a['facts'], *a['causes']['direct'], *a['causes']['deep']] for u in x['sources'] if re.match(r'https?://[^\s<>"]+$', u)))
+    return list(dict.fromkeys(u for x in [*a['facts'], *a['causes']['direct'], *a['causes']['deep'], *(a.get('view') or {}).get('evidence', [])] for u in x['sources'] if re.match(r'https?://[^\s<>"]+$', u)))
 
 
 def credits(day, kind, lang):
     assets, film = {a['id']: a for a in get(day, 'assets.json', [])}, get(day, 'film.json')
     used = list(dict.fromkeys(x['asset'] for k in ([kind] if kind else ('full', 'short')) for s in film[k] for x in s['visuals'] if x.get('asset')))
-    return [f'{a["name"][:70]} — {a["author"][:60]}, {a["license"]}' + (f' {a["page"]}' if a.get('page') else '') for a in map(assets.get, used)] + [dict(en='Maps: Natural Earth (public domain)', zh='地图：Natural Earth（公有领域）')[lang]]
+    return list(dict.fromkeys([f'{a["name"][:70]} — {a["author"][:60]}, {a["license"]}' + (f' {a["page"]}' if a.get('page') else '') for a in map(assets.get, used)])) + [dict(en='Maps: Natural Earth (public domain)', zh='地图：Natural Earth（公有领域）')[lang]]
 
 
 # ---------------------------------------------------------------- approval
@@ -95,8 +105,69 @@ def problems(day):
     return out
 
 
-def approve(day, channels):
-    """Freezes what Phil has watched: exactly these files go out."""
+def holds(day):
+    """Why a day must not go out without Phil, although Phil chose automatic publishing."""
+    r, out = load(day), []
+    if serious := [i for i in r.get('open_issues') or [] if i.get('severity') in ('blocker', 'major')]:
+        out.append(f'核查员还有 {len(serious)} 条重要意见')
+    if doubt := [u for u in get(day, 'timing.json', {}).get('unsure') or [] if u.get('alike', 1) < 0.5]:
+        out.append(f'{len(doubt)} 句配音可能读错')
+    if why := problems(day).get('youtube'):
+        out.append(why)
+    if datetime.now().astimezone() > datetime.fromisoformat(r['publish_at']) + timedelta(hours=config()['limits']['late_hours']):
+        out.append('已经比发布时间晚太多')
+    return out
+
+
+def decide(day):
+    """At the end of a run: with automatic publishing, a day that passed everything is approved for its hour. Anything else waits for Phil."""
+    r, plan = load(day), options()['schedule']
+    if r['status'] != 'WAITING' or not r.get('auto') or not plan['on'] or plan['mode'] != 'auto':
+        return r['status']
+    if why := holds(day):
+        with edit(day) as r:
+            if r.get('held') != '；'.join(why):
+                r['held'] = '；'.join(why)
+                say(r, '没有自动发布，等你决定：' + r['held'])
+        return 'WAITING'
+    bad = problems(day)
+    approve(day, [c for c in options()['channels'] if c not in bad or c == 'youtube'], by='auto', at=r['publish_at'])
+    return finish(day)
+
+
+def due():
+    """Started by Windows at the publishing hour, in case the process that waited for it is gone."""
+    out = {}
+    for d in sorted(x.name for x in DAYS.iterdir() if DAY.fullmatch(x.name))[-3:] if DAYS.is_dir() else []:
+        try:
+            status = load(d)['status']
+            if status == 'WAITING':
+                out[d] = decide(d)
+            elif status == 'APPROVED':
+                out[d] = finish(d)
+        except (ValueError, OSError) as e:
+            out[d] = str(e)
+    return out
+
+
+def recall(day):
+    """Phil takes back an approval whose hour has not come."""
+    with file_lock(folder(day) / 'publish.lock', timeout=2):
+        plan = plan_of(day)
+        need(plan and load(day)['status'] == 'APPROVED' and not started(plan), '已经开始发布，不能撤回')
+        (folder(day) / 'publish.json').unlink()
+        with edit(day) as r:
+            r.update(status='WAITING', error=None, auto=False)
+            r.pop('approved', None)
+            say(r, 'Phil 撤回了定时发布')
+
+
+def started(plan):
+    return any(x != 'PENDING' for x in plan['state'].values()) or bool(plan.get('doing')) or any(f.get('post') or f.get('sending') for f in plan['films'].values())
+
+
+def approve(day, channels, by='Phil', at=None):
+    """Freezes what Phil has watched, or what passed every check: exactly these files go out, at once or at the hour `at`."""
     with edit(day) as r:
         need(r['status'] == 'WAITING' and all(x['status'] == 'done' for x in r['steps'].values()), '这一天还没有做好，或已经批准')
         bad, opt = problems(day), options()
@@ -109,16 +180,16 @@ def approve(day, channels):
         for name in FILMS:
             p = folder(day) / f'video/{name}.mp4'
             need(p.is_file() and sha(p) == check[name]['sha256'], f'{name} 与检查过的版本不同，请重新合成')
-            files[name] = dict(text_of(day, name), file=f'video/{name}.mp4', sha256=check[name]['sha256'])
+            files[name] = dict(text_of(day, name, by, 'website' in chosen), file=f'video/{name}.mp4', sha256=check[name]['sha256'])
         film = get(day, 'film.json')
-        plan = dict(id='N-' + day, day=day, approved=now(), by='Phil', state={c: 'PENDING' for c in chosen}, errors={}, films=files, channel=youtube.channel() if 'youtube' in chosen else None, revisions=[])
+        plan = dict(id='N-' + day, day=day, approved=now(), by=by, at=at if at and datetime.fromisoformat(at) > datetime.now().astimezone() else None, state={c: 'PENDING' for c in chosen}, errors={}, films=files, channel=youtube.channel() if 'youtube' in chosen else None, revisions=[])
         chs = [c for c in chosen if c in SOCIAL]
         if chs:
             posts = lambda: [dict(key=f'short-{l}', file=f'video/short-{l}.mp4', sha256=check[f'short-{l}']['sha256'], title=files[f'short-{l}']['title'], text=re.sub(r'[<>]', '', film['posts']['short'][l]['text'])[:270], when=publisher.soon()) for l in ('en', 'zh')]
             plan['publish'] = dict(profile=opt['profile'], tiktok_privacy=opt['tiktok_privacy'], accounts=opt.get('accounts') or {}, channels={c: dict(name=NAMES[c], now=True, state='PENDING', posts=posts()) for c in chs})
         put(day, 'publish.json', plan)
         r.update(status='APPROVED', approved=now(), error=None)
-        say(r, 'Phil 批准发布：' + '、'.join(NAMES[c] for c in chosen))
+        say(r, ('Phil 批准发布：' if by == 'Phil' else '全部检查通过，自动发布：') + '、'.join(NAMES[c] for c in chosen) + ('，时间 ' + plan['at'][5:16].replace('T', ' ') if plan['at'] else ''))
 
 
 # ---------------------------------------------------------------- YouTube
@@ -237,11 +308,11 @@ def look(day):
 # ---------------------------------------------------------------- pages on OzAtlas
 
 W = dict(
-    en=dict(news='World News, Analysed', intro='The events of each day that matter most to the world: what happened, how the world reported it, why, and what may come next.', full='Full analysis', short='News in under 3 minutes', other='Watch in Chinese', what='What happened', press='How the world reported it',
+    en=dict(news='World News, Analysed', intro='The events of each day that matter most to the world: what happened, how the world reported it, why, and what may come next.', full='Full analysis', short='News in under 3 minutes', other='Watch in Chinese', view='Commentary: our view', proof='Evidence', counter='The strongest objection', answer='Our answer', outlook='Where this leads', what='What happened', press='How the world reported it',
             why='Why it happened', effects='What it changes', next='What may come next', until='by', basis='Based on', signals='Watch for', against='Would change our view', sources='Sources', disputes='What is disputed', outlets='outlets', countries='countries', trend='Reports per hour, last 24 hours', where='Outlets by continent',
             links='Who is connected', days='All days', footage='Footage and maps', rising='Coverage rising', falling='Coverage falling', steady='Coverage steady', single='one source', disputed='disputed', actors='The most connected actors today, by reports that name them together with these events.', method='Method', background='Background',
             how='Reports come from the public feeds of more than 400 news outlets on six continents. Reports of the same event are grouped by the meaning of their text. An event counts by outlets, countries and continents, not by clicks.'),
-    zh=dict(news='每日世界大事', intro='每天影响世界的大事：发生了什么，各国媒体怎样报道，为什么发生，接下来可能怎样。', full='完整分析', short='3 分钟看新闻', other='观看英文版', what='发生了什么', press='各国媒体怎样报道', why='为什么发生', effects='改变了什么', next='接下来可能怎样', until='截至', basis='依据', signals='观察',
+    zh=dict(news='每日世界大事', intro='每天影响世界的大事：发生了什么，各国媒体怎样报道，为什么发生，接下来可能怎样。', full='完整分析', short='3 分钟看新闻', other='观看英文版', view='评论：我们的观点', proof='证据', counter='最有力的反对意见', answer='我们的回应', outlook='据此判断', what='发生了什么', press='各国媒体怎样报道', why='为什么发生', effects='改变了什么', next='接下来可能怎样', until='截至', basis='依据', signals='观察',
             against='什么会推翻它', sources='来源', disputes='有争议的地方', outlets='家媒体', countries='个国家', trend='过去 24 小时每小时报道量', where='各洲媒体数', links='谁和谁有关', days='所有日期', footage='影像和地图', rising='热度上升', falling='热度回落', steady='热度平稳', single='单一来源', disputed='有争议',
             actors='今天与这些大事联系最多的角色，按共同出现的报道数计算。', method='方法', background='背景', how='报道来自六大洲 400 多家新闻媒体的公开订阅源。程序按文字含义把同一事件的报道归在一起，用媒体数、国家数和洲数衡量影响，不看点击量。'))
 CONTINENT = dict(EU=('Europe', '欧洲'), AF=('Africa', '非洲'), AS=('Asia', '亚洲'), OC=('Oceania', '大洋洲'), NA=('North America', '北美洲'), SA=('South America', '南美洲'))
@@ -275,6 +346,9 @@ CSS = '''/* AI News pages. Written by a program, see github.com/lofophil/course/
 .nw-f>b{font-size:1.7rem;line-height:1.1;color:#fbbf24;font-variant-numeric:tabular-nums}
 .nw-f p{margin:0 0 6px}.nw-f small{display:block;opacity:.75;margin-top:3px;max-width:72ch}
 .nw-src{font-size:.86rem;opacity:.85;overflow-wrap:anywhere}
+.nw-view{margin-top:28px;padding:4px 22px 14px;border:1px solid rgba(249,115,22,.45);border-radius:14px;background:rgba(249,115,22,.06)}
+.nw-view h3{color:#f97316}
+.nw-view .nw-claim{font-size:1.2rem;line-height:1.5}
 .nw-tag{font-size:.75rem;border:1px solid currentColor;border-radius:4px;padding:0 5px;opacity:.7;white-space:nowrap}
 .nw-net{display:flex;flex-wrap:wrap;gap:8px}
 .nw-net span{border:1px solid rgba(148,163,184,.3);border-radius:999px;padding:4px 12px}
@@ -321,6 +395,11 @@ def page(day, lang, films):
     <p style="margin-top:16px"><a href="{up}{other}index.html">{w["other"]}</a></p></div></section>
     <section class="section" style="padding-top:0"><div class="container"><div class="nw-map"><img src="{up}{base["en"]}world.svg" alt="" width="1080" height="414">{"".join(pins)}</div>
     <ol class="nw-list">{"".join(f'<li><a href="#{e["id"]}"><b>{n}</b><span>{e_(e["title"][lang])}</span></a></li>' for n, e in enumerate(events, 1))}</ol></div></section>''']
+    def opinion(v):
+        if not v:
+            return ''
+        rows = ''.join(f'<p><b>{w[k]}{"：" if lang == "zh" else ": "}</b>{e_(v[k][lang])}</p>' for k in ('counter', 'answer', 'outlook'))
+        return f'<div class="nw-view"><h3>{w["view"]}</h3><p class="nw-claim">{e_(v["claim"][lang])}</p><b>{w["proof"]}</b><ul>{"".join(f"<li>{e_(x[lang])}</li>" for x in v["evidence"])}</ul>{rows}</div>'
     for n, e in enumerate(events, 1):
         m, a = metrics[e['id']], get(day, f'analysis/{e["id"]}.json')
         top, most = max(m['trend']['hours'] + [1]), max([*m['continents'].values(), 1])
@@ -331,12 +410,12 @@ def page(day, lang, films):
     <p>{e_(e["summary"][lang])}</p><h3>{w["what"]}</h3>{li(a["facts"], mark)}{f"<h3>{w['disputes']}</h3>" + li(a["disputes"]) if a.get("disputes") else ""}
     <h3>{w["press"]}</h3><div class="nw-charts"><figure><figcaption>{w["trend"]}</figcaption><div class="nw-bars" role="img" aria-label="{w["trend"]}: {", ".join(map(str, m["trend"]["hours"]))}">{"".join(f'<i style="height:{v / top * 100:.0f}%"></i>' for v in m["trend"]["hours"])}</div></figure>
     <figure><figcaption>{w["where"]}</figcaption>{"".join(f'<div class="nw-row"><span>{CONTINENT[c][k]}</span><span><i style="width:{m["continents"].get(c, 0) / most * 100:.0f}%"></i></span><span>{m["continents"].get(c, 0)}</span></div>' for c in CONT)}</figure></div>
-    <h3>{w["why"]}</h3>{li([*a["causes"]["direct"], *a["causes"]["deep"]])}<h3>{w["background"]}</h3><p>{e_(a["background"][lang])}</p><h3>{w["effects"]}</h3>{li(a["effects"])}
+    <h3>{w["why"]}</h3>{li([*a["causes"]["direct"], *a["causes"]["deep"]])}<h3>{w["background"]}</h3><p>{e_(a["background"][lang])}</p><h3>{w["effects"]}</h3>{li(a["effects"])}{opinion(a.get("view"))}
     <h3>{w["next"]}</h3>{"".join(f"""<div class="nw-f"><b>{round(f["probability"])}%</b><div><p>{e_(f[lang])} <span class="nw-tag">{FIELD[f["field"]][k]} · {w["until"]} {f["until"]}</span></p><small>{w["basis"]}: {e_(f["basis"][lang])}</small><small>{w["signals"]}: {e_(f["signals"][lang])}</small><small>{w["against"]}: {e_(f["against"][lang])}</small></div></div>""" for f in a["forecasts"])}
     <h3>{w["sources"]}</h3><p class="nw-src">{" · ".join(f'<a href="{e_(u)}" rel="nofollow noopener">{e_(re.sub(r"^https?://(www[.])?([^/]+).*", r"\\2", u))}</a>' for u in links(day, e["id"])[:14])}</p></div></article>''')
     actors = [x for x in net['nodes'] if x['kind'] == 'actor'][:12]
     parts.append(f'''    <section class="section"><div class="container"><h2>{w["links"]}</h2><p>{w["actors"]}</p><div class="nw-net">{"".join(f'<span>{e_(x["name"][lang])} · {x["influence"]}</span>' for x in actors)}</div>
-    <h2 style="margin-top:36px">{w["method"]}</h2><p>{w["how"]}</p><p>{AI[lang]}</p><h3>{w["footage"]}</h3><p class="nw-src">{"<br>".join(e_(x) for x in credits(day, None, lang))}</p><p><a href="{up}{base[lang]}index.html">{w["days"]}</a></p></div></section>''')
+    <h2 style="margin-top:36px">{w["method"]}</h2><p>{w["how"]}</p><p>{about(day, lang)}</p><h3>{w["footage"]}</h3><p class="nw-src">{"<br>".join(e_(x) for x in credits(day, None, lang))}</p><p><a href="{up}{base[lang]}index.html">{w["days"]}</a></p></div></section>''')
     return here + 'index.html', frame_page(lang, here, other, post['title'], post['text'][:200], '\n'.join(parts))
 
 
@@ -385,8 +464,38 @@ def to_site(day, plan):
 CODE = ('README.md', '设计方案.md', 'config/*.json', 'engine/*.py', 'voices/clone/fetch.py', *('app/' + x for x in ('*.js', '*.css', '*.html', '*.cs', '*.ps1')))
 
 
+def day_files(day):
+    """What a published day was made from, as data: events, counted numbers, analysis with sources, script, credits. No videos,
+    pictures, recordings, downloads, prompts or logs. All of it is already public on the website and in the videos."""
+    ev, out, plan = get(day, 'events.json')['events'], {}, plan_of(day)
+    show = lambda x: json.dumps(x, ensure_ascii=False, indent=1).encode()
+    m = get(day, 'metrics.json')
+    out['events.json'] = show(ev)
+    out['metrics.json'] = show(dict(end=m.get('end'), network=m['network'], events=[{k: v for k, v in x.items() if k != 'posts'} for x in m['events']]))
+    out['script.json'] = show(get(day, 'film.json'))
+    for e in ev:
+        out[f'analysis/{e["id"]}.json'] = show(get(day, f'analysis/{e["id"]}.json'))
+    lines = [f'# AI News · {day}', '', *(f'{n}. {e["title"]["zh"]} / {e["title"]["en"]}' for n, e in enumerate(ev, 1)), '', '## 视频 / Videos', '', *(f'- [{f["title"]}]({f["url"]})' for f in plan['films'].values() if f.get('url')), '', '## 画面 / Footage', '', *('- ' + x for x in credits(day, None, 'zh')), '', about(day, 'zh'), '', about(day, 'en'), '']
+    out['README.md'] = '\n'.join(lines).encode()
+    return {f'{config()["publishing"]["repo_folder"]}days/{day}/{k}': v for k, v in out.items()}
+
+
+def public_days():
+    """The days that are out. One whose data holds an address is left out as a whole."""
+    out = {}
+    for d in sorted(x.name for x in DAYS.iterdir() if DAY.fullmatch(x.name)) if DAYS.is_dir() else []:
+        try:
+            if load(d)['status'] == 'PUBLISHED' and plan_of(d)['state'].get('website') == 'ONLINE':  # only what the website shows anyway
+                files = day_files(d)
+                if not any(gitsync.EMAIL.search(x.decode('utf-8', 'ignore')) for x in files.values()):
+                    out.update(files)
+        except (ValueError, KeyError, TypeError, AttributeError):
+            continue
+    return out
+
+
 def code_files():
-    """Only programs, settings and documents. Never videos, days, options, models or recordings."""
+    """Only programs, settings and documents. Never videos, options, models or recordings."""
     home, out = HERE.parent, {}
     for g in CODE:
         for p in sorted(home.glob(g)):
@@ -401,6 +510,9 @@ def sync_repo():
         files = code_files()
         gitsync.check(files)
         need(not any(gitsync.EMAIL.search(d.decode('utf-8', 'ignore')) for d in files.values()), '程序里有邮箱地址，已停止同步')
+        data = public_days()
+        gitsync.check(data)
+        files.update(data)
         with file_lock(publisher.GIT_LOCK, timeout=600):
             r = gitsync.push(cfg['repo'], None, files, cfg['repo_folder'], 'Daily update (AI News)', own=lambda p: p.startswith(cfg['repo_folder']))
         out = dict(last_ok=now(), tried=now(), error=None, files=r['files'], changed=r['changed'], skipped=r['skipped'], commit=r['commit'] or old.get('commit'), url=f'https://github.com/{cfg["repo"]}/tree/main/{cfg["repo_folder"].rstrip("/")}')
@@ -419,7 +531,7 @@ def clear(day):
     if load(day)['status'] != 'PUBLISHED' or not plan or any(x != 'ONLINE' for x in plan['state'].values()):
         return False
     size = 0
-    for name in ('raw', 'work', 'voice', 'items.json', 'vectors.npy', 'social.json', 'search.json'):
+    for name in ('raw', 'work', 'voice', 'strips', 'review', 'items.json', 'vectors.npy', 'social.json', 'search.json'):
         p = d / name
         if p.is_symlink() or not p.exists():
             continue
@@ -433,11 +545,17 @@ def clear(day):
 
 def finish(day, wait=120, turns=15):
     """Publishes, then waits up to half an hour for the platforms to confirm the short videos, and clears the day."""
+    while (plan := plan_of(day)) and plan.get('at') and datetime.fromisoformat(plan['at']) > datetime.now().astimezone():
+        if load(day)['status'] != 'APPROVED':
+            return load(day)['status']  # taken back
+        PAUSE(20)
+    if load(day)['status'] not in ('APPROVED', 'PUBLISHED'):
+        return load(day)['status']
     status = run(day)
     for n in range(turns):
         if status != 'PUBLISHED' or clear(day):
             break
-        time.sleep(wait)
+        PAUSE(wait)
         try:
             look(day)
         except Exception:
@@ -454,6 +572,8 @@ def run(day):
     try:
         plan = plan_of(day)
         need(plan and load(day)['status'] in ('APPROVED', 'PUBLISHED'), '这一天还没有批准')
+        if load(day)['status'] == 'PUBLISHED' and not {'PENDING', 'FAILED'} & set(plan['state'].values()):
+            return 'PUBLISHED'  # another process has done it
         save = lambda: put(day, 'publish.json', plan)
 
         def note(text):
@@ -492,12 +612,12 @@ def run(day):
         part('website', site)
         plan.pop('doing', None)
         save()
-        if options()['repo_sync'] and ROOT == HERE.parents[1]:
-            sync_repo()
         bad = {c: plan['errors'].get(c, '') for c, x in plan['state'].items() if x == 'FAILED'}
         with edit(day) as r:
             r.update(status='APPROVED' if bad else 'PUBLISHED', error='；'.join(f'{NAMES[c]}：{t}' for c, t in bad.items())[:900] or None)
             say(r, '没有全部发出：' + r['error'] if bad else '已发布：' + '、'.join(NAMES[c] for c in plan['state']))
+        if options()['repo_sync'] and ROOT == HERE.parents[1]:
+            sync_repo()
         return load(day)['status']
     finally:
         lock.__exit__(None, None, None)

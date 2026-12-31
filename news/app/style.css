@@ -45,7 +45,7 @@ main{flex:1;min-width:0;display:flex;flex-direction:column}
 .st{display:inline-block;border-radius:6px;padding:1px 8px;font-size:12px;font-weight:600}
 .st.done,.st.PUBLISHED{background:#e3f4e8;color:var(--ok)}
 .st.running,.st.RUNNING,.st.QUEUED,.st.APPROVED{background:#fdeee3;color:var(--accent)}
-.st.WAITING{background:#f0eafb;color:var(--wait)}
+.st.WAITING,.st.REVIEW{background:#f0eafb;color:var(--wait)}
 .st.failed,.st.BLOCKED{background:#fbe7e7;color:var(--bad)}
 .st.PAUSED,.st.STOPPED{background:#fdf0e0;color:var(--warn)}
 .st.pending,.st.CANCELLED{background:var(--soft);color:var(--muted)}
@@ -121,3 +121,14 @@ th{color:var(--muted);font-weight:600}
 .thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}.thumbs img{width:100%;height:120px;object-fit:cover;border-radius:6px;background:#dfe4ea;display:block}.thumbs div{font-size:12px;overflow-wrap:anywhere}
 .sheet{width:100%;border-radius:8px;display:block}
 @media(max-width:1150px){.films{grid-template-columns:1fr}.steps{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.board{display:grid;gap:4px;margin-top:14px;font-size:12px;align-items:center}
+.board b{font-weight:600;color:var(--muted);text-align:center}
+.board .name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.board i{font-style:normal;text-align:center;border-radius:5px;background:var(--soft);min-height:24px;line-height:24px;overflow:hidden;white-space:nowrap}
+.board i.done{background:#e3f4e8;color:var(--ok)}.board i.running{background:var(--accent);color:#fff}.board i.back{background:#fdf0e0;color:var(--warn)}.board i.failed{background:#fbe7e7;color:var(--bad)}
+.topic{display:grid;grid-template-columns:20px 1fr;gap:10px;font-size:14px;color:var(--ink);padding:10px 0;margin:0;border-top:1px solid var(--soft);cursor:pointer}
+.topic input{width:auto;margin-top:4px}
+.view{border:1px solid #f1d9a6;background:#fffaf0;border-radius:8px;padding:4px 14px 10px;margin:10px 0}
+.role-card details{margin-top:8px}.role-card summary{cursor:pointer;color:var(--accent);font-size:12px}
+.para{padding:2px 0 6px}.para h4{margin:10px 0 2px}.para p{line-height:1.75;max-width:80ch;margin:2px 0}.para.view{padding:4px 14px 10px}

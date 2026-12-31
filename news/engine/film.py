@@ -37,8 +37,9 @@ def spoken(text, lang):
     return text.replace('PL&RS', 'P L and R S')
 
 
-def speak(day, note=lambda t: None, stop=lambda: False):
-    cfg, film, opt, root = config(), get(day, 'film.json'), options(), folder(day)
+def speak(day, note=lambda t: None, stop=lambda: False, only=None):
+    """Dubs the film and writes down how long every shot is. only: some shots, spoken ahead while other events are still being written."""
+    cfg, film, opt, root = config(), only or get(day, 'film.json'), options(), folder(day)
     jobs, table = [], {}
     side = myvoice.ready() if opt['my_voice'] else {}
     mine, refs = {}, {l: myvoice.reference(side[l]) for l in side}
@@ -72,11 +73,19 @@ def speak(day, note=lambda t: None, stop=lambda: False):
     for lang, items in mine.items():
         myvoice.speak(list(items.values()), lang, refs[lang], root / 'voice', note, stop)
     unsure = listen(day, film, table, refs, note, stop)
+    if only:
+        return
     with ThreadPoolExecutor(8) as pool:
         table = dict(zip(table, pool.map(lambda k: quick(table[k], PACE[k[1]]) if k[1] in refs else table[k], table)))
-    timing, total = {}, {}
+    timing, total, v = {}, {}, cfg['video']
     for kind in KINDS:
         for lang in LANGS:
+            most = v['short_seconds'][1] if kind == 'short' else v['full_minutes'][1] * 60
+            long = sum(frames(dict(said=[seconds(table[kind, lang, s['id'], n]) for n in range(len(s[lang]))])) for s in film[kind]) / 25
+            if most < long <= most * 1.09:  # a little too long: read a little faster instead of writing everything again
+                for s in film[kind]:
+                    for n in range(len(s[lang])):
+                        table[kind, lang, s['id'], n] = quick(table[kind, lang, s['id'], n], min(long / most + 0.02, 1.1))
             rows, at = [], 0
             for s in film[kind]:
                 files = [table[kind, lang, s['id'], n] for n in range(len(s[lang]))]
@@ -87,7 +96,7 @@ def speak(day, note=lambda t: None, stop=lambda: False):
             timing[f'{kind}-{lang}'] = rows
             total[f'{kind}-{lang}'] = round(at / 25, 1)
     put(day, 'timing.json', dict(unsure=unsure, shots=timing, seconds=total, voice={l: 'mine' if l in refs else opt['voice_' + l] for l in LANGS}))
-    v, bad = cfg['video'], []
+    bad = []
     for lang, word in (('en', '英文'), ('zh', '中文')):
         n, (lo, hi) = total[f'short-{lang}'], v['short_seconds']
         if not lo <= n <= hi:
@@ -336,7 +345,7 @@ def make(day, note=lambda t: None):
 
     def one(j):
         k, l, n, s, row = j
-        p = shot(day, k, l, s, row, work, assets, events, metrics, label[l] if n == 0 or s['part'] in ('forecast', 'close') else None)
+        p = shot(day, k, l, s, row, work, assets, events, metrics, config()['video']['view_label'][l] if s['part'] == 'view' else label[l] if n == 0 or s['part'] in ('forecast', 'close') else None)
         done[0] += 1
         if done[0] % 8 == 0:
             note(f'合成镜头 {done[0]}/{len(jobs)}')
@@ -415,3 +424,40 @@ def check(day, note=lambda t: None):
     if problems:
         raise ValueError('视频检查没有通过：' + '；'.join(problems))
     return '4 个视频都能完整播放，尺寸、长度、响度、黑屏和静音检查通过'
+
+
+def screen(day, note=lambda t: None):
+    """One picture of every visual of every film with its time, and the text that belongs to it, for the screening editor."""
+    from PIL import Image, ImageDraw
+    root, film, timing = folder(day), get(day, 'film.json'), get(day, 'timing.json')
+    box = root / 'review'
+    shutil.rmtree(box, ignore_errors=True)
+    box.mkdir()
+    for name in timing['shots']:
+        kind, lang = name.split('-')
+        size, across, down = ((480, 270), 4, 5) if kind == 'full' else ((270, 480), 7, 2)
+        moments, lines = [], []
+        for s, row in zip(film[kind], timing['shots'][name]):
+            at = row['start']
+            for k, n in enumerate(split(row['frames'], len(s['visuals']))):
+                moments.append((at + n / 50, s['id']))
+                at += n / 25
+            lines.append(f'{row["start"]:.1f}s {s["id"]} [{s["event"] or "-"}] {s["head"][lang]}：' + ' '.join(s[lang]))
+        (box / f'{name}.txt').write_text('\n'.join(lines), encoding='utf-8')
+
+        def one(m):
+            r = subprocess.run([str(FFMPEG), '-v', 'error', '-ss', f'{m[0]:.2f}', '-i', str(root / f'video/{name}.mp4'), '-frames:v', '1', '-vf', f'scale={size[0]}:{size[1]}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, timeout=60, creationflags=NO_WINDOW)
+            im = Image.frombytes('RGB', size, r.stdout) if len(r.stdout) == size[0] * size[1] * 3 else Image.new('RGB', size)
+            d = ImageDraw.Draw(im)
+            d.rectangle((0, size[1] - 22, 118, size[1]), fill='black')
+            d.text((4, size[1] - 20), f'{m[1]} {m[0]:.0f}s', fill='yellow', font=draw.font(15))
+            return im
+        note(f'准备审片画面 {name}')
+        with ThreadPoolExecutor(8) as pool:
+            pictures = list(pool.map(one, moments))
+        for k in range(0, len(pictures), across * down):
+            part = pictures[k:k + across * down]
+            sheet = Image.new('RGB', (size[0] * across, size[1] * -(-len(part) // across)))
+            for n, im in enumerate(part):
+                sheet.paste(im, (size[0] * (n % across), size[1] * (n // across)))
+            sheet.save(box / f'{name}-{k // (across * down) + 1}.jpg', quality=85)

@@ -6,7 +6,7 @@ from pathlib import Path
 from datetime import datetime, timedelta, timezone
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE), str(HERE.parents[1] / '00_Platform/06_Python_Workers')]
-from common import ROOT, now, read_json, write_json, file_lock, settings, save_settings, registry, append_usage, role_choice, sha
+from common import ROOT, now, read_json, write_json, file_lock, settings, save_settings, registry, append_usage, role_choice, cross_policy, CROSS, sha
 
 HOME = Path(os.environ.get('AINEWS_HOME') or HERE.parent)  # another folder in the tests
 DAYS, DATA, VOICES = HOME / 'days', HERE.parent / 'data', HERE.parent / 'voices'
@@ -27,7 +27,7 @@ def sources():
 
 def options():
     """What Phil chose in the window."""
-    return {**dict(voice_en='af_heart', voice_zh='zf_001', my_voice=True, off=[], channels=['youtube', 'website', 'tiktok', 'instagram', 'facebook'], profile='', accounts={}, tiktok_privacy='PUBLIC_TO_EVERYONE', repo_sync=True), **(read_json(HOME / 'options.json', {}) or {})}
+    return {**dict(voice_en='af_heart', voice_zh='zf_001', my_voice=True, off=[], channels=['youtube', 'website', 'tiktok', 'instagram', 'facebook'], profile='', accounts={}, tiktok_privacy='PUBLIC_TO_EVERYONE', repo_sync=True, review_topics=True, lens='auto', schedule=dict(on=False, start='07:00', publish='19:00', mode='manual')), **(read_json(HOME / 'options.json', {}) or {})}
 
 
 def save_options(**change):

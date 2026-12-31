@@ -1,11 +1,11 @@
 """AI News · backend of the window. The desktop program sends one JSON request on stdin per call."""
-import sys, shutil, subprocess
+import sys, shutil, subprocess, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from core import *
 import news, keys, agent_cli as cli
 
-TASK = 'AI News'
+TASK, TASK_OUT = 'AI News', 'AI News Publish'
 FOOTAGE = {'.mp4', '.mov', '.webm', '.mkv', '.jpg', '.jpeg', '.png', '.webp'}
 TRY = dict(zh='各位好，这里是每日世界大事。今天我们先看三件影响世界的新闻，再看它们接下来可能怎样发展。', en='Hello, and welcome to World News, Analysed. Today we begin with three events that matter to the whole world.')
 
@@ -26,7 +26,7 @@ def days():
         if r:
             ev = get(d.name, 'events.json') or {}
             out.append(dict(day=d.name, status=status(r), error=r.get('error'), title=((get(d.name, 'film.json') or {}).get('posts') or {}).get('full', {}).get('zh', {}).get('title'), events=[e['title']['zh'] for e in ev.get('events') or []] if r['steps']['select']['status'] == 'done' else [],
-                            done=sum(x['status'] == 'done' for x in r['steps'].values()), total=len(news.ORDER), now=next((news.TITLE[k] for k, x in r['steps'].items() if x['status'] == 'running'), None)))
+                            done=sum(x['status'] == 'done' for x in r['steps'].values()), total=len(r['steps']), now='、'.join(news.TITLE[k] for k, x in r['steps'].items() if x['status'] == 'running') or None, at=(get(d.name, 'publish.json') or {}).get('at') or r.get('publish_at'), held=r.get('held')))
     return out
 
 
@@ -53,10 +53,10 @@ def state(q):
 def day(q):
     d, r = q['day'], load(q['day'])
     ev, m = get(d, 'events.json') if r['steps']['select']['status'] == 'done' else None, get(d, 'metrics.json') if r['steps']['measure']['status'] == 'done' else None
-    out = dict(r, status=status(r), titles=news.TITLE, order=news.ORDER, events=(ev or {}).get('events') or [], left_out=(ev or {}).get('left_out') or [], collect=get(d, 'collect.json'), signed=signed(d), imports=get(d, 'import/import.json', []))
+    out = dict(r, status=status(r), titles=news.TITLE, order=[k for k in news.ORDER if k in r['steps']], events=(ev or {}).get('events') or [], left_out=(ev or {}).get('left_out') or [], collect=get(d, 'collect.json'), signed=signed(d), imports=get(d, 'import/import.json', []))
     out['metrics'] = {x['id']: {k: x[k] for k in ('outlets', 'countries', 'continents', 'trend', 'influence', 'social')} for x in m['events']} if m else {}
     out['analysis'] = {e['id']: a for e in out['events'] if (a := get(d, f'analysis/{e["id"]}.json'))}
-    if r['steps']['material']['status'] == 'done':
+    if get(d, 'assets.json') and r['steps']['material']['status'] == 'done':
         film = get(d, 'film.json') if r['steps']['script']['status'] == 'done' else None
         used = {x.get('asset') for k in ('full', 'short') for s in (film or {}).get(k, []) for x in s['visuals']}
         out['assets'] = [dict({k: a.get(k) for k in ('id', 'kind', 'name', 'author', 'license', 'page', 'taken', 'event', 'fresh', 'mine')}, used=a['id'] in used) for a in get(d, 'assets.json', [])]
@@ -65,12 +65,29 @@ def day(q):
         out['unsure'] = get(d, 'timing.json').get('unsure') or []
         import publish
         out['cannot'], out['channel_names'] = publish.problems(d), publish.NAMES
+    out['texts'] = manuscript(d, out['events'], r) if ev else {}
     out['publish'] = get(d, 'publish.json')
     if out['publish']:
         out['publish'].pop('publish', None)
         import publish
         out['channel_names'] = publish.NAMES
     out['waiting'] = {k: n for k, n in r.get('feedback', {}).items() if any(x['from'] == 'Phil' for x in n)}
+    return out
+
+
+def manuscript(d, events, r):
+    """The scripts as they stand, event by event, readable as soon as one is written. A day of version 1.0 has them only in its film."""
+    film, frame, out = get(d, 'film.json') or {}, get(d, 'frame.json') or {}, {}
+    show = lambda s: dict(part=s.get('part'), head=s.get('head'), en=s.get('en') or [], zh=s.get('zh') or [])
+    for e in events:
+        written = (r.get('lines') or {}).get(e['id'], {}).get('script', {}).get('status') == 'done' or r['steps']['script']['status'] == 'done'
+        x = (get(d, f'parts/{e["id"]}.json') or {k: [s for s in film.get(k, []) if s.get('event') == e['id']] for k in ('full', 'short')}) if written else {}
+        if x.get('full'):
+            out[e['id']] = {k: [show(s) for s in x.get(k) or []] for k in ('full', 'short')}
+    if frame.get('open') and (r['steps'].get('frame') or {}).get('status') == 'done':
+        out['all'] = dict(full=[show(dict(frame[k], part=k)) for k in ('open', 'links', 'close') if frame.get(k)], short=[])
+    elif film and 'frame' not in r['steps']:
+        out['all'] = dict(full=[show(s) for s in film.get('full', []) if not s.get('event')], short=[])
     return out
 
 
@@ -106,24 +123,63 @@ def redo(q):
     need(not running(d), '正在制作，请先暂停')
     with edit(d) as r:
         need(r['status'] not in ('APPROVED', 'PUBLISHED'), '已经批准的版本不能再改')
-        made = r['steps']['analyse'].get('made')
-        news.reset(r, step, note or None)
+        news.reset(r, step, note or None, event=q.get('event') or None)
         r['rounds'] = {}
-        if made and step == 'analyse' and q.get('event'):  # only this event is written again
-            r['steps']['analyse']['made'] = made
-            r['feedback']['analyse'][-1]['event'] = q['event']
         r.update(status='QUEUED')
         say(r, f'Phil 要求从「{news.TITLE[step]}」重做' + (f'：{note}' if note else ''))
     news.spawn('run', d)
     return dict(message=f'已从「{news.TITLE[step]}」重新开始')
 
 
+def topics(q):
+    """Phil's review of the events that were chosen: which stay, or a new choice with a reason."""
+    d, keep = q['day'], set(q.get('keep') or [])
+    with edit(d) as r:
+        need(r['status'] == 'REVIEW' or r['steps'].get('topics', {}).get('status') != 'done', '选题已经确认过')
+        need(r['steps']['select']['status'] == 'done', '大事还没有选好')
+        ev = get(d, 'events.json')
+        chosen = [e for e in ev['events'] if e['id'] in keep]
+        least = min(config()['limits']['fewest_events'], len(ev['events']))
+        need(len(chosen) >= least, f'至少保留 {least} 件')
+        if len(chosen) < len(ev['events']):
+            put(d, 'events.json', dict(ev, events=chosen, left_out=(ev.get('left_out') or []) + [dict(candidate=e['candidates'][0], why=f'{e["title"]["zh"]}：Phil 去掉') for e in ev['events'] if e['id'] not in keep]))
+        r['topics_ok'] = now()
+        say(r, f'Phil 确认了 {len(chosen)} 件大事')
+        if not news.alive(r):
+            r['status'] = 'QUEUED'
+    news.spawn('run', d)
+    return dict(message=f'已确认 {len(chosen)} 件，继续制作')
+
+
+def again(q):
+    """Another choice of events, as Phil asks."""
+    d, note = q['day'], str(q.get('note') or '').strip()
+    need(note, '请写明你想要怎样的选题')
+    if running(d):  # it waits at the review and does nothing else
+        with edit(d) as r:
+            need(r['status'] == 'REVIEW', '正在制作，请先暂停')
+            r['pause'] = True
+        for _ in range(100):
+            if not running(d):
+                break
+            time.sleep(1)
+    return redo(dict(day=d, step='select', note=note))
+
+
 def approve(q):
     import publish
-    publish.approve(q['day'], q.get('channels') or [])
+    at = load(q['day']).get('publish_at') if q.get('timed') else None
+    need(not q.get('timed') or at and datetime.fromisoformat(at) > datetime.now().astimezone(), '发布时间已过，请选择立即发布')
+    publish.approve(q['day'], q.get('channels') or [], at=at)
     save_options(channels=q.get('channels'))
     news.spawn('publish', q['day'])
-    return dict(message='已批准，正在发布')
+    return dict(message=f'已批准，{at[5:16].replace("T", " ")} 发布' if at else '已批准，正在发布')
+
+
+def recall(q):
+    import publish
+    publish.recall(q['day'])
+    return dict(message='已撤回，没有发布任何内容')
 
 
 def retry(q):
@@ -182,7 +238,7 @@ def setup(q):
     st, cfg, src = settings(), config(), sources()
     count = {c: sum(src['countries'][s['country']]['continent'] == c for s in src['outlets']) for c in CONT}
     return dict(options=options(), voices=cfg['voices'], mine={l: myvoice.look(l) for l in myvoice.SIDES}, installed=myvoice.installed(), use=myvoice.ready(), box=str(myvoice.BOX), platforms=cfg['platforms'], outlets=count,
-                roles=[dict({k: r[k] for k in ('id', 'name', 'mission', 'executor')}, pick=st.get('role_provider', {}).get(r['id']) or '', note=st.get('role_notes', {}).get(r['id']) or '') for r in cfg['roles']], models=cli.model_options(),
+                lenses=__import__('tasks').LENSES, roles=[dict({k: r[k] for k in ('id', 'name', 'en', 'mission', 'executor', 'duties', 'forbidden', 'network')}, pick=st.get('role_provider', {}).get(r['id']) or '', cross=st.get('role_cross', {}).get(r['id']) or '', usual=cross_policy(dict(st, role_cross={}), r, role_choice(st, r)[0] or r['executor']), note=st.get('role_notes', {}).get(r['id']) or '') for r in cfg['roles']], models=cli.model_options(),
                 bound={k: keys.bound(k) for k in ('youtube', 'social', 'github', 'research')}, sync=read_json(HOME / 'sync.json'), auto=auto(), tests={l: (DAYS / f'voice-test-{l}.wav').is_file() for l in myvoice.SIDES}, publishing=cfg['publishing'])
 
 
@@ -192,7 +248,9 @@ def save(q):
         change['voice_en'] = q['voice_en']
     if q.get('voice_zh') in {v['id'] for v in cfg['voices']['zh']}:
         change['voice_zh'] = q['voice_zh']
-    for k in ('my_voice', 'repo_sync'):
+    if q.get('lens') in ('auto', *__import__('tasks').LENSES):
+        change['lens'] = q['lens']
+    for k in ('my_voice', 'repo_sync', 'review_topics'):
         if k in q:
             change[k] = bool(q[k])
     if q.get('tiktok_privacy') in ('PUBLIC_TO_EVERYONE', 'MUTUAL_FOLLOW_FRIENDS', 'FOLLOWER_OF_CREATOR', 'SELF_ONLY'):
@@ -218,6 +276,11 @@ def role(q):
         d = dict(st.get('role_provider') or {})
         d.pop(rid, None) if not q['pick'] else d.__setitem__(rid, q['pick'])
         save_settings(dict(role_provider=d))
+    if 'cross' in q:
+        need(not q['cross'] or q['cross'] in CROSS, '该选项不可用')
+        d = dict(st.get('role_cross') or {})
+        d.pop(rid, None) if not q['cross'] else d.__setitem__(rid, q['cross'])
+        save_settings(dict(role_cross=d))
     if 'note' in q:
         d, note = dict(st.get('role_notes') or {}), str(q['note']).strip()[:1500]
         d.pop(rid, None) if not note else d.__setitem__(rid, note)
@@ -241,18 +304,49 @@ def sample(q):
     return dict(message='试听已生成')
 
 
-def autostart(q):
-    """Only when Phil presses the button: a task of Windows that starts the day at this time while he is signed in."""
-    at = str(q.get('at') or '')
-    if not at:
-        r = subprocess.run(['schtasks', '/Delete', '/TN', TASK, '/F'], capture_output=True, creationflags=NO_WINDOW)
-        need(r.returncode == 0, '没有删除成功')
-        return dict(message='已取消每天自动开始')
-    need(re.fullmatch(r'([01]\d|2[0-3]):[0-5]\d', at), '时间格式应为 07:00')
+def roles_default(q):
+    st, ids = settings(), {r['id'] for r in config()['roles']}
+    save_settings({k: {a: b for a, b in (st.get(k) or {}).items() if a not in ids} for k in ('role_provider', 'role_cross')})
+    return dict(message='全部角色已恢复默认：Claude Code 最强模型')
+
+
+def task_xml(at, command):
+    """A daily task that wakes the computer and is made up for when the computer was off at that hour."""
+    from xml.sax.saxutils import escape
     exe = Path(sys.executable).with_name('pythonw.exe')
-    r = subprocess.run(['schtasks', '/Create', '/F', '/TN', TASK, '/SC', 'DAILY', '/ST', at, '/TR', f'"{exe}" -I -B -X utf8 "{HERE / "news.py"}" run'], capture_output=True, creationflags=NO_WINDOW)
-    need(r.returncode == 0, 'Windows 没有接受这个计划：' + r.stderr.decode('mbcs', 'replace')[:200])
-    return dict(message=f'每天 {at} 自动开始制作，做好后等你批准')
+    return f'''<?xml version="1.0" encoding="UTF-16"?>
+<Task version="1.3" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
+<Triggers><CalendarTrigger><StartBoundary>{today()}T{at}:00</StartBoundary><Enabled>true</Enabled><ScheduleByDay><DaysInterval>1</DaysInterval></ScheduleByDay></CalendarTrigger></Triggers>
+<Settings><MultipleInstancesPolicy>Parallel</MultipleInstancesPolicy><DisallowStartIfOnBatteries>false</DisallowStartIfOnBatteries><StopIfGoingOnBatteries>false</StopIfGoingOnBatteries><StartWhenAvailable>true</StartWhenAvailable><WakeToRun>true</WakeToRun><ExecutionTimeLimit>PT0S</ExecutionTimeLimit><Enabled>true</Enabled></Settings>
+<Actions><Exec><Command>{escape(str(exe))}</Command><Arguments>-I -B -X utf8 {escape('"' + str(HERE / 'news.py') + '"')} {command}</Arguments></Exec></Actions>
+</Task>'''
+
+
+def tasks_set(plan):
+    """The two tasks of Windows: the start, and the publishing hour."""
+    for name, at, command in ((TASK, plan['start'], 'daily'), (TASK_OUT, plan['publish'], 'due')):
+        if plan['on']:
+            p = HOME / 'task.xml'
+            p.write_text(task_xml(at, command), encoding='utf-16')
+            r = subprocess.run(['schtasks', '/Create', '/F', '/TN', name, '/XML', str(p)], capture_output=True, creationflags=NO_WINDOW)
+            p.unlink()
+            need(r.returncode == 0, 'Windows 没有接受这个计划：' + r.stderr.decode('mbcs', 'replace')[:200])
+        elif subprocess.run(['schtasks', '/Query', '/TN', name], capture_output=True, creationflags=NO_WINDOW).returncode == 0:
+            r = subprocess.run(['schtasks', '/Delete', '/TN', name, '/F'], capture_output=True, creationflags=NO_WINDOW)
+            need(r.returncode == 0, '没有删除成功')
+
+
+def schedule(q):
+    """Only when Phil presses the button: when each day starts, when it goes out, and whether it waits for Phil."""
+    plan = dict(on=bool(q.get('on')), start=str(q.get('start') or ''), publish=str(q.get('publish') or ''), mode=q.get('mode'))
+    need(all(re.fullmatch(r'([01]\d|2[0-3]):[0-5]\d', plan[k]) for k in ('start', 'publish')), '时间格式应为 07:00')
+    need(plan['mode'] in ('manual', 'auto'), '请选择手动或自动发布')
+    need(plan['start'] != plan['publish'], '开始时间和发布时间不能相同')
+    tasks_set(plan)
+    save_options(schedule=plan)
+    if not plan['on']:
+        return dict(message='已关闭每天定时')
+    return dict(message=f'每天 {plan["start"]} 开始制作，' + (f'检查全部通过后 {plan["publish"]} 自动发布' if plan['mode'] == 'auto' else f'做好后等你批准，可在 {plan["publish"]} 定时公开'))
 
 
 def sync(q):
@@ -275,7 +369,7 @@ def show(q):
     return {}
 
 
-CALLS = dict(state=state, day=day, start=start, pause=pause, redo=redo, approve=approve, retry=retry, look=look, footage=footage, drop=drop, setup=setup, save=save, accounts=accounts, role=role, script=script, sample=sample, autostart=autostart, sync=sync, show=show)
+CALLS = dict(state=state, day=day, start=start, pause=pause, redo=redo, approve=approve, retry=retry, look=look, footage=footage, drop=drop, setup=setup, save=save, accounts=accounts, role=role, script=script, sample=sample, schedule=schedule, topics=topics, again=again, recall=recall, rolesDefault=roles_default, sync=sync, show=show)
 
 
 def answer(q):
