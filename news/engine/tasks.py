@@ -110,14 +110,22 @@ def analyse(day, cfg, e, notes):
 "background":{{"en":"3–4 句","zh":""}},
 "causes":{{"direct":[{{"en":"","zh":"","sources":["https://…"]}}],"deep":[{{"en":"","zh":"","sources":["https://…"]}}]}},
 "effects":[{{"field":"{'|'.join(FIELDS)}","en":"已经出现或很可能出现的影响","zh":""}}],
-"forecasts":[{{"field":"{'|'.join(FIELDS)}","until":"YYYY-MM-DD","probability":5到95,"en":"到期时能判断对错的一句话","zh":"","basis":{{"en":"依据：历史先例、数据、各方的动机","zh":""}},"signals":{{"en":"接下来观察什么","zh":""}},"against":{{"en":"什么情况会推翻它","zh":""}}}}],
-"view":{{"lens":"{'|'.join(LENSES)}","claim":{{"en":"我们的观点，一句话，明确、可以被反驳","zh":""}},"evidence":[{{"en":"支持它的事实、数据或先例，并说明它怎样证明观点","zh":"","sources":["https://…"]}}],"counter":{{"en":"最有力的反对意见，站在对方的角度写","zh":""}},"answer":{{"en":"为什么仍然这样判断，或者观点要打什么折扣","zh":""}},"outlook":{{"en":"据此判断事情会怎样发展，看哪一个转折点","zh":""}},"confidence":"low|medium|high"}}}}
+"forecasts":[{{"field":"{'|'.join(FIELDS)}","until":"YYYY-MM-DD","probability":5到95,"en":"到期时能判断对错的一句话","zh":"","basis":{{"en":"依据：历史先例、数据、各方的动机","zh":""}},"signals":{{"en":"接下来观察什么","zh":""}},"against":{{"en":"什么情况会推翻它","zh":""}},"from":["S3"]}}],
+"view":{{"lens":"{'|'.join(LENSES)}","claim":{{"en":"我们的观点，一句话，明确、可以被反驳","zh":""}},"evidence":[{{"en":"支持它的事实、数据或先例，并说明它怎样证明观点","zh":"","sources":["https://…"]}}],
+ "precedents":[{{"when":"YYYY 或 YYYY-MM 或 YYYY-MM-DD","en":"过往的新闻或事实：当时发生了什么，后来结果怎样","zh":"","alike":{{"en":"和这次相同的关键条件","zh":""}},"differs":{{"en":"和这次不同的地方，会怎样改变结果","zh":""}},"sources":["https://…"]}}],
+ "reasoning":[{{"en":"推理的一步：因为……，所以……","zh":"","rests_on":["F1","P1","E2","S1"]}}],
+ "counter":{{"en":"最有力的反对意见，站在对方的角度写","zh":""}},"answer":{{"en":"为什么仍然这样判断，或者观点要打什么折扣","zh":""}},"outlook":{{"en":"据此判断事情会怎样发展，看哪一个转折点","zh":""}},"confidence":"low|medium|high"}}}}
 - facts 4–8 条，按重要程度排列。status：confirmed = 两家以上独立媒体；single = 只有一家；disputed = 有争议。
 - direct 是触发原因，deep 是长期结构性原因，各 1–3 条。区分“先后发生”和“因果”，不确定就写“可能”。
 - forecasts 2–4 条，到期日从一周到一年，领域要不同：按这件事的性质写政治格局、经济、安全或自然环境的走向。概率要符合先例，不要都写 60–70。不写投资建议。
 - view 是评论，不是摘要。先从下面的视角中试两三个，选出最能解释这件事的一个{chosen}：
 {chr(10).join('  - ' + k + ' ' + v for k, v in LENSES.items())}
-  写法像优秀的时事评论节目：从一个具体的问题切入，摆出数字和各方的动机，得出明确的判断。读者看完要知道你认为“真正的原因或后果是什么”，不要写“有待观察”“各有道理”。evidence 2–4 条，合计至少两家不同网站，要能证明观点，不是重复新闻。outlook 要和 forecasts 一致。不模仿某位真实评论员本人，不照搬别人的原话；观点来自别人时写明是谁。
+  写法像优秀的时事评论节目：从一个具体的问题切入，摆出数字和各方的动机，得出明确的判断。读者看完要知道你认为“真正的原因或后果是什么”，不要写“有待观察”“各有道理”。evidence 2–4 条，合计至少两家不同网站，要能证明观点，不是重复新闻。
+  评论不能只列观点和数据，必须有下面两部分：
+  · precedents 2–4 条：过往的新闻或事实，用来作论据。可以是同一件事更早的阶段，也可以是条件相近的历史事件。都要早于这件大事，写明日期、当时的经过和结果，并联网核对。选条件可比的，不选名气大的；也要找结果相反的先例，有就写进 precedents 或 counter，不能只挑对自己有利的。
+  · reasoning 3–6 步：用证据的逻辑关系推出未来走向。每一步写清“因为什么，所以什么”，rests_on 写明它依靠哪几条：F = facts，P = precedents，E = evidence，S = 前面的步骤，编号从 1 开始。要写出中间的机制（谁会因此怎样做、为什么），不能从往事直接跳到结论。至少用到一条 P 和一条 F 或 E，最后一步得出事件的走向。
+  forecasts 每条的 from 写明它由 reasoning 的哪一步得出，basis 说明概率怎样定：先例中有几次是这个结果，这次的不同之处把概率调高还是调低。先例太少就说明，概率不要写得过于肯定。outlook 用一两句话概括这条推理的结论，要和 forecasts 一致。
+  不模仿某位真实评论员本人，不照搬别人的原话；观点来自别人时写明是谁。
 - 中文和英文内容一致，各自自然通顺，不逐字翻译。''' + told(notes)
 
 
@@ -150,6 +158,31 @@ def analyse_problems(day, cfg, e):
     proof_ = v.get('evidence') or []
     if not 2 <= len(proof_) <= 5 or not all(both(x) and link(x) for x in proof_) or len({site(u) for x in proof_ for u in x.get('sources') or []}) < 2:
         out.append('view.evidence 要有 2–4 条，每条含 en、zh、sources（链接），合计至少两家不同网站')
+    return out + argued(day, cfg, a)
+
+
+def argued(day, cfg, a):
+    """Phil's rule for the commentary: past news or facts as grounds, and a chain of steps from the evidence to what comes next."""
+    v, out, (p1, p2), (s1, s2) = a.get('view') or {}, [], cfg['commentary']['precedents'], cfg['commentary']['steps']
+    past, steps = v.get('precedents') or [], v.get('reasoning') or []
+    link = lambda x: isinstance(x.get('sources'), list) and x['sources'] and all(re.match(r'https?://\S+$', str(u)) for u in x['sources'])
+    if not p1 <= len(past) <= p2 or not all(both(x) and both(x.get('alike')) and both(x.get('differs')) and link(x) for x in past):
+        out.append(f'view.precedents 要有 {p1}–{p2} 条过往的新闻或事实，每条含 when、en、zh、alike、differs、sources（链接）')
+    if late := [n for n, x in enumerate(past, 1) if not re.fullmatch(r'\d{4}(-\d\d){0,2}', str(x.get('when'))) or not str(x['when']) < day[:len(str(x['when']))] and str(x['when']) != day[:7]]:
+        out.append(f'view.precedents 第 {"、".join(map(str, late))} 条的 when 不是 YYYY、YYYY-MM 或 YYYY-MM-DD，或者不早于今天')
+    known = {f'{k}{n}' for k, rows in (('F', a.get('facts')), ('P', past), ('E', v.get('evidence'))) for n in range(1, len(rows or []) + 1)}
+    if not s1 <= len(steps) <= s2 or not all(both(x) for x in steps):
+        out.append(f'view.reasoning 要有 {s1}–{s2} 步，每步含 en、zh、rests_on')
+    used = set()
+    for n, x in enumerate(steps, 1):
+        on = x.get('rests_on') if isinstance(x.get('rests_on'), list) else []
+        if not on or not {str(o) for o in on} <= known | {f'S{m}' for m in range(1, n)}:
+            out.append(f'view.reasoning 第 {n} 步的 rests_on 要写已有的 F、P、E 编号，或前面的 S 编号')
+        used |= {str(o) for o in on}
+    if steps and not (any(u[0] == 'P' for u in used if u) and any(u[0] in 'FE' for u in used if u)):
+        out.append('view.reasoning 至少要用到一条 P（往事）和一条 F 或 E（这次的事实或证据）')
+    if lost := [n for n, x in enumerate(a.get('forecasts') or [], 1) if not isinstance(x.get('from'), list) or not x['from'] or not {str(o) for o in x['from']} <= {f'S{m}' for m in range(1, len(steps) + 1)}]:
+        out.append(f'forecasts 第 {"、".join(map(str, lost))} 条的 from 要写明来自 reasoning 的哪一步，例如 ["S3"]')
     return out
 
 
@@ -168,6 +201,8 @@ def verify(day, cfg, e):
 - 原因是否把先后当成因果。
 - 预测到期时能否判断对错；依据是否成立；概率是否过高或过低；有没有投资建议或对个人的指控。
 - view 是评论，允许有鲜明的观点，不要因为你不同意就退回。只查：证据是否真实、来源是否支持、证据能不能推出观点、有没有遗漏足以推翻它的事实、反对意见写得是否公允、走势判断和 forecasts 是否矛盾、有没有替某一方宣传。
+- view.precedents：至少打开一条往事的来源，核对日期、经过和结果。往事是否真的可比，不同之处有没有说清，有没有漏掉结果相反的重要先例。往事不实或明显不可比是 major。
+- view.reasoning：逐步检查。每一步能不能由 rests_on 中的内容得出，有没有跳步、循环论证，或把先后当成因果；每条预测是否真的由 from 写的那一步得出。推理断开、预测与推理无关是 major。
 - 中英文内容是否一致。
 ''' + VERDICT.format(path=f'verdicts/analysis-{e["id"]}.json')
 
@@ -196,7 +231,7 @@ PROOF = '''- 每句话都能在 analysis/ 或 metrics.json 中找到依据，数
 def proof(day, cfg, e):
     return f'''# 本步骤：核查一件大事的脚本和画面 —— {e["id"]} {e["title"]["zh"]}
 核查 parts/{e["id"]}.json，对照 analysis/{e["id"]}.json、metrics.json 和 picks/{e["id"]}.json。
-''' + PROOF + f'''- 有 view 镜头，说清了观点、证据和反对意见。short 部分只讲新闻本身，没有分析、评论和预测。
+''' + PROOF + f'''- 有 view 镜头，说清了观点、过往事实、推理和反对意见。只有观点和数据，没有往事及其结果，或没有说明怎样由证据推出走向，是 major。short 部分只讲新闻本身，没有分析、评论和预测。
 - 用 Read 打开脚本用到的素材（strips/ 或 thumbs/ 中同名的图），按下面的画面标准检查。只有违反“不能用”的才提意见，并说明换成 picks 中哪一个；不要仅仅因为素材拍得早就要求换成文字卡。
 ''' + PICTURES + '\n' + VERDICT.format(path=f'verdicts/script-{e["id"]}.json')
 
@@ -293,8 +328,8 @@ def script(day, cfg, e, notes):
 - news：发生了什么，1–2 个镜头，第一个画面用地图
 - sources：媒体怎样报道，用 metrics.json 的数字说明热度、各洲关注度，配图表。{"0–1 个镜头" if k < 3 else "这件事省略这一段"}
 - causes：前因后果，1–2 个镜头
-- view：评论，1–2 个镜头。用 analysis 的 view：先亮明观点（英文用 “Our view:”，中文用“我们认为”一类的说法，让观众知道这是评论），再给一两条最强的证据，说出最有力的反对意见和回应。要像评论员说话，不像念报告
-- forecast：由观点推出走势，说清概率和接下来看什么，1 个镜头，配 card
+- view：评论，2–3 个镜头。用 analysis 的 view：先亮明观点（英文用 “Our view:”，中文用“我们认为”一类的说法，让观众知道这是评论）；接着讲一两件过往的新闻或事实（precedents），说出年月、当时的经过和结果，以及这次的不同；再按 reasoning 用“因为……所以……”把证据连起来，推出接下来的走向；最后说出最有力的反对意见和回应。不能只报观点和数字。要像评论员说话，不像念报告。view 和 forecast 合计约占 full 的一半，字数不够时先压缩 sources 和 causes
+- forecast：接着 view 的推理说出走势：为什么会这样发展、概率多少、接下来看什么，1 个镜头，配 card
 **short**：只讲新闻本身，不含分析、评论和预测，1 个镜头（最多 2 个），英文合计 {s[0]}–{s[1]} 个单词，中文合计 {s[2]}–{s[3]} 个字。第一句直接说新闻。part 都写 news。
 **每个镜头**：en 和 zh 各是句子数组，句数相同，1–4 句；一句一个意思，英文每句不超过 26 个单词，中文每句不超过 45 个字（字幕一次显示一句）。第一次出现的机构写全称。
 **画面 visuals**：每个镜头 1–3 个，平均分配时间，按先后对应各句。种类：

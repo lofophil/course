@@ -74,7 +74,7 @@ def text_of(day, name, by='Phil', site=True):
 
 def links(day, event):
     a = get(day, f'analysis/{event}.json')
-    return list(dict.fromkeys(u for x in [*a['facts'], *a['causes']['direct'], *a['causes']['deep'], *(a.get('view') or {}).get('evidence', [])] for u in x['sources'] if re.match(r'https?://[^\s<>"]+$', u)))
+    return list(dict.fromkeys(u for x in [*a['facts'], *a['causes']['direct'], *a['causes']['deep'], *(a.get('view') or {}).get('evidence', []), *(a.get('view') or {}).get('precedents', [])] for u in x['sources'] if re.match(r'https?://[^\s<>"]+$', u)))
 
 
 def credits(day, kind, lang):
@@ -308,11 +308,11 @@ def look(day):
 # ---------------------------------------------------------------- pages on OzAtlas
 
 W = dict(
-    en=dict(news='World News, Analysed', intro='The events of each day that matter most to the world: what happened, how the world reported it, why, and what may come next.', full='Full analysis', short='News in under 3 minutes', other='Watch in Chinese', view='Commentary: our view', proof='Evidence', counter='The strongest objection', answer='Our answer', outlook='Where this leads', what='What happened', press='How the world reported it',
+    en=dict(news='World News, Analysed', intro='The events of each day that matter most to the world: what happened, how the world reported it, why, and what may come next.', full='Full analysis', short='News in under 3 minutes', other='Watch in Chinese', view='Commentary: our view', proof='Evidence', past='What happened before', steps='How the evidence leads to what comes next', alike='The same', differs='Different this time', counter='The strongest objection', answer='Our answer', outlook='Where this leads', what='What happened', press='How the world reported it',
             why='Why it happened', effects='What it changes', next='What may come next', until='by', basis='Based on', signals='Watch for', against='Would change our view', sources='Sources', disputes='What is disputed', outlets='outlets', countries='countries', trend='Reports per hour, last 24 hours', where='Outlets by continent',
             links='Who is connected', days='All days', footage='Footage and maps', rising='Coverage rising', falling='Coverage falling', steady='Coverage steady', single='one source', disputed='disputed', actors='The most connected actors today, by reports that name them together with these events.', method='Method', background='Background',
             how='Reports come from the public feeds of more than 400 news outlets on six continents. Reports of the same event are grouped by the meaning of their text. An event counts by outlets, countries and continents, not by clicks.'),
-    zh=dict(news='每日世界大事', intro='每天影响世界的大事：发生了什么，各国媒体怎样报道，为什么发生，接下来可能怎样。', full='完整分析', short='3 分钟看新闻', other='观看英文版', view='评论：我们的观点', proof='证据', counter='最有力的反对意见', answer='我们的回应', outlook='据此判断', what='发生了什么', press='各国媒体怎样报道', why='为什么发生', effects='改变了什么', next='接下来可能怎样', until='截至', basis='依据', signals='观察',
+    zh=dict(news='每日世界大事', intro='每天影响世界的大事：发生了什么，各国媒体怎样报道，为什么发生，接下来可能怎样。', full='完整分析', short='3 分钟看新闻', other='观看英文版', view='评论：我们的观点', proof='证据', past='过往的新闻和事实', steps='由证据推出走向', alike='相同', differs='这次不同', counter='最有力的反对意见', answer='我们的回应', outlook='据此判断', what='发生了什么', press='各国媒体怎样报道', why='为什么发生', effects='改变了什么', next='接下来可能怎样', until='截至', basis='依据', signals='观察',
             against='什么会推翻它', sources='来源', disputes='有争议的地方', outlets='家媒体', countries='个国家', trend='过去 24 小时每小时报道量', where='各洲媒体数', links='谁和谁有关', days='所有日期', footage='影像和地图', rising='热度上升', falling='热度回落', steady='热度平稳', single='单一来源', disputed='有争议',
             actors='今天与这些大事联系最多的角色，按共同出现的报道数计算。', method='方法', background='背景', how='报道来自六大洲 400 多家新闻媒体的公开订阅源。程序按文字含义把同一事件的报道归在一起，用媒体数、国家数和洲数衡量影响，不看点击量。'))
 CONTINENT = dict(EU=('Europe', '欧洲'), AF=('Africa', '非洲'), AS=('Asia', '亚洲'), OC=('Oceania', '大洋洲'), NA=('North America', '北美洲'), SA=('South America', '南美洲'))
@@ -399,6 +399,9 @@ def page(day, lang, films):
         if not v:
             return ''
         rows = ''.join(f'<p><b>{w[k]}{"：" if lang == "zh" else ": "}</b>{e_(v[k][lang])}</p>' for k in ('counter', 'answer', 'outlook'))
+        past = ''.join(f'<li><b>{e_(str(x["when"]))}</b> {e_(x[lang])} {w["alike"]}{"：" if lang == "zh" else ": "}{e_(x["alike"][lang])} {w["differs"]}{"：" if lang == "zh" else ": "}{e_(x["differs"][lang])}</li>' for x in v.get('precedents', []))
+        steps = ''.join(f'<li>{e_(x[lang])}</li>' for x in v.get('reasoning', []))
+        rows = (f'<b>{w["past"]}</b><ul>{past}</ul>' if past else '') + (f'<b>{w["steps"]}</b><ol>{steps}</ol>' if steps else '') + rows
         return f'<div class="nw-view"><h3>{w["view"]}</h3><p class="nw-claim">{e_(v["claim"][lang])}</p><b>{w["proof"]}</b><ul>{"".join(f"<li>{e_(x[lang])}</li>" for x in v["evidence"])}</ul>{rows}</div>'
     for n, e in enumerate(events, 1):
         m, a = metrics[e['id']], get(day, f'analysis/{e["id"]}.json')

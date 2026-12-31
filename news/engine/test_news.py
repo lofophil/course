@@ -28,8 +28,10 @@ def event(n):
 def analysis(n):
     s = ['https://a.example/x?a=1&b=2', 'https://b.example/y']
     return dict(id=f'e{n}', facts=[dict(two('F', '事实'), sources=s, status='confirmed') for _ in range(4)], disputes=[], background=two('B', '背景'), causes=dict(direct=[dict(two('C', '因'), sources=s)], deep=[dict(two('D', '因'), sources=s)]),
-                effects=[dict(two('E', '果'), field='economy')], forecasts=[dict(two('P', '预测'), field=f, until='2027-06-01', probability=40, basis=two('b', '依据'), signals=two('s', '观察'), against=two('a', '反')) for f in ('economy', 'politics')],
-                view=dict(lens='economy', claim=two('Claim <i>', '观点'), evidence=[dict(two('E1', '证据'), sources=[u]) for u in s], counter=two('c', '反对'), answer=two('a', '回应'), outlook=two('o', '判断'), confidence='medium'))
+                effects=[dict(two('E', '果'), field='economy')], forecasts=[dict(two('P', '预测'), field=f, until='2027-06-01', probability=40, basis=two('b', '依据'), signals=two('s', '观察'), against=two('a', '反'), **{'from': ['S3']}) for f in ('economy', 'politics')],
+                view=dict(lens='economy', claim=two('Claim <i>', '观点'), evidence=[dict(two('E1', '证据'), sources=[u]) for u in s], counter=two('c', '反对'), answer=two('a', '回应'), outlook=two('o', '判断'), confidence='medium',
+                          precedents=[dict(two(f'Past {y} <b>', '往事'), when=y, alike=two('same', '同'), differs=two('other', '异'), sources=s) for y in ('2018', '2026-12-30')],
+                          reasoning=[dict(two('Step', '步'), rests_on=r) for r in (['F1', 'P1'], ['E2', 'S1'], ['P2', 'S2'])]))
 
 
 def make_day(day=DAY, short=100.0):
@@ -402,6 +404,33 @@ class Making(unittest.TestCase):
         a['view']['evidence'] = a['view']['evidence'][:1]
         core.put(DAY, 'analysis/e1.json', a)
         self.assertIn('view.evidence', tasks.analyse_problems(DAY, cfg, e)[0])
+
+    def test_commentary_needs_the_past_and_a_chain_of_reasons(self):
+        cfg, a = core.config(), analysis(1)
+        self.assertEqual(tasks.argued(DAY, cfg, a), [])
+        def wrong(change):
+            b = analysis(1)
+            change(b)
+            return '；'.join(tasks.argued(DAY, cfg, b))
+        self.assertIn('precedents 要有', wrong(lambda b: b['view'].pop('precedents')))
+        self.assertIn('不早于今天', wrong(lambda b: b['view']['precedents'][0].update(when=DAY)))
+        self.assertIn('不早于今天', wrong(lambda b: b['view']['precedents'][0].update(when='long ago')))
+        self.assertIn('reasoning 要有', wrong(lambda b: b['view'].update(reasoning=b['view']['reasoning'][:1])))
+        self.assertIn('第 1 步', wrong(lambda b: b['view']['reasoning'][0].update(rests_on=['S2'])))
+        self.assertIn('第 2 步', wrong(lambda b: b['view']['reasoning'][1].update(rests_on=['P9'])))
+        self.assertIn('P（往事）', wrong(lambda b: [x.update(rests_on=['F1']) for x in b['view']['reasoning']]))
+        self.assertIn('forecasts 第 2 条的 from', wrong(lambda b: b['forecasts'][1].update({'from': ['S7']})))
+
+    def test_only_the_voice_of_phil(self):
+        import film
+        make_day()
+        kept = film.myvoice.ready
+        film.myvoice.ready = lambda: {}
+        try:
+            with self.assertRaisesRegex(ValueError, '没有改用其他声音'):
+                film.speak(DAY)
+        finally:
+            film.myvoice.ready = kept
 
     def test_window(self):
         ask = lambda **q: news_ui.answer(dict(q, req=1))

@@ -41,7 +41,9 @@ def speak(day, note=lambda t: None, stop=lambda: False, only=None):
     """Dubs the film and writes down how long every shot is. only: some shots, spoken ahead while other events are still being written."""
     cfg, film, opt, root = config(), only or get(day, 'film.json'), options(), folder(day)
     jobs, table = [], {}
-    side = myvoice.ready() if opt['my_voice'] else {}
+    side = myvoice.ready() if opt['my_voice'] or cfg.get('own_voice_only') else {}
+    if cfg.get('own_voice_only') and (gone := [l for l in LANGS if l not in side]):  # Phil: only his own voice, never another one
+        raise ValueError('没有可用的你的录音（' + '、'.join(dict(en='英文', zh='中文')[l] for l in gone) + '），已停下，没有改用其他声音。请检查「我的声音」文件夹和声音克隆程序，再点继续')
     mine, refs = {}, {l: myvoice.reference(side[l]) for l in side}
     (root / 'voice').mkdir(exist_ok=True)
     for lang in LANGS:

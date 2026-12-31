@@ -262,7 +262,7 @@ def save(q):
         change['voice_zh'] = q['voice_zh']
     if q.get('lens') in ('auto', *__import__('tasks').LENSES):
         change['lens'] = q['lens']
-    for k in ('my_voice', 'repo_sync', 'review_topics', 'omnideck'):
+    for k in ('repo_sync', 'review_topics', 'omnideck'):
         if k in q:
             change[k] = bool(q[k])
     if q.get('tiktok_privacy') in ('PUBLIC_TO_EVERYONE', 'MUTUAL_FOLLOW_FRIENDS', 'FOLLOWER_OF_CREATOR', 'SELF_ONLY'):
