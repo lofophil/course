@@ -1,0 +1,5970 @@
+{
+"note": "新闻目录来自 OmniDeck（2026-12-31 逐个验证）。国家位置来自 Natural Earth（公共领域）。",
+"continents": {
+"EU": [
+"欧洲",
+"Europe"
+],
+"AF": [
+"非洲",
+"Africa"
+],
+"AS": [
+"亚洲",
+"Asia"
+],
+"OC": [
+"大洋洲",
+"Oceania"
+],
+"NA": [
+"北美洲",
+"North America"
+],
+"SA": [
+"南美洲",
+"South America"
+]
+},
+"countries": {
+"AD": {
+"zh": "安道尔",
+"en": "Andorra",
+"lat": 42.55,
+"lon": 1.54,
+"continent": "EU"
+},
+"AE": {
+"zh": "阿联酋",
+"en": "United Arab Emirates",
+"lat": 23.47,
+"lon": 54.55,
+"continent": "AS"
+},
+"AF": {
+"zh": "阿富汗",
+"en": "Afghanistan",
+"lat": 34.16,
+"lon": 66.5,
+"continent": "AS"
+},
+"AG": {
+"zh": "安提瓜和巴布达",
+"en": "Antigua and Barbuda",
+"lat": 17.35,
+"lon": -61.79,
+"continent": "NA"
+},
+"AI": {
+"zh": "安圭拉",
+"en": "Anguilla",
+"lat": 18.24,
+"lon": -63.03,
+"continent": "NA"
+},
+"AL": {
+"zh": "阿尔巴尼亚",
+"en": "Albania",
+"lat": 40.65,
+"lon": 20.11,
+"continent": "EU"
+},
+"AM": {
+"zh": "亚美尼亚",
+"en": "Armenia",
+"lat": 40.46,
+"lon": 44.8,
+"continent": "AS"
+},
+"AO": {
+"zh": "安哥拉",
+"en": "Angola",
+"lat": -12.18,
+"lon": 17.98,
+"continent": "AF"
+},
+"AQ": {
+"zh": "南极洲",
+"en": "Antarctica",
+"lat": -79.84,
+"lon": 35.89,
+"continent": "AN"
+},
+"AR": {
+"zh": "阿根廷",
+"en": "Argentina",
+"lat": -33.5,
+"lon": -64.17,
+"continent": "SA"
+},
+"AS": {
+"zh": "美属萨摩亚",
+"en": "American Samoa",
+"lat": -14.33,
+"lon": -170.75,
+"continent": "OC"
+},
+"AT": {
+"zh": "奥地利",
+"en": "Austria",
+"lat": 47.52,
+"lon": 14.13,
+"continent": "EU"
+},
+"AU": {
+"zh": "澳大利亚",
+"en": "Australia",
+"lat": -24.13,
+"lon": 134.05,
+"continent": "OC"
+},
+"AW": {
+"zh": "阿鲁巴",
+"en": "Aruba",
+"lat": 12.52,
+"lon": -69.97,
+"continent": "NA"
+},
+"AX": {
+"zh": "奥兰",
+"en": "Åland",
+"lat": 60.16,
+"lon": 19.87,
+"continent": "EU"
+},
+"AZ": {
+"zh": "阿塞拜疆",
+"en": "Azerbaijan",
+"lat": 40.4,
+"lon": 47.21,
+"continent": "AS"
+},
+"BA": {
+"zh": "波黑",
+"en": "Bosnia and Herzegovina",
+"lat": 44.09,
+"lon": 18.07,
+"continent": "EU"
+},
+"BB": {
+"zh": "巴巴多斯",
+"en": "Barbados",
+"lat": 13.16,
+"lon": -59.57,
+"continent": "NA"
+},
+"BD": {
+"zh": "孟加拉国",
+"en": "Bangladesh",
+"lat": 24.21,
+"lon": 89.68,
+"continent": "AS"
+},
+"BE": {
+"zh": "比利时",
+"en": "Belgium",
+"lat": 50.79,
+"lon": 4.8,
+"continent": "EU"
+},
+"BF": {
+"zh": "布基纳法索",
+"en": "Burkina Faso",
+"lat": 12.67,
+"lon": -1.36,
+"continent": "AF"
+},
+"BG": {
+"zh": "保加利亚",
+"en": "Bulgaria",
+"lat": 42.51,
+"lon": 25.16,
+"continent": "EU"
+},
+"BH": {
+"zh": "巴林",
+"en": "Bahrain",
+"lat": 26.06,
+"lon": 50.55,
+"continent": "AS"
+},
+"BI": {
+"zh": "布隆迪",
+"en": "Burundi",
+"lat": -3.33,
+"lon": 29.92,
+"continent": "AF"
+},
+"BJ": {
+"zh": "贝宁",
+"en": "Benin",
+"lat": 10.32,
+"lon": 2.35,
+"continent": "AF"
+},
+"BL": {
+"zh": "圣巴泰勒米",
+"en": "Saint Barthélemy",
+"lat": 17.9,
+"lon": -62.83,
+"continent": "NA"
+},
+"BM": {
+"zh": "百慕大",
+"en": "Bermuda",
+"lat": 32.3,
+"lon": -64.76,
+"continent": "NA"
+},
+"BN": {
+"zh": "文莱",
+"en": "Brunei",
+"lat": 4.45,
+"lon": 114.55,
+"continent": "AS"
+},
+"BO": {
+"zh": "玻利维亚",
+"en": "Bolivia",
+"lat": -16.67,
+"lon": -64.59,
+"continent": "SA"
+},
+"BR": {
+"zh": "巴西",
+"en": "Brazil",
+"lat": -12.1,
+"lon": -49.56,
+"continent": "SA"
+},
+"BS": {
+"zh": "巴哈马",
+"en": "The Bahamas",
+"lat": 26.4,
+"lon": -77.15,
+"continent": "NA"
+},
+"BT": {
+"zh": "不丹",
+"en": "Bhutan",
+"lat": 27.54,
+"lon": 90.04,
+"continent": "AS"
+},
+"BW": {
+"zh": "博茨瓦纳",
+"en": "Botswana",
+"lat": -22.1,
+"lon": 24.18,
+"continent": "AF"
+},
+"BY": {
+"zh": "白俄罗斯",
+"en": "Belarus",
+"lat": 53.82,
+"lon": 28.42,
+"continent": "EU"
+},
+"BZ": {
+"zh": "伯利兹",
+"en": "Belize",
+"lat": 17.2,
+"lon": -88.71,
+"continent": "NA"
+},
+"CA": {
+"zh": "加拿大",
+"en": "Canada",
+"lat": 60.32,
+"lon": -101.91,
+"continent": "NA"
+},
+"CD": {
+"zh": "刚果（金）",
+"en": "Congo (Kinshasa)",
+"lat": -1.86,
+"lon": 23.46,
+"continent": "AF"
+},
+"CF": {
+"zh": "中非",
+"en": "Central African Republic",
+"lat": 6.99,
+"lon": 20.91,
+"continent": "AF"
+},
+"CG": {
+"zh": "刚果（布）",
+"en": "Congo (Brazzaville)",
+"lat": 0.14,
+"lon": 15.9,
+"continent": "AF"
+},
+"CH": {
+"zh": "瑞士",
+"en": "Switzerland",
+"lat": 46.72,
+"lon": 7.46,
+"continent": "EU"
+},
+"CI": {
+"zh": "科特迪瓦",
+"en": "Ivory Coast",
+"lat": 7.49,
+"lon": -5.57,
+"continent": "AF"
+},
+"CK": {
+"zh": "库克群岛",
+"en": "Cook Islands",
+"lat": -21.22,
+"lon": -159.79,
+"continent": "OC"
+},
+"CL": {
+"zh": "智利",
+"en": "Chile",
+"lat": -38.15,
+"lon": -72.32,
+"continent": "SA"
+},
+"CM": {
+"zh": "喀麦隆",
+"en": "Cameroon",
+"lat": 4.59,
+"lon": 12.47,
+"continent": "AF"
+},
+"CN": {
+"zh": "中国",
+"en": "China",
+"lat": 32.5,
+"lon": 106.34,
+"continent": "AS"
+},
+"CO": {
+"zh": "哥伦比亚",
+"en": "Colombia",
+"lat": 3.37,
+"lon": -73.17,
+"continent": "SA"
+},
+"CR": {
+"zh": "哥斯达黎加",
+"en": "Costa Rica",
+"lat": 10.07,
+"lon": -84.08,
+"continent": "NA"
+},
+"CU": {
+"zh": "古巴",
+"en": "Cuba",
+"lat": 21.33,
+"lon": -77.98,
+"continent": "NA"
+},
+"CV": {
+"zh": "佛得角",
+"en": "Cape Verde",
+"lat": 15.07,
+"lon": -23.64,
+"continent": "AF"
+},
+"CW": {
+"zh": "库拉索",
+"en": "Curaçao",
+"lat": 12.15,
+"lon": -68.92,
+"continent": "NA"
+},
+"CY": {
+"zh": "塞浦路斯",
+"en": "Cyprus",
+"lat": 34.91,
+"lon": 33.08,
+"continent": "EU"
+},
+"CZ": {
+"zh": "捷克",
+"en": "Czech Republic",
+"lat": 49.88,
+"lon": 15.38,
+"continent": "EU"
+},
+"DE": {
+"zh": "德国",
+"en": "Germany",
+"lat": 50.96,
+"lon": 9.68,
+"continent": "EU"
+},
+"DJ": {
+"zh": "吉布提",
+"en": "Djibouti",
+"lat": 11.98,
+"lon": 42.5,
+"continent": "AF"
+},
+"DK": {
+"zh": "丹麦",
+"en": "Denmark",
+"lat": 55.97,
+"lon": 9.02,
+"continent": "EU"
+},
+"DM": {
+"zh": "多米尼克",
+"en": "Dominica",
+"lat": 15.46,
+"lon": -61.34,
+"continent": "NA"
+},
+"DO": {
+"zh": "多米尼加",
+"en": "Dominican Republic",
+"lat": 19.1,
+"lon": -70.65,
+"continent": "NA"
+},
+"DZ": {
+"zh": "阿尔及利亚",
+"en": "Algeria",
+"lat": 27.4,
+"lon": 2.81,
+"continent": "AF"
+},
+"EC": {
+"zh": "厄瓜多尔",
+"en": "Ecuador",
+"lat": -1.26,
+"lon": -78.19,
+"continent": "SA"
+},
+"EE": {
+"zh": "爱沙尼亚",
+"en": "Estonia",
+"lat": 58.72,
+"lon": 25.87,
+"continent": "EU"
+},
+"EG": {
+"zh": "埃及",
+"en": "Egypt",
+"lat": 26.19,
+"lon": 29.45,
+"continent": "AF"
+},
+"EH": {
+"zh": "西撒哈拉",
+"en": "Western Sahara",
+"lat": 23.97,
+"lon": -12.63,
+"continent": "AF"
+},
+"ER": {
+"zh": "厄立特里亚",
+"en": "Eritrea",
+"lat": 15.79,
+"lon": 38.29,
+"continent": "AF"
+},
+"ES": {
+"zh": "西班牙",
+"en": "Spain",
+"lat": 40.09,
+"lon": -3.46,
+"continent": "EU"
+},
+"ET": {
+"zh": "埃塞俄比亚",
+"en": "Ethiopia",
+"lat": 8.03,
+"lon": 39.09,
+"continent": "AF"
+},
+"FI": {
+"zh": "芬兰",
+"en": "Finland",
+"lat": 63.25,
+"lon": 27.28,
+"continent": "EU"
+},
+"FJ": {
+"zh": "斐济",
+"en": "Fiji",
+"lat": -17.83,
+"lon": 177.98,
+"continent": "OC"
+},
+"FK": {
+"zh": "福克兰群岛",
+"en": "Falkland Islands",
+"lat": -51.61,
+"lon": -58.74,
+"continent": "SA"
+},
+"FM": {
+"zh": "密克罗尼西亚",
+"en": "Micronesia",
+"lat": 6.89,
+"lon": 158.23,
+"continent": "OC"
+},
+"FO": {
+"zh": "法罗群岛",
+"en": "Faroe Islands",
+"lat": 62.19,
+"lon": -7.06,
+"continent": "EU"
+},
+"FR": {
+"zh": "法国",
+"en": "France",
+"lat": 46.7,
+"lon": 2.55,
+"continent": "EU"
+},
+"GA": {
+"zh": "加蓬",
+"en": "Gabon",
+"lat": -0.44,
+"lon": 11.84,
+"continent": "AF"
+},
+"GB": {
+"zh": "英国",
+"en": "United Kingdom",
+"lat": 54.4,
+"lon": -2.12,
+"continent": "EU"
+},
+"GD": {
+"zh": "格林纳达",
+"en": "Grenada",
+"lat": 12.11,
+"lon": -61.68,
+"continent": "NA"
+},
+"GE": {
+"zh": "格鲁吉亚",
+"en": "Georgia",
+"lat": 41.87,
+"lon": 43.74,
+"continent": "AS"
+},
+"GG": {
+"zh": "根西",
+"en": "Guernsey",
+"lat": 49.46,
+"lon": -2.56,
+"continent": "EU"
+},
+"GH": {
+"zh": "加纳",
+"en": "Ghana",
+"lat": 7.72,
+"lon": -1.04,
+"continent": "AF"
+},
+"GI": {
+"zh": "直布罗陀",
+"en": "Gibraltar",
+"lat": 36.13,
+"lon": -5.35,
+"continent": "EU"
+},
+"GL": {
+"zh": "格陵兰",
+"en": "Greenland",
+"lat": 74.32,
+"lon": -39.34,
+"continent": "NA"
+},
+"GM": {
+"zh": "冈比亚",
+"en": "The Gambia",
+"lat": 13.64,
+"lon": -15.0,
+"continent": "AF"
+},
+"GN": {
+"zh": "几内亚",
+"en": "Guinea",
+"lat": 10.62,
+"lon": -10.02,
+"continent": "AF"
+},
+"GQ": {
+"zh": "赤道几内亚",
+"en": "Equatorial Guinea",
+"lat": 2.33,
+"lon": 8.99,
+"continent": "AF"
+},
+"GR": {
+"zh": "希腊",
+"en": "Greece",
+"lat": 39.49,
+"lon": 21.73,
+"continent": "EU"
+},
+"GS": {
+"zh": "南乔治亚和南桑威奇群岛",
+"en": "South Georgia and the South Sandwich Islands",
+"lat": -55.68,
+"lon": -31.06,
+"continent": "OC"
+},
+"GT": {
+"zh": "危地马拉",
+"en": "Guatemala",
+"lat": 14.98,
+"lon": -90.5,
+"continent": "NA"
+},
+"GU": {
+"zh": "关岛",
+"en": "Guam",
+"lat": 13.35,
+"lon": 144.7,
+"continent": "OC"
+},
+"GW": {
+"zh": "几内亚比绍",
+"en": "Guinea-Bissau",
+"lat": 12.16,
+"lon": -14.52,
+"continent": "AF"
+},
+"GY": {
+"zh": "圭亚那",
+"en": "Guyana",
+"lat": 5.12,
+"lon": -58.94,
+"continent": "SA"
+},
+"HK": {
+"zh": "香港",
+"en": "Hong Kong",
+"lat": 22.45,
+"lon": 114.1,
+"continent": "AS"
+},
+"HM": {
+"zh": "赫德岛和麦克唐纳群岛",
+"en": "Heard Island and McDonald Islands",
+"lat": -53.1,
+"lon": 73.51,
+"continent": "OC"
+},
+"HN": {
+"zh": "洪都拉斯",
+"en": "Honduras",
+"lat": 14.79,
+"lon": -86.89,
+"continent": "NA"
+},
+"HR": {
+"zh": "克罗地亚",
+"en": "Croatia",
+"lat": 45.81,
+"lon": 16.37,
+"continent": "EU"
+},
+"HT": {
+"zh": "海地",
+"en": "Haiti",
+"lat": 19.26,
+"lon": -72.22,
+"continent": "NA"
+},
+"HU": {
+"zh": "匈牙利",
+"en": "Hungary",
+"lat": 47.09,
+"lon": 19.45,
+"continent": "EU"
+},
+"ID": {
+"zh": "印度尼西亚",
+"en": "Indonesia",
+"lat": -0.95,
+"lon": 101.89,
+"continent": "AS"
+},
+"IE": {
+"zh": "爱尔兰",
+"en": "Ireland",
+"lat": 53.08,
+"lon": -7.8,
+"continent": "EU"
+},
+"IL": {
+"zh": "以色列",
+"en": "Israel",
+"lat": 30.91,
+"lon": 34.85,
+"continent": "AS"
+},
+"IM": {
+"zh": "马恩岛",
+"en": "Isle of Man",
+"lat": 54.22,
+"lon": -4.53,
+"continent": "EU"
+},
+"IN": {
+"zh": "印度",
+"en": "India",
+"lat": 22.69,
+"lon": 79.36,
+"continent": "AS"
+},
+"IO": {
+"zh": "英属印度洋领地",
+"en": "British Indian Ocean Territory",
+"lat": -6.19,
+"lon": 71.35,
+"continent": "OC"
+},
+"IQ": {
+"zh": "伊拉克",
+"en": "Iraq",
+"lat": 33.09,
+"lon": 43.26,
+"continent": "AS"
+},
+"IR": {
+"zh": "伊朗",
+"en": "Iran",
+"lat": 32.17,
+"lon": 54.93,
+"continent": "AS"
+},
+"IS": {
+"zh": "冰岛",
+"en": "Iceland",
+"lat": 64.78,
+"lon": -18.67,
+"continent": "EU"
+},
+"IT": {
+"zh": "意大利",
+"en": "Italy",
+"lat": 44.73,
+"lon": 11.08,
+"continent": "EU"
+},
+"JE": {
+"zh": "泽西",
+"en": "Jersey",
+"lat": 49.22,
+"lon": -2.09,
+"continent": "EU"
+},
+"JM": {
+"zh": "牙买加",
+"en": "Jamaica",
+"lat": 18.14,
+"lon": -77.32,
+"continent": "NA"
+},
+"JO": {
+"zh": "约旦",
+"en": "Jordan",
+"lat": 30.81,
+"lon": 36.38,
+"continent": "AS"
+},
+"JP": {
+"zh": "日本",
+"en": "Japan",
+"lat": 36.14,
+"lon": 138.44,
+"continent": "AS"
+},
+"KE": {
+"zh": "肯尼亚",
+"en": "Kenya",
+"lat": 0.55,
+"lon": 37.91,
+"continent": "AF"
+},
+"KG": {
+"zh": "吉尔吉斯斯坦",
+"en": "Kyrgyzstan",
+"lat": 41.67,
+"lon": 74.53,
+"continent": "AS"
+},
+"KH": {
+"zh": "柬埔寨",
+"en": "Cambodia",
+"lat": 12.65,
+"lon": 104.5,
+"continent": "AS"
+},
+"KI": {
+"zh": "基里巴斯",
+"en": "Kiribati",
+"lat": 1.82,
+"lon": -157.38,
+"continent": "OC"
+},
+"KM": {
+"zh": "科摩罗",
+"en": "Comoros",
+"lat": -11.73,
+"lon": 43.32,
+"continent": "AF"
+},
+"KN": {
+"zh": "圣基茨和尼维斯",
+"en": "Saint Kitts and Nevis",
+"lat": 17.34,
+"lon": -62.76,
+"continent": "NA"
+},
+"KP": {
+"zh": "朝鲜",
+"en": "North Korea",
+"lat": 39.89,
+"lon": 126.44,
+"continent": "AS"
+},
+"KR": {
+"zh": "韩国",
+"en": "South Korea",
+"lat": 36.38,
+"lon": 128.13,
+"continent": "AS"
+},
+"KW": {
+"zh": "科威特",
+"en": "Kuwait",
+"lat": 29.41,
+"lon": 47.31,
+"continent": "AS"
+},
+"KY": {
+"zh": "开曼群岛",
+"en": "Cayman Islands",
+"lat": 19.32,
+"lon": -81.24,
+"continent": "NA"
+},
+"KZ": {
+"zh": "哈萨克斯坦",
+"en": "Kazakhstan",
+"lat": 49.05,
+"lon": 68.69,
+"continent": "AS"
+},
+"LA": {
+"zh": "老挝",
+"en": "Laos",
+"lat": 19.43,
+"lon": 102.53,
+"continent": "AS"
+},
+"LB": {
+"zh": "黎巴嫩",
+"en": "Lebanon",
+"lat": 34.13,
+"lon": 35.99,
+"continent": "AS"
+},
+"LC": {
+"zh": "圣卢西亚",
+"en": "Saint Lucia",
+"lat": 13.89,
+"lon": -60.98,
+"continent": "NA"
+},
+"LI": {
+"zh": "列支敦士登",
+"en": "Liechtenstein",
+"lat": 47.11,
+"lon": 9.56,
+"continent": "EU"
+},
+"LK": {
+"zh": "斯里兰卡",
+"en": "Sri Lanka",
+"lat": 7.58,
+"lon": 80.7,
+"continent": "AS"
+},
+"LR": {
+"zh": "利比里亚",
+"en": "Liberia",
+"lat": 6.45,
+"lon": -9.46,
+"continent": "AF"
+},
+"LS": {
+"zh": "莱索托",
+"en": "Lesotho",
+"lat": -29.48,
+"lon": 28.25,
+"continent": "AF"
+},
+"LT": {
+"zh": "立陶宛",
+"en": "Lithuania",
+"lat": 55.1,
+"lon": 24.09,
+"continent": "EU"
+},
+"LU": {
+"zh": "卢森堡",
+"en": "Luxembourg",
+"lat": 49.73,
+"lon": 6.08,
+"continent": "EU"
+},
+"LV": {
+"zh": "拉脱维亚",
+"en": "Latvia",
+"lat": 57.07,
+"lon": 25.46,
+"continent": "EU"
+},
+"LY": {
+"zh": "利比亚",
+"en": "Libya",
+"lat": 26.64,
+"lon": 18.01,
+"continent": "AF"
+},
+"MA": {
+"zh": "摩洛哥",
+"en": "Morocco",
+"lat": 31.65,
+"lon": -7.19,
+"continent": "AF"
+},
+"MC": {
+"zh": "摩纳哥",
+"en": "Monaco",
+"lat": 43.74,
+"lon": 7.4,
+"continent": "EU"
+},
+"MD": {
+"zh": "摩尔多瓦",
+"en": "Moldova",
+"lat": 47.43,
+"lon": 28.49,
+"continent": "EU"
+},
+"ME": {
+"zh": "黑山",
+"en": "Montenegro",
+"lat": 42.8,
+"lon": 19.14,
+"continent": "EU"
+},
+"MF": {
+"zh": "法属圣马丁",
+"en": "Saint Martin",
+"lat": 18.08,
+"lon": -63.05,
+"continent": "NA"
+},
+"MG": {
+"zh": "马达加斯加",
+"en": "Madagascar",
+"lat": -18.63,
+"lon": 46.7,
+"continent": "AF"
+},
+"MH": {
+"zh": "马绍尔群岛",
+"en": "Marshall Islands",
+"lat": 7.08,
+"lon": 171.19,
+"continent": "OC"
+},
+"MK": {
+"zh": "北马其顿",
+"en": "North Macedonia",
+"lat": 41.56,
+"lon": 21.56,
+"continent": "EU"
+},
+"ML": {
+"zh": "马里",
+"en": "Mali",
+"lat": 18.69,
+"lon": -2.04,
+"continent": "AF"
+},
+"MM": {
+"zh": "缅甸",
+"en": "Myanmar",
+"lat": 21.57,
+"lon": 95.8,
+"continent": "AS"
+},
+"MN": {
+"zh": "蒙古",
+"en": "Mongolia",
+"lat": 46.0,
+"lon": 104.15,
+"continent": "AS"
+},
+"MO": {
+"zh": "澳门",
+"en": "Macao",
+"lat": 22.13,
+"lon": 113.56,
+"continent": "AS"
+},
+"MP": {
+"zh": "北马里亚纳群岛",
+"en": "Northern Mariana Islands",
+"lat": 15.19,
+"lon": 145.73,
+"continent": "OC"
+},
+"MR": {
+"zh": "毛里塔尼亚",
+"en": "Mauritania",
+"lat": 19.59,
+"lon": -9.74,
+"continent": "AF"
+},
+"MS": {
+"zh": "蒙特塞拉特",
+"en": "Montserrat",
+"lat": 16.74,
+"lon": -62.19,
+"continent": "NA"
+},
+"MT": {
+"zh": "马耳他",
+"en": "Malta",
+"lat": 35.89,
+"lon": 14.43,
+"continent": "EU"
+},
+"MU": {
+"zh": "毛里求斯",
+"en": "Mauritius",
+"lat": -20.3,
+"lon": 57.57,
+"continent": "AF"
+},
+"MV": {
+"zh": "马尔代夫",
+"en": "Maldives",
+"lat": 4.17,
+"lon": 73.51,
+"continent": "AS"
+},
+"MW": {
+"zh": "马拉维",
+"en": "Malawi",
+"lat": -13.39,
+"lon": 33.61,
+"continent": "AF"
+},
+"MX": {
+"zh": "墨西哥",
+"en": "Mexico",
+"lat": 23.92,
+"lon": -102.29,
+"continent": "NA"
+},
+"MY": {
+"zh": "马来西亚",
+"en": "Malaysia",
+"lat": 2.53,
+"lon": 113.84,
+"continent": "AS"
+},
+"MZ": {
+"zh": "莫桑比克",
+"en": "Mozambique",
+"lat": -13.94,
+"lon": 37.84,
+"continent": "AF"
+},
+"NA": {
+"zh": "纳米比亚",
+"en": "Namibia",
+"lat": -20.58,
+"lon": 17.11,
+"continent": "AF"
+},
+"NC": {
+"zh": "新喀里多尼亚",
+"en": "New Caledonia",
+"lat": -21.06,
+"lon": 165.08,
+"continent": "OC"
+},
+"NE": {
+"zh": "尼日尔",
+"en": "Niger",
+"lat": 17.45,
+"lon": 9.5,
+"continent": "AF"
+},
+"NF": {
+"zh": "诺福克岛",
+"en": "Norfolk Island",
+"lat": -29.03,
+"lon": 167.95,
+"continent": "OC"
+},
+"NG": {
+"zh": "尼日利亚",
+"en": "Nigeria",
+"lat": 9.44,
+"lon": 7.5,
+"continent": "AF"
+},
+"NI": {
+"zh": "尼加拉瓜",
+"en": "Nicaragua",
+"lat": 12.67,
+"lon": -85.07,
+"continent": "NA"
+},
+"NL": {
+"zh": "荷兰",
+"en": "Netherlands",
+"lat": 52.42,
+"lon": 5.61,
+"continent": "EU"
+},
+"NO": {
+"zh": "挪威",
+"en": "Norway",
+"lat": 61.36,
+"lon": 9.68,
+"continent": "EU"
+},
+"NP": {
+"zh": "尼泊尔",
+"en": "Nepal",
+"lat": 28.3,
+"lon": 83.64,
+"continent": "AS"
+},
+"NR": {
+"zh": "瑙鲁",
+"en": "Nauru",
+"lat": -0.52,
+"lon": 166.93,
+"continent": "OC"
+},
+"NU": {
+"zh": "纽埃",
+"en": "Niue",
+"lat": -19.05,
+"lon": -169.86,
+"continent": "OC"
+},
+"NZ": {
+"zh": "新西兰",
+"en": "New Zealand",
+"lat": -39.76,
+"lon": 172.79,
+"continent": "OC"
+},
+"OM": {
+"zh": "阿曼",
+"en": "Oman",
+"lat": 22.12,
+"lon": 57.34,
+"continent": "AS"
+},
+"PA": {
+"zh": "巴拿马",
+"en": "Panama",
+"lat": 8.72,
+"lon": -80.35,
+"continent": "NA"
+},
+"PE": {
+"zh": "秘鲁",
+"en": "Peru",
+"lat": -12.98,
+"lon": -72.9,
+"continent": "SA"
+},
+"PF": {
+"zh": "法属波利尼西亚",
+"en": "French Polynesia",
+"lat": -17.63,
+"lon": -149.46,
+"continent": "OC"
+},
+"PG": {
+"zh": "巴布亚新几内亚",
+"en": "Papua New Guinea",
+"lat": -5.7,
+"lon": 143.91,
+"continent": "OC"
+},
+"PH": {
+"zh": "菲律宾",
+"en": "Philippines",
+"lat": 11.2,
+"lon": 122.47,
+"continent": "AS"
+},
+"PK": {
+"zh": "巴基斯坦",
+"en": "Pakistan",
+"lat": 29.33,
+"lon": 68.55,
+"continent": "AS"
+},
+"PL": {
+"zh": "波兰",
+"en": "Poland",
+"lat": 51.99,
+"lon": 19.49,
+"continent": "EU"
+},
+"PM": {
+"zh": "圣皮埃尔和密克隆",
+"en": "Saint Pierre and Miquelon",
+"lat": 47.04,
+"lon": -56.33,
+"continent": "NA"
+},
+"PN": {
+"zh": "皮特凯恩群岛",
+"en": "Pitcairn Islands",
+"lat": -24.36,
+"lon": -128.32,
+"continent": "OC"
+},
+"PR": {
+"zh": "波多黎各",
+"en": "Puerto Rico",
+"lat": 18.23,
+"lon": -66.48,
+"continent": "NA"
+},
+"PS": {
+"zh": "巴勒斯坦",
+"en": "Palestine",
+"lat": 32.05,
+"lon": 35.29,
+"continent": "AS"
+},
+"PT": {
+"zh": "葡萄牙",
+"en": "Portugal",
+"lat": 39.61,
+"lon": -8.27,
+"continent": "EU"
+},
+"PW": {
+"zh": "帕劳",
+"en": "Palau",
+"lat": 7.52,
+"lon": 134.58,
+"continent": "OC"
+},
+"PY": {
+"zh": "巴拉圭",
+"en": "Paraguay",
+"lat": -21.67,
+"lon": -60.15,
+"continent": "SA"
+},
+"QA": {
+"zh": "卡塔尔",
+"en": "Qatar",
+"lat": 25.24,
+"lon": 51.14,
+"continent": "AS"
+},
+"RE": {
+"zh": "留尼汪",
+"en": "Réunion",
+"lat": -21.13,
+"lon": 55.53,
+"continent": "AF"
+},
+"RO": {
+"zh": "罗马尼亚",
+"en": "Romania",
+"lat": 45.73,
+"lon": 24.97,
+"continent": "EU"
+},
+"RS": {
+"zh": "塞尔维亚",
+"en": "Serbia",
+"lat": 44.19,
+"lon": 20.79,
+"continent": "EU"
+},
+"RU": {
+"zh": "俄罗斯",
+"en": "Russia",
+"lat": 58.25,
+"lon": 44.69,
+"continent": "EU"
+},
+"RW": {
+"zh": "卢旺达",
+"en": "Rwanda",
+"lat": -1.9,
+"lon": 30.1,
+"continent": "AF"
+},
+"SA": {
+"zh": "沙特阿拉伯",
+"en": "Saudi Arabia",
+"lat": 23.81,
+"lon": 44.7,
+"continent": "AS"
+},
+"SB": {
+"zh": "所罗门群岛",
+"en": "Solomon Islands",
+"lat": -8.03,
+"lon": 159.17,
+"continent": "OC"
+},
+"SC": {
+"zh": "塞舌尔",
+"en": "Seychelles",
+"lat": -4.68,
+"lon": 55.48,
+"continent": "AF"
+},
+"SD": {
+"zh": "苏丹",
+"en": "Sudan",
+"lat": 16.33,
+"lon": 29.26,
+"continent": "AF"
+},
+"SE": {
+"zh": "瑞典",
+"en": "Sweden",
+"lat": 65.86,
+"lon": 19.02,
+"continent": "EU"
+},
+"SG": {
+"zh": "新加坡",
+"en": "Singapore",
+"lat": 1.37,
+"lon": 103.82,
+"continent": "AS"
+},
+"SH": {
+"zh": "圣赫勒拿",
+"en": "Saint Helena",
+"lat": -15.95,
+"lon": -5.71,
+"continent": "OC"
+},
+"SI": {
+"zh": "斯洛文尼亚",
+"en": "Slovenia",
+"lat": 46.06,
+"lon": 14.92,
+"continent": "EU"
+},
+"SK": {
+"zh": "斯洛伐克",
+"en": "Slovakia",
+"lat": 48.73,
+"lon": 19.05,
+"continent": "EU"
+},
+"SL": {
+"zh": "塞拉利昂",
+"en": "Sierra Leone",
+"lat": 8.62,
+"lon": -11.76,
+"continent": "AF"
+},
+"SM": {
+"zh": "圣马力诺",
+"en": "San Marino",
+"lat": 43.93,
+"lon": 12.44,
+"continent": "EU"
+},
+"SN": {
+"zh": "塞内加尔",
+"en": "Senegal",
+"lat": 15.14,
+"lon": -14.78,
+"continent": "AF"
+},
+"SO": {
+"zh": "索马里",
+"en": "Somalia",
+"lat": 3.57,
+"lon": 45.19,
+"continent": "AF"
+},
+"SR": {
+"zh": "苏里南",
+"en": "Suriname",
+"lat": 4.14,
+"lon": -55.91,
+"continent": "SA"
+},
+"SS": {
+"zh": "南苏丹",
+"en": "South Sudan",
+"lat": 7.23,
+"lon": 30.39,
+"continent": "AF"
+},
+"ST": {
+"zh": "圣多美和普林西比",
+"en": "São Tomé and Príncipe",
+"lat": 0.97,
+"lon": 7.02,
+"continent": "AF"
+},
+"SV": {
+"zh": "萨尔瓦多",
+"en": "El Salvador",
+"lat": 13.69,
+"lon": -88.89,
+"continent": "NA"
+},
+"SX": {
+"zh": "荷属圣马丁",
+"en": "Sint Maarten",
+"lat": 18.04,
+"lon": -63.07,
+"continent": "NA"
+},
+"SY": {
+"zh": "叙利亚",
+"en": "Syria",
+"lat": 35.01,
+"lon": 38.28,
+"continent": "AS"
+},
+"SZ": {
+"zh": "埃斯瓦蒂尼",
+"en": "Eswatini",
+"lat": -26.53,
+"lon": 31.47,
+"continent": "AF"
+},
+"TC": {
+"zh": "特克斯和凯科斯群岛",
+"en": "Turks and Caicos Islands",
+"lat": 21.82,
+"lon": -71.75,
+"continent": "NA"
+},
+"TD": {
+"zh": "乍得",
+"en": "Chad",
+"lat": 15.14,
+"lon": 18.65,
+"continent": "AF"
+},
+"TF": {
+"zh": "法属南部和南极领地",
+"en": "French Southern and Antarctic Lands",
+"lat": -49.3,
+"lon": 69.12,
+"continent": "OC"
+},
+"TG": {
+"zh": "多哥",
+"en": "Togo",
+"lat": 8.81,
+"lon": 1.06,
+"continent": "AF"
+},
+"TH": {
+"zh": "泰国",
+"en": "Thailand",
+"lat": 15.46,
+"lon": 101.07,
+"continent": "AS"
+},
+"TJ": {
+"zh": "塔吉克斯坦",
+"en": "Tajikistan",
+"lat": 38.2,
+"lon": 72.59,
+"continent": "AS"
+},
+"TL": {
+"zh": "东帝汶",
+"en": "East Timor",
+"lat": -8.8,
+"lon": 125.85,
+"continent": "AS"
+},
+"TM": {
+"zh": "土库曼斯坦",
+"en": "Turkmenistan",
+"lat": 39.86,
+"lon": 58.68,
+"continent": "AS"
+},
+"TN": {
+"zh": "突尼斯",
+"en": "Tunisia",
+"lat": 33.69,
+"lon": 9.01,
+"continent": "AF"
+},
+"TO": {
+"zh": "汤加",
+"en": "Tonga",
+"lat": -21.21,
+"lon": -175.16,
+"continent": "OC"
+},
+"TR": {
+"zh": "土耳其",
+"en": "Turkey",
+"lat": 39.35,
+"lon": 34.51,
+"continent": "AS"
+},
+"TT": {
+"zh": "特立尼达和多巴哥",
+"en": "Trinidad and Tobago",
+"lat": 11.0,
+"lon": -60.92,
+"continent": "NA"
+},
+"TV": {
+"zh": "图瓦卢",
+"en": "Tuvalu",
+"lat": -8.51,
+"lon": 179.21,
+"continent": "OC"
+},
+"TW": {
+"zh": "台湾",
+"en": "Taiwan",
+"lat": 23.65,
+"lon": 120.87,
+"continent": "AS"
+},
+"TZ": {
+"zh": "坦桑尼亚",
+"en": "Tanzania",
+"lat": -6.05,
+"lon": 34.96,
+"continent": "AF"
+},
+"UA": {
+"zh": "乌克兰",
+"en": "Ukraine",
+"lat": 49.72,
+"lon": 32.14,
+"continent": "EU"
+},
+"UG": {
+"zh": "乌干达",
+"en": "Uganda",
+"lat": 1.97,
+"lon": 32.95,
+"continent": "AF"
+},
+"UM": {
+"zh": "美国本土外小岛屿",
+"en": "United States Minor Outlying Islands",
+"lat": 19.29,
+"lon": 166.64,
+"continent": ""
+},
+"US": {
+"zh": "美国",
+"en": "United States",
+"lat": 39.54,
+"lon": -97.48,
+"continent": "NA"
+},
+"UY": {
+"zh": "乌拉圭",
+"en": "Uruguay",
+"lat": -32.96,
+"lon": -55.97,
+"continent": "SA"
+},
+"UZ": {
+"zh": "乌兹别克斯坦",
+"en": "Uzbekistan",
+"lat": 41.69,
+"lon": 64.01,
+"continent": "AS"
+},
+"VA": {
+"zh": "梵蒂冈",
+"en": "Vatican City",
+"lat": 41.9,
+"lon": 12.45,
+"continent": "EU"
+},
+"VC": {
+"zh": "圣文森特和格林纳丁斯",
+"en": "Saint Vincent and the Grenadines",
+"lat": 13.09,
+"lon": -61.34,
+"continent": "NA"
+},
+"VE": {
+"zh": "委内瑞拉",
+"en": "Venezuela",
+"lat": 7.18,
+"lon": -64.6,
+"continent": "SA"
+},
+"VG": {
+"zh": "英属维尔京群岛",
+"en": "British Virgin Islands",
+"lat": 18.43,
+"lon": -64.64,
+"continent": "NA"
+},
+"VI": {
+"zh": "美属维尔京群岛",
+"en": "United States Virgin Islands",
+"lat": 17.75,
+"lon": -64.78,
+"continent": "NA"
+},
+"VN": {
+"zh": "越南",
+"en": "Vietnam",
+"lat": 21.72,
+"lon": 105.39,
+"continent": "AS"
+},
+"VU": {
+"zh": "瓦努阿图",
+"en": "Vanuatu",
+"lat": -15.37,
+"lon": 166.91,
+"continent": "OC"
+},
+"WF": {
+"zh": "瓦利斯和富图纳",
+"en": "Wallis and Futuna",
+"lat": -14.29,
+"lon": -178.14,
+"continent": "OC"
+},
+"WS": {
+"zh": "萨摩亚",
+"en": "Samoa",
+"lat": -13.64,
+"lon": -172.44,
+"continent": "OC"
+},
+"XK": {
+"zh": "科索沃",
+"en": "Kosovo",
+"lat": 42.59,
+"lon": 20.86,
+"continent": "EU"
+},
+"YE": {
+"zh": "也门",
+"en": "Yemen",
+"lat": 15.33,
+"lon": 45.87,
+"continent": "AS"
+},
+"ZA": {
+"zh": "南非",
+"en": "South Africa",
+"lat": -29.71,
+"lon": 23.67,
+"continent": "AF"
+},
+"ZM": {
+"zh": "赞比亚",
+"en": "Zambia",
+"lat": -14.66,
+"lon": 26.4,
+"continent": "AF"
+},
+"ZW": {
+"zh": "津巴布韦",
+"en": "Zimbabwe",
+"lat": -18.91,
+"lon": 29.93,
+"continent": "AF"
+}
+},
+"outlets": [
+{
+"country": "AD",
+"lang": "ca",
+"kind": "general",
+"world": false,
+"name": "Diari d'Andorra",
+"home": "https://www.diariandorra.ad",
+"feed": "https://www.diariandorra.ad/rss/home.xml"
+},
+{
+"country": "AD",
+"lang": "ca",
+"kind": "general",
+"world": false,
+"name": "Bondia",
+"home": "https://www.bondia.ad",
+"feed": "https://www.bondia.ad/rss.xml"
+},
+{
+"country": "AE",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The National",
+"home": "https://www.thenationalnews.com",
+"feed": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
+},
+{
+"country": "AE",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Gulf News",
+"home": "https://gulfnews.com",
+"feed": "https://gulfnews.com/feed"
+},
+{
+"country": "AE",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Khaleej Times",
+"home": "https://www.khaleejtimes.com",
+"feed": "https://www.khaleejtimes.com/api/v1/collections/top-section.rss"
+},
+{
+"country": "AF",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Khaama Press",
+"home": "https://www.khaama.com",
+"feed": "https://www.khaama.com/feed/"
+},
+{
+"country": "AG",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Antigua Observer",
+"home": "https://antiguaobserver.com",
+"feed": "https://antiguaobserver.com/feed/"
+},
+{
+"country": "AL",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Euronews Albania",
+"home": "https://euronews.al/en/",
+"feed": "https://euronews.al/en/feed/"
+},
+{
+"country": "AL",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Tirana Times",
+"home": "https://www.tiranatimes.com",
+"feed": "https://www.tiranatimes.com/feed/"
+},
+{
+"country": "AM",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "News.am",
+"home": "https://news.am/eng/",
+"feed": "https://news.am/eng/rss/"
+},
+{
+"country": "AM",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "EVN Report",
+"home": "https://evnreport.com",
+"feed": "https://evnreport.com/feed/"
+},
+{
+"country": "AO",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "O País",
+"home": "https://www.opais.ao",
+"feed": "https://www.opais.ao/feed/"
+},
+{
+"country": "AO",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "Maka Angola",
+"home": "https://www.makaangola.org",
+"feed": "https://www.makaangola.org/feed/"
+},
+{
+"country": "AO",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "Expansão",
+"home": "https://expansao.co.ao",
+"feed": "https://expansao.co.ao/rss"
+},
+{
+"country": "AO",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "DW África",
+"home": "https://www.dw.com/pt-002",
+"feed": "https://rss.dw.com/rdf/rss-br-africa"
+},
+{
+"country": "AR",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "La Nación",
+"home": "https://www.lanacion.com.ar",
+"feed": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml"
+},
+{
+"country": "AR",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "Clarín",
+"home": "https://www.clarin.com",
+"feed": "https://www.clarin.com/rss/lo-ultimo/"
+},
+{
+"country": "AR",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Buenos Aires Times",
+"home": "https://www.batimes.com.ar",
+"feed": "https://www.batimes.com.ar/feed"
+},
+{
+"country": "AT",
+"lang": "de",
+"kind": "general",
+"world": false,
+"name": "ORF",
+"home": "https://orf.at",
+"feed": "https://rss.orf.at/news.xml"
+},
+{
+"country": "AT",
+"lang": "de",
+"kind": "general",
+"world": false,
+"name": "Der Standard",
+"home": "https://www.derstandard.at",
+"feed": "https://www.derstandard.at/rss"
+},
+{
+"country": "AT",
+"lang": "de",
+"kind": "general",
+"world": false,
+"name": "Die Presse",
+"home": "https://www.diepresse.com",
+"feed": "https://www.diepresse.com/rss//"
+},
+{
+"country": "AU",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "ABC News",
+"home": "https://www.abc.net.au/news",
+"feed": "https://www.abc.net.au/news/feed/51120/rss.xml"
+},
+{
+"country": "AU",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Sydney Morning Herald",
+"home": "https://www.smh.com.au",
+"feed": "https://www.smh.com.au/rss/feed.xml"
+},
+{
+"country": "AU",
+"lang": "en",
+"kind": "economy",
+"world": false,
+"name": "Australian Financial Review",
+"home": "https://www.afr.com",
+"feed": "https://www.afr.com/rss/feed.xml"
+},
+{
+"country": "AW",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "24ora",
+"home": "https://24ora.com",
+"feed": "https://24ora.com/feed/"
+},
+{
+"country": "AW",
+"lang": "nl",
+"kind": "general",
+"world": false,
+"name": "NoticiaCla",
+"home": "https://noticiacla.com",
+"feed": "https://noticiacla.com/rss.xml"
+},
+{
+"country": "AZ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "AzerNews",
+"home": "https://www.azernews.az",
+"feed": "https://www.azernews.az/feed.php"
+},
+{
+"country": "AZ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Trend",
+"home": "https://en.trend.az",
+"feed": "https://en.trend.az/feeds/index.rss"
+},
+{
+"country": "AZ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Report",
+"home": "https://report.az/en",
+"feed": "https://report.az/en/rss/"
+},
+{
+"country": "BA",
+"lang": "bs",
+"kind": "general",
+"world": false,
+"name": "Klix",
+"home": "https://www.klix.ba",
+"feed": "https://www.klix.ba/rss"
+},
+{
+"country": "BB",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Barbados Today",
+"home": "https://barbadostoday.bb",
+"feed": "https://barbadostoday.bb/feed/"
+},
+{
+"country": "BD",
+"lang": "bn",
+"kind": "general",
+"world": false,
+"name": "Prothom Alo",
+"home": "https://www.prothomalo.com",
+"feed": "https://www.prothomalo.com/feed/"
+},
+{
+"country": "BD",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Dhaka Tribune",
+"home": "https://www.dhakatribune.com",
+"feed": "https://www.dhakatribune.com/feed/"
+},
+{
+"country": "BE",
+"lang": "nl",
+"kind": "general",
+"world": false,
+"name": "VRT NWS",
+"home": "https://www.vrt.be/vrtnws/",
+"feed": "https://www.vrt.be/vrtnws/nl.rss.articles.xml"
+},
+{
+"country": "BE",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "RTBF",
+"home": "https://www.rtbf.be",
+"feed": "https://rss.rtbf.be/article/rss/highlight_rtbf_info.xml"
+},
+{
+"country": "BF",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Lefaso.net",
+"home": "https://lefaso.net",
+"feed": "https://lefaso.net/spip.php?page=backend"
+},
+{
+"country": "BF",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Burkina 24",
+"home": "https://burkina24.com",
+"feed": "https://burkina24.com/feed/"
+},
+{
+"country": "BG",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "BTA",
+"home": "https://www.bta.bg/en",
+"feed": "https://www.bta.bg/en/rss/free"
+},
+{
+"country": "BG",
+"lang": "bg",
+"kind": "general",
+"world": false,
+"name": "Дневник",
+"home": "https://www.dnevnik.bg",
+"feed": "https://www.dnevnik.bg/rss/"
+},
+{
+"country": "BH",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "News of Bahrain",
+"home": "https://www.newsofbahrain.com",
+"feed": "https://www.newsofbahrain.com/rss.xml"
+},
+{
+"country": "BH",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Bahrain Mirror",
+"home": "https://bahrainmirror.com",
+"feed": "https://bahrainmirror.com/rss.xml"
+},
+{
+"country": "BI",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Iwacu",
+"home": "https://www.iwacu-burundi.org",
+"feed": "https://www.iwacu-burundi.org/feed/"
+},
+{
+"country": "BI",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Yaga",
+"home": "https://www.yaga-burundi.com",
+"feed": "https://www.yaga-burundi.com/feed/"
+},
+{
+"country": "BI",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "SOS Médias Burundi",
+"home": "https://www.sosmediasburundi.org",
+"feed": "https://www.sosmediasburundi.org/feed/"
+},
+{
+"country": "BJ",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "La Nouvelle Tribune",
+"home": "https://lanouvelletribune.info",
+"feed": "https://lanouvelletribune.info/feed/"
+},
+{
+"country": "BJ",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Bénin Web TV",
+"home": "https://beninwebtv.com",
+"feed": "https://beninwebtv.com/feed/"
+},
+{
+"country": "BM",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Bernews",
+"home": "https://bernews.com",
+"feed": "https://bernews.com/feed/"
+},
+{
+"country": "BO",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "El Deber",
+"home": "https://eldeber.com.bo",
+"feed": "https://eldeber.com.bo/feed/"
+},
+{
+"country": "BR",
+"lang": "pt",
+"kind": "general",
+"world": true,
+"name": "Folha de S.Paulo",
+"home": "https://www.folha.uol.com.br",
+"feed": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml"
+},
+{
+"country": "BR",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "G1",
+"home": "https://g1.globo.com",
+"feed": "https://g1.globo.com/rss/g1/"
+},
+{
+"country": "BR",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Agência Brasil",
+"home": "https://agenciabrasil.ebc.com.br/en",
+"feed": "https://agenciabrasil.ebc.com.br/en/rss/ultimasnoticias/feed.xml"
+},
+{
+"country": "BR",
+"lang": "pt",
+"kind": "economy",
+"world": false,
+"name": "InfoMoney",
+"home": "https://www.infomoney.com.br",
+"feed": "https://www.infomoney.com.br/feed/"
+},
+{
+"country": "BS",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Magnetic Media",
+"home": "https://magneticmediatv.com",
+"feed": "https://magneticmediatv.com/feed/"
+},
+{
+"country": "BT",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Kuensel",
+"home": "https://kuenselonline.com",
+"feed": "https://kuenselonline.com/feed/posts"
+},
+{
+"country": "BT",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Bhutanese",
+"home": "https://thebhutanese.bt",
+"feed": "https://thebhutanese.bt/feed/"
+},
+{
+"country": "BT",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "BBS",
+"home": "https://www.bbs.bt",
+"feed": "https://www.bbs.bt/feed/"
+},
+{
+"country": "BW",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Voice",
+"home": "https://thevoicebw.com",
+"feed": "https://thevoicebw.com/feed/"
+},
+{
+"country": "BY",
+"lang": "ru",
+"kind": "general",
+"world": false,
+"name": "Зеркало",
+"home": "https://news.zerkalo.io",
+"feed": "https://news.zerkalo.io/rss/all.rss"
+},
+{
+"country": "BZ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Breaking Belize News",
+"home": "https://www.breakingbelizenews.com",
+"feed": "https://www.breakingbelizenews.com/feed/"
+},
+{
+"country": "BZ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Amandala",
+"home": "https://amandala.com.bz/news/",
+"feed": "https://amandala.com.bz/news/feed/"
+},
+{
+"country": "CA",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "CBC News",
+"home": "https://www.cbc.ca/news",
+"feed": "https://www.cbc.ca/webfeed/rss/rss-topstories"
+},
+{
+"country": "CA",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Global News",
+"home": "https://globalnews.ca",
+"feed": "https://globalnews.ca/feed/"
+},
+{
+"country": "CA",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Globe and Mail",
+"home": "https://www.theglobeandmail.com",
+"feed": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/"
+},
+{
+"country": "CA",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Radio-Canada",
+"home": "https://ici.radio-canada.ca",
+"feed": "https://ici.radio-canada.ca/rss/4159"
+},
+{
+"country": "CA",
+"lang": "en",
+"kind": "economy",
+"world": false,
+"name": "Financial Post",
+"home": "https://financialpost.com",
+"feed": "https://financialpost.com/feed/"
+},
+{
+"country": "CD",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Radio Okapi",
+"home": "https://www.radiookapi.net",
+"feed": "https://www.radiookapi.net/feed/"
+},
+{
+"country": "CD",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Actualite.cd",
+"home": "https://actualite.cd",
+"feed": "https://actualite.cd/rss.xml"
+},
+{
+"country": "CF",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Radio Ndeke Luka",
+"home": "https://www.radiondekeluka.org",
+"feed": "https://www.radiondekeluka.org/feed"
+},
+{
+"country": "CF",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Corbeau News",
+"home": "https://corbeaunews-centrafrique.org",
+"feed": "https://corbeaunews-centrafrique.org/feed/"
+},
+{
+"country": "CF",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Oubangui Médias",
+"home": "https://oubanguimedias.com",
+"feed": "https://oubanguimedias.com/feed/"
+},
+{
+"country": "CG",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Les Dépêches de Brazzaville",
+"home": "https://www.adiac-congo.com",
+"feed": "https://www.adiac-congo.com/rss.xml"
+},
+{
+"country": "CG",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Vox Congo",
+"home": "https://www.vox.cg",
+"feed": "https://www.vox.cg/feed/"
+},
+{
+"country": "CG",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Journal de Brazza",
+"home": "https://www.journaldebrazza.com",
+"feed": "https://www.journaldebrazza.com/feed/"
+},
+{
+"country": "CH",
+"lang": "de",
+"kind": "general",
+"world": false,
+"name": "Neue Zürcher Zeitung",
+"home": "https://www.nzz.ch",
+"feed": "https://www.nzz.ch/recent.rss"
+},
+{
+"country": "CH",
+"lang": "de",
+"kind": "general",
+"world": false,
+"name": "SRF",
+"home": "https://www.srf.ch/news",
+"feed": "https://www.srf.ch/news/bnf/rss/1646"
+},
+{
+"country": "CH",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Le Temps",
+"home": "https://www.letemps.ch",
+"feed": "https://www.letemps.ch/articles.rss"
+},
+{
+"country": "CI",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Agence Ivoirienne de Presse",
+"home": "https://www.aip.ci",
+"feed": "https://www.aip.ci/feed/"
+},
+{
+"country": "CK",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Cook Islands News",
+"home": "https://www.cookislandsnews.com",
+"feed": "https://www.cookislandsnews.com/feed/"
+},
+{
+"country": "CL",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "La Tercera",
+"home": "https://www.latercera.com",
+"feed": "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml"
+},
+{
+"country": "CL",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "Cooperativa",
+"home": "https://cooperativa.cl",
+"feed": "https://cooperativa.cl/noticias/site/tax/port/all/rss____1.xml"
+},
+{
+"country": "CM",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Actu Cameroun",
+"home": "https://actucameroun.com",
+"feed": "https://actucameroun.com/feed/"
+},
+{
+"country": "CM",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Business in Cameroon",
+"home": "https://www.businessincameroon.com",
+"feed": "https://www.businessincameroon.com/index.php/component/obrss/fullrss"
+},
+{
+"country": "CN",
+"lang": "zh",
+"kind": "general",
+"world": true,
+"name": "中国新闻网",
+"home": "https://www.chinanews.com.cn",
+"feed": "https://www.chinanews.com.cn/rss/scroll-news.xml"
+},
+{
+"country": "CN",
+"lang": "zh",
+"kind": "general",
+"world": true,
+"name": "中国新闻网 国际",
+"home": "https://www.chinanews.com.cn",
+"feed": "https://www.chinanews.com.cn/rss/world.xml"
+},
+{
+"country": "CN",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "CGTN",
+"home": "https://www.cgtn.com",
+"feed": "https://www.cgtn.com/subscribe/rss/section/world.xml"
+},
+{
+"country": "CN",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Ecns",
+"home": "https://www.ecns.cn",
+"feed": "https://www.ecns.cn/rss/rss.xml"
+},
+{
+"country": "CN",
+"lang": "zh",
+"kind": "economy",
+"world": true,
+"name": "中国新闻网 财经",
+"home": "https://www.chinanews.com.cn/cj/",
+"feed": "https://www.chinanews.com.cn/rss/finance.xml"
+},
+{
+"country": "CN",
+"lang": "zh",
+"kind": "economy",
+"world": true,
+"name": "华尔街见闻",
+"home": "https://wallstreetcn.com",
+"feed": "https://dedicated.wallstreetcn.com/rss.xml"
+},
+{
+"country": "CO",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "El Tiempo",
+"home": "https://www.eltiempo.com",
+"feed": "https://www.eltiempo.com/rss/colombia.xml"
+},
+{
+"country": "CO",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "El Espectador",
+"home": "https://www.elespectador.com",
+"feed": "https://www.elespectador.com/arc/outboundfeeds/discover/"
+},
+{
+"country": "CR",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Tico Times",
+"home": "https://ticotimes.net",
+"feed": "https://ticotimes.net/feed"
+},
+{
+"country": "CR",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "La Nación",
+"home": "https://www.nacion.com",
+"feed": "https://www.nacion.com/arc/outboundfeeds/rss/?outputType=xml"
+},
+{
+"country": "CR",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "El Observador",
+"home": "https://observador.cr",
+"feed": "https://observador.cr/feed/"
+},
+{
+"country": "CU",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "Granma",
+"home": "https://www.granma.cu",
+"feed": "https://www.granma.cu/feed"
+},
+{
+"country": "CU",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "14ymedio",
+"home": "https://www.14ymedio.com",
+"feed": "https://www.14ymedio.com/rss"
+},
+{
+"country": "CV",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "A Nação",
+"home": "https://www.anacao.cv",
+"feed": "https://www.anacao.cv/feed/"
+},
+{
+"country": "CV",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "Expresso das Ilhas",
+"home": "https://expressodasilhas.cv",
+"feed": "https://expressodasilhas.cv/rss"
+},
+{
+"country": "CW",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Curaçao.nu",
+"home": "https://curacao.nu",
+"feed": "https://curacao.nu/rss"
+},
+{
+"country": "CY",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Cyprus Mail",
+"home": "https://cyprus-mail.com",
+"feed": "https://cyprus-mail.com/feed/"
+},
+{
+"country": "CY",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "in-cyprus",
+"home": "https://in-cyprus.philenews.com",
+"feed": "https://in-cyprus.philenews.com/feed/"
+},
+{
+"country": "CZ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Radio Prague",
+"home": "https://english.radio.cz",
+"feed": "https://english.radio.cz/rcz-rss/en"
+},
+{
+"country": "CZ",
+"lang": "cs",
+"kind": "general",
+"world": false,
+"name": "iROZHLAS",
+"home": "https://www.irozhlas.cz",
+"feed": "https://www.irozhlas.cz/rss/irozhlas"
+},
+{
+"country": "CZ",
+"lang": "cs",
+"kind": "general",
+"world": false,
+"name": "Novinky",
+"home": "https://www.novinky.cz",
+"feed": "https://www.novinky.cz/rss"
+},
+{
+"country": "DE",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "Deutsche Welle",
+"home": "https://www.dw.com/en",
+"feed": "https://rss.dw.com/rdf/rss-en-world"
+},
+{
+"country": "DE",
+"lang": "zh",
+"kind": "general",
+"world": true,
+"name": "德国之声中文",
+"home": "https://www.dw.com/zh",
+"feed": "https://rss.dw.com/rdf/rss-chi-all"
+},
+{
+"country": "DE",
+"lang": "de",
+"kind": "general",
+"world": false,
+"name": "tagesschau",
+"home": "https://www.tagesschau.de",
+"feed": "https://www.tagesschau.de/index~rss2.xml"
+},
+{
+"country": "DE",
+"lang": "de",
+"kind": "general",
+"world": true,
+"name": "Der Spiegel",
+"home": "https://www.spiegel.de",
+"feed": "https://www.spiegel.de/schlagzeilen/index.rss"
+},
+{
+"country": "DE",
+"lang": "de",
+"kind": "general",
+"world": false,
+"name": "Frankfurter Allgemeine",
+"home": "https://www.faz.net",
+"feed": "https://www.faz.net/rss/aktuell/"
+},
+{
+"country": "DE",
+"lang": "de",
+"kind": "general",
+"world": false,
+"name": "Die Zeit",
+"home": "https://www.zeit.de",
+"feed": "https://newsfeed.zeit.de/index"
+},
+{
+"country": "DE",
+"lang": "de",
+"kind": "economy",
+"world": false,
+"name": "Handelsblatt",
+"home": "https://www.handelsblatt.com",
+"feed": "https://www.handelsblatt.com/contentexport/feed/top-themen"
+},
+{
+"country": "DJ",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "La Nation",
+"home": "https://www.lanation.dj",
+"feed": "https://www.lanation.dj/feed/"
+},
+{
+"country": "DJ",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "ADI",
+"home": "https://www.adi.dj",
+"feed": "https://www.adi.dj/rss"
+},
+{
+"country": "DJ",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Human Village",
+"home": "https://human-village.org",
+"feed": "https://human-village.org/spip.php?page=backend"
+},
+{
+"country": "DK",
+"lang": "da",
+"kind": "general",
+"world": false,
+"name": "DR",
+"home": "https://www.dr.dk/nyheder",
+"feed": "https://www.dr.dk/nyheder/service/feeds/allenyheder"
+},
+{
+"country": "DK",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Local Denmark",
+"home": "https://www.thelocal.dk",
+"feed": "https://feeds.thelocal.com/rss/dk"
+},
+{
+"country": "DM",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Dominica News Online",
+"home": "https://dominicanewsonline.com",
+"feed": "https://dominicanewsonline.com/news/feed/"
+},
+{
+"country": "DO",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "Diario Libre",
+"home": "https://www.diariolibre.com",
+"feed": "https://www.diariolibre.com/rss/portada.xml"
+},
+{
+"country": "DO",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Dominican Today",
+"home": "https://dominicantoday.com",
+"feed": "https://dominicantoday.com/feed/"
+},
+{
+"country": "DZ",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "TSA",
+"home": "https://www.tsa-algerie.com",
+"feed": "https://www.tsa-algerie.com/feed/"
+},
+{
+"country": "DZ",
+"lang": "ar",
+"kind": "general",
+"world": false,
+"name": "الشروق",
+"home": "https://www.echoroukonline.com",
+"feed": "https://www.echoroukonline.com/feed"
+},
+{
+"country": "EC",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "El Universo",
+"home": "https://www.eluniverso.com",
+"feed": "https://www.eluniverso.com/arc/outboundfeeds/rss/?outputType=xml"
+},
+{
+"country": "EC",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "El Comercio",
+"home": "https://www.elcomercio.com",
+"feed": "https://www.elcomercio.com/feed/"
+},
+{
+"country": "EE",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "ERR News",
+"home": "https://news.err.ee",
+"feed": "https://news.err.ee/rss"
+},
+{
+"country": "EE",
+"lang": "et",
+"kind": "general",
+"world": false,
+"name": "Postimees",
+"home": "https://www.postimees.ee",
+"feed": "https://www.postimees.ee/rss"
+},
+{
+"country": "EG",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Egypt Independent",
+"home": "https://www.egyptindependent.com",
+"feed": "https://www.egyptindependent.com/feed/"
+},
+{
+"country": "EG",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Daily News Egypt",
+"home": "https://www.dailynewsegypt.com",
+"feed": "https://www.dailynewsegypt.com/feed/"
+},
+{
+"country": "EH",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "El Portal Diplomático",
+"home": "https://ecsaharaui.com",
+"feed": "https://ecsaharaui.com/feed/"
+},
+{
+"country": "ER",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Awate",
+"home": "https://awate.com",
+"feed": "https://awate.com/feed/"
+},
+{
+"country": "ES",
+"lang": "es",
+"kind": "general",
+"world": true,
+"name": "El País",
+"home": "https://elpais.com",
+"feed": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"
+},
+{
+"country": "ES",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "El Mundo",
+"home": "https://www.elmundo.es",
+"feed": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml"
+},
+{
+"country": "ES",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "La Vanguardia",
+"home": "https://www.lavanguardia.com",
+"feed": "https://www.lavanguardia.com/rss/home.xml"
+},
+{
+"country": "ES",
+"lang": "es",
+"kind": "economy",
+"world": false,
+"name": "Expansión",
+"home": "https://www.expansion.com",
+"feed": "https://www.expansion.com/rss/googlenews/portada.xml"
+},
+{
+"country": "ET",
+"lang": "en",
+"kind": "economy",
+"world": false,
+"name": "Addis Fortune",
+"home": "https://addisfortune.news",
+"feed": "https://addisfortune.news/feed/"
+},
+{
+"country": "FI",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Yle News",
+"home": "https://yle.fi/news",
+"feed": "https://yle.fi/rss/news"
+},
+{
+"country": "FI",
+"lang": "fi",
+"kind": "general",
+"world": false,
+"name": "Helsingin Sanomat",
+"home": "https://www.hs.fi",
+"feed": "https://www.hs.fi/rss/tuoreimmat.xml"
+},
+{
+"country": "FJ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "FBC News",
+"home": "https://www.fbcnews.com.fj",
+"feed": "https://www.fbcnews.com.fj/feed/"
+},
+{
+"country": "FM",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "FSM Information Services",
+"home": "https://gov.fm",
+"feed": "https://gov.fm/feed/"
+},
+{
+"country": "FM",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Pacific Islands Report",
+"home": "https://www.pireport.org",
+"feed": "https://pireport.org/feed/"
+},
+{
+"country": "FR",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "France 24",
+"home": "https://www.france24.com/en",
+"feed": "https://www.france24.com/en/rss"
+},
+{
+"country": "FR",
+"lang": "zh",
+"kind": "general",
+"world": true,
+"name": "RFI 法国国际广播电台",
+"home": "https://www.rfi.fr/cn",
+"feed": "https://www.rfi.fr/cn/rss"
+},
+{
+"country": "FR",
+"lang": "fr",
+"kind": "general",
+"world": true,
+"name": "Le Monde",
+"home": "https://www.lemonde.fr",
+"feed": "https://www.lemonde.fr/rss/une.xml"
+},
+{
+"country": "FR",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Le Figaro",
+"home": "https://www.lefigaro.fr",
+"feed": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+},
+{
+"country": "FR",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "franceinfo",
+"home": "https://www.francetvinfo.fr",
+"feed": "https://www.francetvinfo.fr/titres.rss"
+},
+{
+"country": "FR",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "Euronews",
+"home": "https://www.euronews.com",
+"feed": "https://www.euronews.com/rss"
+},
+{
+"country": "FR",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "RFI English",
+"home": "https://www.rfi.fr/en",
+"feed": "https://www.rfi.fr/en/rss"
+},
+{
+"country": "FR",
+"lang": "fr",
+"kind": "economy",
+"world": false,
+"name": "Les Echos",
+"home": "https://www.lesechos.fr",
+"feed": "https://services.lesechos.fr/rss/les-echos-economie.xml"
+},
+{
+"country": "FR",
+"lang": "fr",
+"kind": "economy",
+"world": false,
+"name": "La Tribune",
+"home": "https://www.latribune.fr",
+"feed": "https://www.latribune.fr/rss/rubriques/actualite.html"
+},
+{
+"country": "GA",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Gabon Review",
+"home": "https://www.gabonreview.com",
+"feed": "https://www.gabonreview.com/feed/"
+},
+{
+"country": "GA",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Gabon Media Time",
+"home": "https://gabonmediatime.com",
+"feed": "https://gabonmediatime.com/feed/"
+},
+{
+"country": "GB",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "BBC News",
+"home": "https://www.bbc.com/news",
+"feed": "https://feeds.bbci.co.uk/news/world/rss.xml"
+},
+{
+"country": "GB",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "The Guardian",
+"home": "https://www.theguardian.com/world",
+"feed": "https://www.theguardian.com/world/rss"
+},
+{
+"country": "GB",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Sky News",
+"home": "https://news.sky.com",
+"feed": "https://feeds.skynews.com/feeds/rss/world.xml"
+},
+{
+"country": "GB",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Independent",
+"home": "https://www.independent.co.uk",
+"feed": "https://www.independent.co.uk/news/world/rss"
+},
+{
+"country": "GB",
+"lang": "zh",
+"kind": "general",
+"world": true,
+"name": "BBC 中文",
+"home": "https://www.bbc.com/zhongwen/simp",
+"feed": "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml"
+},
+{
+"country": "GB",
+"lang": "en",
+"kind": "economy",
+"world": true,
+"name": "Financial Times",
+"home": "https://www.ft.com",
+"feed": "https://www.ft.com/world?format=rss"
+},
+{
+"country": "GB",
+"lang": "en",
+"kind": "economy",
+"world": true,
+"name": "The Economist",
+"home": "https://www.economist.com",
+"feed": "https://www.economist.com/finance-and-economics/rss.xml"
+},
+{
+"country": "GB",
+"lang": "en",
+"kind": "economy",
+"world": false,
+"name": "BBC Business",
+"home": "https://www.bbc.com/business",
+"feed": "https://feeds.bbci.co.uk/news/business/rss.xml"
+},
+{
+"country": "GD",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "NOW Grenada",
+"home": "https://nowgrenada.com",
+"feed": "https://nowgrenada.com/feed/"
+},
+{
+"country": "GE",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Civil Georgia",
+"home": "https://civil.ge",
+"feed": "https://civil.ge/feed"
+},
+{
+"country": "GH",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "MyJoyOnline",
+"home": "https://www.myjoyonline.com",
+"feed": "https://www.myjoyonline.com/feed/"
+},
+{
+"country": "GH",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Graphic Online",
+"home": "https://www.graphic.com.gh",
+"feed": "https://www.graphic.com.gh/news.feed?type=rss"
+},
+{
+"country": "GL",
+"lang": "da",
+"kind": "general",
+"world": false,
+"name": "KNR",
+"home": "https://knr.gl/da",
+"feed": "https://knr.gl/rss"
+},
+{
+"country": "GM",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Point",
+"home": "https://thepoint.gm",
+"feed": "https://thepoint.gm/posts/rss/xml"
+},
+{
+"country": "GN",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Africaguinee",
+"home": "https://www.africaguinee.com",
+"feed": "https://www.africaguinee.com/feed/"
+},
+{
+"country": "GN",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Mosaiqueguinee",
+"home": "https://mosaiqueguinee.com",
+"feed": "https://mosaiqueguinee.com/feed/"
+},
+{
+"country": "GQ",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "AhoraEG",
+"home": "https://ahoraeg.com",
+"feed": "https://ahoraeg.com/feed/"
+},
+{
+"country": "GQ",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "Real Equatorial Guinea",
+"home": "https://realequatorialguinea.com",
+"feed": "https://realequatorialguinea.com/feed/"
+},
+{
+"country": "GR",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Greek Reporter",
+"home": "https://greekreporter.com",
+"feed": "https://greekreporter.com/feed/"
+},
+{
+"country": "GR",
+"lang": "el",
+"kind": "general",
+"world": false,
+"name": "Η Ναυτεμπορική",
+"home": "https://www.naftemporiki.gr",
+"feed": "https://www.naftemporiki.gr/feed/"
+},
+{
+"country": "GT",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "Prensa Libre",
+"home": "https://www.prensalibre.com",
+"feed": "https://www.prensalibre.com/feed/"
+},
+{
+"country": "GT",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "La Hora",
+"home": "https://lahora.gt",
+"feed": "https://lahora.gt/feed/"
+},
+{
+"country": "GU",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Pacific Island Times",
+"home": "https://www.pacificislandtimes.com",
+"feed": "https://www.pacificislandtimes.com/blog-feed.xml"
+},
+{
+"country": "GW",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "O Democrata",
+"home": "https://www.odemocratagb.com",
+"feed": "https://www.odemocratagb.com/?feed=rss2"
+},
+{
+"country": "GW",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "Rádio Capital FM",
+"home": "https://capitalnews.gw",
+"feed": "https://www.capitalnews.gw/feed.xml"
+},
+{
+"country": "GY",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Guyana Times",
+"home": "https://guyanatimesgy.com",
+"feed": "https://guyanatimesgy.com/feed/"
+},
+{
+"country": "GY",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Demerara Waves",
+"home": "https://demerarawaves.com",
+"feed": "https://demerarawaves.com/feed/"
+},
+{
+"country": "GY",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "DPI Guyana",
+"home": "https://dpi.gov.gy",
+"feed": "https://dpi.gov.gy/feed/"
+},
+{
+"country": "HK",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "South China Morning Post",
+"home": "https://www.scmp.com",
+"feed": "https://www.scmp.com/rss/91/feed"
+},
+{
+"country": "HK",
+"lang": "zh",
+"kind": "general",
+"world": false,
+"name": "明報",
+"home": "https://news.mingpao.com",
+"feed": "https://news.mingpao.com/rss/ins/all.xml"
+},
+{
+"country": "HN",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "Proceso Digital",
+"home": "https://proceso.hn",
+"feed": "https://proceso.hn/feed/"
+},
+{
+"country": "HR",
+"lang": "hr",
+"kind": "general",
+"world": false,
+"name": "Večernji list",
+"home": "https://www.vecernji.hr",
+"feed": "https://www.vecernji.hr/feeds/latest"
+},
+{
+"country": "HR",
+"lang": "hr",
+"kind": "general",
+"world": false,
+"name": "Index",
+"home": "https://www.index.hr",
+"feed": "https://www.index.hr/rss"
+},
+{
+"country": "HT",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Le Nouvelliste",
+"home": "https://lenouvelliste.com",
+"feed": "https://lenouvelliste.com/rss"
+},
+{
+"country": "HT",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Haiti Libre",
+"home": "https://www.haitilibre.com",
+"feed": "https://www.haitilibre.com/rss-flash-en.xml"
+},
+{
+"country": "HU",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Daily News Hungary",
+"home": "https://dailynewshungary.com",
+"feed": "https://dailynewshungary.com/feed/"
+},
+{
+"country": "HU",
+"lang": "hu",
+"kind": "general",
+"world": false,
+"name": "Telex",
+"home": "https://telex.hu",
+"feed": "https://telex.hu/rss"
+},
+{
+"country": "HU",
+"lang": "hu",
+"kind": "general",
+"world": false,
+"name": "HVG",
+"home": "https://hvg.hu",
+"feed": "https://hvg.hu/rss"
+},
+{
+"country": "ID",
+"lang": "id",
+"kind": "general",
+"world": false,
+"name": "CNN Indonesia",
+"home": "https://www.cnnindonesia.com",
+"feed": "https://www.cnnindonesia.com/nasional/rss"
+},
+{
+"country": "ID",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Tempo English",
+"home": "https://en.tempo.co",
+"feed": "https://rss.tempo.co/en/"
+},
+{
+"country": "IE",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "RTÉ",
+"home": "https://www.rte.ie/news/",
+"feed": "https://www.rte.ie/feeds/rss/?index=/news/"
+},
+{
+"country": "IE",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Irish Times",
+"home": "https://www.irishtimes.com",
+"feed": "https://www.irishtimes.com/arc/outboundfeeds/feed-irish-news/?from=0&size=20"
+},
+{
+"country": "IE",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "TheJournal.ie",
+"home": "https://www.thejournal.ie",
+"feed": "https://www.thejournal.ie/feed/"
+},
+{
+"country": "IL",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "The Jerusalem Post",
+"home": "https://www.jpost.com",
+"feed": "https://www.jpost.com/rss/rssfeedsfrontpage.aspx"
+},
+{
+"country": "IL",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Haaretz",
+"home": "https://www.haaretz.com",
+"feed": "https://www.haaretz.com/srv/haaretz-latest-headlines"
+},
+{
+"country": "IN",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "The Times of India",
+"home": "https://timesofindia.indiatimes.com",
+"feed": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+},
+{
+"country": "IN",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "The Hindu",
+"home": "https://www.thehindu.com",
+"feed": "https://www.thehindu.com/news/national/feeder/default.rss"
+},
+{
+"country": "IN",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Indian Express",
+"home": "https://indianexpress.com",
+"feed": "https://indianexpress.com/feed/"
+},
+{
+"country": "IN",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "NDTV",
+"home": "https://www.ndtv.com",
+"feed": "https://feeds.feedburner.com/ndtvnews-top-stories"
+},
+{
+"country": "IN",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Hindustan Times",
+"home": "https://www.hindustantimes.com",
+"feed": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml"
+},
+{
+"country": "IN",
+"lang": "en",
+"kind": "economy",
+"world": false,
+"name": "The Economic Times",
+"home": "https://economictimes.indiatimes.com",
+"feed": "https://economictimes.indiatimes.com/rssfeedstopstories.cms"
+},
+{
+"country": "IQ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Iraqi News",
+"home": "https://www.iraqinews.com",
+"feed": "https://www.iraqinews.com/feed/"
+},
+{
+"country": "IQ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Shafaq News",
+"home": "https://shafaq.com/en",
+"feed": "https://shafaq.com/rss/en"
+},
+{
+"country": "IR",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Tehran Times",
+"home": "https://www.tehrantimes.com",
+"feed": "https://www.tehrantimes.com/rss"
+},
+{
+"country": "IR",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Mehr News",
+"home": "https://en.mehrnews.com",
+"feed": "https://en.mehrnews.com/rss"
+},
+{
+"country": "IS",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Iceland Review",
+"home": "https://www.icelandreview.com",
+"feed": "https://www.icelandreview.com/feed/"
+},
+{
+"country": "IS",
+"lang": "is",
+"kind": "general",
+"world": false,
+"name": "Morgunblaðið",
+"home": "https://www.mbl.is",
+"feed": "https://www.mbl.is/feeds/fp/"
+},
+{
+"country": "IS",
+"lang": "is",
+"kind": "general",
+"world": false,
+"name": "RÚV",
+"home": "https://www.ruv.is",
+"feed": "https://www.ruv.is/rss/frettir"
+},
+{
+"country": "IS",
+"lang": "is",
+"kind": "general",
+"world": false,
+"name": "Vísir",
+"home": "https://www.visir.is",
+"feed": "https://www.visir.is/rss/allt"
+},
+{
+"country": "IT",
+"lang": "it",
+"kind": "general",
+"world": true,
+"name": "ANSA",
+"home": "https://www.ansa.it",
+"feed": "https://www.ansa.it/sito/ansait_rss.xml"
+},
+{
+"country": "IT",
+"lang": "it",
+"kind": "general",
+"world": false,
+"name": "La Repubblica",
+"home": "https://www.repubblica.it",
+"feed": "https://www.repubblica.it/rss/homepage/rss2.0.xml"
+},
+{
+"country": "IT",
+"lang": "it",
+"kind": "general",
+"world": false,
+"name": "Corriere della Sera",
+"home": "https://www.corriere.it",
+"feed": "https://www.corriere.it/feed-hp/homepage.xml"
+},
+{
+"country": "IT",
+"lang": "it",
+"kind": "economy",
+"world": false,
+"name": "Il Sole 24 Ore",
+"home": "https://www.ilsole24ore.com",
+"feed": "https://www.ilsole24ore.com/rss/mondo.xml"
+},
+{
+"country": "JM",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Jamaica Observer",
+"home": "https://www.jamaicaobserver.com",
+"feed": "https://www.jamaicaobserver.com/feed/"
+},
+{
+"country": "JM",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Gleaner",
+"home": "https://jamaica-gleaner.com",
+"feed": "https://jamaica-gleaner.com/feed/rss.xml"
+},
+{
+"country": "JO",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Roya News",
+"home": "https://en.royanews.tv",
+"feed": "https://en.royanews.tv/rss"
+},
+{
+"country": "JP",
+"lang": "ja",
+"kind": "general",
+"world": true,
+"name": "朝日新聞",
+"home": "https://www.asahi.com",
+"feed": "https://www.asahi.com/rss/asahi/newsheadlines.rdf"
+},
+{
+"country": "JP",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "The Japan Times",
+"home": "https://www.japantimes.co.jp",
+"feed": "https://www.japantimes.co.jp/feed/"
+},
+{
+"country": "JP",
+"lang": "ja",
+"kind": "economy",
+"world": false,
+"name": "東洋経済",
+"home": "https://toyokeizai.net",
+"feed": "https://toyokeizai.net/list/feed/rss"
+},
+{
+"country": "KE",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Standard",
+"home": "https://www.standardmedia.co.ke",
+"feed": "https://www.standardmedia.co.ke/rss/headlines.php"
+},
+{
+"country": "KE",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Capital FM",
+"home": "https://www.capitalfm.co.ke/news/",
+"feed": "https://www.capitalfm.co.ke/news/feed/"
+},
+{
+"country": "KG",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "24.kg",
+"home": "https://24.kg/english/",
+"feed": "https://24.kg/rss/"
+},
+{
+"country": "KG",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "AKIpress",
+"home": "https://akipress.com",
+"feed": "https://akipress.com/rss/news.rss"
+},
+{
+"country": "KH",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Phnom Penh Post",
+"home": "https://www.phnompenhpost.com",
+"feed": "https://phnompenhpost.com/feed/"
+},
+{
+"country": "KM",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Comores Infos",
+"home": "https://www.comoresinfos.net",
+"feed": "https://www.comoresinfos.net/feed/"
+},
+{
+"country": "KM",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "HabarizaComores",
+"home": "https://www.habarizacomores.com",
+"feed": "https://www.habarizacomores.com/feeds/posts/default?alt=rss"
+},
+{
+"country": "KN",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "SKN Observer",
+"home": "https://www.thestkittsnevisobserver.com",
+"feed": "https://www.thestkittsnevisobserver.com/feed/"
+},
+{
+"country": "KP",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "NK News",
+"home": "https://www.nknews.org",
+"feed": "https://www.nknews.org/feed/"
+},
+{
+"country": "KR",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "Yonhap",
+"home": "https://en.yna.co.kr",
+"feed": "https://en.yna.co.kr/RSS/news.xml"
+},
+{
+"country": "KR",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Korea Herald",
+"home": "https://www.koreaherald.com",
+"feed": "https://www.koreaherald.com/rss/newsAll"
+},
+{
+"country": "KR",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Korea Times",
+"home": "https://www.koreatimes.co.kr",
+"feed": "https://feed.koreatimes.co.kr/k/allnews.xml"
+},
+{
+"country": "KR",
+"lang": "ko",
+"kind": "general",
+"world": false,
+"name": "조선일보",
+"home": "https://www.chosun.com",
+"feed": "https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml"
+},
+{
+"country": "KR",
+"lang": "ko",
+"kind": "economy",
+"world": false,
+"name": "매일경제",
+"home": "https://www.mk.co.kr",
+"feed": "https://www.mk.co.kr/rss/30000001/"
+},
+{
+"country": "KW",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Arab Times",
+"home": "https://www.arabtimesonline.com",
+"feed": "https://www.arabtimesonline.com/rssFeed/47/"
+},
+{
+"country": "KW",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Times Kuwait",
+"home": "https://timeskuwait.com",
+"feed": "https://timeskuwait.com/feed/"
+},
+{
+"country": "KY",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Cayman Compass",
+"home": "https://www.caymancompass.com",
+"feed": "https://www.caymancompass.com/feed/"
+},
+{
+"country": "KZ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Astana Times",
+"home": "https://astanatimes.com",
+"feed": "https://astanatimes.com/feed/"
+},
+{
+"country": "KZ",
+"lang": "ru",
+"kind": "general",
+"world": false,
+"name": "Tengrinews",
+"home": "https://tengrinews.kz",
+"feed": "https://tengrinews.kz/news.rss"
+},
+{
+"country": "LA",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Laotian Times",
+"home": "https://laotiantimes.com",
+"feed": "https://laotiantimes.com/feed/"
+},
+{
+"country": "LB",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Naharnet",
+"home": "https://www.naharnet.com",
+"feed": "https://www.naharnet.com/tags/lebanon/en/feed.atom"
+},
+{
+"country": "LC",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "St. Lucia Times",
+"home": "https://stluciatimes.com",
+"feed": "https://stluciatimes.com/feed/"
+},
+{
+"country": "LC",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Voice",
+"home": "https://thevoiceslu.com",
+"feed": "https://thevoiceslu.com/feed/"
+},
+{
+"country": "LI",
+"lang": "de",
+"kind": "general",
+"world": false,
+"name": "Landesspiegel",
+"home": "https://landesspiegel.li",
+"feed": "https://landesspiegel.li/feed/"
+},
+{
+"country": "LI",
+"lang": "de",
+"kind": "general",
+"world": false,
+"name": "lie:zeit",
+"home": "https://www.lie-zeit.li",
+"feed": "https://www.lie-zeit.li/feed/"
+},
+{
+"country": "LI",
+"lang": "de",
+"kind": "general",
+"world": false,
+"name": "1 FL TV",
+"home": "https://www.1fl.li",
+"feed": "https://1fl.li/wp/feed/"
+},
+{
+"country": "LK",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Ada Derana",
+"home": "https://www.adaderana.lk",
+"feed": "https://www.adaderana.lk/rss.php"
+},
+{
+"country": "LR",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "FrontPage Africa",
+"home": "https://frontpageafricaonline.com",
+"feed": "https://frontpageafricaonline.com/feed/"
+},
+{
+"country": "LR",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The New Dawn",
+"home": "https://thenewdawnliberia.com",
+"feed": "https://thenewdawnliberia.com/feed/"
+},
+{
+"country": "LS",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Lesotho Times",
+"home": "https://lestimes.com",
+"feed": "https://lestimes.com/?feed=rss2"
+},
+{
+"country": "LS",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Reporter",
+"home": "https://www.thereporter.co.ls",
+"feed": "https://www.thereporter.co.ls/feed/"
+},
+{
+"country": "LT",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "LRT English",
+"home": "https://www.lrt.lt/en",
+"feed": "https://www.lrt.lt/en/news-in-english?rss"
+},
+{
+"country": "LU",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Luxembourg Times",
+"home": "https://www.luxtimes.lu",
+"feed": "https://www.luxtimes.lu/rss"
+},
+{
+"country": "LU",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "L'essentiel",
+"home": "https://www.lessentiel.lu",
+"feed": "https://partner-feeds.lessentiel.lu/rss/lessentiel-fr"
+},
+{
+"country": "LU",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "RTL Today",
+"home": "https://today.rtl.lu",
+"feed": "https://today.rtl.lu/rss/headlines"
+},
+{
+"country": "LV",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "LSM",
+"home": "https://eng.lsm.lv",
+"feed": "https://eng.lsm.lv/rss/"
+},
+{
+"country": "LV",
+"lang": "lv",
+"kind": "general",
+"world": false,
+"name": "Delfi",
+"home": "https://www.delfi.lv",
+"feed": "https://www.delfi.lv/rss/index.xml"
+},
+{
+"country": "LY",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Libya Herald",
+"home": "https://libyaherald.com",
+"feed": "https://libyaherald.com/feed/"
+},
+{
+"country": "LY",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Libya Update",
+"home": "https://libyaupdate.com",
+"feed": "https://libyaupdate.com/feed/"
+},
+{
+"country": "MA",
+"lang": "ar",
+"kind": "general",
+"world": false,
+"name": "هسبريس",
+"home": "https://www.hespress.com",
+"feed": "https://www.hespress.com/feed"
+},
+{
+"country": "MA",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Hespress English",
+"home": "https://en.hespress.com",
+"feed": "https://en.hespress.com/feed"
+},
+{
+"country": "MC",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Monaco Life",
+"home": "https://monacolife.net",
+"feed": "https://monacolife.net/feed/"
+},
+{
+"country": "MC",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Monaco Hebdo",
+"home": "https://monaco-hebdo.com",
+"feed": "https://monaco-hebdo.com/feed/"
+},
+{
+"country": "MD",
+"lang": "ro",
+"kind": "general",
+"world": false,
+"name": "Ziarul de Gardă",
+"home": "https://www.zdg.md",
+"feed": "https://www.zdg.md/feed/"
+},
+{
+"country": "MD",
+"lang": "ro",
+"kind": "general",
+"world": false,
+"name": "Unimedia",
+"home": "https://unimedia.info",
+"feed": "https://unimedia.info/rss/news.xml"
+},
+{
+"country": "ME",
+"lang": "sr",
+"kind": "general",
+"world": false,
+"name": "Vijesti",
+"home": "https://www.vijesti.me",
+"feed": "https://www.vijesti.me/rss"
+},
+{
+"country": "MG",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "L'Express de Madagascar",
+"home": "https://www.lexpress.mg",
+"feed": "https://www.lexpress.mg/feeds/posts/default?alt=rss"
+},
+{
+"country": "MG",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Madagascar Tribune",
+"home": "https://www.madagascar-tribune.com",
+"feed": "https://www.madagascar-tribune.com/spip.php?page=backend"
+},
+{
+"country": "MH",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Marshall Islands Journal",
+"home": "https://marshallislandsjournal.com",
+"feed": "https://marshallislandsjournal.com/feed/"
+},
+{
+"country": "MK",
+"lang": "mk",
+"kind": "general",
+"world": false,
+"name": "МИА",
+"home": "https://mia.mk",
+"feed": "https://mia.mk/feed"
+},
+{
+"country": "MK",
+"lang": "mk",
+"kind": "general",
+"world": false,
+"name": "Слободен печат",
+"home": "https://www.slobodenpecat.mk",
+"feed": "https://www.slobodenpecat.mk/feed/"
+},
+{
+"country": "ML",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Studio Tamani",
+"home": "https://www.studiotamani.org",
+"feed": "https://www.studiotamani.org/feed"
+},
+{
+"country": "ML",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Journal du Mali",
+"home": "https://www.journaldumali.com",
+"feed": "https://www.journaldumali.com/feed/"
+},
+{
+"country": "MM",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Irrawaddy",
+"home": "https://www.irrawaddy.com",
+"feed": "https://www.irrawaddy.com/feed"
+},
+{
+"country": "MN",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "MONTSAME",
+"home": "https://montsame.mn/en/",
+"feed": "https://montsame.mn/en/rss.xml"
+},
+{
+"country": "MN",
+"lang": "mn",
+"kind": "general",
+"world": false,
+"name": "iKon",
+"home": "https://ikon.mn",
+"feed": "https://ikon.mn/rss"
+},
+{
+"country": "MO",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "Hoje Macau",
+"home": "https://hojemacau.com.mo",
+"feed": "https://hojemacau.com.mo/feed/"
+},
+{
+"country": "MO",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "Ponto Final",
+"home": "https://pontofinal-macau.com",
+"feed": "https://pontofinal-macau.com/feed/"
+},
+{
+"country": "MO",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Inside Asian Gaming",
+"home": "https://asgam.com",
+"feed": "https://asgam.com/feed/"
+},
+{
+"country": "MR",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Al-Akhbar",
+"home": "https://alakhbar.info",
+"feed": "https://www.alakhbar.info/latest/rss/"
+},
+{
+"country": "MR",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Sahara Médias",
+"home": "https://fr.saharamedias.net",
+"feed": "https://fr.saharamedias.net/feed/"
+},
+{
+"country": "MT",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Times of Malta",
+"home": "https://timesofmalta.com",
+"feed": "https://timesofmalta.com/rss"
+},
+{
+"country": "MU",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Defimedia",
+"home": "https://defimedia.info",
+"feed": "https://defimedia.info/rss.xml"
+},
+{
+"country": "MU",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Le Mauricien",
+"home": "https://www.lemauricien.com",
+"feed": "https://www.lemauricien.com/feed/"
+},
+{
+"country": "MV",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Maldives Independent",
+"home": "https://maldivesindependent.com",
+"feed": "https://maldivesindependent.com/api/rss"
+},
+{
+"country": "MW",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Nyasa Times",
+"home": "https://www.nyasatimes.com",
+"feed": "https://www.nyasatimes.com/feed/"
+},
+{
+"country": "MW",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Malawi 24",
+"home": "https://malawi24.com",
+"feed": "https://malawi24.com/feed/"
+},
+{
+"country": "MX",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "El Universal",
+"home": "https://www.eluniversal.com.mx",
+"feed": "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml"
+},
+{
+"country": "MX",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "La Jornada",
+"home": "https://www.jornada.com.mx",
+"feed": "https://www.jornada.com.mx/rss/edicion.xml"
+},
+{
+"country": "MX",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Mexico News Daily",
+"home": "https://mexiconewsdaily.com",
+"feed": "https://mexiconewsdaily.com/feed/"
+},
+{
+"country": "MX",
+"lang": "es",
+"kind": "economy",
+"world": false,
+"name": "El Financiero",
+"home": "https://www.elfinanciero.com.mx",
+"feed": "https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml"
+},
+{
+"country": "MY",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Malay Mail",
+"home": "https://www.malaymail.com",
+"feed": "https://www.malaymail.com/feed/rss/malaysia"
+},
+{
+"country": "MY",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Free Malaysia Today",
+"home": "https://www.freemalaysiatoday.com",
+"feed": "https://www.freemalaysiatoday.com/feed/"
+},
+{
+"country": "MZ",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "O País",
+"home": "https://opais.co.mz",
+"feed": "https://opais.co.mz/feed/"
+},
+{
+"country": "MZ",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "Carta de Moçambique",
+"home": "https://cartamz.com",
+"feed": "https://cartamz.com/feed/"
+},
+{
+"country": "MZ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Club of Mozambique",
+"home": "https://clubofmozambique.com",
+"feed": "https://clubofmozambique.com/feed/"
+},
+{
+"country": "NA",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Namibian",
+"home": "https://www.namibian.com.na",
+"feed": "https://www.namibian.com.na/feed/"
+},
+{
+"country": "NA",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "New Era",
+"home": "https://neweralive.na",
+"feed": "https://neweralive.na/feed/"
+},
+{
+"country": "NA",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Namibia Economist",
+"home": "https://economist.com.na",
+"feed": "https://economist.com.na/feed/"
+},
+{
+"country": "NC",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Demain en Nouvelle-Calédonie",
+"home": "https://www.dnc.nc",
+"feed": "https://www.dnc.nc/feed/"
+},
+{
+"country": "NE",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Studio Kalangou",
+"home": "https://www.studiokalangou.org",
+"feed": "https://www.studiokalangou.org/feed"
+},
+{
+"country": "NE",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Aïr Info",
+"home": "https://airinfoagadez.com",
+"feed": "https://airinfoagadez.com/feed/"
+},
+{
+"country": "NG",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Punch",
+"home": "https://punchng.com",
+"feed": "https://rss.punchng.com/v1/category/latest_news"
+},
+{
+"country": "NG",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Premium Times",
+"home": "https://www.premiumtimesng.com",
+"feed": "https://www.premiumtimesng.com/feed"
+},
+{
+"country": "NG",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Vanguard",
+"home": "https://www.vanguardngr.com",
+"feed": "https://www.vanguardngr.com/feed/"
+},
+{
+"country": "NG",
+"lang": "en",
+"kind": "economy",
+"world": false,
+"name": "BusinessDay",
+"home": "https://businessday.ng",
+"feed": "https://businessday.ng/feed/"
+},
+{
+"country": "NI",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "Confidencial",
+"home": "https://confidencial.digital",
+"feed": "https://confidencial.digital/feed/"
+},
+{
+"country": "NL",
+"lang": "nl",
+"kind": "general",
+"world": false,
+"name": "NOS",
+"home": "https://nos.nl",
+"feed": "https://feeds.nos.nl/nosnieuwsalgemeen"
+},
+{
+"country": "NL",
+"lang": "nl",
+"kind": "general",
+"world": false,
+"name": "NU.nl",
+"home": "https://www.nu.nl",
+"feed": "https://www.nu.nl/rss/Algemeen"
+},
+{
+"country": "NL",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "DutchNews",
+"home": "https://www.dutchnews.nl",
+"feed": "https://www.dutchnews.nl/feed/"
+},
+{
+"country": "NO",
+"lang": "no",
+"kind": "general",
+"world": false,
+"name": "NRK",
+"home": "https://www.nrk.no",
+"feed": "https://www.nrk.no/toppsaker.rss"
+},
+{
+"country": "NO",
+"lang": "no",
+"kind": "general",
+"world": false,
+"name": "VG",
+"home": "https://www.vg.no",
+"feed": "https://www.vg.no/rss/feed/"
+},
+{
+"country": "NO",
+"lang": "no",
+"kind": "general",
+"world": false,
+"name": "Aftenposten",
+"home": "https://www.aftenposten.no",
+"feed": "https://www.aftenposten.no/rss"
+},
+{
+"country": "NP",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Online Khabar",
+"home": "https://english.onlinekhabar.com",
+"feed": "https://english.onlinekhabar.com/feed"
+},
+{
+"country": "NZ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "RNZ",
+"home": "https://www.rnz.co.nz",
+"feed": "https://www.rnz.co.nz/rss/national.xml"
+},
+{
+"country": "NZ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The New Zealand Herald",
+"home": "https://www.nzherald.co.nz",
+"feed": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/curated/78/?outputType=xml"
+},
+{
+"country": "NZ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Stuff",
+"home": "https://www.stuff.co.nz",
+"feed": "https://www.stuff.co.nz/rss"
+},
+{
+"country": "OM",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Arabian Stories",
+"home": "https://www.thearabianstories.com",
+"feed": "https://www.thearabianstories.com/feed/"
+},
+{
+"country": "OM",
+"lang": "ar",
+"kind": "general",
+"world": false,
+"name": "الرؤية",
+"home": "https://alroya.om",
+"feed": "https://alroya.om/rss/category/all"
+},
+{
+"country": "PA",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Newsroom Panama",
+"home": "https://newsroompanama.com",
+"feed": "https://newsroompanama.com/feed/"
+},
+{
+"country": "PE",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "El Comercio",
+"home": "https://elcomercio.pe",
+"feed": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
+},
+{
+"country": "PE",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "Andina",
+"home": "https://andina.pe",
+"feed": "https://andina.pe/agencia/rss.aspx"
+},
+{
+"country": "PE",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "RPP",
+"home": "https://rpp.pe",
+"feed": "https://rpp.pe/rss"
+},
+{
+"country": "PE",
+"lang": "es",
+"kind": "economy",
+"world": false,
+"name": "Gestión",
+"home": "https://gestion.pe",
+"feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml"
+},
+{
+"country": "PF",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Tahiti Infos",
+"home": "https://www.tahiti-infos.com",
+"feed": "https://www.tahiti-infos.com/xml/syndication.rss"
+},
+{
+"country": "PG",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Post-Courier",
+"home": "https://www.postcourier.com.pg",
+"feed": "https://www.postcourier.com.pg/feed/"
+},
+{
+"country": "PH",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Inquirer",
+"home": "https://www.inquirer.net",
+"feed": "https://www.inquirer.net/fullfeed"
+},
+{
+"country": "PH",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Rappler",
+"home": "https://www.rappler.com",
+"feed": "https://www.rappler.com/feed/"
+},
+{
+"country": "PH",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "GMA News",
+"home": "https://www.gmanetwork.com/news/",
+"feed": "https://data.gmanetwork.com/gno/rss/news/feed.xml"
+},
+{
+"country": "PK",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Dawn",
+"home": "https://www.dawn.com",
+"feed": "https://www.dawn.com/feeds/home"
+},
+{
+"country": "PK",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Express Tribune",
+"home": "https://tribune.com.pk",
+"feed": "https://tribune.com.pk/feed/home"
+},
+{
+"country": "PK",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Geo News",
+"home": "https://www.geo.tv",
+"feed": "https://www.geo.tv/rss/1/1"
+},
+{
+"country": "PL",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Notes from Poland",
+"home": "https://notesfrompoland.com",
+"feed": "https://notesfrompoland.com/feed/"
+},
+{
+"country": "PL",
+"lang": "pl",
+"kind": "general",
+"world": false,
+"name": "RMF24",
+"home": "https://www.rmf24.pl",
+"feed": "https://www.rmf24.pl/fakty/feed"
+},
+{
+"country": "PL",
+"lang": "pl",
+"kind": "general",
+"world": false,
+"name": "Rzeczpospolita",
+"home": "https://www.rp.pl",
+"feed": "https://www.rp.pl/rss_main"
+},
+{
+"country": "PL",
+"lang": "pl",
+"kind": "general",
+"world": false,
+"name": "TVN24",
+"home": "https://tvn24.pl",
+"feed": "https://tvn24.pl/najnowsze.xml"
+},
+{
+"country": "PR",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "El Nuevo Día",
+"home": "https://www.elnuevodia.com",
+"feed": "https://www.elnuevodia.com/arc/outboundfeeds/rss/?outputType=xml"
+},
+{
+"country": "PS",
+"lang": "ar",
+"kind": "general",
+"world": false,
+"name": "شبكة قدس",
+"home": "https://qudsn.co",
+"feed": "https://qudsn.co/feed"
+},
+{
+"country": "PS",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Electronic Intifada",
+"home": "https://electronicintifada.net",
+"feed": "https://electronicintifada.net/rss.xml"
+},
+{
+"country": "PS",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Days of Palestine",
+"home": "https://daysofpalestine.ps",
+"feed": "https://daysofpalestine.ps/feed/"
+},
+{
+"country": "PT",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "Público",
+"home": "https://www.publico.pt",
+"feed": "https://feeds.feedburner.com/PublicoRSS"
+},
+{
+"country": "PT",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "RTP Notícias",
+"home": "https://www.rtp.pt/noticias/",
+"feed": "https://www.rtp.pt/noticias/rss"
+},
+{
+"country": "PT",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "Observador",
+"home": "https://observador.pt",
+"feed": "https://observador.pt/feed/"
+},
+{
+"country": "PY",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "ABC Color",
+"home": "https://www.abc.com.py",
+"feed": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml"
+},
+{
+"country": "PY",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "La Nación",
+"home": "https://www.lanacion.com.py",
+"feed": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml"
+},
+{
+"country": "QA",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "Al Jazeera",
+"home": "https://www.aljazeera.com",
+"feed": "https://www.aljazeera.com/xml/rss/all.xml"
+},
+{
+"country": "QA",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Gulf Times",
+"home": "https://www.gulf-times.com",
+"feed": "https://www.gulf-times.com/rssFeed/0"
+},
+{
+"country": "QA",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Doha News",
+"home": "https://dohanews.co",
+"feed": "https://dohanews.co/feed/"
+},
+{
+"country": "RE",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Clicanoo",
+"home": "https://www.clicanoo.re",
+"feed": "https://www.clicanoo.re/rss"
+},
+{
+"country": "RE",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Imaz Press",
+"home": "https://imazpress.com",
+"feed": "https://imazpress.com/feed"
+},
+{
+"country": "RO",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Romania Insider",
+"home": "https://www.romania-insider.com",
+"feed": "https://www.romania-insider.com/feed"
+},
+{
+"country": "RO",
+"lang": "ro",
+"kind": "general",
+"world": false,
+"name": "Digi24",
+"home": "https://www.digi24.ro",
+"feed": "https://www.digi24.ro/rss"
+},
+{
+"country": "RO",
+"lang": "ro",
+"kind": "general",
+"world": false,
+"name": "HotNews",
+"home": "https://hotnews.ro",
+"feed": "https://hotnews.ro/feed"
+},
+{
+"country": "RS",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "N1 Serbia",
+"home": "https://n1info.rs/english/",
+"feed": "https://n1info.rs/feed/"
+},
+{
+"country": "RS",
+"lang": "sr",
+"kind": "general",
+"world": false,
+"name": "B92",
+"home": "https://www.b92.net",
+"feed": "https://www.b92.net/rss/b92/info"
+},
+{
+"country": "RS",
+"lang": "sr",
+"kind": "general",
+"world": false,
+"name": "Politika",
+"home": "https://www.politika.rs",
+"feed": "https://www.politika.rs/rss/"
+},
+{
+"country": "RU",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "TASS",
+"home": "https://tass.com",
+"feed": "https://tass.com/rss/v2.xml"
+},
+{
+"country": "RU",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Moscow Times",
+"home": "https://www.themoscowtimes.com",
+"feed": "https://www.themoscowtimes.com/rss/news"
+},
+{
+"country": "RU",
+"lang": "ru",
+"kind": "general",
+"world": false,
+"name": "Коммерсантъ",
+"home": "https://www.kommersant.ru",
+"feed": "https://www.kommersant.ru/RSS/news.xml"
+},
+{
+"country": "RU",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Meduza",
+"home": "https://meduza.io/en",
+"feed": "https://meduza.io/rss/en/all"
+},
+{
+"country": "RU",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "RT",
+"home": "https://www.rt.com",
+"feed": "https://www.rt.com/rss/news/"
+},
+{
+"country": "RU",
+"lang": "ru",
+"kind": "general",
+"world": false,
+"name": "Интерфакс",
+"home": "https://www.interfax.ru",
+"feed": "https://www.interfax.ru/rss.asp"
+},
+{
+"country": "RU",
+"lang": "ru",
+"kind": "economy",
+"world": false,
+"name": "Ведомости",
+"home": "https://www.vedomosti.ru",
+"feed": "https://www.vedomosti.ru/rss/news"
+},
+{
+"country": "RW",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "KT Press",
+"home": "https://www.ktpress.rw",
+"feed": "https://www.ktpress.rw/feed/"
+},
+{
+"country": "SA",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Saudi Gazette",
+"home": "https://saudigazette.com.sa",
+"feed": "https://saudigazette.com.sa/rssFeed/74"
+},
+{
+"country": "SB",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Solomon Star",
+"home": "https://www.solomonstarnews.com",
+"feed": "https://www.solomonstarnews.com/feed/index.xml"
+},
+{
+"country": "SB",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Solomon Times",
+"home": "https://www.solomontimes.com",
+"feed": "https://www.solomontimes.com/rss/latest-news.xml"
+},
+{
+"country": "SB",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Tavuli News",
+"home": "https://tavulinews.com.sb",
+"feed": "https://tavulinews.com.sb/feed/"
+},
+{
+"country": "SC",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Seychelles Broadcasting Corporation",
+"home": "https://www.sbc.sc",
+"feed": "https://www.sbc.sc/feed/"
+},
+{
+"country": "SD",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Radio Dabanga",
+"home": "https://www.dabangasudan.org/en",
+"feed": "https://www.dabangasudan.org/en/feed"
+},
+{
+"country": "SE",
+"lang": "sv",
+"kind": "general",
+"world": false,
+"name": "SVT Nyheter",
+"home": "https://www.svt.se",
+"feed": "https://www.svt.se/nyheter/rss.xml"
+},
+{
+"country": "SE",
+"lang": "sv",
+"kind": "general",
+"world": false,
+"name": "Dagens Nyheter",
+"home": "https://www.dn.se",
+"feed": "https://www.dn.se/rss/"
+},
+{
+"country": "SE",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Local Sweden",
+"home": "https://www.thelocal.se",
+"feed": "https://feeds.thelocal.com/rss/se"
+},
+{
+"country": "SG",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "CNA",
+"home": "https://www.channelnewsasia.com",
+"feed": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml"
+},
+{
+"country": "SG",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "The Straits Times",
+"home": "https://www.straitstimes.com",
+"feed": "https://www.straitstimes.com/news/world/rss.xml"
+},
+{
+"country": "SG",
+"lang": "en",
+"kind": "economy",
+"world": false,
+"name": "The Business Times",
+"home": "https://www.businesstimes.com.sg",
+"feed": "https://www.businesstimes.com.sg/rss/top-stories"
+},
+{
+"country": "SI",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "STA",
+"home": "https://english.sta.si",
+"feed": "https://english.sta.si/rss-0"
+},
+{
+"country": "SI",
+"lang": "sl",
+"kind": "general",
+"world": false,
+"name": "RTV SLO",
+"home": "https://www.rtvslo.si",
+"feed": "https://img.rtvslo.si/feeds/00.xml"
+},
+{
+"country": "SI",
+"lang": "sl",
+"kind": "general",
+"world": false,
+"name": "Delo",
+"home": "https://www.delo.si",
+"feed": "https://www.delo.si/rss"
+},
+{
+"country": "SK",
+"lang": "sk",
+"kind": "general",
+"world": false,
+"name": "SME",
+"home": "https://www.sme.sk",
+"feed": "https://www.sme.sk/rss-title"
+},
+{
+"country": "SK",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Slovak Spectator",
+"home": "https://spectator.sme.sk",
+"feed": "https://spectator.sme.sk/rss-title"
+},
+{
+"country": "SK",
+"lang": "sk",
+"kind": "general",
+"world": false,
+"name": "Aktuality",
+"home": "https://www.aktuality.sk",
+"feed": "https://www.aktuality.sk/rss/"
+},
+{
+"country": "SL",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Sierraloaded",
+"home": "https://sierraloaded.sl",
+"feed": "https://sierraloaded.sl/feed/"
+},
+{
+"country": "SL",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Sierra Leone Telegraph",
+"home": "https://www.thesierraleonetelegraph.com",
+"feed": "https://www.thesierraleonetelegraph.com/feed/"
+},
+{
+"country": "SM",
+"lang": "it",
+"kind": "general",
+"world": false,
+"name": "San Marino RTV",
+"home": "https://www.sanmarinortv.sm",
+"feed": "https://www.sanmarinortv.sm/rss.xml"
+},
+{
+"country": "SM",
+"lang": "it",
+"kind": "general",
+"world": false,
+"name": "Libertas",
+"home": "https://www.libertas.sm",
+"feed": "https://www.libertas.sm/feed/"
+},
+{
+"country": "SN",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Seneweb",
+"home": "https://www.seneweb.com",
+"feed": "https://www.seneweb.com/feed"
+},
+{
+"country": "SN",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Agence de Presse Sénégalaise",
+"home": "https://aps.sn",
+"feed": "https://aps.sn/feed/"
+},
+{
+"country": "SN",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Dakaractu",
+"home": "https://www.dakaractu.com",
+"feed": "https://www.dakaractu.com/xml/syndication.rss"
+},
+{
+"country": "SO",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Garowe Online",
+"home": "https://www.garoweonline.com/en",
+"feed": "https://www.garoweonline.com/en/rss"
+},
+{
+"country": "SR",
+"lang": "nl",
+"kind": "general",
+"world": false,
+"name": "De Ware Tijd",
+"home": "https://dwtonline.com",
+"feed": "https://dwtonline.com/feed/"
+},
+{
+"country": "SR",
+"lang": "nl",
+"kind": "general",
+"world": false,
+"name": "Starnieuws",
+"home": "https://www.starnieuws.com",
+"feed": "https://www.starnieuws.com/rss/starnieuws.rss"
+},
+{
+"country": "SR",
+"lang": "nl",
+"kind": "general",
+"world": false,
+"name": "Waterkant",
+"home": "https://www.waterkant.net",
+"feed": "https://www.waterkant.net/feed/"
+},
+{
+"country": "SS",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Radio Tamazuj",
+"home": "https://www.radiotamazuj.org/en",
+"feed": "https://www.radiotamazuj.org/en/rss"
+},
+{
+"country": "SS",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Eye Radio",
+"home": "https://www.eyeradio.org",
+"feed": "https://www.eyeradio.org/feed/"
+},
+{
+"country": "SS",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Sudans Post",
+"home": "https://www.sudanspost.com",
+"feed": "https://www.sudanspost.com/feed/"
+},
+{
+"country": "ST",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "Téla Nón",
+"home": "https://www.telanon.info",
+"feed": "https://www.telanon.info/feed/"
+},
+{
+"country": "ST",
+"lang": "pt",
+"kind": "general",
+"world": false,
+"name": "STP-Press",
+"home": "https://www.stp-press.st",
+"feed": "https://www.stp-press.st/feed/"
+},
+{
+"country": "SV",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "Diario El Salvador",
+"home": "https://diarioelsalvador.com",
+"feed": "https://diarioelsalvador.com/rss.xml"
+},
+{
+"country": "SV",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "El Diario de Hoy",
+"home": "https://www.elsalvador.com",
+"feed": "https://www.elsalvador.com/rss.xml"
+},
+{
+"country": "SY",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Enab Baladi",
+"home": "https://english.enabbaladi.net",
+"feed": "https://english.enabbaladi.net/feed/"
+},
+{
+"country": "SZ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Eswatini Observer",
+"home": "https://eswatiniobserver.com",
+"feed": "https://eswatiniobserver.com/feed/"
+},
+{
+"country": "SZ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Independent News Eswatini",
+"home": "https://independentnews.co.sz",
+"feed": "https://www.independentnews.co.sz/feed.xml"
+},
+{
+"country": "TD",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Tchadinfos",
+"home": "https://tchadinfos.com",
+"feed": "https://tchadinfos.com/feed/"
+},
+{
+"country": "TD",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Le N'Djam Post",
+"home": "https://lendjampost.com",
+"feed": "https://lendjampost.com/feed/"
+},
+{
+"country": "TG",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "iciLome",
+"home": "https://icilome.com",
+"feed": "https://icilome.com/feed/"
+},
+{
+"country": "TH",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Bangkok Post",
+"home": "https://www.bangkokpost.com",
+"feed": "https://www.bangkokpost.com/rss/data/topstories.xml"
+},
+{
+"country": "TH",
+"lang": "th",
+"kind": "general",
+"world": false,
+"name": "Thairath",
+"home": "https://www.thairath.co.th",
+"feed": "https://www.thairath.co.th/rss/news"
+},
+{
+"country": "TJ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Asia-Plus",
+"home": "https://asiaplustj.info/en",
+"feed": "https://asiaplustj.info/en/rss"
+},
+{
+"country": "TJ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Avesta",
+"home": "https://avesta.tj",
+"feed": "https://avesta.tj/feed/"
+},
+{
+"country": "TL",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Tatoli",
+"home": "https://en.tatoli.tl",
+"feed": "https://en.tatoli.tl/feed/"
+},
+{
+"country": "TM",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "News Central Asia",
+"home": "https://www.newscentralasia.net",
+"feed": "https://www.newscentralasia.net/feed/"
+},
+{
+"country": "TM",
+"lang": "ru",
+"kind": "general",
+"world": false,
+"name": "Хроника Туркменистана",
+"home": "https://www.hronikatm.com",
+"feed": "https://www.hronikatm.com/feed/"
+},
+{
+"country": "TN",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Kapitalis",
+"home": "https://kapitalis.com/tunisie",
+"feed": "https://kapitalis.com/tunisie/feed/"
+},
+{
+"country": "TN",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "La Presse de Tunisie",
+"home": "https://lapresse.tn",
+"feed": "https://lapresse.tn/feed/"
+},
+{
+"country": "TN",
+"lang": "fr",
+"kind": "general",
+"world": false,
+"name": "Business News",
+"home": "https://www.businessnews.com.tn",
+"feed": "https://businessnews.com.tn/feed/"
+},
+{
+"country": "TO",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Matangi Tonga",
+"home": "https://matangitonga.to",
+"feed": "https://matangitonga.to/rss.xml"
+},
+{
+"country": "TO",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Kaniva Tonga",
+"home": "https://www.kanivatonga.co.nz",
+"feed": "https://www.kanivatonga.co.nz/feed/"
+},
+{
+"country": "TR",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "Anadolu Agency",
+"home": "https://www.aa.com.tr/en",
+"feed": "https://www.aa.com.tr/en/rss/default?cat=guncel"
+},
+{
+"country": "TR",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Daily Sabah",
+"home": "https://www.dailysabah.com",
+"feed": "https://www.dailysabah.com/rssFeed/home-page"
+},
+{
+"country": "TT",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "CNC3",
+"home": "https://www.cnc3.co.tt",
+"feed": "https://www.cnc3.co.tt/feed/"
+},
+{
+"country": "TT",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "TTT News",
+"home": "https://www.ttt.live",
+"feed": "https://www.ttt.live/feed/"
+},
+{
+"country": "TW",
+"lang": "zh",
+"kind": "general",
+"world": false,
+"name": "中央社",
+"home": "https://www.cna.com.tw",
+"feed": "https://feeds.feedburner.com/rsscna/politics"
+},
+{
+"country": "TW",
+"lang": "zh",
+"kind": "general",
+"world": false,
+"name": "自由時報",
+"home": "https://news.ltn.com.tw",
+"feed": "https://news.ltn.com.tw/rss/all.xml"
+},
+{
+"country": "TW",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Taipei Times",
+"home": "https://www.taipeitimes.com",
+"feed": "https://www.taipeitimes.com/xml/index.rss"
+},
+{
+"country": "TZ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Citizen",
+"home": "https://www.thecitizen.co.tz",
+"feed": "https://www.thecitizen.co.tz/tanzania/rss.xml"
+},
+{
+"country": "TZ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Chanzo",
+"home": "https://thechanzo.com",
+"feed": "https://thechanzo.com/feed/"
+},
+{
+"country": "UA",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Ukrinform",
+"home": "https://www.ukrinform.net",
+"feed": "https://www.ukrinform.net/rss/block-lastnews"
+},
+{
+"country": "UA",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Kyiv Independent",
+"home": "https://kyivindependent.com",
+"feed": "https://kyivindependent.com/news-archive/rss/"
+},
+{
+"country": "UG",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Nile Post",
+"home": "https://nilepost.co.ug",
+"feed": "https://nilepost.co.ug/feed/"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "The New York Times",
+"home": "https://www.nytimes.com",
+"feed": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "The Washington Post",
+"home": "https://www.washingtonpost.com",
+"feed": "https://feeds.washingtonpost.com/rss/world"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "NPR",
+"home": "https://www.npr.org",
+"feed": "https://feeds.npr.org/1004/rss.xml"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "CBS News",
+"home": "https://www.cbsnews.com",
+"feed": "https://www.cbsnews.com/latest/rss/world"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "ABC News",
+"home": "https://abcnews.go.com",
+"feed": "https://abcnews.go.com/abcnews/internationalheadlines"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "NBC News",
+"home": "https://www.nbcnews.com",
+"feed": "https://feeds.nbcnews.com/nbcnews/public/world"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "Fox News",
+"home": "https://www.foxnews.com",
+"feed": "https://moxie.foxnews.com/google-publisher/world.xml"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "PBS NewsHour",
+"home": "https://www.pbs.org/newshour",
+"feed": "https://www.pbs.org/newshour/feeds/rss/headlines"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Los Angeles Times",
+"home": "https://www.latimes.com",
+"feed": "https://www.latimes.com/world-nation/rss2.0.xml"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Hill",
+"home": "https://thehill.com",
+"feed": "https://thehill.com/feed/"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Politico",
+"home": "https://www.politico.com",
+"feed": "https://rss.politico.com/politics-news.xml"
+},
+{
+"country": "US",
+"lang": "zh",
+"kind": "general",
+"world": true,
+"name": "纽约时报中文网",
+"home": "https://cn.nytimes.com",
+"feed": "https://cn.nytimes.com/rss/"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "economy",
+"world": true,
+"name": "The Wall Street Journal",
+"home": "https://www.wsj.com",
+"feed": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "economy",
+"world": true,
+"name": "CNBC",
+"home": "https://www.cnbc.com",
+"feed": "https://www.cnbc.com/id/100727362/device/rss/rss.html"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "economy",
+"world": true,
+"name": "Bloomberg",
+"home": "https://www.bloomberg.com",
+"feed": "https://feeds.bloomberg.com/markets/news.rss"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "economy",
+"world": false,
+"name": "MarketWatch",
+"home": "https://www.marketwatch.com",
+"feed": "https://feeds.content.dowjones.io/public/rss/mw_topstories"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "economy",
+"world": false,
+"name": "Forbes",
+"home": "https://www.forbes.com",
+"feed": "https://www.forbes.com/business/feed/"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "economy",
+"world": false,
+"name": "Fortune",
+"home": "https://fortune.com",
+"feed": "https://fortune.com/feed/"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "economy",
+"world": false,
+"name": "Business Insider",
+"home": "https://www.businessinsider.com",
+"feed": "https://feeds.businessinsider.com/custom/all"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "economy",
+"world": false,
+"name": "Yahoo Finance",
+"home": "https://finance.yahoo.com",
+"feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=%5EGSPC&region=US&lang=en-US"
+},
+{
+"country": "US",
+"lang": "en",
+"kind": "economy",
+"world": false,
+"name": "Investing.com",
+"home": "https://www.investing.com",
+"feed": "https://www.investing.com/rss/news.rss"
+},
+{
+"country": "UY",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "MercoPress",
+"home": "https://en.mercopress.com",
+"feed": "https://en.mercopress.com/rss/"
+},
+{
+"country": "UZ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Gazeta.uz",
+"home": "https://www.gazeta.uz/en/",
+"feed": "https://www.gazeta.uz/en/rss/"
+},
+{
+"country": "UZ",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Kun.uz",
+"home": "https://kun.uz/en",
+"feed": "https://kun.uz/en/news/rss"
+},
+{
+"country": "VA",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Vatican News",
+"home": "https://www.vaticannews.va",
+"feed": "https://www.vaticannews.va/en.rss.xml"
+},
+{
+"country": "VC",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "iWitness News",
+"home": "https://www.iwnsvg.com",
+"feed": "https://www.iwnsvg.com/feed/"
+},
+{
+"country": "VE",
+"lang": "es",
+"kind": "general",
+"world": false,
+"name": "El Nacional",
+"home": "https://www.elnacional.com",
+"feed": "https://www.elnacional.com/feed/"
+},
+{
+"country": "VN",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "VnExpress International",
+"home": "https://e.vnexpress.net",
+"feed": "https://e.vnexpress.net/rss/news.rss"
+},
+{
+"country": "VN",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "VietnamPlus",
+"home": "https://en.vietnamplus.vn",
+"feed": "https://en.vietnamplus.vn/rss/home.rss"
+},
+{
+"country": "WS",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Talamua",
+"home": "https://talamua.com",
+"feed": "https://talamua.com/?feed=rss2"
+},
+{
+"country": "WS",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Talanei",
+"home": "https://www.talanei.com",
+"feed": "https://www.talanei.com/feed/"
+},
+{
+"country": "XK",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Prishtina Insight",
+"home": "https://prishtinainsight.com",
+"feed": "https://prishtinainsight.com/feed/"
+},
+{
+"country": "XK",
+"lang": "sq",
+"kind": "general",
+"world": false,
+"name": "Telegrafi",
+"home": "https://telegrafi.com",
+"feed": "https://telegrafi.com/feed/"
+},
+{
+"country": "YE",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Yemen Online",
+"home": "https://www.yemenonline.info",
+"feed": "https://www.yemenonline.info/feed/"
+},
+{
+"country": "YE",
+"lang": "ar",
+"kind": "general",
+"world": false,
+"name": "المشهد اليمني",
+"home": "https://www.almashhad-alyemeni.com",
+"feed": "https://www.almashhad.news/feed"
+},
+{
+"country": "YE",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Yemen Monitor",
+"home": "https://www.yemenmonitor.com/en",
+"feed": "https://www.yemenmonitor.com/en/feed"
+},
+{
+"country": "ZA",
+"lang": "en",
+"kind": "general",
+"world": true,
+"name": "News24",
+"home": "https://www.news24.com",
+"feed": "https://www.news24.com/feed/"
+},
+{
+"country": "ZA",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Daily Maverick",
+"home": "https://www.dailymaverick.co.za",
+"feed": "https://www.dailymaverick.co.za/dmrss/"
+},
+{
+"country": "ZA",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Mail & Guardian",
+"home": "https://mg.co.za",
+"feed": "https://mg.co.za/atom/"
+},
+{
+"country": "ZA",
+"lang": "en",
+"kind": "economy",
+"world": false,
+"name": "Moneyweb",
+"home": "https://www.moneyweb.co.za",
+"feed": "https://www.moneyweb.co.za/feed/"
+},
+{
+"country": "ZM",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Lusaka Times",
+"home": "https://www.lusakatimes.com",
+"feed": "https://www.lusakatimes.com/feed/"
+},
+{
+"country": "ZM",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "News Diggers",
+"home": "https://diggers.news",
+"feed": "https://diggers.news/feed/"
+},
+{
+"country": "ZM",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "Zambian Observer",
+"home": "https://zambianobserver.com",
+"feed": "https://zambianobserver.com/feed/"
+},
+{
+"country": "ZW",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "The Herald",
+"home": "https://www.heraldonline.co.zw",
+"feed": "https://www.heraldonline.co.zw/feed/"
+},
+{
+"country": "ZW",
+"lang": "en",
+"kind": "general",
+"world": false,
+"name": "NewsDay",
+"home": "https://www.newsday.co.zw",
+"feed": "https://newsday.co.zw/feed/"
+}
+]
+}
