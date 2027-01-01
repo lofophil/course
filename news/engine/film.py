@@ -5,11 +5,12 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from core import *
 from material import SITE, TURN, probe
-import draw, myvoice
+import draw, myvoice, network
 
 KINDS, LANGS = ('full', 'short'), ('en', 'zh')
 LEAD, GAP, TAIL, RATE = 0.25, 0.22, 0.4, 24000
 SPEED = dict(full=dict(en=1.0, zh=1.0), short=dict(en=1.08, zh=1.08))
+EXTRA = 0.1  # a picture changes a moment before its sentence
 PACE = dict(en=1.15, zh=1.05)  # Phil's own voice, read a little faster at the same pitch
 
 
@@ -37,6 +38,11 @@ def spoken(text, lang):
     return text.replace('PL&RS', 'P L and R S')
 
 
+def heard_as(day, text, lang):
+    """How the voice director (N11) had a sentence written for the voice, because it was misread before. The subtitles keep the text."""
+    return spoken((get(day, 'say.json') or {}).get(text, text), lang)
+
+
 def speak(day, note=lambda t: None, stop=lambda: False, only=None):
     """Dubs the film and writes down how long every shot is. only: some shots, spoken ahead while other events are still being written."""
     cfg, film, opt, root = config(), only or get(day, 'film.json'), options(), folder(day)
@@ -51,7 +57,7 @@ def speak(day, note=lambda t: None, stop=lambda: False, only=None):
             voice, items = 'mine-' + refs[lang]['key'] if lang in refs else opt['voice_' + lang], []
             for s in film[kind]:
                 for n, text in enumerate(s[lang]):
-                    said = spoken(text, lang)
+                    said = heard_as(day, text, lang)
                     p = root / 'voice' / (hashlib.sha1(f'{voice}|{SPEED[kind][lang]}|{said}'.encode()).hexdigest()[:16] + '.wav')
                     table[kind, lang, s['id'], n] = p
                     if not p.is_file():
@@ -127,7 +133,8 @@ def listen(day, film, table, refs, note, stop):
     root, out = folder(day) / 'voice', []
     kept = read_json(root / 'heard.json', {}) or {}
     for lang in LANGS:
-        text = {table[k, l, s, n]: spoken(next(x for x in film[k] if x['id'] == s)[l][n], l) for k, l, s, n in table if l == lang}
+        plain = {table[k, l, s, n]: next(x for x in film[k] if x['id'] == s)[l][n] for k, l, s, n in table if l == lang}
+        text = {p: spoken(t, lang) for p, t in plain.items()}  # what must be heard; what the voice is given may be spelt otherwise
         for turn in range(3):
             new = [str(p) for p in text if p.name not in kept]
             if new:
@@ -139,8 +146,8 @@ def listen(day, film, table, refs, note, stop):
                 break
             for p in bad:
                 kept.pop(p.name)
-            myvoice.speak([dict(text=text[p], path=str(p)) for p in bad], lang, refs[lang], root, note, stop, seed=40 + 20 * turn)
-        out += [dict(lang=lang, text=text[p], heard=kept[p.name], alike=round(r, 2)) for p, r in bad.items()]
+            myvoice.speak([dict(text=heard_as(day, plain[p], lang), path=str(p)) for p in bad], lang, refs[lang], root, note, stop, seed=40 + 20 * turn)
+        out += [dict(lang=lang, text=plain[p], heard=kept[p.name], alike=round(r, 2)) for p, r in bad.items()]
     return sorted(out, key=lambda x: x['alike'])
 
 
@@ -220,18 +227,28 @@ def seconds_of(p):
         return 0
 
 
+def grown(target, size, pictures):
+    """Pictures one after the other become a film."""
+    p = subprocess.Popen([str(FFMPEG), '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{size[0]}x{size[1]}', '-r', '25', '-i', '-', *ENC, str(target)], stdin=subprocess.PIPE, stderr=subprocess.PIPE, creationflags=NO_WINDOW)
+    for im in pictures:
+        p.stdin.write(im.tobytes())
+    p.stdin.close()
+    if p.wait():
+        raise RuntimeError('画面合成出错：' + p.stderr.read().decode('utf-8', 'replace')[-300:])
+
+
+def net_of(day, x, metrics):
+    return network.of_event(get(day, f'networks/{x["event"]}.json'), get(day, f'analysis/{x["event"]}.json')) if x['chart'] == 'time' else network.of_day(metrics['network'])
+
+
 def piece(day, size, x, n, lang, target, assets, events, metrics):
     """One picture of a shot, n frames long, without texts."""
     w, h = size
     kind = x['type']
     if kind == 'map':
-        p = subprocess.Popen([str(FFMPEG), '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{w}x{h}', '-r', '25', '-i', '-', *ENC, str(target)], stdin=subprocess.PIPE, stderr=subprocess.PIPE, creationflags=NO_WINDOW)
-        for im in draw.map_frames(size, events[x['event']]['place'], lang, n / 25):
-            p.stdin.write(im.tobytes())
-        p.stdin.close()
-        if p.wait():
-            raise RuntimeError('地图合成出错：' + p.stderr.read().decode('utf-8', 'replace')[-300:])
-        return
+        return grown(target, size, draw.map_frames(size, events[x['event']]['place'], lang, n / 25))
+    if kind == 'chart':
+        return grown(target, size, network.frames(size, x['chart'], net_of(day, x, metrics), lang, n / 25))
     if kind == 'clip' and assets[x['asset']]['kind'] == 'image':
         kind = 'image'
     if kind == 'clip':
@@ -245,7 +262,7 @@ def piece(day, size, x, n, lang, target, assets, events, metrics):
         slow = min(max(n / 25 / max(have - 0.1, 0.5), 1), 1.35)  # a clip that is a little too short is slowed down, then its last picture stands
         ffmpeg('-i', src, '-filter_complex', f'[0:v]setpts={slow:.4f}*PTS,fps=25,split[a][b];[a]{back}[c];[b]{front}[d];[c][d]overlay=(W-w)/2:(H-h)/2{"-60" if h > w else ""},setsar=1,tpad=stop_mode=clone:stop_duration=30', '-frames:v', n, *ENC, target)
         return
-    im = draw.still(size, source(day, assets[x['asset']])) if kind == 'image' else draw.chart(size, x['chart'], metrics, x.get('event'), lang) if kind == 'chart' else draw.card(size, x, lang)
+    im = draw.still(size, source(day, assets[x['asset']])) if kind == 'image' else draw.card(size, x, lang)
     pic = Path(target).with_suffix('.png')
     im.save(pic, compress_level=1)
     if kind == 'image':
@@ -259,7 +276,7 @@ def credits_of(x, assets, lang):
     if x['type'] == 'map':
         return dict(en='Map: Natural Earth. Borders are illustrative', zh='地图：Natural Earth，边界仅供示意')[lang]
     if x['type'] not in ('clip', 'image'):
-        return dict(en='Data: AI News media search', zh='数据：AI News 媒体检索')[lang] if x['type'] == 'chart' else None
+        return (dict(en='Drawn from the checked sources of this report', zh='依据本条新闻核查过的来源绘制') if x['chart'] == 'time' else dict(en='Drawn from the reports of the day', zh='依据当天的报道绘制'))[lang] if x['type'] == 'chart' else None
     a = assets[x['asset']]
     where = '' if a.get('mine') else ' · Wikimedia Commons' if 'wikimedia' in (a.get('page') or '') else ''
     return f'{a["author"]} · {a["license"]}{where}'
@@ -274,8 +291,24 @@ def old_of(x, assets, lang):
     return draw.t('file' if a['kind'] == 'video' else 'photo', lang) + (f' · {a["taken"][:7]}' if a.get('taken') else '')
 
 
-def split(n, k):
-    return [n // k + (i < n % k) for i in range(k)]
+def spans(s, row):
+    """How many pictures (1/25 s) every visual of a shot has: from the sentence that the film editor (N12) gave it to the next one's, or equal parts."""
+    n, k, starts = row['frames'], len(s['visuals']), s.get('starts')
+    if not starts or len(starts) != k:
+        return [n // k + (i < n % k) for i in range(k)]
+    at = [0, *(int((LEAD + sum(row['said'][:q - 1]) + GAP * (q - 1) - EXTRA) * 25) for q in starts[1:]), n]
+    return [b - a for a, b in zip(at, at[1:])]
+
+
+def edited(day, film):
+    """The film with its visuals in the order of the editor, each with the sentence where it begins."""
+    cuts = {x['id']: x for x in (get(day, 'edit.json') or {}).get('shots') or []}
+    def one(s):
+        x = cuts.get(s['id'])
+        if not x or len(x['order']) != len(s['visuals']) or x['starts'][-1] > len(s['en']):
+            return s
+        return dict(s, visuals=[s['visuals'][n - 1] for n in x['order']], starts=x['starts'])
+    return dict(film, **{k: [one(s) for s in film[k]] for k in KINDS})
 
 
 def shot(day, kind, lang, s, row, work, assets, events, metrics, label):
@@ -285,7 +318,7 @@ def shot(day, kind, lang, s, row, work, assets, events, metrics, label):
     order = [e for e in events]
     tag = f'{order.index(s["event"]) + 1}/{len(order)}' if s['event'] else ''
     texts, at = [], 0
-    for k, (x, m) in enumerate(zip(s['visuals'], split(n, len(s['visuals'])))):
+    for k, (x, m) in enumerate(zip(s['visuals'], spans(s, row))):
         p = work / f'{name}-{k}.mp4'
         piece(day, size, x, m, lang, p, assets, events, metrics)
         parts.append(p)
@@ -314,7 +347,7 @@ def shot(day, kind, lang, s, row, work, assets, events, metrics, label):
 
 
 def make(day, note=lambda t: None):
-    root, film, timing = folder(day), get(day, 'film.json'), get(day, 'timing.json')
+    root, film, timing = folder(day), edited(day, get(day, 'film.json')), get(day, 'timing.json')
     assets, metrics = {a['id']: a for a in get(day, 'assets.json')}, get(day, 'metrics.json')
     events = {e['id']: e for e in get(day, 'events.json')['events']}
     work, out = root / 'work', root / 'video'
@@ -347,7 +380,7 @@ def make(day, note=lambda t: None):
 
     def one(j):
         k, l, n, s, row = j
-        p = shot(day, k, l, s, row, work, assets, events, metrics, config()['video']['view_label'][l] if s['part'] == 'view' else label[l] if n == 0 or s['part'] in ('forecast', 'close') else None)
+        p = shot(day, k, l, s, row, work, assets, events, metrics, config()['video']['view_label'][l] if s['part'] in ('view', 'outlook') else label[l] if n == 0 or s['part'] == 'close' else None)
         done[0] += 1
         if done[0] % 8 == 0:
             note(f'合成镜头 {done[0]}/{len(jobs)}')
@@ -431,7 +464,7 @@ def check(day, note=lambda t: None):
 def screen(day, note=lambda t: None):
     """One picture of every visual of every film with its time, and the text that belongs to it, for the screening editor."""
     from PIL import Image, ImageDraw
-    root, film, timing = folder(day), get(day, 'film.json'), get(day, 'timing.json')
+    root, film, timing = folder(day), edited(day, get(day, 'film.json')), get(day, 'timing.json')
     box = root / 'review'
     shutil.rmtree(box, ignore_errors=True)
     box.mkdir()
@@ -441,7 +474,7 @@ def screen(day, note=lambda t: None):
         moments, lines = [], []
         for s, row in zip(film[kind], timing['shots'][name]):
             at = row['start']
-            for k, n in enumerate(split(row['frames'], len(s['visuals']))):
+            for k, n in enumerate(spans(s, row)):
                 moments.append((at + n / 50, s['id']))
                 at += n / 25
             lines.append(f'{row["start"]:.1f}s {s["id"]} [{s["event"] or "-"}] {s["head"][lang]}：' + ' '.join(s[lang]))

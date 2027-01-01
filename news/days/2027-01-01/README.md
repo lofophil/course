@@ -48,6 +48,6 @@
 - Les promesses de la COP26 sont « loin d'être suffisantes », selon Anto — Les Echos, CC BY 3.0 https://commons.wikimedia.org/wiki/File:Les_promesses_de_la_COP26_sont_%C2%AB_loin_d%27%C3%AAtre_suffisantes_%C2%BB,_selon_Antonio_Guterres.webm
 - 地图：Natural Earth（公有领域）
 
-画面是地图、图表和真实影像。配音由 AI 合成。分析由 AI 依据下列来源撰写，经单独的 AI 核查。标明“评论”的部分是本频道的观点。预测是概率，不是定论。
+画面是地图、图表和真实影像。配音由 AI 合成。分析由 AI 依据下列来源撰写，经单独的 AI 核查。标明“评论”的部分是本频道的观点。对走向的看法是判断，不是定论。
 
-Maps, charts and real footage. The voice is synthesised by AI. The analysis was written with AI from the sources below and checked in a separate AI review. Parts marked as commentary are the opinion of this channel. Forecasts are probabilities, not certainties.
+Maps, charts and real footage. The voice is synthesised by AI. The analysis was written with AI from the sources below and checked in a separate AI review. Parts marked as commentary are the opinion of this channel. Where things are heading is a judgement, not a certainty.

@@ -5,7 +5,7 @@ The shared programs do the sending: youtube (sign-in, channel), publisher (Socia
 import hashlib, html, shutil, time
 from urllib.parse import urlencode, quote
 from core import *
-import keys, publisher, youtube, gitsync
+import keys, publisher, youtube, gitsync, network
 from publisher import need
 
 NAMES = dict(youtube='YouTube（4 个视频）', website='OzAtlas 网站', tiktok='TikTok（短视频）', instagram='Instagram（短视频）', facebook='Facebook（短视频）', x='X（短视频）')
@@ -14,9 +14,10 @@ SOCIAL = ('tiktok', 'instagram', 'facebook', 'x')
 FILMS = ('full-en', 'full-zh', 'short-en', 'short-zh')
 SPEAK = dict(en='en', zh='zh-Hans')
 FIELD = dict(politics=('Politics', '政治'), security=('Security', '安全'), economy=('Economy', '经济'), nature=('Environment', '自然环境'), technology=('Technology', '科技'), health=('Health', '健康'), society=('Society', '社会'))
-AI = dict(en='Maps, charts and real footage. The voice is synthesised by AI. The analysis was written with AI from the sources below and checked in a separate AI review{person}.{view} Forecasts are probabilities, not certainties.',
-          zh='画面是地图、图表和真实影像。配音由 AI 合成。分析由 AI 依据下列来源撰写，经单独的 AI 核查{person}。{view}预测是概率，不是定论。')
+AI = dict(en='Maps, charts and real footage. The voice is synthesised by AI. The analysis was written with AI from the sources below and checked in a separate AI review{person}.{view} Where things are heading is a judgement, not a certainty.',
+          zh='画面是地图、图表和真实影像。配音由 AI 合成。分析由 AI 依据下列来源撰写，经单独的 AI 核查{person}。{view}对走向的看法是判断，不是定论。')
 VIEW = dict(en=' Parts marked as commentary are the opinion of this channel.', zh='标明“评论”的部分是本频道的观点。')
+LEAN = dict(strong=('Very likely', '很可能'), moderate=('Likely', '较可能'), slight=('Possible', '也有可能'))
 PERSON = dict(en=', and approved by a person', zh='，并由人批准')
 
 
@@ -56,7 +57,7 @@ def text_of(day, name, by='Phil', site=True):
     film, timing = get(day, 'film.json'), get(day, 'timing.json')['shots'][name]
     p, events = film['posts'][kind][lang], get(day, 'events.json')['events']
     clean = lambda t: re.sub(r'[<>]', '', str(t)).strip()
-    title, w = clean(p['title'])[:100], dict(en=('Chapters', 'Sources', 'Footage', 'Full report, charts and forecasts: '), zh=('章节', '来源', '画面', '完整报道、图表和预测：'))[lang]
+    title, w = clean(p['title'])[:100], dict(en=('Chapters', 'Sources', 'Footage', 'Full report, network pictures and sources: '), zh=('章节', '来源', '画面', '完整报道、来龙去脉图和来源：'))[lang]
     lines = [clean(p['text']), *(['', w[3] + page_url(day, lang)] if site else []), '', about(day, lang, by)]  # no link to a page that is not made
     if kind == 'full':
         rows, seen = [(0, dict(en='Today', zh='今日要闻')[lang])], set()
@@ -308,11 +309,11 @@ def look(day):
 # ---------------------------------------------------------------- pages on OzAtlas
 
 W = dict(
-    en=dict(news='World News, Analysed', intro='The events of each day that matter most to the world: what happened, how the world reported it, why, and what may come next.', full='Full analysis', short='News in under 3 minutes', other='Watch in Chinese', view='Commentary: our view', proof='Evidence', past='What happened before', steps='How the evidence leads to what comes next', alike='The same', differs='Different this time', counter='The strongest objection', answer='Our answer', outlook='Where this leads', what='What happened', press='How the world reported it',
-            why='Why it happened', effects='What it changes', next='What may come next', until='by', basis='Based on', signals='Watch for', against='Would change our view', sources='Sources', disputes='What is disputed', outlets='outlets', countries='countries', trend='Reports per hour, last 24 hours', where='Outlets by continent',
+    en=dict(news='World News, Analysed', intro='The events of each day that matter most to the world: what happened, why, and where it is heading.', full='Full analysis', short='News in under 3 minutes', other='Watch in Chinese', view='Commentary: our view', proof='Evidence', past='What happened before', steps='How the evidence leads to what comes next', alike='The same', differs='Different this time', counter='The strongest objection', answer='Our answer', outlook='Where this leads', what='What happened', press='How the world reported it',
+            why='Why it happened', effects='What it changes', next='Where it is heading', path='What led to what', together='What belongs together', until='by', basis='Based on', signals='Watch for', against='Would change our view', sources='Sources', disputes='What is disputed', outlets='outlets', countries='countries', trend='Reports per hour, last 24 hours', where='Outlets by continent',
             links='Who is connected', days='All days', footage='Footage and maps', rising='Coverage rising', falling='Coverage falling', steady='Coverage steady', single='one source', disputed='disputed', actors='The most connected actors today, by reports that name them together with these events.', method='Method', background='Background',
             how='Reports come from the public feeds of more than 400 news outlets on six continents. Reports of the same event are grouped by the meaning of their text. An event counts by outlets, countries and continents, not by clicks.'),
-    zh=dict(news='每日世界大事', intro='每天影响世界的大事：发生了什么，各国媒体怎样报道，为什么发生，接下来可能怎样。', full='完整分析', short='3 分钟看新闻', other='观看英文版', view='评论：我们的观点', proof='证据', past='过往的新闻和事实', steps='由证据推出走向', alike='相同', differs='这次不同', counter='最有力的反对意见', answer='我们的回应', outlook='据此判断', what='发生了什么', press='各国媒体怎样报道', why='为什么发生', effects='改变了什么', next='接下来可能怎样', until='截至', basis='依据', signals='观察',
+    zh=dict(news='每日世界大事', intro='每天影响世界的大事：发生了什么，为什么发生，事情会往哪走。', full='完整分析', short='3 分钟看新闻', other='观看英文版', view='评论：我们的观点', proof='证据', past='过往的新闻和事实', steps='由证据推出走向', alike='相同', differs='这次不同', counter='最有力的反对意见', answer='我们的回应', outlook='据此判断', what='发生了什么', press='各国媒体怎样报道', why='为什么发生', effects='改变了什么', next='事情会往哪走', path='来龙去脉', together='哪些事连在一起', until='截至', basis='依据', signals='观察',
             against='什么会推翻它', sources='来源', disputes='有争议的地方', outlets='家媒体', countries='个国家', trend='过去 24 小时每小时报道量', where='各洲媒体数', links='谁和谁有关', days='所有日期', footage='影像和地图', rising='热度上升', falling='热度回落', steady='热度平稳', single='单一来源', disputed='有争议',
             actors='今天与这些大事联系最多的角色，按共同出现的报道数计算。', method='方法', background='背景', how='报道来自六大洲 400 多家新闻媒体的公开订阅源。程序按文字含义把同一事件的报道归在一起，用媒体数、国家数和洲数衡量影响，不看点击量。'))
 CONTINENT = dict(EU=('Europe', '欧洲'), AF=('Africa', '非洲'), AS=('Asia', '亚洲'), OC=('Oceania', '大洋洲'), NA=('North America', '北美洲'), SA=('South America', '南美洲'))
@@ -332,26 +333,15 @@ CSS = '''/* AI News pages. Written by a program, see github.com/lofophil/course/
 .nw-event h2{margin:6px 0 12px;text-wrap:balance}
 .nw-event h3{margin:28px 0 8px;font-size:1.05rem}
 .nw-event p,.nw-event li{max-width:72ch}
-.nw-meta{display:flex;flex-wrap:wrap;gap:8px 18px;opacity:.75;font-size:.92rem}
-.nw-charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px;margin-top:10px}
-.nw-charts figcaption{opacity:.7;font-size:.85rem;margin-bottom:8px}
-.nw-charts figure{margin:0}
-.nw-bars{display:flex;align-items:flex-end;gap:2px;height:84px}
-.nw-bars i{flex:1;min-height:2px;background:#38bdf8;border-radius:2px 2px 0 0}
-.nw-row{display:grid;grid-template-columns:7.5em 1fr 2.5em;gap:10px;align-items:center;font-size:.88rem;margin:5px 0}
-.nw-row span:nth-child(2){height:9px;background:rgba(148,163,184,.14);border-radius:5px;overflow:hidden}
-.nw-row i{display:block;height:100%;background:#38bdf8}
-.nw-row span:last-child{text-align:right;font-variant-numeric:tabular-nums}
-.nw-f{display:grid;grid-template-columns:76px 1fr;gap:18px;padding:16px 0;border-top:1px solid rgba(148,163,184,.14)}
-.nw-f>b{font-size:1.7rem;line-height:1.1;color:#fbbf24;font-variant-numeric:tabular-nums}
+.nw-f{display:grid;grid-template-columns:92px 1fr;gap:18px;padding:16px 0;border-top:1px solid rgba(148,163,184,.14)}
+.nw-f>b{font-size:1.05rem;line-height:1.5;color:#fbbf24;font-variant-numeric:tabular-nums}
 .nw-f p{margin:0 0 6px}.nw-f small{display:block;opacity:.75;margin-top:3px;max-width:72ch}
 .nw-src{font-size:.86rem;opacity:.85;overflow-wrap:anywhere}
 .nw-view{margin-top:28px;padding:4px 22px 14px;border:1px solid rgba(249,115,22,.45);border-radius:14px;background:rgba(249,115,22,.06)}
 .nw-view h3{color:#f97316}
 .nw-view .nw-claim{font-size:1.2rem;line-height:1.5}
 .nw-tag{font-size:.75rem;border:1px solid currentColor;border-radius:4px;padding:0 5px;opacity:.7;white-space:nowrap}
-.nw-net{display:flex;flex-wrap:wrap;gap:8px}
-.nw-net span{border:1px solid rgba(148,163,184,.3);border-radius:999px;padding:4px 12px}
+.nw-pic{display:block;width:100%;height:auto;border-radius:12px;border:1px solid rgba(148,163,184,.18)}
 @media(max-width:820px){.nw-two{grid-template-columns:1fr}.nw-f{grid-template-columns:1fr;gap:4px}}
 '''
 
@@ -373,13 +363,34 @@ def pin(place):
     return (place['lon'] + 180) / 3.6, (80 - max(min(place['lat'], 78), -56)) / 1.38
 
 
+def networks(day):
+    """{e1: network, ..., day: network}: what the films of this day show as pictures, for the page. Empty for days before version 1.2."""
+    out = {e['id']: network.of_event(n, get(day, f'analysis/{e["id"]}.json')) for e in get(day, 'events.json')['events'] if (n := get(day, f'networks/{e["id"]}.json'))}
+    if out:
+        out['day'] = network.of_day(get(day, 'metrics.json')['network'])
+    return out
+
+
+def network_files(day):
+    import io
+    from PIL import Image
+    v, out, base = config()['video'], {}, config()['publishing']['site_paths']
+    for key, n in networks(day).items():
+        for lang in ('en', 'zh'):
+            im, b = network.picture((v['width'], v['height']), 'clusters' if key == 'day' else 'time', n, lang), io.BytesIO()
+            im.crop((0, round(v['height'] * .145), v['width'], round(v['height'] * .145) + v['width'] * 2 // 5)).resize((1600, 640), Image.LANCZOS).save(b, 'WEBP', quality=82)
+            out[f'{base[lang]}{day}/network-{key}.webp'] = b.getvalue()
+    return out
+
+
 def page(day, lang, films):
     e_, w, k = html.escape, W[lang], 0 if lang == 'en' else 1
     base = config()['publishing']['site_paths']
     here, other = base[lang] + day + '/', base['zh' if lang == 'en' else 'en'] + day + '/'
     up = '../' * here.count('/')
-    events, metrics = get(day, 'events.json')['events'], {m['id']: m for m in get(day, 'metrics.json')['events']}
-    net, post = get(day, 'metrics.json')['network'], get(day, 'film.json')['posts']['full'][lang]
+    events, post = get(day, 'events.json')['events'], get(day, 'film.json')['posts']['full'][lang]
+    drawn = networks(day)
+    shown = lambda key, title, says: f'<h3>{title}</h3><p><a href="network-{key}.webp"><img class="nw-pic" src="network-{key}.webp" alt="{e_(says)}" width="1600" height="640" loading="lazy"></a></p>'
     vid = lambda name: (films.get(name) or {}).get('post')
     frame = lambda name, tall='': f'<div class="nw-video{tall}"><iframe src="https://www.youtube-nocookie.com/embed/{e_(vid(name))}" title="{e_(films[name]["title"])}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>' if vid(name) else ''
     spots, pins = [], []
@@ -404,20 +415,15 @@ def page(day, lang, films):
         rows = (f'<b>{w["past"]}</b><ul>{past}</ul>' if past else '') + (f'<b>{w["steps"]}</b><ol>{steps}</ol>' if steps else '') + rows
         return f'<div class="nw-view"><h3>{w["view"]}</h3><p class="nw-claim">{e_(v["claim"][lang])}</p><b>{w["proof"]}</b><ul>{"".join(f"<li>{e_(x[lang])}</li>" for x in v["evidence"])}</ul>{rows}</div>'
     for n, e in enumerate(events, 1):
-        m, a = metrics[e['id']], get(day, f'analysis/{e["id"]}.json')
-        top, most = max(m['trend']['hours'] + [1]), max([*m['continents'].values(), 1])
+        a = get(day, f'analysis/{e["id"]}.json')
         mark = lambda f: '' if f['status'] == 'confirmed' else f' <span class="nw-tag">{w[f["status"]]}</span>'
         li = lambda rows, extra=lambda x: '': '<ul>' + ''.join(f'<li>{e_(x[lang])}{extra(x)}</li>' for x in rows) + '</ul>'
         parts.append(f'''    <article class="nw-event" id="{e["id"]}"><div class="container"><div class="eyebrow">{n} / {len(events)} · {FIELD[e["category"]][k]} · {e_(e["place"][lang])}</div><h2>{e_(e["title"][lang])}</h2>
-    <div class="nw-meta"><span>{m["outlets"]} {w["outlets"]}</span><span>{len(m["countries"])} {w["countries"]}</span><span>{w[m["trend"]["state"]]}</span></div>
     <p>{e_(e["summary"][lang])}</p><h3>{w["what"]}</h3>{li(a["facts"], mark)}{f"<h3>{w['disputes']}</h3>" + li(a["disputes"]) if a.get("disputes") else ""}
-    <h3>{w["press"]}</h3><div class="nw-charts"><figure><figcaption>{w["trend"]}</figcaption><div class="nw-bars" role="img" aria-label="{w["trend"]}: {", ".join(map(str, m["trend"]["hours"]))}">{"".join(f'<i style="height:{v / top * 100:.0f}%"></i>' for v in m["trend"]["hours"])}</div></figure>
-    <figure><figcaption>{w["where"]}</figcaption>{"".join(f'<div class="nw-row"><span>{CONTINENT[c][k]}</span><span><i style="width:{m["continents"].get(c, 0) / most * 100:.0f}%"></i></span><span>{m["continents"].get(c, 0)}</span></div>' for c in CONT)}</figure></div>
     <h3>{w["why"]}</h3>{li([*a["causes"]["direct"], *a["causes"]["deep"]])}<h3>{w["background"]}</h3><p>{e_(a["background"][lang])}</p><h3>{w["effects"]}</h3>{li(a["effects"])}{opinion(a.get("view"))}
-    <h3>{w["next"]}</h3>{"".join(f"""<div class="nw-f"><b>{round(f["probability"])}%</b><div><p>{e_(f[lang])} <span class="nw-tag">{FIELD[f["field"]][k]} · {w["until"]} {f["until"]}</span></p><small>{w["basis"]}: {e_(f["basis"][lang])}</small><small>{w["signals"]}: {e_(f["signals"][lang])}</small><small>{w["against"]}: {e_(f["against"][lang])}</small></div></div>""" for f in a["forecasts"])}
+    {shown(e["id"], w["path"], ", ".join(x["title"][lang] for x in get(day, f'networks/{e["id"]}.json')["events"])) if e["id"] in drawn else ""}<h3>{w["next"]}</h3>{"".join(f"""<div class="nw-f"><b>{LEAN[f.get("leaning")][k] if f.get("leaning") in LEAN else ""}</b><div><p>{e_(f[lang])} <span class="nw-tag">{FIELD[f["field"]][k]} · {w["until"]} {f["until"]}</span></p><small>{w["basis"]}: {e_(f["basis"][lang])}</small><small>{w["signals"]}: {e_(f["signals"][lang])}</small><small>{w["against"]}: {e_(f["against"][lang])}</small></div></div>""" for f in a["forecasts"])}
     <h3>{w["sources"]}</h3><p class="nw-src">{" · ".join(f'<a href="{e_(u)}" rel="nofollow noopener">{e_(re.sub(r"^https?://(www[.])?([^/]+).*", r"\\2", u))}</a>' for u in links(day, e["id"])[:14])}</p></div></article>''')
-    actors = [x for x in net['nodes'] if x['kind'] == 'actor'][:12]
-    parts.append(f'''    <section class="section"><div class="container"><h2>{w["links"]}</h2><p>{w["actors"]}</p><div class="nw-net">{"".join(f'<span>{e_(x["name"][lang])} · {x["influence"]}</span>' for x in actors)}</div>
+    parts.append(f'''    <section class="section"><div class="container">{shown("day", w["together"], w["links"]) if "day" in drawn else ""}
     <h2 style="margin-top:36px">{w["method"]}</h2><p>{w["how"]}</p><p>{about(day, lang)}</p><h3>{w["footage"]}</h3><p class="nw-src">{"<br>".join(e_(x) for x in credits(day, None, lang))}</p><p><a href="{up}{base[lang]}index.html">{w["days"]}</a></p></div></section>''')
     return here + 'index.html', frame_page(lang, here, other, post['title'], post['text'][:200], '\n'.join(parts))
 
@@ -457,7 +463,7 @@ def pages(day, films):
     base = config()['publishing']['site_paths']['en']
     files = dict([page(day, 'en', films), page(day, 'zh', films), index('en', days), index('zh', days)])
     files = {k: addresses(v if isinstance(v, bytes) else v.encode()) for k, v in files.items()}
-    files.update({base + 'news.css': CSS.encode(), base + 'world.svg': world_svg()})
+    files.update({base + 'news.css': CSS.encode(), base + 'world.svg': world_svg(), **network_files(day)})
     return files, days
 
 
@@ -488,6 +494,8 @@ def day_files(day):
     out['script.json'] = show(get(day, 'film.json'))
     for e in ev:
         out[f'analysis/{e["id"]}.json'] = show(get(day, f'analysis/{e["id"]}.json'))
+        if n := get(day, f'networks/{e["id"]}.json'):
+            out[f'networks/{e["id"]}.json'] = show(n)
     lines = [f'# AI News · {day}', '', *(f'{n}. {e["title"]["zh"]} / {e["title"]["en"]}' for n, e in enumerate(ev, 1)), '', '## 视频 / Videos', '', *(f'- [{f["title"]}]({f["url"]})' for f in plan['films'].values() if f.get('url')), '', '## 画面 / Footage', '', *('- ' + x for x in credits(day, None, 'zh')), '', about(day, 'zh'), '', about(day, 'en'), '']
     out['README.md'] = '\n'.join(lines).encode()
     return {f'{config()["publishing"]["repo_folder"]}days/{day}/{k}': v for k, v in out.items()}
@@ -544,7 +552,7 @@ def clear(day):
     if load(day)['status'] != 'PUBLISHED' or not plan or any(x != 'ONLINE' for x in plan['state'].values()):
         return False
     size = 0
-    for name in ('raw', 'work', 'voice', 'strips', 'review', 'items.json', 'vectors.npy', 'social', 'social.json', 'search.json'):
+    for name in ('raw', 'work', 'voice', 'strips', 'review', 'items.json', 'vectors.npy', 'official.json', 'official.npy', 'social', 'social.json', 'search.json'):
         p = d / name
         if p.is_symlink() or not p.exists():
             continue

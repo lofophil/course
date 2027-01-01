@@ -3,7 +3,7 @@ import sys, shutil, subprocess, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from core import *
-import news, keys, omnideck, agent_cli as cli
+import news, keys, omnideck, agent_cli as cli, official, voices
 
 TASK, TASK_OUT = 'AI News', 'AI News Publish'
 FOOTAGE = {'.mp4', '.mov', '.webm', '.mkv', '.jpg', '.jpeg', '.png', '.webp'}
@@ -41,6 +41,12 @@ def auto():
     return t[1].decode() if t else None
 
 
+def wider():
+    """How many sources there are beside the media."""
+    b, p, n = official.bodies(), voices.people(), (config().get('voices_a_day') or {}).get('x') or {}
+    return dict(official=len(b), lands=len({x['country'] for x in b} - {'INT'}), voices=sum(x['group'] == 'voice' for x in p), politicians=sum(x['group'] == 'politician' for x in p), x=n.get('voice', 0) + n.get('politician', 0))
+
+
 def signed(day):
     """Which platforms Phil had read in the window for this day."""
     return {f.stem.split('--')[0]: datetime.fromtimestamp(f.stat().st_mtime).strftime('%H:%M') for f in (folder(day) / 'social').glob('*.json')}
@@ -74,10 +80,14 @@ def since(d, r):
 
 def day(q):
     d, r = q['day'], load(q['day'])
-    ev, m = get(d, 'events.json') if r['steps']['select']['status'] == 'done' else None, get(d, 'metrics.json') if r['steps']['measure']['status'] == 'done' else None
+    ev, m = get(d, 'events.json') if r['steps']['select']['status'] == 'done' else None, get(d, 'metrics.json') if (r['steps'].get('measure') or {}).get('status') == 'done' or (r.get('made') or {}).get('measure:all') else None
     out = dict(r, status=status(r), titles=news.TITLE, order=[k for k in news.ORDER if k in r['steps']], events=(ev or {}).get('events') or [], left_out=(ev or {}).get('left_out') or [], collect=get(d, 'collect.json'), signed=signed(d), imports=get(d, 'import/import.json', []))
     since(d, r)
+    out['drawn'] = [e['id'] for e in out['events'] if (folder(d) / f'networks/{e["id"]}-zh.png').is_file()]
+    out['stories'] = get(d, 'clusters.json') if r['steps']['cluster']['status'] == 'done' else None
     out['people'] = people()
+    if tuple(map(int, str(r.get('version') or '1.0').split('.')[:2])) < (1, 2) and 'network' not in r['steps']:  # then these steps were done by programs alone
+        out['people'].update({k: dict(id=None, name='程序') for k in ('collect', 'cluster', 'material', 'voice', 'film', 'check')})
     out['metrics'] = {x['id']: {k: x[k] for k in ('outlets', 'countries', 'continents', 'trend', 'influence', 'social')} for x in m['events']} if m else {}
     out['analysis'] = {e['id']: a for e in out['events'] if (a := get(d, f'analysis/{e["id"]}.json'))}
     if get(d, 'assets.json') and r['steps']['material']['status'] == 'done':
@@ -275,7 +285,7 @@ def setup(q):
     count = {c: sum(src['countries'][s['country']]['continent'] == c for s in src['outlets']) for c in CONT}
     return dict(options=options(), voices=cfg['voices'], mine={l: myvoice.look(l) for l in myvoice.SIDES}, installed=myvoice.installed(), use=myvoice.ready(), box=str(myvoice.BOX), platforms=cfg['platforms'], outlets=count,
                 lenses=__import__('tasks').LENSES, roles=[dict({k: r[k] for k in ('id', 'name', 'en', 'mission', 'executor', 'duties', 'forbidden', 'network')}, pick=st.get('role_provider', {}).get(r['id']) or '', cross=st.get('role_cross', {}).get(r['id']) or '', usual=cross_policy(dict(st, role_cross={}), r, role_choice(st, r)[0] or r['executor']), note=st.get('role_notes', {}).get(r['id']) or '', steps=[[k, t] for k, t, who in news.STEPS if who == r['id']]) for r in cfg['roles']], models=cli.model_options(),
-                bound={k: keys.bound(k) for k in ('youtube', 'social', 'github', 'research')}, sync=read_json(HOME / 'sync.json'), auto=auto(), tests={l: (DAYS / f'voice-test-{l}.wav').is_file() for l in myvoice.SIDES}, publishing=cfg['publishing'])
+                wider=wider(), bound={k: keys.bound(k) for k in ('youtube', 'social', 'github', 'research')}, sync=read_json(HOME / 'sync.json'), auto=auto(), tests={l: (DAYS / f'voice-test-{l}.wav').is_file() for l in myvoice.SIDES}, publishing=cfg['publishing'])
 
 
 def save(q):

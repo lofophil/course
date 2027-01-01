@@ -1,15 +1,12 @@
-"""Everything the program draws itself: maps that move from the world to the place, charts of the counted numbers, cards, and the
-texts over the pictures. Boundaries: Natural Earth (public domain), drawn as they are in that data set."""
+"""Everything the program draws itself: maps that move from the world to the place, cards, and the texts over
+the pictures. The networks are in network.py. Boundaries: Natural Earth (public domain), drawn as they are in that data set."""
 import math, functools
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from core import *
 
 BG, SEA, LAND, EDGE, HOT, BLUE, INK, DIM, AMBER, GREEN = '#0b1626', '#0e2036', '#23405f', '#0b1626', '#ff5a4f', '#38b6ff', '#ffffff', '#9fb3c8', '#ffb84d', '#4cd29a'
-GROUP = ('#38b6ff', '#ffb84d', '#4cd29a', '#c58bff', '#ff7fa8', '#8fd3ff', '#d9d17a', '#9fb3c8')
-W = dict(rising=('Coverage rising', '热度上升'), falling=('Coverage falling', '热度回落'), steady=('Coverage steady', '热度平稳'), trend=('Reports per hour, last 24 hours (UTC)', '过去 24 小时每小时报道量（UTC）'),
-         sources=('Media outlets reporting, by continent', '报道该事件的媒体数，按洲'), network=('How the main events and actors connect', '大事与主要角色的联系'), hint=('Numbers: events · Size: influence · Colour: cluster', '数字：大事 · 圆的大小：影响力 · 颜色：聚类'),
-         reports=('reports', '条报道'), outlets=('outlets', '家媒体'), countries=('countries', '个国家和地区'), file=('File footage', '资料画面'), photo=('File photo', '资料照片'), taken=('Filmed', '拍摄于'), prob=('Probability', '概率'), first=('First seen', '最早报道'))
+W = dict(file=('File footage', '资料画面'), photo=('File photo', '资料照片'), taken=('Filmed', '拍摄于'))
 t = lambda k, lang: W[k][lang == 'zh']
 
 
@@ -149,7 +146,7 @@ def map_frames(size, place, lang, seconds, fps=25):
         yield im
 
 
-# ---------------------------------------------------------------- charts and cards
+# ---------------------------------------------------------------- cards and photos
 
 def canvas(size):
     im = Image.new('RGB', size, BG)
@@ -174,147 +171,14 @@ def fit(d, xy, text, width, size, fill=INK, bold=False, lines=2, gap=1.35, low=2
     return xy[1]
 
 
-def facts_row(d, box, m, lang, y):
-    tall, x = box[2] - box[0] < 1200, box[0]
-    for v, k in ((m['reports'], 'reports'), (m['outlets'], 'outlets'), (len(m['countries']), 'countries')):
-        f1, f2 = font(64, True), font(30)
-        d.text((x, y), str(v), font=f1, fill=BLUE)
-        wide = f1.getlength(str(v)) + 14
-        d.text((x + wide, y + 34), t(k, lang), font=f2, fill=DIM)
-        x += wide + f2.getlength(t(k, lang)) + (40 if tall else 70)
-    return y + 110
-
-
-def chart(size, kind, metrics, event, lang):
-    im = canvas(size)
-    d, box = ImageDraw.Draw(im), area(size)
-    if kind == 'network':
-        return network(im, box, metrics['network'], lang)
-    m = next(x for x in metrics['events'] if x['id'] == event)
-    x0, y0, x1, y1 = box
-    d.text((x0, y0), t(kind, lang), font=font(34), fill=DIM)
-    y0 = facts_row(d, box, m, lang, y0 + 56) + 20
-    if kind == 'trend':
-        bins, top = m['trend']['hours'], max(max(m['trend']['hours']), 1)
-        wide, base = (x1 - x0) / len(bins), y1 - 50
-        for n, v in enumerate(bins):
-            h = (base - y0 - 50) * v / top
-            d.rounded_rectangle([x0 + n * wide + 4, base - max(h, 3), x0 + (n + 1) * wide - 4, base], 5, fill=HOT if n == m['trend']['peak'] else BLUE)
-        d.text((x0 + (m['trend']['peak'] + 0.5) * wide, base - (base - y0 - 50) - 8), str(top), font=font(30, True), fill=INK, anchor='ms')
-        end = utc(metrics['end'])
-        for n in range(0, len(bins), 6 if size[0] > size[1] else 8):
-            d.text((x0 + n * wide, base + 10), (end - timedelta(hours=len(bins) - n)).strftime('%H:%M'), font=font(26), fill=DIM)
-        state, col = m['trend']['state'], dict(rising=HOT, falling=GREEN, steady=AMBER)[m['trend']['state']]
-        f = font(36, True)
-        wide = f.getlength(t(state, lang)) + 44
-        place = (x1 - wide, box[1] + 70) if size[0] > size[1] else (x1 - wide, box[1] - 10)
-        d.rounded_rectangle([place[0], place[1], place[0] + wide, place[1] + 62], 31, outline=col, width=4)
-        d.text((place[0] + 22, place[1] + 5), t(state, lang), font=f, fill=col)
-    else:
-        names, rows = sources()['continents'], list(m['continents'].items())
-        top, high, left = max(m['continents'].values()), min((y1 - y0) / max(len(rows), 1), 100), 260
-        for n, (c, v) in enumerate(rows):
-            y = y0 + n * high
-            d.text((x0, y + high / 2), names[c][lang == 'en'], font=font(34), fill=INK, anchor='lm')
-            d.rounded_rectangle([x0 + left, y + high * 0.2, x0 + left + max((x1 - x0 - left - 90) * v / top, 8), y + high * 0.8], 8, fill=GROUP[n % 6])
-            d.text((x0 + left + (x1 - x0 - left - 90) * v / top + 16, y + high / 2), str(v), font=font(34, True), fill=INK, anchor='lm')
-    return im
-
-
-def network(im, box, net, lang):
-    """Events and actors by strength of their ties; the most influential in the middle."""
-    import networkx as nx
-    d = ImageDraw.Draw(im, 'RGBA')
-    x0, y0, x1, y1 = box
-    d.text((x0, y0), t('network', lang), font=font(34), fill=DIM)
-    hint = font(26)
-    d.text((x0, y0 + 46), t('hint', lang), font=hint, fill=DIM)
-    y0 += 100
-    g = nx.Graph()
-    nodes = {n['id']: n for n in net['nodes'] if n['kind'] == 'event'}
-    nodes.update({n['id']: n for n in [n for n in net['nodes'] if n['kind'] == 'actor'][:14]})
-    g.add_nodes_from(sorted(nodes))
-    g.add_edges_from((e['a'], e['b'], dict(weight=math.log1p(e['strength']))) for e in net['ties'] if e['a'] in nodes and e['b'] in nodes)
-    if g.number_of_edges():
-        g.remove_nodes_from(list(nx.isolates(g)))  # an event without ties stands only in the list: in the picture it would lie on the ties of others
-    events = sorted((n for n in nodes.values() if n['kind'] == 'event'), key=lambda n: int(re.sub(r'\D', '', n['id']) or 0))
-    wide, room = im.width > im.height, (y1 - y0) * (1 if im.width > im.height else 0.45)
-    for pt in range(28, 17, -1):
-        f, high, gap = font(pt), round(pt * 1.25), round(pt * 0.3)
-        names = {n['id']: wrap(n['name'][lang], f, 560 if wide else x1 - x0 - 60)[:2] for n in events}
-        if sum(high * len(x) + gap for x in names.values()) <= room:
-            break
-    row = lambda n: high * len(names[n['id']]) + gap
-    y = y0 if wide else y1 - sum(map(row, events))
-    if not wide:
-        y1 = y - 20
-    for n in events:  # the titles stand in a list, the picture has only their numbers
-        d.text((x0, y), str(int(re.sub(r'\D', '', n['id']) or 0)), font=font(pt, True), fill=GROUP[(n['group'] or 0) % len(GROUP)])
-        for k, line in enumerate(names[n['id']]):
-            d.text((x0 + 44, y + high * k), line, font=f, fill=INK)
-        y += row(n)
-    if wide:
-        x0 += 640
-    ratio = (x1 - x0) / (y1 - y0)
-    pos = nx.kamada_kawai_layout(g, weight=None) if g.number_of_edges() else nx.circular_layout(g)
-    first = next(n['id'] for n in net['nodes'] if n['id'] in g)
-    p = np.array([pos[n] for n in g])
-    p = (p - p.min(0)) / np.maximum(p.max(0) - p.min(0), 1e-6)
-    if ratio < 1 and p[:, 0].std() > p[:, 1].std() or ratio > 1 and p[:, 1].std() > p[:, 0].std() * 1.2:
-        p = p[:, ::-1]
-    pad = 110
-    at = {n: np.array([x0 + pad + q[0] * (x1 - x0 - 2 * pad), y0 + 60 + q[1] * (y1 - y0 - 130)]) for n, q in zip(g, p)}
-    size = {n: (24 if nodes[n]['kind'] == 'event' else 12) + 34 * nodes[n]['weight'] ** 0.5 for n in g}
-    keep = lambda n: (at[n].__setitem__(0, min(max(at[n][0], x0 + size[n] + 60), x1 - size[n] - 60)), at[n].__setitem__(1, min(max(at[n][1], y0 + size[n]), y1 - size[n] - 40)))
-    for _ in range(300):  # push apart what overlaps, with room for the names
-        for a in g:
-            for b in g:
-                if a < b:
-                    v = at[b] - at[a]
-                    need = np.array([size[a] + size[b] + 145, size[a] + size[b] + 58])
-                    over = need - np.abs(v)
-                    if (over > 0).all():
-                        k = 0 if over[0] / need[0] < over[1] / need[1] else 1
-                        s = (1 if v[k] >= 0 else -1) * over[k] / 2 * 0.5
-                        at[a][k] -= s
-                        at[b][k] += s
-        for n in g:
-            keep(n)
-    top = max((x['weight'] for _, _, x in g.edges(data=True)), default=1)
-    for a, b, x in g.edges(data=True):
-        d.line([tuple(at[a]), tuple(at[b])], fill=(140, 170, 200, 120), width=int(2 + 9 * x['weight'] / top))
-    for n in g:
-        v, r, (x, y) = nodes[n], size[n], at[n]
-        col = GROUP[(v['group'] or 0) % len(GROUP)]
-        d.ellipse([x - r, y - r, x + r, y + r], fill=col, outline='white' if n == first else BG, width=5 if n == first else 3)
-        if v['kind'] == 'event':
-            d.text((x, y), str(int(re.sub(r'\D', '', n) or 0)), font=font(30, True), fill=BG, anchor='mm')
-    for n in g:
-        v, r, (x, y) = nodes[n], size[n], at[n]
-        if v['kind'] == 'event':
-            continue
-        f = font(25)
-        rows = wrap(v['name'][lang], f, 250)[:2]
-        for k, row in enumerate(rows):
-            d.text((x, y + r + 5 + k * 31), row, font=f, fill='#dbe5ee', anchor='ma', stroke_width=4, stroke_fill=BG)
-    return im
-
-
 def card(size, spec, lang):
     im = canvas(size)
     d, (x0, y0, x1, y1) = ImageDraw.Draw(im), area(size)
     y, tall = fit(d, (x0, y0), spec['title'][lang], x1 - x0, 54, AMBER, True) + 24, size[0] < size[1]
-    rows = spec['lines']
-    high = min((y1 - y) / len(rows), 230 if tall else 165)
-    for r in rows:
-        v = r.get('value')
-        right = x1 - (220 if isinstance(v, (int, float)) else 0)
+    high = min((y1 - y) / len(spec['lines']), 230 if tall else 165)
+    for r in spec['lines']:
         d.rounded_rectangle([x0, y + 8, x0 + 8, y + high - 18], 4, fill=BLUE)
-        fit(d, (x0 + 34, y + 6), r[lang], right - x0 - 50, 42, INK, lines=3 if tall else 2, low=28)
-        if isinstance(v, (int, float)):
-            d.text((x1, y + 2), f'{v:.0f}%', font=font(60, True), fill=BLUE, anchor='ra')
-            d.rounded_rectangle([x0 + 34, y + high - 32, right - 20, y + high - 20], 6, fill='#1b3350')
-            d.rounded_rectangle([x0 + 34, y + high - 32, x0 + 34 + (right - 54 - x0) * v / 100, y + high - 20], 6, fill=BLUE)
+        fit(d, (x0 + 34, y + 6), r[lang], x1 - x0 - 50, 42, INK, lines=3 if tall else 2, low=28)
         y += high
     return im
 
@@ -390,6 +254,66 @@ def subtitle(size, text):
     return im
 
 
+@functools.lru_cache(None)
+def letters(name):
+    from fontTools.ttLib import TTFont
+    with TTFont('C:/Windows/Fonts/' + name, fontNumber=0, lazy=True) as f:
+        return frozenset(f.getBestCmap())
+
+
+@functools.lru_cache(256)
+def foreign(text, size):
+    """A name in letters that the usual font does not have (Arabic, Hindi, Thai ...), as a mask. Pillow here cannot join such letters or write
+    from right to left; Windows can, and finds a font by itself. None when it cannot."""
+    import ctypes
+    from ctypes import wintypes as w
+    gdi, user = ctypes.WinDLL('gdi32'), ctypes.WinDLL('user32')
+    for f in (gdi.CreateCompatibleDC, gdi.CreateDIBSection, gdi.CreateFontW, gdi.SelectObject):
+        f.restype = ctypes.c_void_p
+    gdi.CreateCompatibleDC.argtypes = gdi.DeleteDC.argtypes = gdi.DeleteObject.argtypes = [ctypes.c_void_p]
+    gdi.SelectObject.argtypes = [ctypes.c_void_p] * 2
+    gdi.CreateDIBSection.argtypes = [ctypes.c_void_p, ctypes.c_void_p, w.UINT, ctypes.POINTER(ctypes.c_void_p), ctypes.c_void_p, w.DWORD]
+    gdi.SetTextColor.argtypes = gdi.SetBkColor.argtypes = [ctypes.c_void_p, w.DWORD]
+    user.DrawTextW.argtypes = [ctypes.c_void_p, w.LPCWSTR, ctypes.c_int, ctypes.POINTER(w.RECT), w.UINT]
+    wide, high = 80 + 2 * size * len(text), size * 2
+    dc, bits = gdi.CreateCompatibleDC(None), ctypes.c_void_p()
+    head = (ctypes.c_uint32 * 10)(40, wide, (-high) & 0xffffffff, 1 | 32 << 16, 0, 0, 0, 0, 0, 0)
+    bmp, pen = gdi.CreateDIBSection(dc, head, 0, ctypes.byref(bits), None, 0), gdi.CreateFontW(-size, 0, 0, 0, 400, 0, 0, 0, 1, 0, 0, 4, 0, 'Segoe UI')  # 4: smooth grey edges
+    if not (dc and bmp and pen and bits):
+        return None
+    old = gdi.SelectObject(dc, bmp), gdi.SelectObject(dc, pen)
+    gdi.SetTextColor(dc, 0xffffff)
+    gdi.SetBkColor(dc, 0)
+    user.DrawTextW(dc, text, -1, ctypes.byref(w.RECT(20, 0, wide, high)), 0x824)  # one line, no prefix signs, in the middle
+    gdi.GdiFlush()
+    im = Image.frombytes('RGBX', (wide, high), ctypes.string_at(bits, wide * high * 4)).convert('L')
+    for x in old:
+        gdi.SelectObject(dc, x)
+    for x in (bmp, pen):
+        gdi.DeleteObject(x)
+    gdi.DeleteDC(dc)
+    box = im.getbbox()
+    return im.crop((box[0], 0, box[2], high)) if box else None
+
+
+def pieces(text, size):
+    """The text in parts that the usual font can write, and masks for the others. Letters that cannot be drawn are left out."""
+    have, out = letters('msyh.ttc'), []
+    for part in re.split(r'(\s+)', text):
+        odd = any(ord(c) not in have and not c.isspace() for c in part)
+        if out and (out[-1][1] == odd or part.isspace()):
+            out[-1][0] += part
+        elif part:
+            out.append([part, odd])
+    done = []
+    for s, odd in out:
+        mask = foreign(s.strip(), size) if odd else None
+        if odd and not mask:
+            s = ''.join(c for c in s if ord(c) in have or c.isspace())
+        done.append((s, mask))
+    return done
+
+
 def credit(size, text, old=None):
     """Who made the picture. An old picture has a yellow tag with its month, so that nobody takes it for today's."""
     im = Image.new('RGBA', size)
@@ -402,8 +326,17 @@ def credit(size, text, old=None):
         d.text((right - wide / 2, y + 24), old, font=b, fill='#0b1626', anchor='mm')
         y += 58
     rows = wrap(text, f, size[0] - 160 if tall else 900)[:2]
-    wide = max(f.getlength(r) for r in rows) + 28
+    rows = [pieces(r, 24) for r in rows]
+    gap = f.getlength(' ')
+    wide = max(sum(m.width + gap if m else f.getlength(s) for s, m in r) for r in rows) + 28
     d.rounded_rectangle([right - wide, y, right, y + 32 * len(rows) + 12], 8, fill=(6, 12, 22, 170))
     for k, r in enumerate(rows):
-        d.text((right - wide + 14, y + 4 + 32 * k), r, font=f, fill='#d6e0ea')
+        x = right - wide + 14
+        for s, m in r:
+            if m:
+                im.paste(Image.new('RGBA', m.size, '#d6e0ea'), (int(x), int(y + 32 * k - 2)), m)
+                x += m.width + gap
+            else:
+                d.text((x, y + 4 + 32 * k), s, font=f, fill='#d6e0ea')
+                x += f.getlength(s)
     return im

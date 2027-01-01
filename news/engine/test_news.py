@@ -1,5 +1,6 @@
 """Tests without network, AI or real accounts: python -I -B -X utf8 test_news.py"""
 import os, re, sys, json, tempfile, shutil, unittest, wave, hashlib, base64, copy
+from unittest import mock
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 TMP = Path(tempfile.mkdtemp(prefix='ainews-'))
@@ -9,7 +10,7 @@ os.environ.update(AIWF_ROOT=str(TMP / 'root'), AINEWS_HOME=str(TMP / 'home'), AI
 sys.path.insert(0, str(HERE))
 import numpy as np
 import core, news, publish, publisher, youtube, gitsync, keys, tasks, analyse, myvoice, clone, news_ui
-import omnideck, collect
+import omnideck, collect, network
 omnideck.HOME_OF = TMP / 'OmniDeck'  # never Phil's own
 from datetime import datetime, timedelta, timezone
 DAY = '2027-01-05'
@@ -28,10 +29,18 @@ def event(n):
 def analysis(n):
     s = ['https://a.example/x?a=1&b=2', 'https://b.example/y']
     return dict(id=f'e{n}', facts=[dict(two('F', '事实'), sources=s, status='confirmed') for _ in range(4)], disputes=[], background=two('B', '背景'), causes=dict(direct=[dict(two('C', '因'), sources=s)], deep=[dict(two('D', '因'), sources=s)]),
-                effects=[dict(two('E', '果'), field='economy')], forecasts=[dict(two('P', '预测'), field=f, until='2027-06-01', probability=40, basis=two('b', '依据'), signals=two('s', '观察'), against=two('a', '反'), **{'from': ['S3']}) for f in ('economy', 'politics')],
+                effects=[dict(two('E', '果'), field='economy')], forecasts=[dict(two('P', '预测'), field=f, until='2027-06-01', leaning='moderate', basis=two('b', '依据'), signals=two('s', '观察'), against=two('a', '反'), **{'from': ['S3']}) for f in ('economy', 'politics')],
                 view=dict(lens='economy', claim=two('Claim <i>', '观点'), evidence=[dict(two('E1', '证据'), sources=[u]) for u in s], counter=two('c', '反对'), answer=two('a', '回应'), outlook=two('o', '判断'), confidence='medium',
                           precedents=[dict(two(f'Past {y} <b>', '往事'), when=y, alike=two('same', '同'), differs=two('other', '异'), sources=s) for y in ('2018', '2026-12-30')],
                           reasoning=[dict(two('Step', '步'), rests_on=r) for r in (['F1', 'P1'], ['E2', 'S1'], ['P2', 'S2'])]))
+
+
+def net_of(n):
+    ev = [('n1', '2018', 'P1'), ('n2', '2026-12-30', 'P2'), ('n3', '2027-01', 'F1'), ('n4', '2027-01-03', 'F2'), ('n5', '2027-01-04', 'E1')]
+    link = lambda a, b, r: {'from': a, 'to': b, 'label': two('then', '之后'), 'rests_on': [r]}
+    return dict(id=f'e{n}', events=[dict(id=i, when=w, title=two('It happened ' + i, '发生 ' + i), rests_on=[r]) for i, w, r in ev], things=[dict(id='t1', kind='place', name=two('Havana', '哈瓦那')), dict(id='t2', kind='person', name=two('A person', '某人'))],
+                links=[link('n1', 'n2', 'P1'), link('n2', 'n3', 'P2'), link('n3', 'n4', 'F1'), link('n4', 'n5', 'E1'), link('t1', 'n1', 'P1'), link('t1', 'n5', 'F1'), link('t2', 'n2', 'P2'), link('t2', 'n4', 'F2')],
+                next={'title': two('It goes on', '还会继续'), 'from': ['n5'], 'rests_on': ['S3']}, reading=two('Look.', '看图。'))
 
 
 def make_day(day=DAY, short=100.0):
@@ -43,8 +52,9 @@ def make_day(day=DAY, short=100.0):
     core.put(day, 'events.json', dict(events=ev))
     for n in range(1, 6):
         core.put(day, f'analysis/e{n}.json', analysis(n))
+        core.put(day, f'networks/e{n}.json', net_of(n))
     core.put(day, 'metrics.json', dict(events=[dict(id=e['id'], title=e['title'], reports=5, posts=[], first=[], links=[], languages={}, outlets=5, countries=dict(CU=5), continents=dict(NA=5), influence=3, social={}, trend=dict(hours=[0] * 23 + [4], state='rising')) for e in ev],
-                                       network=dict(nodes=[dict(id='a:cuba', kind='actor', name=two('Cuba', '古巴'), influence=9)], ties=[], groups=[])))
+                                       network=dict(nodes=[dict(id='a:cuba', kind='actor', name=two('Cuba', '古巴'), influence=9), *(dict(id=e['id'], kind='event', name=e['title'], influence=3) for e in ev)], ties=[dict(a='a:cuba', b='e1', strength=4), dict(a='a:cuba', b='e2', strength=2)], groups=[])))
     core.put(day, 'assets.json', [dict(id='a01', kind='image', name='Pic', author='Ann <b>', license='CC0', page='https://commons.wikimedia.org/x', fresh=False)])
     post = lambda t: dict(title=t, text='Text <b>', tags=['news'])
     core.put(day, 'film.json', dict(full=[dict(visuals=[dict(type='image', asset='a01')])], short=[dict(visuals=[])], posts={k: two(post(f'{k} English'), post(f'{k} 中文')) for k in ('full', 'short')}))
@@ -132,6 +142,15 @@ class Web:
 
 
 class Publishing(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):  # the drawing itself is tested in Rest; here it would only take time
+        from PIL import Image
+        cls.drawn, network.picture = network.picture, lambda size, *a: Image.new('RGB', size)
+
+    @classmethod
+    def tearDownClass(cls):
+        network.picture = cls.drawn
+
     def test_a_word_in_an_address_is_no_key(self):
         import publish, publisher
         url = 'https://a.org/news/x-ris' + 'k-uncertain-relief-act'
@@ -270,7 +289,7 @@ class Publishing(unittest.TestCase):
         files = publish.code_files()
         files.update(publish.public_days())
         mine = {p for p in files if p.startswith(f'news/days/{DAY}/')}
-        self.assertEqual({p.split('/', 3)[3] for p in mine}, {'README.md', 'events.json', 'metrics.json', 'script.json', *(f'analysis/e{n}.json' for n in range(1, 6))})
+        self.assertEqual({p.split('/', 3)[3] for p in mine}, {'README.md', 'events.json', 'metrics.json', 'script.json', *(f'{d}/e{n}.json' for n in range(1, 6) for d in ('analysis', 'networks'))})
         self.assertIn('youtube.com/watch?v=', files[f'news/days/{DAY}/README.md'].decode())
         a = analysis(1)
         a['background']['en'] = 'write to someone' + chr(64) + 'mail.example.com'
@@ -440,7 +459,7 @@ class Making(unittest.TestCase):
         p.write_text('x')
         x = news_ui.answer(dict(cmd='day', day=DAY, req=1))
         self.assertEqual(set(x['people']), {s[0] for s in news.STEPS})
-        self.assertEqual((x['people']['analyse']['id'], x['people']['topics']['name'], x['people']['voice']['name']), ('N2', '你', '程序'))
+        self.assertEqual((x['people']['analyse']['id'], x['people']['topics']['name'], x['people']['voice']['id']), ('N2', '你', 'N11'))
         self.assertTrue(x['lines']['e1']['analyse']['since'])
         self.assertNotIn('since', x['lines']['e1']['verify'])
         roles = news_ui.answer(dict(cmd='setup', req=1))['roles']
@@ -476,9 +495,57 @@ class Making(unittest.TestCase):
         r = ask(cmd='redo', day=DAY, step='script', note='短一点')
         self.assertNotIn('error', r)
         s = core.load(DAY)
-        self.assertEqual([s['steps'][k]['status'] for k in ('measure', 'script', 'check')], ['done', 'pending', 'pending'])
+        self.assertEqual([s['steps'][k]['status'] for k in ('select', 'script', 'check')], ['done', 'pending', 'pending'])
         self.assertEqual(s['feedback']['script'][-1]['text'], '短一点')
         self.assertIn('sites', str(ask(cmd='setup')) + 'sites')
+
+    def test_official_releases(self):
+        import official
+        end = core.utc('2027-01-02T06:00:00Z')
+        page = lambda *names: ('<a href="/about">Short</a>' + ''.join(f'<a href="/news/{n}">{n} announces a decision on the national budget</a>' for n in names) + '<a href="https://other.org/x">A long enough headline that leads to another site</a>').encode()
+        feed = b'<rss><channel><item><title>Central bank keeps its rate</title><link>https://b.org/1</link><pubDate>Fri, 01 Jan 2027 20:00:00 GMT</pubDate></item><item><title>Old decision</title><link>https://b.org/0</link><pubDate>Fri, 01 Jan 2021 20:00:00 GMT</pubDate></item></channel></rss>'
+        seen = dict(page=page('A'))
+        with mock.patch.object(official, 'bodies', lambda: [dict(country='FR', kind='bank', name='Bank', feed='https://b.org/f'), dict(country='INT', kind='world', name='Body', page='https://w.int/news'), dict(country='FR', kind='health', name='Gone', page='https://gone.fr')]), \
+                mock.patch.object(official, 'fetch', lambda u, **k: feed if u.endswith('/f') else seen['page'] if 'w.int' in u else 1 / 0):
+            rows, report = official.read(end, end)
+            self.assertEqual([r['title'] for r in rows], ['Central bank keeps its rate'])   # the first look at a page only learns
+            self.assertEqual([r['ok'] for r in report], [True, True, False])
+            seen['page'] = page('A', 'B')
+            for _ in range(2):   # a second run of the same day finds the same
+                rows, _r = official.read(end, end)
+                self.assertEqual([(r['url'], r['continent']) for r in rows if r['kind'] == 'world'], [('https://w.int/news/B', '')])
+            rows, _r = official.read(end, end + timedelta(days=2))
+            self.assertEqual(rows, [])
+            seen['page'] = page(*(f'N{n}' for n in range(40)))   # a rebuilt page is not news
+            self.assertEqual([r for r in official.read(end, end)[0] if 'N1' in r['url']], [])
+        text = official.digest([dict(id='a', title='T', body='B', country='INT', kind='defence', time='1')], {})
+        self.assertIn('- a [International · B] T', text)
+
+    def test_authors_in_every_script(self):
+        import draw
+        for name in ('درفش کاویانی', 'नरेन्द्र मोदी', '김철수'):
+            (one, mask), (rest, none) = draw.pieces(name + ' · CC0', 24)
+            self.assertTrue(mask.width > 30 and none is None and rest.strip().endswith('CC0'), name)
+        self.assertEqual(draw.pieces('Ömer 山田 · CC0', 24), [('Ömer 山田 · CC0', None)])
+
+    def test_voices_take_turns(self):
+        import voices
+        known = {k for p in voices.people() for k in p if k in ('x', 'youtube', 'bluesky', 'telegram', 'tiktok', 'truthsocial')}
+        self.assertTrue(known and all(p['group'] in ('voice', 'politician') and p['country'] in core.sources()['countries'] and set(p) & known for p in voices.people()))
+        one, two = ([p['url'] for p in voices.pages(d, 'x')] for d in ('2027-01-02', '2027-01-03'))
+        self.assertTrue(one and len(set(one)) == len(one) and not set(one) & set(two))
+        got = voices.pages(DAY, 'x', [dict(place=dict(countries=['IR', 'US']))])
+        self.assertTrue(got and all(g['what'].startswith('政要：') for g in got[:2]) and all(re.fullmatch(r'x--p\d\.json', g['file']) for g in got))
+        core.put(DAY, 'social/x--v1.json', dict(site='x', url='https://x.com/a', what='政要：Some One', time='2027-01-02T09:00:00+00:00', text='\n'.join(['Home', 'Some One', '12 posts', 'Some One', '@A', 'President', 'Joined May 2011', 'Some One', '@A', '·', '5h', 'We will answer this decision tomorrow', '1.2K', 'Some One reposted', 'Other', '@other', '2h', 'The words of somebody else entirely', '7', 'Some One', '@A', 'Dec 18, 2026', 'An old post that is not news any more', '9', 'Some One', '@A', '1月1日', 'A second answer, longer than the first', 'Quote', 'Third', '@third', 'Jan 1', 'What was quoted is not their own word', 'You might like', 'World Body', '@wb', 'Recommended by the platform, not said'])))
+        post = next(p for p in collect.read_pages(DAY)[0] if p.get('voice'))
+        self.assertEqual((post['voice'], post['who']), ('Some One', 'politician'))
+        self.assertEqual([p['text'] for p in collect.read_pages(DAY)[0] if p.get('voice')], ['We will answer this decision tomorrow', 'A second answer, longer than the first'])
+        first = voices.turn('2027-01-02', 'x', 'voice', 1)[0]
+        voices.remember([dict(account=f"x:{first['x']}".lower(), read='2027-01-01', last='2024-11-06'), dict(platform='X')])
+        self.assertNotIn(first, voices.turn('2027-01-02', 'x', 'voice', 500))
+        self.assertIn(first, voices.turn('2027-04-02', 'x', 'voice', 500))   # looked at again later
+        (core.HOME / 'voices-seen.json').unlink()
+        (core.folder(DAY) / 'social/x--v1.json').unlink()
 
     def test_social_media_through_omnideck(self):
         import sqlite3
@@ -493,8 +560,8 @@ class Making(unittest.TestCase):
         self.assertEqual(omnideck.accounts(), (dict(x=have[0], weibo=have[1]), 'en-US'))
         self.assertEqual(omnideck.linked()['have'], ['X', '微博'])
         x = next(p for p in core.config()['platforms'] if p['site'] == 'x')
-        self.assertEqual([p['url'] for p in omnideck.pages(x, [])], ['https://x.com/explore/tabs/trending'])
-        self.assertEqual([p['file'] for p in omnideck.pages(x, [event(n) for n in range(1, 6)])], ['x--1.json', 'x--2.json', 'x--3.json'])
+        self.assertEqual([p['url'] for p in omnideck.pages(x, [], DAY) if '--v' not in p['file']], ['https://x.com/explore/tabs/trending'])
+        self.assertEqual([p['file'] for p in omnideck.pages(x, [event(n) for n in range(1, 6)], DAY) if '--p' not in p['file']], ['x--1.json', 'x--2.json', 'x--3.json'])
         core.put(DAY, 'social/x--1.json', dict(site='x', url='https://x.com/captcha/?a', text='Please prove that you are a human being'))
         core.put(DAY, 'social/x--2.json', dict(site='x', url='https://x.com/search', text='A long enough line about the ceasefire'))
         posts, report = collect.read_pages(DAY)
@@ -506,25 +573,25 @@ class Making(unittest.TestCase):
 
     def test_a_day_of_version_1_0(self):
         with core.edit(DAY) as r:
-            for k in ('topics', 'pick', 'frame', 'screen'):
+            for k in ('topics', 'pick', 'frame', 'screen', 'network', 'polish', 'posts'):
                 r['steps'].pop(k)
             r['status'] = 'WAITING'
         self.assertEqual(self.runner([])[0].run(), 'WAITING')
-        self.assertEqual(news_ui.answer(dict(cmd='day', day=DAY, req=1))['order'], [k for k in news.ORDER if k not in ('topics', 'pick', 'frame', 'screen')])
+        self.assertEqual(news_ui.answer(dict(cmd='day', day=DAY, req=1))['order'], [k for k in news.ORDER if k not in ('topics', 'pick', 'frame', 'screen', 'network', 'polish', 'posts')])
         with core.edit(DAY) as r:
             news.reset(r, 'voice')
         s = core.load(DAY)['steps']
-        self.assertEqual([k for k in news.ORDER if s[k]['status'] == 'pending'], ['voice', 'film', 'check', 'screen'])
+        self.assertEqual([k for k in news.ORDER if s[k]['status'] == 'pending'], ['voice', 'film', 'check', 'posts', 'screen'])
 
 
 def script_of(i, k, n=5):
     """A script that passes the checks."""
     share, kinds = tasks.share(n, k), {}
     for kind in ('full', 'short'):
-        parts = ['news', 'causes', 'view', 'forecast'] if kind == 'full' else ['news']
+        parts = ['news', 'causes', 'view', 'outlook'] if kind == 'full' else ['news']
         a, b, c, d = share[kind]
         w, z = round((a + b) / 2 / len(parts) / 3), round((c + d) / 2 / len(parts) / 3)
-        kinds[kind] = [dict(id=f'{i}{kind[0]}{m}', event=i, part=p, head=two('Head', '标题'), en=['word ' * w] * 3, zh=['字' * z] * 3, visuals=[dict(type='image', asset=f'{i}a01') if m == 1 else dict(type='map', event=i)]) for m, p in enumerate(parts, 1)]
+        kinds[kind] = [dict(id=f'{i}{kind[0]}{m}', event=i, part=p, head=two('Head', '标题'), en=['word ' * w] * 3, zh=['字' * z] * 3, visuals=[dict(type='chart', chart='time', event=i), dict(type='map', event=i)] if p == 'view' else [dict(type='image', asset=f'{i}a01') if m == 1 else dict(type='map', event=i)]) for m, p in enumerate(parts, 1)]
     return kinds
 
 
@@ -544,10 +611,10 @@ class Lines(unittest.TestCase):
 
         def hunt(day, events, ready, *a, **kw):
             for e in events:
-                core.put(day, f'assets/{e["id"]}.json', [dict(id=e['id'] + 'a01', kind='image', src=e['id'], event=e['id'], seconds=0, fresh=True)])
+                core.put(day, f'assets/{e["id"]}.json', [dict(id=e['id'] + 'a01', name='Port', kind='image', src=e['id'], event=e['id'], seconds=0, fresh=True)])
                 ready(e, 'ok')
         material.hunt, film.make, film.check, film.screen = hunt, lambda d, n: 'film', lambda d, n: 'check', lambda d, n: None
-        film.speak = lambda day, *a: ('voice', '')
+        film.speak = lambda day, *a: (core.put(day, 'timing.json', dict(unsure=[])), ('voice', ''))[1]
 
     def tearDown(self):
         for m, name, f in self.kept:
@@ -575,10 +642,20 @@ class Lines(unittest.TestCase):
             core.put(DAY, f'picks/{i}.json', dict(id=i, picks=[dict(asset=i + 'a01', **{'from': 0, 'to': 0}, shows='x', use='both')]))
         elif step == 'script':
             core.put(DAY, f'parts/{i}.json', dict(script_of(i, int(i[1:]) - 1), again=len(self.calls)))
+        elif step == 'network':
+            core.put(DAY, f'networks/{i}.json', dict(net_of(int(i[1:])), again=len(self.calls)))
+        elif step == 'material':
+            core.put(DAY, 'footage-2.json' if i else 'footage.json', {f'e{n}': ['Havana', 'Cuba', 'tanker', 'port', 'embassy', 'press briefing'] for n in range(1, 6)})
+        elif step == 'polish' and i == 'e5':
+            core.put(DAY, 'parts/e5.json', dict(full=[], short=[]))  # a role that fails: the draft is used
+        elif step == 'film':
+            core.put(DAY, 'edit.json', dict(shots=[dict(id=s['id'], order=[2, 1], starts=[1, 2]) for _, s in tasks.edited(core.get(DAY, 'film.json'))]))
+        elif step == 'posts':
+            core.put(DAY, 'posts.json', {k: two(dict(title='Better title', text='Text', tags=[]), dict(title='更好的标题', text='文字', tags=[])) for k in ('full', 'short')})
         elif step == 'frame':
             shot = lambda **v: dict(head=two('H', '标'), en=['One.'], zh=['一。'], visuals=[v])
             post = lambda: dict(title='Title', text='Text', tags=[])
-            core.put(DAY, 'frame.json', dict(open=shot(type='map', event='e1'), links=shot(type='chart', chart='network'), close=shot(type='card', title=two('a', '一'), lines=[two('b', '二')]), posts={k: two(post(), post()) for k in ('full', 'short')}))
+            core.put(DAY, 'frame.json', dict(open=shot(type='map', event='e1'), links=shot(type='chart', chart='clusters'), close=shot(type='card', title=two('a', '一'), lines=[two('b', '二')]), posts={k: two(post(), post()) for k in ('full', 'short')}))
         return dict(usage={}, seconds=1)
 
     def go(self):
@@ -590,16 +667,21 @@ class Lines(unittest.TestCase):
         out, r = self.go()
         self.assertEqual((out, r['error']), ('WAITING', None))
         self.assertGreaterEqual(self.most, 5)
-        self.assertEqual(len(self.calls), 5 * 5 + 2 + 1)
+        self.assertEqual(len(self.calls), 5 * 7 + 2 + 3 + 2 + 3)  # five lines (one polish asked three times), frame, pictures, film
         self.assertTrue(all(x['status'] == 'done' for x in r['steps'].values()))
         t = news_ui.answer(dict(cmd='day', day=DAY, req=1))['texts']
-        self.assertEqual((sorted(t), [s['part'] for s in t['e1']['full']]), (['all', 'e1', 'e2', 'e3', 'e4', 'e5'], ['news', 'causes', 'view', 'forecast']))
+        self.assertEqual((sorted(t), [s['part'] for s in t['e1']['full']]), (['all', 'e1', 'e2', 'e3', 'e4', 'e5'], ['news', 'causes', 'view', 'outlook']))
+        self.assertEqual(core.get(DAY, 'parts/e5.json'), core.get(DAY, 'drafts/e5.json'))
+        import film as f
         film = core.get(DAY, 'film.json')
+        self.assertEqual((film['posts']['full']['en']['title'], [v['type'] for v in f.edited(DAY, film)['full'][3]['visuals']]), ('Better title', [v['type'] for v in film['full'][3]['visuals']][::-1]))
         self.assertEqual((film['full'][0]['part'], film['full'][-1]['part'], len(film['full']), len(film['short'])), ('open', 'close', 5 * 4 + 3, 5))
+        self.assertIn('film', self.calls)
         with core.edit(DAY) as x:  # Phil wants another script for one event
             news.reset(x, 'script', '短一点', event='e2')
         out, r = self.go()
-        self.assertEqual((out, self.calls), ('WAITING', ['script-e2', 'script-e2', 'screen']))
+        # the shots came out as before, so the cut stays
+        self.assertEqual((out, self.calls), ('WAITING', ['script-e2', 'polish-e2', 'script-e2', 'posts', 'screen']))
 
     def test_a_fault_stops_only_its_own_line(self):
         self.broken = {'analyse-e3'}
@@ -607,7 +689,7 @@ class Lines(unittest.TestCase):
         self.assertEqual((out, r['lines']['e1']['proof']['status'], r['lines']['e3']['analyse']['status']), ('BLOCKED', 'done', 'failed'))
         self.broken = set()
         out, r = self.go()
-        self.assertEqual((out, sorted(self.calls)), ('WAITING', ['analyse-e3', 'analysis-e3', 'frame', 'screen', 'script-e3', 'script-e3', 'script-frame']))
+        self.assertEqual((out, sorted(self.calls)), ('WAITING', ['analyse-e3', 'analysis-e3', 'film', 'frame', 'network-e3', 'polish-all', 'polish-e3', 'posts', 'screen', 'script-e3', 'script-e3', 'script-frame']))
 
     def test_the_screening_editor_sends_one_event_back(self):
         self.refuse = {'screen': 'e4', 'review-analysis-e1': 'e1'}
@@ -618,6 +700,80 @@ class Lines(unittest.TestCase):
 
 class Rest(unittest.TestCase):
     setUp = Making.setUp
+
+    def test_no_statistics_and_no_forecasts(self):
+        ok = script_of('e2', 1)
+        self.assertEqual(tasks.script_problems(DAY, core.config(), event(2), ok) if not core.put(DAY, 'picks/e2.json', dict(id='e2', picks=[dict(asset='e2a01', **{'from': 0, 'to': 0}, shows='x', use='both')])) and not core.put(DAY, 'assets/e2.json', [dict(id='e2a01', kind='image', seconds=0)]) else 0, [])
+        def wrong(part, zh, **v):
+            f = copy.deepcopy(ok)
+            s = next(s for s in f['full'] if s['part'] == part)
+            s['zh'][0] = zh + s['zh'][0][len(zh):]
+            s['visuals'] = [*s['visuals'][1:], v] if v else s['visuals']
+            return '；'.join(tasks.script_problems(DAY, core.config(), event(2), f))
+        for t in ('我们预计会打', '概率约为', '有35%的可能'):
+            self.assertIn('预测的数据', wrong('view', t))
+        self.assertEqual(wrong('news', '央行说降息概率'), '')  # what others say is news
+        self.assertIn('书面语', wrong('news', '据悉'))
+        self.assertTrue(wrong('news', '', type='chart', chart='sources', event='e2'))
+        self.assertIn('来龙去脉图', wrong('view', '', type='map', event='e2'))
+
+    def test_network_rules_and_picture(self):
+        a, cfg = analysis(1), core.config()
+        self.assertEqual(tasks.network_problems(DAY, cfg, event(1)), [])
+        def wrong(change):
+            n = net_of(1)
+            change(n)
+            core.put(DAY, 'networks/e1.json', n)
+            return '；'.join(tasks.network_problems(DAY, cfg, event(1)))
+        self.assertIn('n1', wrong(lambda n: n['events'][0].update(when='2028')))
+        self.assertIn('n1', wrong(lambda n: n['events'][0].update(rests_on=['P9'])))
+        self.assertIn('至少 2 个来自 P', wrong(lambda n: n['events'][0].update(rests_on=['F1'])))
+        self.assertIn('没有连线', wrong(lambda n: n.update(links=n['links'][:6])))
+        self.assertIn('next', wrong(lambda n: n['next']['title'].update(zh='概率六成')))
+        g = network.of_event(net_of(1), a)
+        at = {n['id']: n for n in g['nodes']}
+        self.assertEqual(([at[f'n{k}']['step'] for k in range(1, 6)], at['next']['step'], at['t1']['step']), ([0, 1, 2, 3, 4], 5, 2))
+        self.assertEqual((at['n1']['influence'], at['next']['influence']), (2 + 2 + 2, 1 + 2))
+        one = [network.picture((1920, 1080), 'time', g, 'zh').tobytes() for _ in range(2)]
+        self.assertEqual(one[0], one[1])
+        self.assertEqual(len(list(network.frames((1920, 1080), 'time', g, 'en', 1))), 25)
+        boxes, _, _ = network.in_columns(g, (60, 218, 1860, 865), 'zh')
+        self.assertTrue(all(218 <= y and y + h <= 866 for _, y, h in boxes.values()))
+
+    def test_the_language_may_change_but_not_the_film(self):
+        f = script_of('e2', 1)
+        check = lambda g: (core.put(DAY, 'parts/e2.json', g), tasks.polish_problems(DAY, core.config(), 'e2', 'parts/e2.json', f, lambda: []))[1]
+        g = copy.deepcopy(f)
+        g['full'][0]['zh'][0] = '换个说法'
+        self.assertEqual(check(g), [])
+        g['full'][0]['zh'][0] = '死了 12 人'
+        self.assertIn('12', check(g)[0])
+        g = copy.deepcopy(f)
+        g['full'][0]['visuals'].pop()
+        self.assertIn('画面被改动', check(g)[0])
+
+    def test_pictures_follow_the_sentences(self):
+        import film
+        s, row = dict(visuals=[1, 2], starts=[1, 3], en=['a'] * 3), dict(frames=300, said=[2.0, 3.0, 5.0])
+        self.assertEqual(film.spans(s, row), [int((film.LEAD + 5 + 2 * film.GAP - film.EXTRA) * 25), 300 - int((film.LEAD + 5 + 2 * film.GAP - film.EXTRA) * 25)])
+        self.assertEqual(film.spans(dict(s, starts=None), row), [150, 150])
+
+    def test_second_search(self):
+        core.put(DAY, 'collect.json', dict(start='2027-01-04T00:00:00+00:00', end='2027-01-05T00:00:00+00:00', items=1))
+        core.put(DAY, 'items.json', [dict(url='https://a.example/1', outlet='a.example', title='Old')])
+        row = lambda url, **k: dict(dict(event='flood', title='Great flood hits northern France', url=url, outlet='B', country='FR', time='2027-01-04T10:00:00Z', lang='en'), **k)
+        rows = [row('https://a.example/1'), row('https://b.example/2'), row('https://b.example/3', time='2027-01-01T10:00:00Z'), row('https://c.example/4', title='A story that no page tells')]
+        core.put(DAY, 'more.json', dict(summary='s', found=rows))
+        self.assertEqual(tasks.collect_problems(DAY, core.config()), [])
+        core.put(DAY, 'more.json', dict(summary='s', found=[row('ftp://x'), row('https://b.example/2', country='Atlantis')]))
+        self.assertEqual(len(tasks.collect_problems(DAY, core.config())), 2)
+        kept, collect.fetch = collect.fetch, lambda *a, **k: '<h1>Great flood hits the north of France</h1>'.encode()
+        try:
+            self.assertEqual(collect.again(DAY, rows), 1)
+        finally:
+            collect.fetch = kept
+        x = core.get(DAY, 'items.json')[-1]
+        self.assertEqual((x['url'], x['country'], x['continent']), ('https://b.example/2', 'FR', 'EU'))
 
     def test_trend(self):
         end = datetime(2027, 1, 5, tzinfo=timezone.utc)

@@ -36,12 +36,13 @@ def linked():
     return dict(found=bool(have), have=[p['name'] for p in rows if p['site'] in have], miss=[p['name'] for p in rows if p['site'] not in have])
 
 
-def pages(p, events):
-    """What is opened on a platform: what is popular now, or up to three of today's events."""
+def pages(p, events, day):
+    """What is opened on a platform: what is popular now with the well-known journalists whose turn it is, or up to three of today's events."""
+    import voices
     lang = 'zh' if p.get('zh') else 'en'
     if events:
-        return [dict(file=f'{p["site"]}--{n}.json', what=e['search'][lang], url=p['search'] + quote(e['search'][lang])) for n, e in enumerate(events[:3], 1)]
-    return [dict(file=f'{p["site"]}--0.json', what='热点' if p.get('hot') else '新闻', url=p.get('hot') or p['search'] + quote('国际新闻' if lang == 'zh' else 'world news'))]
+        return [dict(file=f'{p["site"]}--{n}.json', what=e['search'][lang], url=p['search'] + quote(e['search'][lang])) for n, e in enumerate(events[:3], 1)] + voices.pages(day, p['site'], events)
+    return voices.pages(day, p['site']) + [dict(file=f'{p["site"]}--0.json', what='热点' if p.get('hot') else '新闻', url=p.get('hot') or p['search'] + quote('国际新闻' if lang == 'zh' else 'world news'))]
 
 
 def read(day, events=(), timeout=420):
@@ -49,7 +50,7 @@ def read(day, events=(), timeout=420):
     if os.environ.get('AIWF_NOSPAWN'):
         return []  # tests never touch Phil's sign-ins
     have, language = accounts()
-    sites = [dict(site=p['site'], name=p['name'], profile=have[p['site']], pages=pages(p, list(events))) for p in config()['platforms'] if p['site'] in have]
+    sites = [dict(site=p['site'], name=p['name'], profile=have[p['site']], pages=pages(p, list(events), day)) for p in config()['platforms'] if p['site'] in have]
     if not sites or not READER.is_file():
         return []
     box = folder(day) / 'social'

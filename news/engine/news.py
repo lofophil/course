@@ -1,7 +1,7 @@
 """AI News · runs one day from the search to the finished videos. publish.py sends them after Phil's approval, or by itself when Phil
 chose automatic publishing and every check passed.
 
-After the choice of events every event has a line of its own: analysis and commentary, check, pictures, script, check. The lines run
+After the choice of events every event has a line of its own: analysis and commentary, check, network, pictures, script, spoken language, check. The lines run
 side by side, and the dubbing starts with the first script that is done. What is finished is kept with a mark of what it was made
 from, so a pause, a fault or a correction repeats only what it touches.
 
@@ -17,12 +17,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))  # -I leaves the folder
 from concurrent.futures import ThreadPoolExecutor
 from core import *
 import agent_cli as cli
-import collect, analyse, tasks
+import collect, analyse, tasks, network
 
-STEPS = [('collect', '检索', None), ('cluster', '聚类', None), ('select', '选大事', 'N1'), ('topics', '审核选题', 'Phil'), ('measure', '趋势和来源', None),
-         ('analyse', '分析和评论', 'N2'), ('verify', '核查分析', 'N3'), ('material', '找真实素材', None), ('pick', '挑选画面', 'N4'), ('script', '分段脚本', 'N5'), ('proof', '核查脚本', 'N3'), ('frame', '开头、结尾和标题', 'N6'),
-         ('voice', '配音', None), ('film', '合成视频', None), ('check', '检查视频', None), ('screen', '审片', 'N7')]
-LINES = ('analyse', 'verify', 'material', 'pick', 'script', 'proof', 'frame')  # side by side, event by event
+STEPS = [('collect', '检索', 'N8'), ('cluster', '聚类和趋势', 'N9'), ('select', '选大事', 'N1'), ('topics', '审核选题', 'Phil'),
+         ('analyse', '分析和评论', 'N2'), ('verify', '核查分析', 'N3'), ('network', '来龙去脉图', 'N9'), ('material', '找真实素材', 'N10'), ('pick', '挑选画面', 'N4'), ('script', '分段脚本', 'N5'), ('polish', '改成口语', 'N11'), ('proof', '核查脚本', 'N3'), ('frame', '开头、联系和结尾', 'N6'),
+         ('voice', '配音', 'N11'), ('film', '剪辑合成', 'N12'), ('check', '检查视频', 'N7'), ('posts', '标题和简介定稿', 'N6'), ('screen', '审片', 'N7')]
+LINES = ('analyse', 'verify', 'network', 'material', 'pick', 'script', 'polish', 'proof', 'frame')  # side by side, event by event
 ORDER, TITLE = [x[0] for x in STEPS], {x[0]: x[1] for x in STEPS}
 STALE = 90
 
@@ -124,7 +124,7 @@ class Runner:
                 x.update(status='running', doing=f'完成 {done}/{len(names)}')
 
     def keys(self, step):
-        return ['all'] if step == 'frame' else self.ids + (['all'] if step == 'proof' else [])
+        return ['all'] if step == 'frame' else self.ids + (['all'] if step in ('polish', 'proof') else [])
 
     def stop(self):
         return bool(load(self.day).get('pause'))
@@ -230,16 +230,39 @@ class Runner:
         self.ask(step, rid, tasks.recheck(prompt, p, path), problems, name + '-cross', force=other)
         return f'{p}+{other}'
 
+    def helped(self, step, rid, prompt, problems, name, path, made=()):
+        """make() for work without which the day can go on: after three faulty answers the program's own way is taken, and the record says so."""
+        try:
+            return self.make(step, rid, prompt, problems, name, path, made)
+        except ValueError as e:
+            if type(e) is not ValueError:
+                raise
+            with edit(self.day) as r:
+                say(r, f'{TITLE[step]}：{e}。已改用程序的默认做法')
+            return None
+
     # ------------------------------------------------ steps
 
     def notes(self, step, event=None):
         return [n for n in load(self.day)['feedback'].get(step, []) if not event or n.get('event') in (None, 'all', event)]
 
     def do_collect(self, note):
-        return collect.run(self.day, note)
+        text = collect.run(self.day, note)
+        note('检索员正在看有没有漏掉的大事')
+        p = self.helped('collect', 'N8', tasks.collect(self.day, self.cfg), lambda: tasks.collect_problems(self.day, self.cfg), 'collect', 'more.json')
+        more = get(self.day, 'more.json') if p else None
+        n = collect.again(self.day, more['found']) if more and more['found'] else 0
+        return dict(provider=p, summary=text + (f'；检索员：{more["summary"]}' + (f'（补充 {n} 条报道）' if more['found'] else '') if more else ''))
 
     def do_cluster(self, note):
-        return analyse.cluster(self.day, note)
+        text = analyse.cluster(self.day, note)
+        note('网络分析员正在整理聚类和走势')
+        p = self.helped('cluster', 'N9', tasks.cluster(self.day, self.cfg), lambda: tasks.cluster_problems(self.day, self.cfg), 'cluster', 'clusters.json')
+        if not p:
+            put(self.day, 'clusters.json', dict(stories=[dict(id=f's{n}', candidates=[c['id']], name=dict(en=c['samples'][0]['title'], zh=c['samples'][0]['title']), trend=c['trend']['state'], why='程序的归类', related=[]) for n, c in enumerate(get(self.day, 'candidates.json'), 1)], mixed=[]))
+        d = get(self.day, 'clusters.json')
+        up = sum(s['trend'] == 'rising' for s in d['stories'])
+        return dict(provider=p, summary=f'{text}，整理成 {len(d["stories"])} 件事，{up} 件热度上升，{len(d["mixed"])} 个候选内容混杂')
 
     def do_select(self, note):
         p = self.make('select', 'N1', tasks.select(self.day, self.cfg, self.notes('select')), lambda: tasks.select_problems(self.day, self.cfg), 'select', 'events.json')
@@ -257,7 +280,8 @@ class Runner:
 
         def ahead():
             try:
-                material.hunt(self.day, get(self.day, 'events.json')['events'], lambda e, text: None, note, decided, self.cfg['limits']['footage_minutes'])
+                events = get(self.day, 'events.json')['events']
+                material.hunt(self.day, self.worded(events), lambda e, text: None, note, decided, self.cfg['limits']['footage_minutes'])
             except Exception:
                 pass  # tried again in its own step
         t = threading.Thread(target=ahead, daemon=True)
@@ -273,12 +297,22 @@ class Runner:
             r['status'] = 'RUNNING'
         return '你已确认' if load(self.day).get('topics_ok') else '不审核，直接制作'
 
-    def do_measure(self, note):
+    def measured(self, events):
+        """The trend, the sources and the network of the chosen events, counted once before the lines begin."""
+        mark = digest([(e['id'], e['candidates'], e['actors']) for e in events])
+        if (load(self.day)['made'].get('measure:all') or {}).get('mark') == mark and get(self.day, 'metrics.json'):
+            return
+        note = self.note('analyse')
         note('在你登录的社交媒体上检索这几件大事')
-        if self.invoke is cli.invoke and (trouble := collect.signed_in(self.day, get(self.day, 'events.json')['events'])):
+        if self.invoke is cli.invoke and (trouble := collect.signed_in(self.day, events)):
             with edit(self.day) as r:
                 say(r, '登录的社交媒体：' + trouble)
-        return analyse.measure(self.day, note)
+        if self.invoke is cli.invoke or not get(self.day, 'metrics.json'):
+            text = analyse.measure(self.day, note)
+            with edit(self.day) as r:
+                say(r, '趋势和网络：' + text)
+        with edit(self.day) as r:
+            r['made']['measure:all'] = dict(mark=mark)
 
     # ------------------------------------------------ the lines
 
@@ -324,6 +358,8 @@ class Runner:
                         r['feedback']['script'] = r['feedback'].get('script', []) + [x for x in rows if x['event'] != 'all']
                         r['feedback']['frame'] = r['feedback'].get('frame', []) + [x for x in rows if x['event'] == 'all']
                     else:
+                        if step == 'proof' and (drawn := [x for x, i in zip(rows, hard) if str(i.get('detail', '')).startswith('图：')]):  # the picture is the analyst's, not the writer's
+                            r['feedback']['network'] = [n for n in r['feedback'].get('network', []) if n['from'] == 'Phil' or n.get('event') != key] + [dict(x, event=key) for x in drawn]
                         r['feedback'][target] = [n for n in r['feedback'].get(target, []) if n['from'] == 'Phil' or n.get('event') != key and target != 'frame'] + [dict(x, event=key) for x in rows]
                 raise Back(target, f'{who}要求修改 {len(hard)} 处：{v.get("summary", "")}')
             if any(i['severity'] == 'blocker' for i in hard):
@@ -365,15 +401,47 @@ class Runner:
             return self.make('pick', 'N4', tasks.pick(self.day, self.cfg, e, notes), lambda: tasks.pick_problems(self.day, self.cfg, e), f'pick-{k}', f'picks/{k}.json')
         self.piece('pick', k, digest([(a['src'], a.get('strip')) for a in assets], notes), work, lambda: self.read(f'picks/{k}.json') is not None and not tasks.pick_problems(self.day, self.cfg, e))
 
+    def networked(self, e):
+        """What led to what in this event, as a picture for the commentary. The places and sizes are the program's."""
+        k, name, notes = e['id'], f'networks/{e["id"]}.json', self.notes('network', e['id'])
+
+        def work():
+            p = self.make('network', 'N9', tasks.network(self.day, self.cfg, e, notes), lambda: tasks.network_problems(self.day, self.cfg, e), f'network-{k}', name)
+            net, v = network.of_event(self.read(name), self.read(f'analysis/{k}.json')), self.cfg['video']
+            for lang in ('en', 'zh'):
+                network.picture((v['width'], v['height']), 'time', net, lang).save(folder(self.day) / f'networks/{k}-{lang}.png')
+            return p
+        self.piece('network', k, digest(self.read(f'analysis/{k}.json'), notes), work, lambda: (folder(self.day) / f'networks/{k}-zh.png').is_file() and not tasks.network_problems(self.day, self.cfg, e))
+
+    def polished(self, k, name, by, check):
+        """The draft of the writer, turned into spoken language by N11. The draft is kept; when nothing better comes, it is used as it is."""
+        notes = self.notes('polish', k)
+        draft = self.read(f'drafts/{"frame" if k == "all" else k}.json')
+
+        def work():
+            put(self.day, name, draft)
+            p = self.helped('polish', 'N11', tasks.polish(self.day, self.cfg, k, name, notes), lambda: tasks.polish_problems(self.day, self.cfg, k, name, draft, check), f'polish-{k}', name)
+            if not p:
+                put(self.day, name, draft)
+            return p
+        p = self.piece('polish', k, digest(draft, notes), work, lambda: not check())
+        return '+'.join(x for x in (str(by).split('+')[0], str(p or '').split('+')[0]) if x)
+
+    def drafted(self, k, name, p):
+        put(self.day, f'drafts/{k}.json', self.read(name))
+        return p
+
     def written(self, e, before):
         k, name = e['id'], f'parts/{e["id"]}.json'
         for f in before:  # analysis and pictures are made at the same time
             f.result()
 
         def write():
+            self.networked(e)
             notes = self.notes('script', k)
-            return self.piece('script', k, digest(self.read(f'analysis/{k}.json'), self.read(f'picks/{k}.json'), notes, tasks.place(self.day, e)), lambda: self.make('script', 'N5', tasks.script(self.day, self.cfg, e, notes), lambda: tasks.script_problems(self.day, self.cfg, e), f'script-{k}', name), lambda: not tasks.script_problems(self.day, self.cfg, e))
-        self.reviewed(write, lambda by: self.piece('proof', k, digest(self.read(name)), lambda: self.judge('proof', 'script', k, f'script-{k}', tasks.proof(self.day, self.cfg, e), str(by).split('+')[:1])))
+            by = self.piece('script', k, digest(self.read(f'analysis/{k}.json'), self.read(f'networks/{k}.json'), self.read(f'picks/{k}.json'), notes, tasks.place(self.day, e)), lambda: self.drafted(k, name, self.make('script', 'N5', tasks.script(self.day, self.cfg, e, notes), lambda: tasks.script_problems(self.day, self.cfg, e), f'script-{k}', name)), lambda: self.read(f'drafts/{k}.json') is not None and not tasks.script_problems(self.day, self.cfg, e))
+            return self.polished(k, name, by, lambda: tasks.script_problems(self.day, self.cfg, e))
+        self.reviewed(write, lambda by: self.piece('proof', k, digest(self.read(name), self.read(f'networks/{k}.json')), lambda: self.judge('proof', 'script', k, f'script-{k}', tasks.proof(self.day, self.cfg, e), str(by).split('+'))))
         self.speakable.put(k)
 
     def framed(self, before):
@@ -382,31 +450,58 @@ class Runner:
 
         def write():
             notes = self.notes('frame')
-            return self.piece('frame', 'all', digest([self.read(f'analysis/{k}.json') for k in self.ids], notes), lambda: self.make('frame', 'N6', tasks.frame(self.day, self.cfg, notes), lambda: tasks.frame_problems(self.day, self.cfg), 'frame', 'frame.json'), lambda: not tasks.frame_problems(self.day, self.cfg))
-        self.reviewed(write, lambda by: self.piece('proof', 'all', digest(self.read('frame.json')), lambda: self.judge('proof', 'frame', 'all', 'script-frame', tasks.proof_frame(self.day, self.cfg), str(by).split('+')[:1])))
+            by = self.piece('frame', 'all', digest([self.read(f'analysis/{k}.json') for k in self.ids], notes), lambda: self.drafted('frame', 'frame.json', self.make('frame', 'N6', tasks.frame(self.day, self.cfg, notes), lambda: tasks.frame_problems(self.day, self.cfg), 'frame', 'frame.json')), lambda: self.read('drafts/frame.json') is not None and not tasks.frame_problems(self.day, self.cfg))
+            return self.polished('all', 'frame.json', by, lambda: tasks.frame_problems(self.day, self.cfg))
+        self.reviewed(write, lambda by: self.piece('proof', 'all', digest(self.read('frame.json')), lambda: self.judge('proof', 'frame', 'all', 'script-frame', tasks.proof_frame(self.day, self.cfg), str(by).split('+'))))
+
+    def worded(self, events):
+        """The events with the search words of N10; with those of the editor where N10 gave none."""
+        mark = lambda e: digest(e['title'], e['summary'], self.notes('material', e['id']))
+        have = self.read('words.json') or {}
+        todo = [e for e in events if (have.get(e['id']) or {}).get('mark') != mark(e)]
+        if todo:
+            notes = [n for n in self.notes('material') if n.get('event') in (None, 'all', *(e['id'] for e in todo))]
+            p = self.helped('material', 'N10', tasks.footage(self.day, self.cfg, todo, notes=notes), lambda: tasks.footage_problems(self.day, todo, 'footage.json'), 'material', 'footage.json')
+            new = self.read('footage.json') if p else {}
+            have.update({e['id']: dict(mark=mark(e), by=p, words=new.get(e['id']) or e['footage']) for e in todo})
+            put(self.day, 'words.json', have)
+        return [dict(e, footage=have[e['id']]['words']) for e in events]
 
     def hunting(self, events):
         import material
-        brought = self.read('import/import.json') or []
-        mark = lambda e: digest(e['footage'], e['category'], [x for x in brought if x.get('event') in (None, e['id'])], len(self.notes('material', e['id'])))
-        made, todo = load(self.day)['made'], []
+        for e in events:
+            self.cell('material', e['id'], 'running')
+        events = self.worded(events)
+        brought, words = self.read('import/import.json') or [], self.read('words.json')
+        mark = lambda e: digest(words[e['id']]['words'], e['category'], [x for x in brought if x.get('event') in (None, e['id'])], len(self.notes('material', e['id'])))
+        made, todo, few = load(self.day)['made'], [], []
         for e in events:
             if (made.get('material:' + e['id']) or {}).get('mark') == mark(e) and self.read(f'assets/{e["id"]}.json') is not None:
                 self.cell('material', e['id'], 'done')
                 self.found[e['id']].set()
             else:
                 todo.append(e)
-                self.cell('material', e['id'], 'running')
 
         def ready(e, text):
             with edit(self.day) as r:
-                r['made']['material:' + e['id']] = dict(mark=mark(e))
+                r['made']['material:' + e['id']] = dict(mark=mark(e), provider=words[e['id']].get('by'))
             self.cell('material', e['id'], 'done', text)
             self.found[e['id']].set()
+
+        def first(e, text):
+            if len(self.read(f'assets/{e["id"]}.json')) < self.cfg['limits']['fewest_pictures']:
+                few.append(e)  # other words may find more
+            else:
+                ready(e, text)
         if todo:
-            material.hunt(self.day, todo, ready, self.note('material'), self.stop, self.cfg['limits']['footage_minutes'])
-            if self.stop():
-                raise Stopped()
+            material.hunt(self.day, todo, first, self.note('material'), self.stop, self.cfg['limits']['footage_minutes'])
+        if few and not self.stop():
+            found = {e['id']: [a['name'][:60] for a in self.read(f'assets/{e["id"]}.json')] for e in few}
+            p = self.helped('material', 'N10', tasks.footage(self.day, self.cfg, few, found), lambda: tasks.footage_problems(self.day, few, 'footage-2.json'), 'material-2', 'footage-2.json')
+            new = self.read('footage-2.json') if p else {}
+            material.hunt(self.day, [dict(e, footage=list(dict.fromkeys([*(new.get(e['id']) or [])[:7], *e['footage']]))[:10]) for e in few], ready, self.note('material'), self.stop, self.cfg['limits']['footage_minutes'] / 2)
+        if self.stop():
+            raise Stopped()
 
     def dubbing(self):
         """Speaks every script as soon as its review is over; several that wait are spoken together, because loading the voice takes time."""
@@ -435,6 +530,7 @@ class Runner:
                 for k, x in row.items():
                     if x['status'] != 'done':
                         x['status'] = 'pending'
+        self.measured(events)
         dub = threading.Thread(target=self.dubbing, daemon=True)
         if self.invoke is cli.invoke:
             dub.start()
@@ -456,16 +552,35 @@ class Runner:
         errors = [x for f in every if (x := f.exception())]
         if errors:
             raise next((x for x in errors if isinstance(x, Stopped)), errors[0])
+        tasks.assemble(self.day)  # before the wait: whoever stops the program now finds the film when going on
         if dub.is_alive():
             with edit(self.day) as r:
                 r['steps']['voice'].update(status='running', started=now())
             dub.join()
-        tasks.assemble(self.day)
 
     def do_voice(self, note):
         import film
+        if not get(self.day, 'film.json'):
+            tasks.assemble(self.day)
+        say_, p = lambda: film.speak(self.day, note, self.stop), None
         try:
-            text, bad = film.speak(self.day, note, self.stop)
+            text, bad = say_()
+            unsure, tried = [u for u in get(self.day, 'timing.json')['unsure'] if u['alike'] < 0.8], get(self.day, 'say.json') or {}
+            unsure = [u for u in unsure if u['text'] not in tried][:40]
+            if unsure and not bad:
+                note(f'配音导演正在处理 {len(unsure)} 句可能读错的话')
+                if p := self.helped('voice', 'N11', tasks.respell(self.day, unsure), lambda: tasks.respell_problems(self.day, unsure), 'voice', 'respell.json'):
+                    new = {unsure[x['n'] - 1]['text']: x['say'] if x['verdict'] == 'say' else unsure[x['n'] - 1]['text'] for x in get(self.day, 'respell.json')['lines']}
+                    put(self.day, 'say.json', {**tried, **new})
+                    if any(k != v for k, v in new.items()):
+                        text, bad = say_()
+                        now_, worse = {u['text']: u['alike'] for u in get(self.day, 'timing.json')['unsure']}, {}
+                        for u in unsure:
+                            if new[u['text']] != u['text'] and now_.get(u['text'], 1) < u['alike']:
+                                worse[u['text']] = u['text']  # the first reading was closer
+                        if worse:
+                            put(self.day, 'say.json', {**tried, **new, **worse})
+                            text, bad = say_()
         except InterruptedError:
             raise Stopped()
         if bad:
@@ -476,15 +591,36 @@ class Runner:
             if n <= 3:
                 raise Back('script', bad)
             raise ValueError(bad)
-        return text
+        left = len(get(self.day, 'timing.json')['unsure'])
+        return dict(provider=p, summary=text + (f'；还有 {left} 句机器听着不确定' if left else ''))
 
     def do_film(self, note):
         import film
-        return film.make(self.day, note)
+        notes = self.notes('film')
+        cut = digest({k: get(self.day, 'film.json')[k] for k in ('full', 'short')}, notes)
+        old = load(self.day)['made'].get('film:edit') or {}
+        p = old.get('provider')
+        if old.get('mark') != cut:
+            (folder(self.day) / 'edit.json').unlink(missing_ok=True)
+            if tasks.edited(get(self.day, 'film.json')):
+                note('剪辑师正在定每个画面配哪一句')
+                p = self.helped('film', 'N12', tasks.edit_film(self.day, self.cfg, notes), lambda: tasks.edit_problems(self.day), 'film', 'edit.json')
+                if not p:
+                    (folder(self.day) / 'edit.json').unlink(missing_ok=True)
+            with edit(self.day) as r:
+                r['made']['film:edit'] = dict(mark=cut, provider=p)
+        return dict(provider=p, summary=film.make(self.day, note))
 
     def do_check(self, note):
         import film
         return film.check(self.day, note)
+
+    def do_posts(self, note):
+        note('发布编辑正在按成片定稿标题和简介')
+        p = self.helped('posts', 'N6', tasks.posts(self.day, self.cfg, self.notes('posts')), lambda: tasks.posts_problems(get(self.day, 'posts.json')), 'posts', 'posts.json')
+        if p:
+            put(self.day, 'film.json', dict(get(self.day, 'film.json'), posts=get(self.day, 'posts.json')))
+        return dict(provider=p, summary=get(self.day, 'film.json')['posts']['full']['zh']['title'])
 
     def do_screen(self, note):
         import film
@@ -510,7 +646,11 @@ class Runner:
                 r.setdefault('made', {}), r.setdefault('lines', {})
                 r.update(status='RUNNING', error=None, runner=dict(pid=os.getpid(), heartbeat=now()))
                 r.pop('pause', None)
-                if 'topics' not in r['steps'] and any(r['steps'][x]['status'] != 'done' for x in ORDER[:ORDER.index('voice')] if x in r['steps']):
+                if 'network' not in r['steps'] and 'topics' in r['steps'] and any(r['steps'][x]['status'] != 'done' for x in r['steps']):  # a day that began with version 1.1 and is not finished
+                    early = [x for x in ORDER[:ORDER.index('analyse')] if r['steps'].get(x, {}).get('status') != 'done']
+                    reset(r, early[0] if early else 'analyse')
+                    r['steps'].pop('measure', None)
+                elif 'topics' not in r['steps'] and any(r['steps'][x]['status'] != 'done' for x in ORDER[:ORDER.index('voice')] if x in r['steps']):
                     reset(r, 'analyse')  # a day of version 1.0 that is not beyond its script
             while True:
                 r = load(self.day)

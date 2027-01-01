@@ -1,4 +1,4 @@
-"""Steps 2 and 4, counted by the program without any AI: which reports tell the same event, and for the chosen events the trend over
+"""What the network analyst (N9) works with, counted by the program without any AI: which reports tell the same event, and for the chosen events the trend over
 time, the sources, the clusters and the central ones. Influence is counted as in OmniDeck (EventNetwork.cs): the strength of all ties
 of a node plus the number of sources that tell it. The same day always gives the same numbers."""
 import math, subprocess, tempfile
@@ -9,6 +9,7 @@ from core import *
 
 NEAR = 0.70      # cosine from which two reports may tell the same event
 SOCIAL = 0.55    # posts are shorter and looser
+RELEASE = 0.60   # an official release that belongs to an event
 
 
 def vectors(texts):
@@ -46,14 +47,24 @@ def groups(v, near=NEAR):
     return out
 
 
+def nearest(v, mids, most, least=RELEASE):
+    """The rows of v that lie closest to any of the middles, best first."""
+    if not len(v):
+        return []
+    near = (v @ mids.T).max(1)
+    return [int(i) for i in np.argsort(-near)[:most] if near[i] >= least]
+
+
 def cluster(day, note=lambda t: None):
     cfg, items, posts = config(), get(day, 'items.json'), get(day, 'social.json', [])
     more, _ = __import__('collect').read_pages(day)
     posts = [p for p in posts + more if p.get('text')]
+    papers = get(day, 'official.json', [])
     note(f'比较 {len(items)} 条新闻的内容')
-    v = vectors([f'{x["title"]}. {x["text"][:160]}' for x in items] + [p['text'][:300] for p in posts])
-    vi, vp = v[:len(items)], v[len(items):]
+    v = vectors([f'{x["title"]}. {x["text"][:160]}' for x in items] + [p['text'][:300] for p in posts] + [f'{x["title"]}. {x["text"][:160]}' for x in papers])
+    vi, vp, vo = v[:len(items)], v[len(items):len(items) + len(posts)], v[len(items) + len(posts):]
     np.save(folder(day) / 'vectors.npy', vi)
+    np.save(folder(day) / 'official.npy', vo)
     found, end = [], utc(get(day, 'collect.json')['end'])
     for c in groups(vi):
         rows = [items[i] for i in c]
@@ -68,7 +79,7 @@ def cluster(day, note=lambda t: None):
         speed = late / max(len(rows) / 4, 1)
         apps = {posts[k]['platform'] for k in near}
         score = math.log2(1 + len(outlets)) * 2 + math.log2(1 + len(countries)) * 2 + len(conts) + min(speed, 3) * 0.5 + len(apps) * 0.6
-        found.append(dict(rows=c, score=round(score, 2), outlets=len(outlets), countries=len(countries), continents=sorted(conts), social=sorted(apps), speed=round(speed, 2), mid=mid))
+        found.append(dict(rows=c, score=round(score, 2), outlets=len(outlets), countries=len(countries), continents=sorted(conts), social=sorted(apps), speed=round(speed, 2), trend=trend([utc(r['time']) for r in rows], end), mid=mid))
     found.sort(key=lambda x: (-x['score'], x['rows'][0]))
     top, out = found[:cfg['candidates']], []
     for n, f in enumerate(top):
@@ -78,8 +89,9 @@ def cluster(day, note=lambda t: None):
                 picked.append(r)
                 seen[r['continent']] += 1
                 seen['all'] += 1
-        out.append(dict({k: f[k] for k in ('score', 'outlets', 'countries', 'continents', 'social', 'speed')}, id=f'c{n + 1:02d}', reports=len(rows), items=[r['id'] for r in rows],
+        out.append(dict({k: f[k] for k in ('score', 'outlets', 'countries', 'continents', 'social', 'speed', 'trend')}, id=f'c{n + 1:02d}', reports=len(rows), items=[r['id'] for r in rows],
                         samples=[{k: r[k] for k in ('title', 'text', 'outlet', 'country', 'lang', 'time', 'url')} for r in picked],
+                        official=[{k: papers[i][k] for k in ('body', 'country', 'title', 'url')} for i in nearest(vo, f['mid'][None], 3)],
                         close=[f'c{m + 1:02d}' for m, g in enumerate(top) if m != n and float(f['mid'] @ g['mid']) >= 0.62]))
     if len(out) < cfg['events'][0]:
         raise ValueError('候选事件太少，请检查检索结果')
@@ -111,7 +123,7 @@ def network(events, texts):
             words = [w.lower() for w in [a['en'], a.get('zh'), *(a.get('also') or [])] if w and len(w) > 1]
             hits = sum(any(w in t for w in words) for t in texts[e['id']])
             if key not in g:
-                g.add_node(key, kind='actor', name=dict(en=a['en'], zh=a.get('zh') or a['en']), sources=0)
+                g.add_node(key, kind='actor', name=dict(en=a['en'], zh=a.get('zh') or a['en']), what=a.get('kind'), sources=0)
             g.nodes[key]['sources'] += 1
             g.add_edge(e['id'], key, weight=max(hits, 1))
     influence = {n: g.nodes[n]['sources'] + int(g.degree(n, weight='weight')) for n in g}
@@ -119,7 +131,7 @@ def network(events, texts):
     parts = sorted(parts, key=lambda p: (-sum(influence[n] for n in p), min(p)))
     group = {n: k for k, p in enumerate(parts) for n in p}
     low, high = min(influence.values()), max(influence.values())
-    nodes = [dict(id=n, kind=g.nodes[n]['kind'], name=g.nodes[n]['name'], influence=influence[n], weight=round((influence[n] - low) / (high - low), 3) if high > low else 0.5, group=group.get(n)) for n in g]
+    nodes = [dict(id=n, kind=g.nodes[n]['kind'], name=g.nodes[n]['name'], what=g.nodes[n].get('what'), influence=influence[n], weight=round((influence[n] - low) / (high - low), 3) if high > low else 0.5, group=group.get(n)) for n in g]
     nodes.sort(key=lambda n: (-n['influence'], n['id']))
     return dict(nodes=nodes, ties=[dict(a=a, b=b, strength=d['weight']) for a, b, d in sorted(g.edges(data=True))],
                 groups=[max(p, key=lambda n: (g.nodes[n]['kind'] == 'actor', influence[n], n)) for p in parts])
@@ -132,6 +144,8 @@ def measure(day, note=lambda t: None):
     more, pages = __import__('collect').read_pages(day)
     posts = [p for p in posts + more if p.get('text')]
     vp, end = vectors([p['text'][:300] for p in posts]) if posts else np.zeros((0, 384)), utc(get(day, 'collect.json')['end'])
+    papers, kept = get(day, 'official.json', []), folder(day) / 'official.npy'
+    vo = np.load(kept) if papers and kept.is_file() else np.zeros((0, 384))
     place, out, texts = {k: i for i, k in enumerate(order)}, [], {}
     for e in chosen:
         ids = list(dict.fromkeys(i for c in e['candidates'] for i in cand[c]['items']))
@@ -143,7 +157,9 @@ def measure(day, note=lambda t: None):
         texts[e['id']] = [f'{r["title"]} {r["text"]}'.lower() for r in rows]
         out.append(dict(id=e['id'], title=e['title'], actors=e['actors'], n=len(outlets), reports=len(rows), outlets=len(outlets), countries=by('country'), continents=by('continent'), languages=by('lang'),
                         trend=trend([utc(r['time']) for r in rows], end), first=[{k: r[k] for k in ('outlet', 'country', 'time', 'title', 'url')} for r in rows[:5]],
-                        social=dict(Counter(posts[k]['platform'] for k in near).most_common()), posts=[{f: posts[k].get(f) for f in ('platform', 'text', 'url')} for k in list(near)[:12]],
+                        social=dict(Counter(posts[k]['platform'] for k in near).most_common()), posts=[{f: posts[k].get(f) for f in ('platform', 'text', 'url')} for k in [k for k in near if not posts[k].get('voice')][:12]],
+                        voices=[{f: posts[k].get(f) for f in ('voice', 'who', 'platform', 'text', 'url', 'time')} for k in nearest(vp, mids, 60, SOCIAL) if posts[k].get('voice')][:12],
+                        official=[{f: papers[k][f] for f in ('body', 'country', 'kind', 'title', 'text', 'url', 'time')} for k in nearest(vo, mids, 12)],
                         links=[{k: r[k] for k in ('outlet', 'country', 'lang', 'title', 'url', 'time')} for r in sorted(rows, key=lambda r: (not r['world'], r['time']))[:40]]))
     net = network(out, texts)
     rank = {n['id']: n for n in net['nodes']}

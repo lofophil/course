@@ -1,0 +1,6362 @@
+{
+ "note": "各国政府、军队、外交、央行、财政、统计、卫生和内政机构，以及国际组织自己的发布渠道。网站取自 Wikidata，并逐个打开核对。有 feed 的读订阅源，只有 page 的每天对比页面上新出现的标题。官方发布是一方的说法，不计入报道媒体数。",
+ "checked": "2027-01-01",
+ "bodies": [
+  {
+   "country": "INT",
+   "kind": "world",
+   "name": "UN News",
+   "home": "https://news.un.org",
+   "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"
+  },
+  {
+   "country": "INT",
+   "kind": "world",
+   "name": "UN Press",
+   "home": "https://press.un.org",
+   "feed": "https://press.un.org/en/rss.xml"
+  },
+  {
+   "country": "INT",
+   "kind": "health",
+   "name": "World Health Organization Africa",
+   "home": "https://www.afro.who.int",
+   "feed": "https://www.afro.who.int/rss/featured-news.xml"
+  },
+  {
+   "country": "INT",
+   "kind": "world",
+   "name": "World Trade Organization",
+   "home": "https://www.wto.org",
+   "feed": "https://www.wto.org/library/rss/latest_news_e.xml"
+  },
+  {
+   "country": "INT",
+   "kind": "world",
+   "name": "International Atomic Energy Agency",
+   "home": "https://www.iaea.org",
+   "feed": "https://www.iaea.org/feeds/topnews"
+  },
+  {
+   "country": "INT",
+   "kind": "bank",
+   "name": "European Central Bank",
+   "home": "https://www.ecb.europa.eu",
+   "feed": "https://www.ecb.europa.eu/rss/press.html"
+  },
+  {
+   "country": "INT",
+   "kind": "bank",
+   "name": "Bank for International Settlements",
+   "home": "https://www.bis.org",
+   "feed": "https://www.bis.org/doclist/all_pressrels.rss"
+  },
+  {
+   "country": "INT",
+   "kind": "bank",
+   "name": "Central bankers' speeches (BIS)",
+   "home": "https://www.bis.org",
+   "feed": "https://www.bis.org/doclist/cbspeeches.rss"
+  },
+  {
+   "country": "INT",
+   "kind": "world",
+   "name": "European Commission",
+   "home": "https://ec.europa.eu",
+   "feed": "https://ec.europa.eu/commission/presscorner/api/rss?language=en"
+  },
+  {
+   "country": "INT",
+   "kind": "world",
+   "name": "Council of the European Union",
+   "home": "https://www.consilium.europa.eu",
+   "feed": "https://www.consilium.europa.eu/en/rss/pressreleases.ashx"
+  },
+  {
+   "country": "INT",
+   "kind": "society",
+   "name": "OCHA",
+   "home": "https://www.unocha.org",
+   "feed": "https://www.unocha.org/rss.xml"
+  },
+  {
+   "country": "INT",
+   "kind": "society",
+   "name": "ReliefWeb disasters",
+   "home": "https://reliefweb.int",
+   "feed": "https://reliefweb.int/disasters/rss.xml"
+  },
+  {
+   "country": "INT",
+   "kind": "society",
+   "name": "UN Human Rights Office",
+   "home": "https://www.ohchr.org",
+   "feed": "https://www.ohchr.org/en/rss.xml"
+  },
+  {
+   "country": "INT",
+   "kind": "defence",
+   "name": "OPCW",
+   "home": "https://www.opcw.org",
+   "feed": "https://www.opcw.org/rss.xml"
+  },
+  {
+   "country": "INT",
+   "kind": "world",
+   "name": "African Union",
+   "home": "https://au.int",
+   "feed": "https://au.int/en/rss.xml"
+  },
+  {
+   "country": "INT",
+   "kind": "world",
+   "name": "ASEAN",
+   "home": "https://asean.org",
+   "feed": "https://asean.org/feed/"
+  },
+  {
+   "country": "INT",
+   "kind": "world",
+   "name": "International Criminal Court",
+   "home": "https://www.icc-cpi.int",
+   "feed": "https://www.icc-cpi.int/rss.xml"
+  },
+  {
+   "country": "INT",
+   "kind": "finance",
+   "name": "Asian Development Bank",
+   "home": "https://feeds.feedburner.com",
+   "feed": "https://feeds.feedburner.com/adb_news"
+  },
+  {
+   "country": "INT",
+   "kind": "health",
+   "name": "European Centre for Disease Prevention and Control",
+   "home": "https://www.ecdc.europa.eu",
+   "feed": "https://www.ecdc.europa.eu/en/taxonomy/term/1310/feed"
+  },
+  {
+   "country": "INT",
+   "kind": "defence",
+   "name": "SIPRI",
+   "home": "https://www.sipri.org",
+   "feed": "https://www.sipri.org/rss/combined.xml"
+  },
+  {
+   "country": "INT",
+   "kind": "society",
+   "name": "USGS earthquakes M4.5+",
+   "home": "https://earthquake.usgs.gov",
+   "feed": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.atom"
+  },
+  {
+   "country": "US",
+   "kind": "defence",
+   "name": "US Department of War news",
+   "home": "https://www.war.gov",
+   "feed": "https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?max=20&ContentType=1&Site=945"
+  },
+  {
+   "country": "US",
+   "kind": "defence",
+   "name": "US Department of War releases",
+   "home": "https://www.war.gov",
+   "feed": "https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?max=20&ContentType=9&Site=945"
+  },
+  {
+   "country": "US",
+   "kind": "defence",
+   "name": "US Navy",
+   "home": "https://www.navy.mil",
+   "feed": "https://www.navy.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1067&max=20"
+  },
+  {
+   "country": "US",
+   "kind": "government",
+   "name": "White House",
+   "home": "https://www.whitehouse.gov",
+   "feed": "https://www.whitehouse.gov/news/feed/"
+  },
+  {
+   "country": "US",
+   "kind": "government",
+   "name": "White House presidential actions",
+   "home": "https://www.whitehouse.gov",
+   "feed": "https://www.whitehouse.gov/presidential-actions/feed/"
+  },
+  {
+   "country": "US",
+   "kind": "foreign",
+   "name": "US Department of State",
+   "home": "https://www.state.gov",
+   "feed": "https://www.state.gov/rss-feed/press-releases/feed/"
+  },
+  {
+   "country": "US",
+   "kind": "bank",
+   "name": "Federal Reserve",
+   "home": "https://www.federalreserve.gov",
+   "feed": "https://www.federalreserve.gov/feeds/press_all.xml"
+  },
+  {
+   "country": "US",
+   "kind": "statistics",
+   "name": "Bureau of Economic Analysis",
+   "home": "https://apps.bea.gov",
+   "feed": "https://apps.bea.gov/rss/rss.xml"
+  },
+  {
+   "country": "US",
+   "kind": "statistics",
+   "name": "US Census Bureau indicators",
+   "home": "https://www.census.gov",
+   "feed": "https://www.census.gov/economic-indicators/indicator.xml"
+  },
+  {
+   "country": "US",
+   "kind": "health",
+   "name": "CDC",
+   "home": "https://tools.cdc.gov",
+   "feed": "https://tools.cdc.gov/api/v2/resources/media/132608.rss"
+  },
+  {
+   "country": "GB",
+   "kind": "government",
+   "name": "GOV.UK news",
+   "home": "https://www.gov.uk",
+   "feed": "https://www.gov.uk/search/news-and-communications.atom"
+  },
+  {
+   "country": "GB",
+   "kind": "defence",
+   "name": "UK Ministry of Defence",
+   "home": "https://www.gov.uk",
+   "feed": "https://www.gov.uk/government/organisations/ministry-of-defence.atom"
+  },
+  {
+   "country": "GB",
+   "kind": "foreign",
+   "name": "UK Foreign Office",
+   "home": "https://www.gov.uk",
+   "feed": "https://www.gov.uk/government/organisations/foreign-commonwealth-development-office.atom"
+  },
+  {
+   "country": "GB",
+   "kind": "statistics",
+   "name": "UK statistics",
+   "home": "https://www.gov.uk",
+   "feed": "https://www.gov.uk/search/research-and-statistics.atom"
+  },
+  {
+   "country": "GB",
+   "kind": "bank",
+   "name": "Bank of England",
+   "home": "https://www.bankofengland.co.uk",
+   "feed": "https://www.bankofengland.co.uk/rss/news"
+  },
+  {
+   "country": "RU",
+   "kind": "government",
+   "name": "President of Russia",
+   "home": "http://en.kremlin.ru",
+   "feed": "http://en.kremlin.ru/events/president/news/feed"
+  },
+  {
+   "country": "JP",
+   "kind": "government",
+   "name": "Prime Minister of Japan",
+   "home": "https://japan.kantei.go.jp",
+   "feed": "https://japan.kantei.go.jp/index-e2.rdf"
+  },
+  {
+   "country": "JP",
+   "kind": "bank",
+   "name": "Bank of Japan",
+   "home": "https://www.boj.or.jp",
+   "feed": "https://www.boj.or.jp/en/rss/whatsnew.xml"
+  },
+  {
+   "country": "FR",
+   "kind": "government",
+   "name": "Élysée",
+   "home": "https://www.elysee.fr",
+   "feed": "https://www.elysee.fr/feed"
+  },
+  {
+   "country": "CA",
+   "kind": "government",
+   "name": "Government of Canada",
+   "home": "https://api.io.canada.ca",
+   "feed": "https://api.io.canada.ca/io-server/gc/news/en/v2?sort=publishedDate&orderBy=desc&pick=50&format=atom"
+  },
+  {
+   "country": "AU",
+   "kind": "bank",
+   "name": "Reserve Bank of Australia",
+   "home": "https://www.rba.gov.au",
+   "feed": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml"
+  },
+  {
+   "country": "NZ",
+   "kind": "government",
+   "name": "New Zealand Government",
+   "home": "https://www.beehive.govt.nz",
+   "feed": "https://www.beehive.govt.nz/rss.xml"
+  },
+  {
+   "country": "BR",
+   "kind": "defence",
+   "name": "Brazilian Ministry of Defence",
+   "home": "https://www.gov.br",
+   "feed": "https://www.gov.br/defesa/pt-br/centrais-de-conteudo/noticias/RSS"
+  },
+  {
+   "country": "ZA",
+   "kind": "government",
+   "name": "South African Government",
+   "home": "https://www.gov.za",
+   "feed": "https://www.gov.za/rss.xml"
+  },
+  {
+   "country": "ZA",
+   "kind": "government",
+   "name": "South African Government News Agency",
+   "home": "https://www.sanews.gov.za",
+   "feed": "https://www.sanews.gov.za/rss.xml"
+  },
+  {
+   "country": "TW",
+   "kind": "defence",
+   "name": "Ministry of National Defense",
+   "home": "https://www.mnd.gov.tw",
+   "feed": "https://www.mnd.gov.tw/rss"
+  },
+  {
+   "country": "CN",
+   "kind": "government",
+   "name": "State Council of China",
+   "home": "https://english.www.gov.cn/news/",
+   "page": "https://english.www.gov.cn/news/"
+  },
+  {
+   "country": "CN",
+   "kind": "foreign",
+   "name": "中国外交部",
+   "home": "https://www.fmprc.gov.cn/fyrbt_673021/",
+   "page": "https://www.fmprc.gov.cn/fyrbt_673021/"
+  },
+  {
+   "country": "CN",
+   "kind": "defence",
+   "name": "中国国防部",
+   "home": "http://www.mod.gov.cn/gfbw/xwfyr/index.html",
+   "page": "http://www.mod.gov.cn/gfbw/xwfyr/index.html"
+  },
+  {
+   "country": "CN",
+   "kind": "statistics",
+   "name": "国家统计局",
+   "home": "https://www.stats.gov.cn/sj/zxfb/",
+   "page": "https://www.stats.gov.cn/sj/zxfb/"
+  },
+  {
+   "country": "CN",
+   "kind": "bank",
+   "name": "中国人民银行",
+   "home": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/index.html",
+   "page": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/index.html"
+  },
+  {
+   "country": "IN",
+   "kind": "government",
+   "name": "Press Information Bureau",
+   "home": "https://pib.gov.in/allRel.aspx",
+   "page": "https://pib.gov.in/allRel.aspx"
+  },
+  {
+   "country": "IR",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Iran",
+   "home": "https://en.mfa.ir/",
+   "page": "https://en.mfa.ir/"
+  },
+  {
+   "country": "DE",
+   "kind": "foreign",
+   "name": "Auswärtiges Amt",
+   "home": "https://www.auswaertiges-amt.de/en/newsroom",
+   "page": "https://www.auswaertiges-amt.de/en/newsroom"
+  },
+  {
+   "country": "UA",
+   "kind": "defence",
+   "name": "Ministry of Defence of Ukraine",
+   "home": "https://mod.gov.ua/en/news",
+   "page": "https://mod.gov.ua/en/news"
+  },
+  {
+   "country": "TR",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs",
+   "home": "https://www.mfa.gov.tr/default.en.mfa",
+   "page": "https://www.mfa.gov.tr/default.en.mfa"
+  },
+  {
+   "country": "INT",
+   "kind": "defence",
+   "name": "NATO",
+   "home": "https://www.nato.int/en/news-and-events/articles/news",
+   "page": "https://www.nato.int/en/news-and-events/articles/news"
+  },
+  {
+   "country": "INT",
+   "kind": "health",
+   "name": "World Health Organization",
+   "home": "https://www.who.int/news",
+   "page": "https://www.who.int/news"
+  },
+  {
+   "country": "INT",
+   "kind": "society",
+   "name": "FAO",
+   "home": "https://www.fao.org/newsroom/en/",
+   "page": "https://www.fao.org/newsroom/en/"
+  },
+  {
+   "country": "AR",
+   "kind": "government",
+   "name": "Argentina",
+   "home": "https://www.argentina.gob.ar/",
+   "feed": "https://www.argentina.gob.ar/rss.xml"
+  },
+  {
+   "country": "MZ",
+   "kind": "government",
+   "name": "Assembly of the Republic",
+   "home": "https://www.parlamento.mz/",
+   "feed": "https://www.parlamento.mz/?feed=rss2"
+  },
+  {
+   "country": "BF",
+   "kind": "government",
+   "name": "Burkina Faso",
+   "home": "https://www.gouvernement.gov.bf/accueil",
+   "feed": "https://gouvernement.gov.bf/feed/"
+  },
+  {
+   "country": "BI",
+   "kind": "government",
+   "name": "Burundi",
+   "home": "https://www.presidence.gov.bi/",
+   "feed": "https://presidence.gov.bi/feed/"
+  },
+  {
+   "country": "FM",
+   "kind": "government",
+   "name": "Congress of the Federated States of Micronesia",
+   "home": "https://cfsm.gov.fm/",
+   "feed": "https://www.cfsm.gov.fm/feed/"
+  },
+  {
+   "country": "CR",
+   "kind": "government",
+   "name": "Costa Rica",
+   "home": "https://www.presidencia.go.cr/",
+   "feed": "https://www.presidencia.go.cr/rss.xml"
+  },
+  {
+   "country": "CU",
+   "kind": "government",
+   "name": "Cuba",
+   "home": "http://www.cuba.cu",
+   "feed": "http://www.cuba.cu/feed"
+  },
+  {
+   "country": "EE",
+   "kind": "government",
+   "name": "Estonia",
+   "home": "https://valitsus.ee/",
+   "feed": "https://valitsus.ee/rss-feeds/rss.xml"
+  },
+  {
+   "country": "SO",
+   "kind": "government",
+   "name": "Federal Parliament of Somalia",
+   "home": "http://www.parliament.gov.so/",
+   "feed": "http://www.parliament.gov.so/rss.xml"
+  },
+  {
+   "country": "FM",
+   "kind": "government",
+   "name": "Federated States of Micronesia",
+   "home": "https://gov.fm",
+   "feed": "https://gov.fm/feed/"
+  },
+  {
+   "country": "FI",
+   "kind": "government",
+   "name": "Finland",
+   "home": "https://finland.fi/",
+   "feed": "https://finland.fi/feed/"
+  },
+  {
+   "country": "GA",
+   "kind": "government",
+   "name": "Gabon",
+   "home": "https://gouvernement.ga",
+   "feed": "https://gouvernement.ga/feed/"
+  },
+  {
+   "country": "UY",
+   "kind": "government",
+   "name": "General Assembly of Uruguay",
+   "home": "https://parlamento.gub.uy/",
+   "feed": "https://parlamento.gub.uy/rss.xml"
+  },
+  {
+   "country": "AD",
+   "kind": "government",
+   "name": "General Council of Andorra",
+   "home": "http://www.consellgeneral.ad",
+   "feed": "https://www.consellgeneral.ad/RSS"
+  },
+  {
+   "country": "DE",
+   "kind": "government",
+   "name": "German Bundestag",
+   "home": "https://www.bundestag.de/",
+   "feed": "https://www.bundestag.de/static/appdata/includes/rss/aktuellethemen.rss"
+  },
+  {
+   "country": "EE",
+   "kind": "government",
+   "name": "Government of Estonia",
+   "home": "https://www.valitsus.ee/",
+   "feed": "https://www.valitsus.ee/rss-feeds/rss.xml"
+  },
+  {
+   "country": "LU",
+   "kind": "government",
+   "name": "Government of Luxembourg",
+   "home": "https://gouvernement.lu/",
+   "feed": "https://gouvernement.lu/fr/actualites/toutes_actualites.rss"
+  },
+  {
+   "country": "RO",
+   "kind": "government",
+   "name": "Government of Romania",
+   "home": "http://gov.ro/",
+   "feed": "https://gov.ro/ro/rss"
+  },
+  {
+   "country": "RU",
+   "kind": "government",
+   "name": "Government of Russia",
+   "home": "http://www.government.ru/",
+   "feed": "http://government.ru/all/rss/"
+  },
+  {
+   "country": "HT",
+   "kind": "government",
+   "name": "Haiti",
+   "home": "http://primature.gouv.ht/",
+   "feed": "https://www.primature.gouv.ht/feed/"
+  },
+  {
+   "country": "LY",
+   "kind": "government",
+   "name": "House of Representatives",
+   "home": "https://parliament.ly",
+   "feed": "https://parliament.ly/feed/"
+  },
+  {
+   "country": "IR",
+   "kind": "government",
+   "name": "Iran",
+   "home": "https://president.ir/en",
+   "feed": "https://president.ir/en/rss/all"
+  },
+  {
+   "country": "MA",
+   "kind": "government",
+   "name": "King of Morocco",
+   "home": "https://maroc.ma/",
+   "feed": "https://maroc.ma/rss.xml"
+  },
+  {
+   "country": "LA",
+   "kind": "government",
+   "name": "Laos",
+   "home": "https://www.tourismlaos.org/",
+   "feed": "https://www.tourismlaos.org/feed/"
+  },
+  {
+   "country": "TO",
+   "kind": "government",
+   "name": "Legislative Assembly of Tonga",
+   "home": "https://parliament.gov.to/",
+   "feed": "https://parliament.gov.to/en?format=feed&type=rss"
+  },
+  {
+   "country": "BN",
+   "kind": "government",
+   "name": "Legislative Council of Brunei",
+   "home": "http://www.councils.gov.bn",
+   "feed": "https://www.councils.gov.bn/feed/"
+  },
+  {
+   "country": "MV",
+   "kind": "government",
+   "name": "Maldives",
+   "home": "https://visitmaldives.com/",
+   "feed": "https://visitmaldives.com/en/feeds/news"
+  },
+  {
+   "country": "ME",
+   "kind": "government",
+   "name": "Montenegro",
+   "home": "https://www.gov.me/",
+   "feed": "https://rss.gov.me"
+  },
+  {
+   "country": "MA",
+   "kind": "government",
+   "name": "Morocco",
+   "home": "https://www.maroc.ma/es",
+   "feed": "https://www.maroc.ma/rss.xml"
+  },
+  {
+   "country": "MZ",
+   "kind": "government",
+   "name": "Mozambique",
+   "home": "http://www.portaldogoverno.gov.mz/",
+   "feed": "https://portaldogoverno.gov.mz/feed/"
+  },
+  {
+   "country": "BZ",
+   "kind": "government",
+   "name": "National Assembly",
+   "home": "https://belizeparliament.bz",
+   "feed": "https://belizeparliament.bz/feed/"
+  },
+  {
+   "country": "EC",
+   "kind": "government",
+   "name": "National Assembly",
+   "home": "https://www.asambleanacional.gob.ec/",
+   "feed": "https://www.asambleanacional.gob.ec/es/rss.xml"
+  },
+  {
+   "country": "BG",
+   "kind": "government",
+   "name": "National Assembly of Bulgaria",
+   "home": "https://www.parliament.bg",
+   "feed": "https://www.parliament.bg/feed/news"
+  },
+  {
+   "country": "MU",
+   "kind": "government",
+   "name": "National Assembly of Mauritius",
+   "home": "https://mauritiusassembly.govmu.org/",
+   "feed": "https://mauritiusassembly.govmu.org/mauritiusassembly/index.php/feed/"
+  },
+  {
+   "country": "CU",
+   "kind": "government",
+   "name": "National Assembly of People's Power",
+   "home": "http://www.parlamentocubano.gob.cu/",
+   "feed": "http://www.parlamentocubano.gob.cu/rss.xml"
+  },
+  {
+   "country": "GM",
+   "kind": "government",
+   "name": "National Assembly of The Gambia",
+   "home": "https://www.assembly.gm/",
+   "feed": "https://assembly.gm/feed/news"
+  },
+  {
+   "country": "NU",
+   "kind": "government",
+   "name": "Niue",
+   "home": "http://www.niueisland.com/",
+   "feed": "http://www.niueisland.com/rss.xml"
+  },
+  {
+   "country": "IE",
+   "kind": "government",
+   "name": "Oireachtas",
+   "home": "http://www.oireachtas.ie",
+   "feed": "http://www.oireachtas.ie/en/rss/dail-schedule.xml"
+  },
+  {
+   "country": "FJ",
+   "kind": "government",
+   "name": "Parliament of Fiji",
+   "home": "http://www.parliament.gov.fj/",
+   "feed": "http://www.parliament.gov.fj/feed/"
+  },
+  {
+   "country": "NA",
+   "kind": "government",
+   "name": "Parliament of Namibia",
+   "home": "https://www.parliament.na/",
+   "feed": "https://www.parliament.na/feed/"
+  },
+  {
+   "country": "SE",
+   "kind": "government",
+   "name": "Parliament of Sweden",
+   "home": "https://www.riksdagen.se",
+   "feed": "https://data.riksdagen.se/dokumentlista/?cmskategori=startsida&avd=aktuellt&aktuelltnotistomdatum=1&lang=sv&utformat=rss&sort=datum&sortorder=desc"
+  },
+  {
+   "country": "CR",
+   "kind": "government",
+   "name": "President of Costa Rica",
+   "home": "https://presidencia.go.cr",
+   "feed": "https://presidencia.go.cr/rss.xml"
+  },
+  {
+   "country": "FI",
+   "kind": "government",
+   "name": "President of Finland",
+   "home": "https://www.presidentti.fi/en/",
+   "feed": "https://www.presidentti.fi/feed/"
+  },
+  {
+   "country": "GE",
+   "kind": "government",
+   "name": "President of Georgia",
+   "home": "https://president.ge/en",
+   "feed": "https://president.ge/en/rss.xml"
+  },
+  {
+   "country": "GE",
+   "kind": "government",
+   "name": "President of Georgia",
+   "home": "https://president.ge/ka",
+   "feed": "https://president.ge/rss.xml"
+  },
+  {
+   "country": "GY",
+   "kind": "government",
+   "name": "President of Guyana",
+   "home": "http://www.op.gov.gy/",
+   "feed": "https://op.gov.gy/feed/"
+  },
+  {
+   "country": "IN",
+   "kind": "government",
+   "name": "President of India",
+   "home": "https://presidentofindia.gov.in",
+   "feed": "https://presidentofindia.gov.in/rss.xml"
+  },
+  {
+   "country": "IR",
+   "kind": "government",
+   "name": "President of Iran",
+   "home": "https://president.ir/ar",
+   "feed": "https://president.ir/rss/all"
+  },
+  {
+   "country": "IL",
+   "kind": "government",
+   "name": "President of Israel",
+   "home": "https://president.gov.il/ar",
+   "feed": "https://president.gov.il/feed/"
+  },
+  {
+   "country": "XK",
+   "kind": "government",
+   "name": "President of Kosovo",
+   "home": "http://www.president-ksgov.net/",
+   "feed": "https://president-ksgov.net/feed/"
+  },
+  {
+   "country": "NG",
+   "kind": "government",
+   "name": "President of Nigeria",
+   "home": "http://www.statehouse.gov.ng/",
+   "feed": "http://www.statehouse.gov.ng/feed/"
+  },
+  {
+   "country": "MK",
+   "kind": "government",
+   "name": "President of North Macedonia",
+   "home": "http://pretsedatel.mk/",
+   "feed": "https://pretsedatel.mk/feed/"
+  },
+  {
+   "country": "PY",
+   "kind": "government",
+   "name": "President of Paraguay",
+   "home": "http://www.presidencia.gov.py",
+   "feed": "https://www.presidencia.gov.py/feed/"
+  },
+  {
+   "country": "SL",
+   "kind": "government",
+   "name": "President of Sierra Leone",
+   "home": "http://www.statehouse.gov.sl/",
+   "feed": "https://statehouse.gov.sl/feed/"
+  },
+  {
+   "country": "ZA",
+   "kind": "government",
+   "name": "President of South Africa",
+   "home": "https://thepresidency.gov.za",
+   "feed": "https://thepresidency.gov.za/rss.xml"
+  },
+  {
+   "country": "FR",
+   "kind": "government",
+   "name": "President of the French Republic",
+   "home": "https://www.elysee.fr/",
+   "feed": "https://www.elysee.fr/feed/"
+  },
+  {
+   "country": "FJ",
+   "kind": "government",
+   "name": "Prime Minister of Fiji",
+   "home": "https://www.pmoffice.gov.fj/",
+   "feed": "https://www.pmoffice.gov.fj/feed/"
+  },
+  {
+   "country": "IT",
+   "kind": "government",
+   "name": "Prime Minister of Italy",
+   "home": "https://www.governo.it",
+   "feed": "https://www.governo.it/feed/rss"
+  },
+  {
+   "country": "JM",
+   "kind": "government",
+   "name": "Prime Minister of Jamaica",
+   "home": "http://www.opm.gov.jm/",
+   "feed": "https://opm.gov.jm/feed/"
+  },
+  {
+   "country": "LU",
+   "kind": "government",
+   "name": "Prime Minister of Luxembourg",
+   "home": "https://gouvernement.lu/fr/gouvernement/luc-frieden.html",
+   "feed": "https://gouvernement.lu/fr/gouvernement/luc-frieden/actualites.rss"
+  },
+  {
+   "country": "GB",
+   "kind": "government",
+   "name": "Prime Minister of the United Kingdom",
+   "home": "https://www.gov.uk/government/organisations/prime-ministers-office-10-downing-street",
+   "feed": "https://www.gov.uk/government/organisations/prime-ministers-office-no-10.atom"
+  },
+  {
+   "country": "CG",
+   "kind": "government",
+   "name": "Republic of the Congo",
+   "home": "https://gouvernement.cg/",
+   "feed": "https://gouvernement.cg/feed/"
+  },
+  {
+   "country": "LV",
+   "kind": "government",
+   "name": "Saeima",
+   "home": "https://www.saeima.lv/",
+   "feed": "https://www.saeima.lv/lv/feeds/news.rss"
+  },
+  {
+   "country": "SB",
+   "kind": "government",
+   "name": "Solomon Islands",
+   "home": "https://solomons.gov.sb",
+   "feed": "https://solomons.gov.sb/feed/"
+  },
+  {
+   "country": "SR",
+   "kind": "government",
+   "name": "Suriname",
+   "home": "https://gov.sr/",
+   "feed": "https://gov.sr/feed/"
+  },
+  {
+   "country": "MC",
+   "kind": "foreign",
+   "name": "Department of Foreign Affairs and Cooperation of the Principality of Monaco",
+   "home": "http://www.gouv.mc/Gouvernement-et-Institutions/Le-Gouvernement/Departement-des-Relations-Exterieures-et-de-la-Cooperation",
+   "feed": "http://www.gouv.mc/rss/feed/portail-gouv-actualites-fr"
+  },
+  {
+   "country": "SN",
+   "kind": "foreign",
+   "name": "Ministry of African Integration and Foreign Affairs of Senegal",
+   "home": "https://diplomatie.gouv.sn/",
+   "feed": "https://diplomatie.gouv.sn/rss.xml"
+  },
+  {
+   "country": "BS",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs",
+   "home": "https://mofa.gov.bs/",
+   "feed": "https://mofa.gov.bs/feed/"
+  },
+  {
+   "country": "BF",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs",
+   "home": "http://www.mae.gov.bf/",
+   "feed": "https://diplomatie.gov.bf/index.php/feed/"
+  },
+  {
+   "country": "MD",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs",
+   "home": "https://mfa.gov.md/",
+   "feed": "https://mfa.gov.md/ro/press/feed.xml"
+  },
+  {
+   "country": "BZ",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs",
+   "home": "http://www.mfa.gov.bz/",
+   "feed": "https://mfa.gov.bz/feed/"
+  },
+  {
+   "country": "EE",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs",
+   "home": "https://www.vm.ee/",
+   "feed": "https://www.vm.ee/rss-feeds/rss.xml"
+  },
+  {
+   "country": "LK",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs (Sri Lanka)",
+   "home": "http://www.mfa.gov.lk/",
+   "feed": "http://www.mfa.gov.lk/rss.xml"
+  },
+  {
+   "country": "MZ",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs and Cooperation of the Republic of Mozambique",
+   "home": "http://www.minec.gov.mz/",
+   "feed": "https://minec.gov.mz/feed/"
+  },
+  {
+   "country": "XK",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs and Diaspora of the Republic of Kosovo",
+   "home": "https://mfa-ks.net/",
+   "feed": "https://mfa-ks.net/feed/"
+  },
+  {
+   "country": "BT",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs and External Trade",
+   "home": "http://www.mfa.gov.bt/",
+   "feed": "https://www.mfa.gov.bt/feed/"
+  },
+  {
+   "country": "IT",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs and International Cooperation",
+   "home": "https://www.esteri.it/",
+   "feed": "https://www.esteri.it/it/feed/"
+  },
+  {
+   "country": "FJ",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs and International Cooperation",
+   "home": "http://www.foreignaffairs.gov.fj/",
+   "feed": "https://www.foreignaffairs.gov.fj/feed/"
+  },
+  {
+   "country": "CY",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Cyprus",
+   "home": "https://www.gov.cy/mfa/",
+   "feed": "https://www.gov.cy/mfa/feed/"
+  },
+  {
+   "country": "MM",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Myanmar",
+   "home": "http://www.mofa.gov.mm/",
+   "feed": "https://www.mofa.gov.mm/feed/"
+  },
+  {
+   "country": "OM",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Oman",
+   "home": "https://fm.gov.om/",
+   "feed": "https://www.fm.gov.om/en/feed/"
+  },
+  {
+   "country": "SI",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Slovenia",
+   "home": "http://www.mzz.gov.si/",
+   "feed": "https://www.gov.si/novice/rss/?orgID%5B0%5D=3745"
+  },
+  {
+   "country": "SI",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Slovenia",
+   "home": "http://www.mzz.gov.si/en/",
+   "feed": "https://www.gov.si/en/news/rss/?orgID%5B0%5D=3745"
+  },
+  {
+   "country": "DO",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of the Dominican Republic",
+   "home": "http://www.mirex.gob.do/",
+   "feed": "https://mirex.gob.do/feed/"
+  },
+  {
+   "country": "KZ",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of the Republic of Kazakhstan",
+   "home": "https://www.gov.kz/memleket/entities/mfa",
+   "feed": "https://www.gov.kz/api/v1/public/rss/mfa/news/kk"
+  },
+  {
+   "country": "PA",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of the Republic of Panama",
+   "home": "http://www.mire.gob.pa/",
+   "feed": "http://www.mire.gob.pa/feed/"
+  },
+  {
+   "country": "SN",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of the Republic of Senegal",
+   "home": "http://www.diplomatie.gouv.sn/",
+   "feed": "http://www.diplomatie.gouv.sn/rss.xml"
+  },
+  {
+   "country": "RS",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of the Republic of Serbia",
+   "home": "https://www.mfa.gov.rs/",
+   "feed": "https://www.mfa.gov.rs/rss.xml"
+  },
+  {
+   "country": "TR",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of the Republic of Turkey",
+   "home": "http://www.mfa.gov.tr/default.en.mfa",
+   "feed": "http://www.mfa.gov.tr/en.rss.mfa?ad9093da-8e71-4678-a1b6-05f297baadc4"
+  },
+  {
+   "country": "UG",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of the Republic of Uganda",
+   "home": "http://www.mofa.go.ug",
+   "feed": "http://www.mofa.go.ug/rss.xml"
+  },
+  {
+   "country": "BB",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs, Foreign Trade and International Business",
+   "home": "http://www.foreign.gov.bb",
+   "feed": "https://www.foreign.gov.bb/feed/"
+  },
+  {
+   "country": "GM",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs, International Cooperation and Gambians Abroad",
+   "home": "https://mofa.gov.gm/",
+   "feed": "https://mofa.gov.gm/feed/"
+  },
+  {
+   "country": "GH",
+   "kind": "defence",
+   "name": "Ministry of Defence",
+   "home": "https://mod.gov.gh/",
+   "feed": "https://mod.gov.gh/feed/"
+  },
+  {
+   "country": "EE",
+   "kind": "defence",
+   "name": "Ministry of Defence",
+   "home": "https://kaitseministeerium.ee/",
+   "feed": "https://kaitseministeerium.ee/rss-feeds/rss.xml"
+  },
+  {
+   "country": "CZ",
+   "kind": "defence",
+   "name": "Ministry of Defence",
+   "home": "https://mocr.mo.gov.cz",
+   "feed": "https://mocr.mo.gov.cz/rss.xml"
+  },
+  {
+   "country": "KE",
+   "kind": "defence",
+   "name": "Ministry of Defence",
+   "home": "https://mod.go.ke/",
+   "feed": "https://www.mod.go.ke/feed/"
+  },
+  {
+   "country": "SK",
+   "kind": "defence",
+   "name": "Ministry of Defence (Slovakia)",
+   "home": "https://www.mod.gov.sk/",
+   "feed": "https://www.mod.gov.sk/rss/"
+  },
+  {
+   "country": "BN",
+   "kind": "defence",
+   "name": "Ministry of Defence Brunei Darussalam",
+   "home": "https://MinDef.gov.bn",
+   "feed": "https://www.mindef.gov.bn/feed/"
+  },
+  {
+   "country": "AZ",
+   "kind": "defence",
+   "name": "Ministry of Defence of Azerbaijan",
+   "home": "http://www.mod.gov.az",
+   "feed": "https://mod.gov.az//az/rss/"
+  },
+  {
+   "country": "LV",
+   "kind": "defence",
+   "name": "Ministry of Defence of Latvia",
+   "home": "https://www.mod.gov.lv/",
+   "feed": "https://www.mod.gov.lv/rss.xml"
+  },
+  {
+   "country": "SI",
+   "kind": "defence",
+   "name": "Ministry of Defence of Slovenia",
+   "home": "http://www.mo.gov.si/en/",
+   "feed": "https://www.gov.si/en/news/rss/?orgID%5B0%5D=30"
+  },
+  {
+   "country": "UA",
+   "kind": "defence",
+   "name": "Ministry of Defence of Ukraine",
+   "home": "https://mod.gov.ua/",
+   "feed": "https://mod.gov.ua/feed"
+  },
+  {
+   "country": "CY",
+   "kind": "defence",
+   "name": "Ministry of Defense",
+   "home": "https://www.gov.cy/mod/",
+   "feed": "https://www.gov.cy/mod/feed/"
+  },
+  {
+   "country": "ID",
+   "kind": "defence",
+   "name": "Ministry of Defense",
+   "home": "https://www.kemhan.go.id/",
+   "feed": "https://www.kemhan.go.id/feed/"
+  },
+  {
+   "country": "RS",
+   "kind": "defence",
+   "name": "Ministry of Defense of the Republic of Serbia",
+   "home": "https://www.mod.gov.rs/",
+   "feed": "https://www.mod.gov.rs/rss.php?cir"
+  },
+  {
+   "country": "KH",
+   "kind": "defence",
+   "name": "Ministry of National Defence of Cambodia",
+   "home": "http://mod.gov.kh/",
+   "feed": "https://mod.gov.kh/feed/"
+  },
+  {
+   "country": "PY",
+   "kind": "defence",
+   "name": "Ministry of National Defense",
+   "home": "https://mdn.gov.py/",
+   "feed": "https://mdn.gov.py/feed/"
+  },
+  {
+   "country": "LB",
+   "kind": "defence",
+   "name": "Ministry of National Defense",
+   "home": "http://www.mod.gov.lb",
+   "feed": "http://www.mod.gov.lb/rss.xml"
+  },
+  {
+   "country": "CL",
+   "kind": "defence",
+   "name": "Ministry of National Defense of Chile",
+   "home": "http://www.defensa.cl",
+   "feed": "http://www.defensa.cl/feed/index.html"
+  },
+  {
+   "country": "AD",
+   "kind": "bank",
+   "name": "Andorran Financial Authority",
+   "home": "https://www.afa.ad/",
+   "feed": "https://www.afa.ad/RSS"
+  },
+  {
+   "country": "CO",
+   "kind": "bank",
+   "name": "Banco de la República",
+   "home": "https://www.banrep.gov.co",
+   "feed": "https://www.banrep.gov.co/rss.xml"
+  },
+  {
+   "country": "AL",
+   "kind": "bank",
+   "name": "Bank of Albania",
+   "home": "https://www.bankofalbania.org/home/",
+   "feed": "https://www.bankofalbania.org/rss_index.php?idstemp=CI-17857-30-1-550&k=17857&ln=2"
+  },
+  {
+   "country": "AL",
+   "kind": "bank",
+   "name": "Bank of Albania",
+   "home": "http://www.bankofalbania.org/",
+   "feed": "https://www.bankofalbania.org/rss_index.php?idstemp=CI-17857-30-1-550&k=17857&ln=1"
+  },
+  {
+   "country": "JM",
+   "kind": "bank",
+   "name": "Bank of Jamaica",
+   "home": "http://www.boj.org.jm",
+   "feed": "https://boj.org.jm/feed/"
+  },
+  {
+   "country": "JP",
+   "kind": "bank",
+   "name": "Bank of Japan",
+   "home": "https://www.boj.or.jp/",
+   "feed": "https://www.boj.or.jp/rss/whatsnew.xml"
+  },
+  {
+   "country": "SS",
+   "kind": "bank",
+   "name": "Bank of South Sudan",
+   "home": "https://boss.gov.ss",
+   "feed": "https://boss.gov.ss/feed/"
+  },
+  {
+   "country": "SD",
+   "kind": "bank",
+   "name": "Bank of Sudan",
+   "home": "http://www.cbos.gov.sd/en",
+   "feed": "https://cbos.gov.sd/en/rss.xml"
+  },
+  {
+   "country": "HT",
+   "kind": "bank",
+   "name": "Bank of the Republic of Haiti",
+   "home": "https://www.brh.ht/",
+   "feed": "https://www.brh.ht/feed/"
+  },
+  {
+   "country": "BH",
+   "kind": "bank",
+   "name": "Central Bank of Bahrain",
+   "home": "http://www.cbb.gov.bh",
+   "feed": "http://www.cbb.gov.bh/cbbapi/rss/rulebook.php"
+  },
+  {
+   "country": "BO",
+   "kind": "bank",
+   "name": "Central Bank of Bolivia",
+   "home": "http://www.bcb.gob.bo",
+   "feed": "https://www.bcb.gob.bo/?q=rss.xml"
+  },
+  {
+   "country": "CD",
+   "kind": "bank",
+   "name": "Central Bank of Congo",
+   "home": "http://www.bcc.cd",
+   "feed": "https://www.bcc.cd/feed.xml"
+  },
+  {
+   "country": "CU",
+   "kind": "bank",
+   "name": "Central Bank of Cuba",
+   "home": "http://www.bc.gob.cu/",
+   "feed": "https://www.bc.gob.cu/rss"
+  },
+  {
+   "country": "EC",
+   "kind": "bank",
+   "name": "Central Bank of Ecuador",
+   "home": "https://www.bce.ec",
+   "feed": "https://www.bce.fin.ec/feed/"
+  },
+  {
+   "country": "EC",
+   "kind": "bank",
+   "name": "Central Bank of Ecuador",
+   "home": "https://www.bce.ec/en/",
+   "feed": "https://www.bce.fin.ec/en/feed/"
+  },
+  {
+   "country": "SZ",
+   "kind": "bank",
+   "name": "Central Bank of Eswatini",
+   "home": "http://www.centralbank.org.sz",
+   "feed": "https://www.centralbank.org.sz/feed/"
+  },
+  {
+   "country": "IR",
+   "kind": "bank",
+   "name": "Central Bank of Iran",
+   "home": "https://cbi.ir",
+   "feed": "https://cbi.ir/NewsRss.aspx?ln=fa"
+  },
+  {
+   "country": "KE",
+   "kind": "bank",
+   "name": "Central Bank of Kenya",
+   "home": "https://www.centralbank.go.ke/",
+   "feed": "https://www.centralbank.go.ke/feed/"
+  },
+  {
+   "country": "LS",
+   "kind": "bank",
+   "name": "Central Bank of Lesotho",
+   "home": "http://www.centralbank.org.ls/",
+   "feed": "https://centralbank.org.ls/feed/"
+  },
+  {
+   "country": "LY",
+   "kind": "bank",
+   "name": "Central Bank of Libya",
+   "home": "http://cbl.gov.ly",
+   "feed": "http://cbl.gov.ly/feed/"
+  },
+  {
+   "country": "MM",
+   "kind": "bank",
+   "name": "Central Bank of Myanmar",
+   "home": "https://www.cbm.gov.mm/",
+   "feed": "https://www.cbm.gov.mm/rss.xml"
+  },
+  {
+   "country": "NI",
+   "kind": "bank",
+   "name": "Central Bank of Nicaragua",
+   "home": "https://www.bcn.gob.ni/",
+   "feed": "https://www.bcn.gob.ni/rss.xml"
+  },
+  {
+   "country": "SB",
+   "kind": "bank",
+   "name": "Central Bank of Solomon Islands",
+   "home": "http://www.cbsi.com.sb/",
+   "feed": "http://www.cbsi.com.sb/rss.xml"
+  },
+  {
+   "country": "LK",
+   "kind": "bank",
+   "name": "Central Bank of Sri Lanka",
+   "home": "https://www.cbsl.gov.lk/",
+   "feed": "https://www.cbsl.gov.lk/en/rss.xml"
+  },
+  {
+   "country": "TT",
+   "kind": "bank",
+   "name": "Central Bank of Trinidad and Tobago",
+   "home": "https://www.central-bank.org.tt/",
+   "feed": "https://www.central-bank.org.tt/feed/"
+  },
+  {
+   "country": "TW",
+   "kind": "bank",
+   "name": "Central Bank of the Republic of China",
+   "home": "https://www.cbc.gov.tw/",
+   "feed": "https://www.cbc.gov.tw/tw/rss-302-1.xml"
+  },
+  {
+   "country": "GN",
+   "kind": "bank",
+   "name": "Central Bank of the Republic of Guinea",
+   "home": "https://www.bcrg-guinee.org/",
+   "feed": "https://www.bcrg-guinee.org/feed/"
+  },
+  {
+   "country": "SV",
+   "kind": "bank",
+   "name": "Central Reserve Bank of El Salvador",
+   "home": "http://www.bcr.gob.sv/",
+   "feed": "http://www.bcr.gob.sv/feed/"
+  },
+  {
+   "country": "US",
+   "kind": "bank",
+   "name": "Federal Reserve Bank of San Francisco",
+   "home": "http://www.frbsf.org/",
+   "feed": "https://www.frbsf.org/feed/"
+  },
+  {
+   "country": "DE",
+   "kind": "bank",
+   "name": "German Federal Bank",
+   "home": "https://www.bundesbank.de/",
+   "feed": "https://www.bundesbank.de/service/rss/en/633292/feed.rss"
+  },
+  {
+   "country": "BE",
+   "kind": "bank",
+   "name": "National Bank of Belgium",
+   "home": "https://www.nbb.be",
+   "feed": "https://www.nbb.be/en/news_rss.xml"
+  },
+  {
+   "country": "MD",
+   "kind": "bank",
+   "name": "National Bank of Moldova",
+   "home": "https://www.bnm.md/",
+   "feed": "https://www.bnm.md/ro/rss.xml"
+  },
+  {
+   "country": "SK",
+   "kind": "bank",
+   "name": "National Bank of Slovakia",
+   "home": "https://nbs.sk/en/",
+   "feed": "https://nbs.sk/feed/"
+  },
+  {
+   "country": "SK",
+   "kind": "bank",
+   "name": "National Bank of Slovakia",
+   "home": "http://www.nbs.sk",
+   "feed": "http://www.nbs.sk/feed/"
+  },
+  {
+   "country": "AU",
+   "kind": "bank",
+   "name": "Reserve Bank of Australia",
+   "home": "https://www.rba.gov.au/",
+   "feed": "https://www.rba.gov.au/rss/rss-cb-bulletin.xml"
+  },
+  {
+   "country": "FJ",
+   "kind": "bank",
+   "name": "Reserve Bank of Fiji",
+   "home": "http://www.rbf.gov.fj/",
+   "feed": "https://www.rbf.gov.fj/feed/"
+  },
+  {
+   "country": "SE",
+   "kind": "bank",
+   "name": "Sveriges Riksbank",
+   "home": "https://riksbank.se",
+   "feed": "https://riksbank.se/sv/rss/kalender/"
+  },
+  {
+   "country": "ML",
+   "kind": "statistics",
+   "name": "AFRISTAT",
+   "home": "http://www.afristat.org",
+   "feed": "https://www.afristat.org/feed/"
+  },
+  {
+   "country": "ES",
+   "kind": "statistics",
+   "name": "Basque Statistics Office",
+   "home": "https://eu.eustat.eus/indice.html",
+   "feed": "https://eu.eustat.eus/web/comun/extractorclobRSS.ashx?id=/rss/novedades_e.xml"
+  },
+  {
+   "country": "US",
+   "kind": "statistics",
+   "name": "Bureau of Economic Analysis",
+   "home": "https://www.bea.gov/",
+   "feed": "https://www.bea.gov/rss"
+  },
+  {
+   "country": "JO",
+   "kind": "statistics",
+   "name": "Department of Statistics",
+   "home": "http://dosweb.dos.gov.jo/",
+   "feed": "https://dosweb.dos.gov.jo/feed/"
+  },
+  {
+   "country": "BA",
+   "kind": "statistics",
+   "name": "Federal Bureau of Statistics",
+   "home": "http://fzs.ba/",
+   "feed": "http://fzs.ba/index.php/feed/"
+  },
+  {
+   "country": "DE",
+   "kind": "statistics",
+   "name": "Federal Statistical Office of Germany",
+   "home": "https://www.destatis.de",
+   "feed": "https://www.destatis.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/Aktuell.xml"
+  },
+  {
+   "country": "FJ",
+   "kind": "statistics",
+   "name": "Fiji Bureau of Statistics",
+   "home": "http://www.statsfiji.gov.fj/",
+   "feed": "https://www.statsfiji.gov.fj/feed/"
+  },
+  {
+   "country": "GR",
+   "kind": "statistics",
+   "name": "Hellenic Statistical Authority",
+   "home": "http://www.statistics.gr",
+   "feed": "http://www.statistics.gr/publications/api/rssfeed?locale=el&amp;results=8"
+  },
+  {
+   "country": "ES",
+   "kind": "statistics",
+   "name": "IBESTAT",
+   "home": "https://ibestat.es/",
+   "feed": "https://ibestat.es/feed/"
+  },
+  {
+   "country": "NE",
+   "kind": "statistics",
+   "name": "Institut National de la Statistique",
+   "home": "http://www.stat-niger.org/",
+   "feed": "https://www.stat-niger.org/?feed=rss2"
+  },
+  {
+   "country": "BF",
+   "kind": "statistics",
+   "name": "Institut National de la Statistique et de la Démographie",
+   "home": "http://www.insd.bf/",
+   "feed": "http://www.insd.bf/rss.xml"
+  },
+  {
+   "country": "FR",
+   "kind": "statistics",
+   "name": "Institute of Statistics and Economic Studies",
+   "home": "https://www.isee.nc/",
+   "feed": "https://www.isee.nc/rss.xml"
+  },
+  {
+   "country": "BO",
+   "kind": "statistics",
+   "name": "Instituto Nacional de Estadística",
+   "home": "http://www.ine.gob.bo/",
+   "feed": "https://www.ine.gob.bo/index.php/feed/"
+  },
+  {
+   "country": "HN",
+   "kind": "statistics",
+   "name": "Instituto Nacional de Estadística",
+   "home": "http://www.ine.gob.hn/",
+   "feed": "https://ine.gob.hn/feed/"
+  },
+  {
+   "country": "PA",
+   "kind": "statistics",
+   "name": "Instituto Nacional de Estadística y Censo",
+   "home": "http://www.contraloria.gob.pa/inec/",
+   "feed": "http://www.contraloria.gob.pa/feed/"
+  },
+  {
+   "country": "EC",
+   "kind": "statistics",
+   "name": "Instituto Nacional de Estadística y Censos",
+   "home": "http://www.ecuadorencifras.gob.ec",
+   "feed": "http://www.ecuadorencifras.gob.ec/feed/"
+  },
+  {
+   "country": "TL",
+   "kind": "statistics",
+   "name": "Instituto Nacional de Estatística de Timor-Leste",
+   "home": "https://inetl-ip.gov.tl/",
+   "feed": "https://inetl-ip.gov.tl/feed/"
+  },
+  {
+   "country": "IT",
+   "kind": "statistics",
+   "name": "Italian National Institute of Statistics",
+   "home": "https://www.istat.it",
+   "feed": "https://www.istat.it/feed/"
+  },
+  {
+   "country": "MV",
+   "kind": "statistics",
+   "name": "National Bureau of Statistics",
+   "home": "http://statisticsmaldives.gov.mv/",
+   "feed": "http://statisticsmaldives.gov.mv/feed/"
+  },
+  {
+   "country": "MD",
+   "kind": "statistics",
+   "name": "National Bureau of Statistics",
+   "home": "http://www.statistica.md/",
+   "feed": "https://statistica.gov.md/ro/feed"
+  },
+  {
+   "country": "KH",
+   "kind": "statistics",
+   "name": "National Institute of Statistics",
+   "home": "http://www.nis.gov.kh/",
+   "feed": "https://nis.gov.kh/feed/"
+  },
+  {
+   "country": "BT",
+   "kind": "statistics",
+   "name": "National Statistics Bureau",
+   "home": "http://www.nsb.gov.bt/",
+   "feed": "https://nsb.gov.bt/feed/"
+  },
+  {
+   "country": "PK",
+   "kind": "statistics",
+   "name": "Pakistan Bureau of Statistics",
+   "home": "http://www.pbs.gov.pk/",
+   "feed": "https://www.pbs.gov.pk/feed/"
+  },
+  {
+   "country": "CA",
+   "kind": "statistics",
+   "name": "Statistics Canada",
+   "home": "https://www.statcan.gc.ca/",
+   "feed": "https://www.statcan.gc.ca/rss.xml"
+  },
+  {
+   "country": "SE",
+   "kind": "statistics",
+   "name": "Statistics Sweden",
+   "home": "https://www.scb.se",
+   "feed": "https://www.scb.se/feed/statistiknyheter"
+  },
+  {
+   "country": "TJ",
+   "kind": "statistics",
+   "name": "TAJSTAT",
+   "home": "http://stat.tj",
+   "feed": "http://stat.tj/feed/"
+  },
+  {
+   "country": "UG",
+   "kind": "statistics",
+   "name": "Uganda Bureau of Statistics",
+   "home": "http://www.ubos.org/",
+   "feed": "https://www.ubos.org/feed/"
+  },
+  {
+   "country": "ZW",
+   "kind": "statistics",
+   "name": "Zimbabwe National Statistics Agency",
+   "home": "https://www.zimstat.co.zw",
+   "feed": "https://zimstat.co.zw/feed/"
+  },
+  {
+   "country": "PH",
+   "kind": "finance",
+   "name": "Department of Finance",
+   "home": "http://www.dof.gov.ph/",
+   "feed": "https://www.dof.gov.ph/feed/"
+  },
+  {
+   "country": "GB",
+   "kind": "finance",
+   "name": "HM Treasury",
+   "home": "https://gov.uk/hm-treasury",
+   "feed": "https://www.gov.uk/government/organisations/hm-treasury.atom"
+  },
+  {
+   "country": "IR",
+   "kind": "finance",
+   "name": "Ministry of Economic Affairs and Finance (Iran)",
+   "home": "https://www.mefa.ir/",
+   "feed": "https://www.mefa.ir/rss"
+  },
+  {
+   "country": "EC",
+   "kind": "finance",
+   "name": "Ministry of Economy and Finance",
+   "home": "https://www.economicoproductivo.gob.ec/",
+   "feed": "https://www.economicoproductivo.gob.ec/feed/"
+  },
+  {
+   "country": "CY",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://www.gov.cy/mof/",
+   "feed": "https://www.gov.cy/mof/feed/"
+  },
+  {
+   "country": "EE",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://www.fin.ee/",
+   "feed": "https://fin.ee/rss-feeds/rss.xml"
+  },
+  {
+   "country": "RO",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "http://www.mfinante.gov.ro",
+   "feed": "https://mfinante.gov.ro/ro/despre-minister/-/asset_publisher/uwgr/rss"
+  },
+  {
+   "country": "ES",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://www.hacienda.gob.es/",
+   "feed": "https://www.hacienda.gob.es/_layouts/15/RssEventos.aspx?hiloId=11"
+  },
+  {
+   "country": "SI",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://www.gov.si/drzavni-organi/ministrstva/ministrstvo-za-finance/",
+   "feed": "https://www.gov.si/novice/rss/?orgID%5B0%5D=24"
+  },
+  {
+   "country": "KE",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://www.treasury.go.ke/",
+   "feed": "https://www.treasury.go.ke/rss.xml"
+  },
+  {
+   "country": "MD",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://mf.gov.md/",
+   "feed": "https://mf.gov.md/ro/comunicate/rss"
+  },
+  {
+   "country": "MR",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://finances.gov.mr/fr",
+   "feed": "https://finances.gov.mr/rss.xml"
+  },
+  {
+   "country": "BN",
+   "kind": "finance",
+   "name": "Ministry of Finance and Economy",
+   "home": "https://www.mofe.gov.bn/",
+   "feed": "https://www.mof.gov.bn/feed/"
+  },
+  {
+   "country": "JM",
+   "kind": "finance",
+   "name": "Ministry of Finance and The Public Service",
+   "home": "https://www.mof.gov.jm/",
+   "feed": "https://www.mof.gov.jm/feed/"
+  },
+  {
+   "country": "DK",
+   "kind": "finance",
+   "name": "Ministry of Finance of Denmark",
+   "home": "https://fm.dk/",
+   "feed": "https://fm.dk/nyheder/nyhedsarkiv/?rss=true"
+  },
+  {
+   "country": "LU",
+   "kind": "finance",
+   "name": "Ministry of Finance of Luxembourg",
+   "home": "https://mfin.gouvernement.lu/",
+   "feed": "https://mfin.gouvernement.lu/fr/actualites.rss"
+  },
+  {
+   "country": "RU",
+   "kind": "finance",
+   "name": "Ministry of Finance of Russian Federation",
+   "home": "https://minfin.gov.ru",
+   "feed": "https://minfin.gov.ru/rss_news?mod=news&amp;lim=50"
+  },
+  {
+   "country": "US",
+   "kind": "health",
+   "name": "California Health and Human Services Agency",
+   "home": "http://www.chhs.ca.gov/",
+   "feed": "https://www.chhs.ca.gov/feed/"
+  },
+  {
+   "country": "GB",
+   "kind": "health",
+   "name": "Department of Health (Northern Ireland)",
+   "home": "https://www.health-ni.gov.uk/",
+   "feed": "https://www.health-ni.gov.uk/rss.xml"
+  },
+  {
+   "country": "GB",
+   "kind": "health",
+   "name": "Department of Health and Social Care",
+   "home": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
+   "feed": "https://www.gov.uk/government/organisations/department-of-health-and-social-care.atom"
+  },
+  {
+   "country": "NG",
+   "kind": "health",
+   "name": "Federal Ministry of Health & Social Welfare",
+   "home": "https://health.gov.ng",
+   "feed": "https://health.gov.ng/feed/"
+  },
+  {
+   "country": "PS",
+   "kind": "health",
+   "name": "Gaza Health Ministry",
+   "home": "https://www.moh.gov.ps/portal/en/",
+   "feed": "https://www.moh.gov.ps/feed/"
+  },
+  {
+   "country": "FJ",
+   "kind": "health",
+   "name": "Ministry Of Health",
+   "home": "http://www.health.gov.fj/",
+   "feed": "http://www.health.gov.fj/feed/"
+  },
+  {
+   "country": "CA",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "http://www.saskatchewan.ca/government/government-structure/ministries/health",
+   "feed": "http://www.saskatchewan.ca/Feeds/NewsFeed.ashx?ministry=5FD58D569A72474B8D543396985C0409"
+  },
+  {
+   "country": "HT",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "http://mspp.gouv.ht/",
+   "feed": "http://mspp.gouv.ht/rss.xml"
+  },
+  {
+   "country": "GA",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "https://www.sante.gouv.ga/",
+   "feed": "https://sante.gouv.ga/feed/"
+  },
+  {
+   "country": "TT",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "http://www.health.gov.tt/",
+   "feed": "http://www.health.gov.tt/rss.xml"
+  },
+  {
+   "country": "KE",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "http://www.health.go.ke",
+   "feed": "http://www.health.go.ke/rss.xml"
+  },
+  {
+   "country": "MD",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "https://ms.gov.md/",
+   "feed": "https://ms.gov.md/feed/"
+  },
+  {
+   "country": "SI",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "http://www.mz.gov.si/en/",
+   "feed": "https://www.gov.si/en/news/rss/?orgID%5B0%5D=33"
+  },
+  {
+   "country": "SO",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "https://moh.gov.so",
+   "feed": "https://moh.gov.so/en/feed/"
+  },
+  {
+   "country": "JM",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "http://moh.gov.jm/",
+   "feed": "https://www.moh.gov.jm/feed/"
+  },
+  {
+   "country": "SL",
+   "kind": "health",
+   "name": "Ministry of Health and Sanitation",
+   "home": "https://mohs.gov.sl/",
+   "feed": "https://mohs.gov.sl/feed/"
+  },
+  {
+   "country": "LU",
+   "kind": "health",
+   "name": "Ministry of Health and Social security",
+   "home": "https://msss.gouvernement.lu/",
+   "feed": "https://msss.gouvernement.lu/fr/actualites.rss"
+  },
+  {
+   "country": "AR",
+   "kind": "health",
+   "name": "Ministry of Health of Buenos Aires",
+   "home": "https://www.buenosaires.gob.ar/salud",
+   "feed": "https://www.buenosaires.gob.ar/rss.xml"
+  },
+  {
+   "country": "CY",
+   "kind": "health",
+   "name": "Ministry of Health of Cyprus",
+   "home": "https://www.gov.cy/moh/",
+   "feed": "https://www.gov.cy/moh/feed/"
+  },
+  {
+   "country": "ET",
+   "kind": "health",
+   "name": "Ministry of Health of Ethiopia",
+   "home": "http://www.moh.gov.et/",
+   "feed": "http://www.moh.gov.et/rss.xml"
+  },
+  {
+   "country": "CZ",
+   "kind": "health",
+   "name": "Ministry of Health of the Czech Republic",
+   "home": "https://mzd.gov.cz/",
+   "feed": "https://mzd.gov.cz/feed/"
+  },
+  {
+   "country": "ES",
+   "kind": "health",
+   "name": "Ministry of Health of the Government of Catalonia",
+   "home": "http://www.gencat.cat/salut",
+   "feed": "https://govern.cat/salapremsa/api/v1/rss/search?objectType=1"
+  },
+  {
+   "country": "FR",
+   "kind": "health",
+   "name": "Ministry of Labour, Health and Solidarity",
+   "home": "https://sante.gouv.fr",
+   "feed": "https://sante.gouv.fr/rss.xml"
+  },
+  {
+   "country": "VE",
+   "kind": "health",
+   "name": "Ministry of Popular Power for Health",
+   "home": "http://www.mpps.gob.ve/",
+   "feed": "https://mpps.gob.ve/feed/"
+  },
+  {
+   "country": "LB",
+   "kind": "health",
+   "name": "Ministry of Public Health",
+   "home": "https://www.moph.gov.lb/",
+   "feed": "https://www.moph.gov.lb/feed/posts"
+  },
+  {
+   "country": "EC",
+   "kind": "health",
+   "name": "Ministry of Public Health",
+   "home": "https://www.salud.gob.ec/",
+   "feed": "https://www.salud.gob.ec/feed/"
+  },
+  {
+   "country": "LB",
+   "kind": "health",
+   "name": "Ministry of Public Health",
+   "home": "https://www.moph.gov.lb/en",
+   "feed": "https://www.moph.gov.lb/en/feed/posts"
+  },
+  {
+   "country": "US",
+   "kind": "health",
+   "name": "Minnesota Department of Health",
+   "home": "http://www.health.state.mn.us/",
+   "feed": "http://www.health.state.mn.us/rss.xml"
+  },
+  {
+   "country": "US",
+   "kind": "health",
+   "name": "Texas Department of State Health Services",
+   "home": "http://www.dshs.state.tx.us",
+   "feed": "http://www.dshs.state.tx.us/rss.xml"
+  },
+  {
+   "country": "US",
+   "kind": "health",
+   "name": "Virginia Department of Health",
+   "home": "https://www.vdh.virginia.gov/",
+   "feed": "https://www.vdh.virginia.gov/feed/"
+  },
+  {
+   "country": "GB",
+   "kind": "government",
+   "name": "Attorney General's Office",
+   "home": "https://www.gov.uk/government/organisations/attorney-generals-office",
+   "feed": "https://www.gov.uk/government/organisations/attorney-generals-office.atom"
+  },
+  {
+   "country": "US",
+   "kind": "government",
+   "name": "California Environmental Protection Agency",
+   "home": "http://www.calepa.ca.gov/",
+   "feed": "https://calepa.ca.gov/feed/"
+  },
+  {
+   "country": "CA",
+   "kind": "government",
+   "name": "Office of the Prime Minister",
+   "home": "https://pm.gc.ca",
+   "feed": "https://pm.gc.ca/rss.xml"
+  },
+  {
+   "country": "ES",
+   "kind": "government",
+   "name": "Office of the Prime Minister",
+   "home": "https://www.lamoncloa.gob.es/Paginas/index.aspx",
+   "feed": "https://www.lamoncloa.gob.es/Paginas/rss.aspx?tipo=1"
+  },
+  {
+   "country": "DE",
+   "kind": "interior",
+   "name": "Federal Ministry of the Interior",
+   "home": "https://www.bmi.bund.de/",
+   "feed": "https://www.bmi.bund.de/DE/service/rss-newsfeed/function/rssnewsfeed-bildergalerien.xml"
+  },
+  {
+   "country": "GB",
+   "kind": "interior",
+   "name": "Home Office",
+   "home": "https://www.gov.uk/home-office",
+   "feed": "https://www.gov.uk/government/organisations/home-office.atom"
+  },
+  {
+   "country": "DE",
+   "kind": "interior",
+   "name": "Innenministerium NRW",
+   "home": "https://www.im.nrw/",
+   "feed": "https://www.im.nrw/rss.xml"
+  },
+  {
+   "country": "LU",
+   "kind": "interior",
+   "name": "Ministry for the Interior of Luxembourg",
+   "home": "https://maint.gouvernement.lu/",
+   "feed": "https://maint.gouvernement.lu/fr/actualites.rss"
+  },
+  {
+   "country": "BT",
+   "kind": "interior",
+   "name": "Ministry of Home Affairs",
+   "home": "https://www.moha.gov.bt/",
+   "feed": "https://www.moha.gov.bt/?feed=rss2"
+  },
+  {
+   "country": "RO",
+   "kind": "interior",
+   "name": "Ministry of Internal Affairs",
+   "home": "http://www.mai.gov.ro/",
+   "feed": "https://www.mai.gov.ro/feed/"
+  },
+  {
+   "country": "CY",
+   "kind": "interior",
+   "name": "Ministry of the Interior",
+   "home": "https://www.gov.cy/moi/",
+   "feed": "https://www.gov.cy/moi/feed/"
+  },
+  {
+   "country": "EE",
+   "kind": "interior",
+   "name": "Ministry of the Interior",
+   "home": "https://www.siseministeerium.ee/",
+   "feed": "https://www.siseministeerium.ee/rss-feeds/rss.xml"
+  },
+  {
+   "country": "SI",
+   "kind": "interior",
+   "name": "Ministry of the Interior",
+   "home": "http://www.mnz.gov.si/",
+   "feed": "https://www.gov.si/novice/rss/?orgID%5B0%5D=4447"
+  },
+  {
+   "country": "EE",
+   "kind": "defence",
+   "name": "Estonian Defence Forces",
+   "home": "http://www.mil.ee",
+   "feed": "https://mil.ee/feed/"
+  },
+  {
+   "country": "RO",
+   "kind": "defence",
+   "name": "Eurocorps",
+   "home": "https://www.eurocorps.org/",
+   "feed": "https://www.eurocorps.org/feed/"
+  },
+  {
+   "country": "NL",
+   "kind": "defence",
+   "name": "European Gendarmerie Force",
+   "home": "http://www.eurogendfor.org",
+   "feed": "https://eurogendfor.eu/feed/"
+  },
+  {
+   "country": "FR",
+   "kind": "defence",
+   "name": "Foreign Legion",
+   "home": "https://www.terre.defense.gouv.fr/legion-etrangere",
+   "feed": "https://www.terre.defense.gouv.fr/rss.xml"
+  },
+  {
+   "country": "GR",
+   "kind": "defence",
+   "name": "Hellenic Army",
+   "home": "http://www.army.gr/",
+   "feed": "https://army.gr/feed/"
+  },
+  {
+   "country": "UA",
+   "kind": "defence",
+   "name": "International Legion of Territorial Defense of Ukraine",
+   "home": "https://ildu.mil.gov.ua",
+   "feed": "https://ildu.mil.gov.ua/rss.xml"
+  },
+  {
+   "country": "LB",
+   "kind": "defence",
+   "name": "Lebanese Armed Forces",
+   "home": "https://www.lebarmy.gov.lb",
+   "feed": "https://www.lebarmy.gov.lb/ar/rss.xml"
+  },
+  {
+   "country": "BR",
+   "kind": "defence",
+   "name": "Military Police of Paraná State",
+   "home": "http://www.pm.pr.gov.br/",
+   "feed": "http://www.pm.pr.gov.br/rss.xml"
+  },
+  {
+   "country": "PA",
+   "kind": "defence",
+   "name": "Panamanian Public Forces",
+   "home": "http://www.minseg.gob.pa",
+   "feed": "https://www.minseg.gob.pa/feed/"
+  },
+  {
+   "country": "BN",
+   "kind": "defence",
+   "name": "Royal Brunei Land Force",
+   "home": "https://Land.MinDef.gov.bn",
+   "feed": "https://land.mindef.gov.bn/feed/"
+  },
+  {
+   "country": "ES",
+   "kind": "defence",
+   "name": "Royal Cavalry Armory of Seville",
+   "home": "https://www.realmaestranza.com/",
+   "feed": "https://www.realmaestranza.com/feed/"
+  },
+  {
+   "country": "MD",
+   "kind": "defence",
+   "name": "Trupele de Carabinieri",
+   "home": "https://www.carabinier.gov.md/",
+   "feed": "https://www.carabinier.gov.md/rss.xml"
+  },
+  {
+   "country": "UY",
+   "kind": "defence",
+   "name": "Uruguayan Army",
+   "home": "https://www.ejercito.mil.uy/",
+   "feed": "https://www.ejercito.mil.uy/index.php/feed/"
+  },
+  {
+   "country": "SE",
+   "kind": "defence",
+   "name": "Voluntary Air Corps",
+   "home": "https://ungdom.ffk.se/",
+   "feed": "https://ungdom.ffk.se/feed/"
+  },
+  {
+   "country": "AD",
+   "kind": "government",
+   "name": "Andorra",
+   "home": "https://www.govern.ad/",
+   "page": "https://www.govern.ad/"
+  },
+  {
+   "country": "AO",
+   "kind": "government",
+   "name": "Angola",
+   "home": "https://www.governo.gov.ao/",
+   "page": "https://www.governo.gov.ao/"
+  },
+  {
+   "country": "AR",
+   "kind": "government",
+   "name": "Argentine National Congress",
+   "home": "https://www.congreso.gob.ar/",
+   "page": "https://www.congreso.gob.ar/"
+  },
+  {
+   "country": "AM",
+   "kind": "government",
+   "name": "Armenia",
+   "home": "https://e-gov.am",
+   "page": "https://e-gov.am"
+  },
+  {
+   "country": "NI",
+   "kind": "government",
+   "name": "Asamblea Nacional de Nicaragua",
+   "home": "https://www.asamblea.gob.ni/",
+   "page": "https://www.asamblea.gob.ni/"
+  },
+  {
+   "country": "MK",
+   "kind": "government",
+   "name": "Assembly of North Macedonia",
+   "home": "https://www.sobranie.mk/",
+   "page": "https://www.sobranie.mk/"
+  },
+  {
+   "country": "AT",
+   "kind": "government",
+   "name": "Austrian Parliament",
+   "home": "https://www.parlament.gv.at/",
+   "page": "https://www.parlament.gv.at/"
+  },
+  {
+   "country": "AZ",
+   "kind": "government",
+   "name": "Azerbaijan",
+   "home": "http://mfa.gov.az/en",
+   "page": "http://mfa.gov.az/en"
+  },
+  {
+   "country": "BH",
+   "kind": "government",
+   "name": "Bahrain",
+   "home": "https://www.bahrain.bh",
+   "page": "https://www.bahrain.bh"
+  },
+  {
+   "country": "BD",
+   "kind": "government",
+   "name": "Bangladesh",
+   "home": "http://www.bangladesh.gov.bd",
+   "page": "http://www.bangladesh.gov.bd"
+  },
+  {
+   "country": "BB",
+   "kind": "government",
+   "name": "Barbados",
+   "home": "https://www.gov.bb/",
+   "page": "https://www.gov.bb/"
+  },
+  {
+   "country": "BJ",
+   "kind": "government",
+   "name": "Benin",
+   "home": "https://www.gouv.bj/",
+   "page": "https://www.gouv.bj/"
+  },
+  {
+   "country": "BR",
+   "kind": "government",
+   "name": "Brazil",
+   "home": "https://www.gov.br",
+   "page": "https://www.gov.br"
+  },
+  {
+   "country": "BG",
+   "kind": "government",
+   "name": "Bulgaria",
+   "home": "http://www.government.bg/",
+   "page": "http://www.government.bg/"
+  },
+  {
+   "country": "DE",
+   "kind": "government",
+   "name": "Bundesrat",
+   "home": "https://www.bundesrat.de/",
+   "page": "https://www.bundesrat.de/"
+  },
+  {
+   "country": "JP",
+   "kind": "government",
+   "name": "Cabinet of Japan",
+   "home": "https://www.kantei.go.jp/jp/naikaku/",
+   "page": "https://www.kantei.go.jp/jp/naikaku/"
+  },
+  {
+   "country": "LI",
+   "kind": "government",
+   "name": "Cabinet of Liechtenstein",
+   "home": "https://www.regierung.li/",
+   "page": "https://www.regierung.li/"
+  },
+  {
+   "country": "CM",
+   "kind": "government",
+   "name": "Cameroon",
+   "home": "https://www.prc.cm",
+   "page": "https://www.prc.cm"
+  },
+  {
+   "country": "SM",
+   "kind": "government",
+   "name": "Captain Regent of San Marino",
+   "home": "https://www.reggenzadellarepubblica.sm",
+   "page": "https://www.reggenzadellarepubblica.sm"
+  },
+  {
+   "country": "CO",
+   "kind": "government",
+   "name": "Colombia",
+   "home": "https://www.gov.co/",
+   "page": "https://www.gov.co/"
+  },
+  {
+   "country": "KM",
+   "kind": "government",
+   "name": "Comoros",
+   "home": "https://beit-salam.km/",
+   "page": "https://beit-salam.km/"
+  },
+  {
+   "country": "SM",
+   "kind": "government",
+   "name": "Congress of State",
+   "home": "https://www.congressodistato.sm",
+   "page": "https://www.congressodistato.sm"
+  },
+  {
+   "country": "PE",
+   "kind": "government",
+   "name": "Congress of the Republic of Peru",
+   "home": "http://www.congreso.gob.pe/",
+   "page": "http://www.congreso.gob.pe/"
+  },
+  {
+   "country": "QA",
+   "kind": "government",
+   "name": "Consultative Assembly of Qatar",
+   "home": "https://www.shura.qa/en/",
+   "page": "https://www.shura.qa/en/"
+  },
+  {
+   "country": "QA",
+   "kind": "government",
+   "name": "Consultative Assembly of Qatar",
+   "home": "https://www.shura.qa/",
+   "page": "https://www.shura.qa/"
+  },
+  {
+   "country": "SA",
+   "kind": "government",
+   "name": "Consultative Assembly of Saudi Arabia",
+   "home": "https://www.shura.gov.sa/",
+   "page": "https://www.shura.gov.sa/"
+  },
+  {
+   "country": "CK",
+   "kind": "government",
+   "name": "Cook Islands",
+   "home": "http://www.ck/govt.htm",
+   "page": "http://www.ck/govt.htm"
+  },
+  {
+   "country": "HR",
+   "kind": "government",
+   "name": "Croatia",
+   "home": "https://vlada.gov.hr/en",
+   "page": "https://vlada.gov.hr/en"
+  },
+  {
+   "country": "CY",
+   "kind": "government",
+   "name": "Cyprus",
+   "home": "http://www.cyprus.gov.cy/",
+   "page": "http://www.cyprus.gov.cy/"
+  },
+  {
+   "country": "CZ",
+   "kind": "government",
+   "name": "Czech Republic",
+   "home": "https://www.czechia.eu/",
+   "page": "https://www.czechia.eu/"
+  },
+  {
+   "country": "DK",
+   "kind": "government",
+   "name": "Denmark",
+   "home": "http://www.denmark.dk",
+   "page": "http://www.denmark.dk"
+  },
+  {
+   "country": "DM",
+   "kind": "government",
+   "name": "Dominica",
+   "home": "http://www.dominica.gov.dm/",
+   "page": "http://www.dominica.gov.dm/"
+  },
+  {
+   "country": "DO",
+   "kind": "government",
+   "name": "Dominican Republic",
+   "home": "https://www.dominicanrepublic.com/",
+   "page": "https://www.dominicanrepublic.com/"
+  },
+  {
+   "country": "JP",
+   "kind": "government",
+   "name": "Emperor of Japan",
+   "home": "http://www.kunaicho.go.jp/eindex.html",
+   "page": "http://www.kunaicho.go.jp/eindex.html"
+  },
+  {
+   "country": "GQ",
+   "kind": "government",
+   "name": "Equatorial Guinea",
+   "home": "https://www.guineaecuatorialpress.com/",
+   "page": "https://www.guineaecuatorialpress.com/"
+  },
+  {
+   "country": "AW",
+   "kind": "government",
+   "name": "Estates of Aruba",
+   "home": "https://www.parlamento.aw/",
+   "page": "https://www.parlamento.aw/"
+  },
+  {
+   "country": "SO",
+   "kind": "government",
+   "name": "Federal Government of Somalia",
+   "home": "https://www.somalia.gov.so/",
+   "page": "https://www.somalia.gov.so/"
+  },
+  {
+   "country": "US",
+   "kind": "government",
+   "name": "Federal Government of the United States",
+   "home": "https://www.usa.gov/espanol/",
+   "page": "https://www.usa.gov/espanol/"
+  },
+  {
+   "country": "US",
+   "kind": "government",
+   "name": "Federal Government of the United States",
+   "home": "https://www.usa.gov/",
+   "page": "https://www.usa.gov/"
+  },
+  {
+   "country": "HR",
+   "kind": "government",
+   "name": "Government of Croatia",
+   "home": "https://vlada.gov.hr/",
+   "page": "https://vlada.gov.hr/"
+  },
+  {
+   "country": "HU",
+   "kind": "government",
+   "name": "Government of Hungary",
+   "home": "https://kormany.hu/",
+   "page": "https://kormany.hu/"
+  },
+  {
+   "country": "IS",
+   "kind": "government",
+   "name": "Government of Iceland",
+   "home": "https://www.stjornarradid.is/",
+   "page": "https://www.stjornarradid.is/"
+  },
+  {
+   "country": "KZ",
+   "kind": "government",
+   "name": "Government of Kazakhstan",
+   "home": "http://www.government.kz/ru/",
+   "page": "http://www.government.kz/ru/"
+  },
+  {
+   "country": "KE",
+   "kind": "government",
+   "name": "Government of Kenya",
+   "home": "https://www.president.go.ke/",
+   "page": "https://www.president.go.ke/"
+  },
+  {
+   "country": "XK",
+   "kind": "government",
+   "name": "Government of Kosovo",
+   "home": "https://kryeministri.rks-gov.net/",
+   "page": "https://kryeministri.rks-gov.net/"
+  },
+  {
+   "country": "MU",
+   "kind": "government",
+   "name": "Government of Mauritius",
+   "home": "https://www.govmu.org/EN/Pages/default.aspx",
+   "page": "https://www.govmu.org/EN/Pages/default.aspx"
+  },
+  {
+   "country": "SE",
+   "kind": "government",
+   "name": "Government of Sweden",
+   "home": "https://regeringen.se",
+   "page": "https://regeringen.se"
+  },
+  {
+   "country": "CZ",
+   "kind": "government",
+   "name": "Government of the Czech Republic",
+   "home": "https://vlada.gov.cz/",
+   "page": "https://vlada.gov.cz/"
+  },
+  {
+   "country": "GM",
+   "kind": "government",
+   "name": "Government of the Gambia",
+   "home": "https://gambia.gov.gm/",
+   "page": "https://gambia.gov.gm/"
+  },
+  {
+   "country": "TR",
+   "kind": "government",
+   "name": "Grand National Assembly of Turkey",
+   "home": "https://www.tbmm.gov.tr/",
+   "page": "https://www.tbmm.gov.tr/"
+  },
+  {
+   "country": "GD",
+   "kind": "government",
+   "name": "Grenada",
+   "home": "https://www.gov.gd/",
+   "page": "https://www.gov.gd/"
+  },
+  {
+   "country": "GY",
+   "kind": "government",
+   "name": "Guyana",
+   "home": "https://parliament.gov.gy/",
+   "page": "https://parliament.gov.gy/"
+  },
+  {
+   "country": "CY",
+   "kind": "government",
+   "name": "House of Representatives",
+   "home": "https://www.parliament.cy/",
+   "page": "https://www.parliament.cy/"
+  },
+  {
+   "country": "IS",
+   "kind": "government",
+   "name": "Iceland",
+   "home": "http://www.iceland.is/",
+   "page": "http://www.iceland.is/"
+  },
+  {
+   "country": "IT",
+   "kind": "government",
+   "name": "Italian Parliament",
+   "home": "https://www.parlamento.it/",
+   "page": "https://www.parlamento.it/"
+  },
+  {
+   "country": "JM",
+   "kind": "government",
+   "name": "Jamaica",
+   "home": "https://www.gov.jm/",
+   "page": "https://www.gov.jm/"
+  },
+  {
+   "country": "KZ",
+   "kind": "government",
+   "name": "Kazakhstan",
+   "home": "https://www.gov.kz/",
+   "page": "https://www.gov.kz/"
+  },
+  {
+   "country": "NL",
+   "kind": "government",
+   "name": "Kingdom of the Netherlands",
+   "home": "https://www.rijksoverheid.nl/",
+   "page": "https://www.rijksoverheid.nl/"
+  },
+  {
+   "country": "KI",
+   "kind": "government",
+   "name": "Kiribati",
+   "home": "https://www.kiribati.gov.ki",
+   "page": "https://www.kiribati.gov.ki"
+  },
+  {
+   "country": "LI",
+   "kind": "government",
+   "name": "Landtag of Liechtenstein",
+   "home": "https://www.landtag.li/",
+   "page": "https://www.landtag.li/"
+  },
+  {
+   "country": "LV",
+   "kind": "government",
+   "name": "Latvia",
+   "home": "https://www.president.lv/",
+   "page": "https://www.president.lv/"
+  },
+  {
+   "country": "WS",
+   "kind": "government",
+   "name": "Legislative Assembly of Samoa",
+   "home": "https://www.palemene.ws",
+   "page": "https://www.palemene.ws"
+  },
+  {
+   "country": "MW",
+   "kind": "government",
+   "name": "Malawi",
+   "home": "http://www.malawi.gov.mw/",
+   "page": "http://www.malawi.gov.mw/"
+  },
+  {
+   "country": "MY",
+   "kind": "government",
+   "name": "Malaysia",
+   "home": "https://www.malaysia.gov.my",
+   "page": "https://www.malaysia.gov.my"
+  },
+  {
+   "country": "MD",
+   "kind": "government",
+   "name": "Moldova",
+   "home": "http://www.moldova.md/",
+   "page": "http://www.moldova.md/"
+  },
+  {
+   "country": "MC",
+   "kind": "government",
+   "name": "Monaco",
+   "home": "https://www.mairie.mc/",
+   "page": "https://www.mairie.mc/"
+  },
+  {
+   "country": "NO",
+   "kind": "government",
+   "name": "Monarch of Norway",
+   "home": "https://www.kongehuset.no/kongehuset/hans-majestet-kongen",
+   "page": "https://www.kongehuset.no/kongehuset/hans-majestet-kongen"
+  },
+  {
+   "country": "ES",
+   "kind": "government",
+   "name": "Monarch of Spain",
+   "home": "http://www.casareal.es",
+   "page": "http://www.casareal.es"
+  },
+  {
+   "country": "MM",
+   "kind": "government",
+   "name": "Myanmar",
+   "home": "https://www.myanmar.gov.mm/",
+   "page": "https://www.myanmar.gov.mm/"
+  },
+  {
+   "country": "TZ",
+   "kind": "government",
+   "name": "National Assembly",
+   "home": "https://www.parliament.go.tz/",
+   "page": "https://www.parliament.go.tz/"
+  },
+  {
+   "country": "SR",
+   "kind": "government",
+   "name": "National Assembly",
+   "home": "https://www.dna.sr/",
+   "page": "https://www.dna.sr/"
+  },
+  {
+   "country": "BJ",
+   "kind": "government",
+   "name": "National Assembly",
+   "home": "http://assemblee-nationale.bj/",
+   "page": "http://assemblee-nationale.bj/"
+  },
+  {
+   "country": "AO",
+   "kind": "government",
+   "name": "National Assembly of Angola",
+   "home": "http://www.parlamento.ao/",
+   "page": "http://www.parlamento.ao/"
+  },
+  {
+   "country": "AM",
+   "kind": "government",
+   "name": "National Assembly of Armenia",
+   "home": "https://parliament.am",
+   "page": "https://parliament.am"
+  },
+  {
+   "country": "BF",
+   "kind": "government",
+   "name": "National Assembly of Burkina Faso",
+   "home": "https://www.assembleenationale.bf",
+   "page": "https://www.assembleenationale.bf"
+  },
+  {
+   "country": "KW",
+   "kind": "government",
+   "name": "National Assembly of Kuwait",
+   "home": "http://kna.kw/",
+   "page": "http://kna.kw/"
+  },
+  {
+   "country": "NG",
+   "kind": "government",
+   "name": "National Assembly of Nigeria",
+   "home": "https://nass.gov.ng/",
+   "page": "https://nass.gov.ng/"
+  },
+  {
+   "country": "RS",
+   "kind": "government",
+   "name": "National Assembly of Serbia",
+   "home": "https://www.parlament.gov.rs",
+   "page": "https://www.parlament.gov.rs"
+  },
+  {
+   "country": "BR",
+   "kind": "government",
+   "name": "National Congress of Brazil",
+   "home": "https://www.congressonacional.leg.br/",
+   "page": "https://www.congressonacional.leg.br/"
+  },
+  {
+   "country": "TL",
+   "kind": "government",
+   "name": "National Parliament",
+   "home": "https://www.parlamento.tl/",
+   "page": "https://www.parlamento.tl/"
+  },
+  {
+   "country": "PG",
+   "kind": "government",
+   "name": "National Parliament of Papua New Guinea",
+   "home": "http://www.parliament.gov.pg",
+   "page": "http://www.parliament.gov.pg"
+  },
+  {
+   "country": "SB",
+   "kind": "government",
+   "name": "National Parliament of Solomon Islands",
+   "home": "http://www.parliament.gov.sb/",
+   "page": "http://www.parliament.gov.sb/"
+  },
+  {
+   "country": "GW",
+   "kind": "government",
+   "name": "National People's Assembly",
+   "home": "https://www.parlamento.gw/",
+   "page": "https://www.parlamento.gw/"
+  },
+  {
+   "country": "CN",
+   "kind": "government",
+   "name": "National People's Congress",
+   "home": "http://www.npc.gov.cn/",
+   "page": "http://www.npc.gov.cn/"
+  },
+  {
+   "country": "CN",
+   "kind": "government",
+   "name": "National People's Congress",
+   "home": "http://en.npc.gov.cn.cdurl.cn/",
+   "page": "http://en.npc.gov.cn.cdurl.cn/"
+  },
+  {
+   "country": "NE",
+   "kind": "government",
+   "name": "Niger",
+   "home": "https://www.presidence.ne/",
+   "page": "https://www.presidence.ne/"
+  },
+  {
+   "country": "NO",
+   "kind": "government",
+   "name": "Norway",
+   "home": "https://norway.no",
+   "page": "https://norway.no"
+  },
+  {
+   "country": "UZ",
+   "kind": "government",
+   "name": "Oliy Majlis",
+   "home": "https://parliament.gov.uz/",
+   "page": "https://parliament.gov.uz/"
+  },
+  {
+   "country": "PW",
+   "kind": "government",
+   "name": "Palau",
+   "home": "https://www.palaugov.pw/",
+   "page": "https://www.palaugov.pw/"
+  },
+  {
+   "country": "PS",
+   "kind": "government",
+   "name": "Palestinian Legislative Council",
+   "home": "https://pal-plc.org",
+   "page": "https://pal-plc.org"
+  },
+  {
+   "country": "PA",
+   "kind": "government",
+   "name": "Panama",
+   "home": "https://visitpanama.com/?lang=en",
+   "page": "https://visitpanama.com/?lang=en"
+  },
+  {
+   "country": "PG",
+   "kind": "government",
+   "name": "Papua New Guinea",
+   "home": "https://papuanewguinea.travel/",
+   "page": "https://papuanewguinea.travel/"
+  },
+  {
+   "country": "DZ",
+   "kind": "government",
+   "name": "Parliament of Algeria",
+   "home": "http://www.apn-dz.org",
+   "page": "http://www.apn-dz.org"
+  },
+  {
+   "country": "AU",
+   "kind": "government",
+   "name": "Parliament of Australia",
+   "home": "https://www.aph.gov.au/",
+   "page": "https://www.aph.gov.au/"
+  },
+  {
+   "country": "BB",
+   "kind": "government",
+   "name": "Parliament of Barbados",
+   "home": "https://www.barbadosparliament.com/",
+   "page": "https://www.barbadosparliament.com/"
+  },
+  {
+   "country": "CW",
+   "kind": "government",
+   "name": "Parliament of Curaçao",
+   "home": "https://www.parlamento.cw/",
+   "page": "https://www.parlamento.cw/"
+  },
+  {
+   "country": "GH",
+   "kind": "government",
+   "name": "Parliament of Ghana",
+   "home": "http://www.parliament.gh",
+   "page": "http://www.parliament.gh"
+  },
+  {
+   "country": "GD",
+   "kind": "government",
+   "name": "Parliament of Grenada",
+   "home": "https://grenadaparliament.gd/",
+   "page": "https://grenadaparliament.gd/"
+  },
+  {
+   "country": "KE",
+   "kind": "government",
+   "name": "Parliament of Kenya",
+   "home": "http://www.parliament.go.ke/",
+   "page": "http://www.parliament.go.ke/"
+  },
+  {
+   "country": "SG",
+   "kind": "government",
+   "name": "Parliament of Singapore",
+   "home": "https://www.parliament.gov.sg/",
+   "page": "https://www.parliament.gov.sg/"
+  },
+  {
+   "country": "VU",
+   "kind": "government",
+   "name": "Parliament of Vanuatu",
+   "home": "https://parliament.gov.vu/",
+   "page": "https://parliament.gov.vu/"
+  },
+  {
+   "country": "CK",
+   "kind": "government",
+   "name": "Parliament of the Cook Islands",
+   "home": "http://www.parliament.gov.ck/",
+   "page": "http://www.parliament.gov.ck/"
+  },
+  {
+   "country": "BA",
+   "kind": "government",
+   "name": "Parliamentary Assembly of Bosnia and Herzegovina",
+   "home": "https://www.parlament.ba/",
+   "page": "https://www.parlament.ba/"
+  },
+  {
+   "country": "ID",
+   "kind": "government",
+   "name": "People's Consultative Assembly",
+   "home": "https://mpr.go.id/",
+   "page": "https://mpr.go.id/"
+  },
+  {
+   "country": "PE",
+   "kind": "government",
+   "name": "Peru",
+   "home": "https://www.gob.pe/",
+   "page": "https://www.gob.pe/"
+  },
+  {
+   "country": "VA",
+   "kind": "government",
+   "name": "Pontifical Commission for the Vatican City State",
+   "home": "https://www.vaticanstate.va/",
+   "page": "https://www.vaticanstate.va/"
+  },
+  {
+   "country": "PT",
+   "kind": "government",
+   "name": "Portugal",
+   "home": "https://portugal.gov.pt",
+   "page": "https://portugal.gov.pt"
+  },
+  {
+   "country": "UY",
+   "kind": "government",
+   "name": "Presidencia de la República",
+   "home": "https://www.gub.uy/presidencia/",
+   "page": "https://www.gub.uy/presidencia/"
+  },
+  {
+   "country": "BD",
+   "kind": "government",
+   "name": "President of Bangladesh",
+   "home": "http://www.bangabhaban.gov.bd/",
+   "page": "http://www.bangabhaban.gov.bd/"
+  },
+  {
+   "country": "BY",
+   "kind": "government",
+   "name": "President of Belarus",
+   "home": "https://president.gov.by/",
+   "page": "https://president.gov.by/"
+  },
+  {
+   "country": "CM",
+   "kind": "government",
+   "name": "President of Cameroon",
+   "home": "https://www.prc.cm/en/",
+   "page": "https://www.prc.cm/en/"
+  },
+  {
+   "country": "TD",
+   "kind": "government",
+   "name": "President of Chad",
+   "home": "http://www.presidencetchad.org/",
+   "page": "http://www.presidencetchad.org/"
+  },
+  {
+   "country": "EG",
+   "kind": "government",
+   "name": "President of Egypt",
+   "home": "https://www.presidency.eg",
+   "page": "https://www.presidency.eg"
+  },
+  {
+   "country": "GW",
+   "kind": "government",
+   "name": "President of Guinea-Bissau",
+   "home": "https://www.presidencia.gw/",
+   "page": "https://www.presidencia.gw/"
+  },
+  {
+   "country": "KG",
+   "kind": "government",
+   "name": "President of Kyrgyzstan",
+   "home": "http://www.president.kg",
+   "page": "http://www.president.kg"
+  },
+  {
+   "country": "LB",
+   "kind": "government",
+   "name": "President of Lebanon",
+   "home": "http://www.presidency.gov.lb/",
+   "page": "http://www.presidency.gov.lb/"
+  },
+  {
+   "country": "LR",
+   "kind": "government",
+   "name": "President of Liberia",
+   "home": "http://www.emansion.gov.lr/",
+   "page": "http://www.emansion.gov.lr/"
+  },
+  {
+   "country": "MX",
+   "kind": "government",
+   "name": "President of Mexico",
+   "home": "http://presidencia.gob.mx/",
+   "page": "http://presidencia.gob.mx/"
+  },
+  {
+   "country": "MD",
+   "kind": "government",
+   "name": "President of Moldova",
+   "home": "https://presedinte.md/",
+   "page": "https://presedinte.md/"
+  },
+  {
+   "country": "PT",
+   "kind": "government",
+   "name": "President of Portugal",
+   "home": "http://www.presidencia.pt",
+   "page": "http://www.presidencia.pt"
+  },
+  {
+   "country": "RS",
+   "kind": "government",
+   "name": "President of Serbia",
+   "home": "https://www.predsednik.rs/",
+   "page": "https://www.predsednik.rs/"
+  },
+  {
+   "country": "SC",
+   "kind": "government",
+   "name": "President of Seychelles",
+   "home": "http://www.statehouse.gov.sc",
+   "page": "http://www.statehouse.gov.sc"
+  },
+  {
+   "country": "SG",
+   "kind": "government",
+   "name": "President of Singapore",
+   "home": "https://www.istana.gov.sg",
+   "page": "https://www.istana.gov.sg"
+  },
+  {
+   "country": "SI",
+   "kind": "government",
+   "name": "President of Slovenia",
+   "home": "http://www.up-rs.si/",
+   "page": "http://www.up-rs.si/"
+  },
+  {
+   "country": "YE",
+   "kind": "government",
+   "name": "President of Yemen",
+   "home": "https://presidentalalimi.net/",
+   "page": "https://presidentalalimi.net/"
+  },
+  {
+   "country": "AG",
+   "kind": "government",
+   "name": "Prime Minister of Antigua and Barbuda",
+   "home": "https://ab.gov.ag/",
+   "page": "https://ab.gov.ag/"
+  },
+  {
+   "country": "BH",
+   "kind": "government",
+   "name": "Prime Minister of Bahrain",
+   "home": "https://pmo.gov.bh/en/",
+   "page": "https://pmo.gov.bh/en/"
+  },
+  {
+   "country": "IQ",
+   "kind": "government",
+   "name": "Prime Minister of Iraq",
+   "home": "http://www.pmo.iq/",
+   "page": "http://www.pmo.iq/"
+  },
+  {
+   "country": "JO",
+   "kind": "government",
+   "name": "Prime Minister of Jordan",
+   "home": "https://www.pm.gov.jo",
+   "page": "https://www.pm.gov.jo"
+  },
+  {
+   "country": "LB",
+   "kind": "government",
+   "name": "Prime Minister of Lebanon",
+   "home": "http://www.pcm.gov.lb",
+   "page": "http://www.pcm.gov.lb"
+  },
+  {
+   "country": "NP",
+   "kind": "government",
+   "name": "Prime Minister of Nepal",
+   "home": "https://opmcm.gov.np/",
+   "page": "https://opmcm.gov.np/"
+  },
+  {
+   "country": "WS",
+   "kind": "government",
+   "name": "Prime Minister of Samoa",
+   "home": "https://www.samoagovt.ws/directories/prime-minister/",
+   "page": "https://www.samoagovt.ws/directories/prime-minister/"
+  },
+  {
+   "country": "NL",
+   "kind": "government",
+   "name": "Prime Minister of the Netherlands",
+   "home": "https://www.government.nl/ministries/ministry-of-general-affairs",
+   "page": "https://www.government.nl/ministries/ministry-of-general-affairs"
+  },
+  {
+   "country": "MC",
+   "kind": "government",
+   "name": "Prince of Monaco",
+   "home": "http://www.palais.mc/en/index.html",
+   "page": "http://www.palais.mc/en/index.html"
+  },
+  {
+   "country": "IE",
+   "kind": "government",
+   "name": "Republic of Ireland",
+   "home": "https://www.ireland.ie/",
+   "page": "https://www.ireland.ie/"
+  },
+  {
+   "country": "KN",
+   "kind": "government",
+   "name": "Saint Kitts and Nevis",
+   "home": "https://www.gov.kn/",
+   "page": "https://www.gov.kn/"
+  },
+  {
+   "country": "SN",
+   "kind": "government",
+   "name": "Senegal",
+   "home": "https://www.sec.gouv.sn/",
+   "page": "https://www.sec.gouv.sn/"
+  },
+  {
+   "country": "SX",
+   "kind": "government",
+   "name": "Sint Maarten",
+   "home": "https://www.sintmaartengov.org/Pages/default.aspx",
+   "page": "https://www.sintmaartengov.org/Pages/default.aspx"
+  },
+  {
+   "country": "SI",
+   "kind": "government",
+   "name": "Slovenia",
+   "home": "https://www.gov.si/it/",
+   "page": "https://www.gov.si/it/"
+  },
+  {
+   "country": "BS",
+   "kind": "government",
+   "name": "The Bahamas",
+   "home": "https://www.bahamas.gov.bs/",
+   "page": "https://www.bahamas.gov.bs/"
+  },
+  {
+   "country": "TG",
+   "kind": "government",
+   "name": "Togo",
+   "home": "https://www.republicoftogo.com",
+   "page": "https://www.republicoftogo.com"
+  },
+  {
+   "country": "TT",
+   "kind": "government",
+   "name": "Trinidad and Tobago",
+   "home": "http://www.gov.tt/",
+   "page": "http://www.gov.tt/"
+  },
+  {
+   "country": "TM",
+   "kind": "government",
+   "name": "Turkmenistan",
+   "home": "http://www.turkmenistan.gov.tm/",
+   "page": "http://www.turkmenistan.gov.tm/"
+  },
+  {
+   "country": "VU",
+   "kind": "government",
+   "name": "Vanuatu",
+   "home": "https://www.gov.vu/",
+   "page": "https://www.gov.vu/"
+  },
+  {
+   "country": "UA",
+   "kind": "government",
+   "name": "Verkhovna Rada",
+   "home": "https://rada.gov.ua",
+   "page": "https://rada.gov.ua"
+  },
+  {
+   "country": "KW",
+   "kind": "government",
+   "name": "emir of Kuwait",
+   "home": "http://www.da.gov.kw",
+   "page": "http://www.da.gov.kw"
+  },
+  {
+   "country": "MX",
+   "kind": "government",
+   "name": "federal government of Mexico",
+   "home": "https://www.gob.mx/",
+   "page": "https://www.gob.mx/"
+  },
+  {
+   "country": "BO",
+   "kind": "government",
+   "name": "president of Bolivia",
+   "home": "http://www.presidencia.gob.bo/",
+   "page": "http://www.presidencia.gob.bo/"
+  },
+  {
+   "country": "AU",
+   "kind": "foreign",
+   "name": "Department of Foreign Affairs and Trade",
+   "home": "https://www.dfat.gov.au/",
+   "page": "https://www.dfat.gov.au/"
+  },
+  {
+   "country": "IE",
+   "kind": "foreign",
+   "name": "Department of Foreign Affairs of Ireland",
+   "home": "https://www.ireland.ie/en/dfa/",
+   "page": "https://www.ireland.ie/en/dfa/"
+  },
+  {
+   "country": "IE",
+   "kind": "foreign",
+   "name": "Department of Foreign Affairs of Ireland",
+   "home": "https://www.gov.ie/en/organisation/department-of-foreign-affairs/",
+   "page": "https://www.gov.ie/en/organisation/department-of-foreign-affairs/"
+  },
+  {
+   "country": "ZA",
+   "kind": "foreign",
+   "name": "Department of International Relations and Cooperation of South Africa",
+   "home": "https://dirco.gov.za/",
+   "page": "https://dirco.gov.za/"
+  },
+  {
+   "country": "DE",
+   "kind": "foreign",
+   "name": "Federal Foreign Office",
+   "home": "https://www.auswaertiges-amt.de/",
+   "page": "https://www.auswaertiges-amt.de/"
+  },
+  {
+   "country": "AT",
+   "kind": "foreign",
+   "name": "Federal Ministry for European and International Affairs",
+   "home": "https://www.bmeia.gv.at/",
+   "page": "https://www.bmeia.gv.at/"
+  },
+  {
+   "country": "FR",
+   "kind": "foreign",
+   "name": "Ministry for Europe and Foreign Affairs",
+   "home": "https://www.diplomatie.gouv.fr/en/",
+   "page": "https://www.diplomatie.gouv.fr/en/"
+  },
+  {
+   "country": "FR",
+   "kind": "foreign",
+   "name": "Ministry for Europe and Foreign Affairs",
+   "home": "https://www.diplomatie.gouv.fr/de/",
+   "page": "https://www.diplomatie.gouv.fr/de/"
+  },
+  {
+   "country": "SE",
+   "kind": "foreign",
+   "name": "Ministry for Foreign Affairs of Sweden",
+   "home": "https://www.regeringen.se/sveriges-regering/utrikesdepartementet/",
+   "page": "https://www.regeringen.se/sveriges-regering/utrikesdepartementet/"
+  },
+  {
+   "country": "IN",
+   "kind": "foreign",
+   "name": "Ministry of External Affairs",
+   "home": "https://www.mea.gov.in/",
+   "page": "https://www.mea.gov.in/"
+  },
+  {
+   "country": "LV",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs",
+   "home": "https://www.mfa.gov.lv/",
+   "page": "https://www.mfa.gov.lv/"
+  },
+  {
+   "country": "TW",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs",
+   "home": "https://www.mofa.gov.tw/",
+   "page": "https://www.mofa.gov.tw/"
+  },
+  {
+   "country": "TW",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs",
+   "home": "https://en.mofa.gov.tw/",
+   "page": "https://en.mofa.gov.tw/"
+  },
+  {
+   "country": "BD",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs",
+   "home": "https://mofa.gov.bd/",
+   "page": "https://mofa.gov.bd/"
+  },
+  {
+   "country": "GY",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs",
+   "home": "https://www.minfor.gov.gy/",
+   "page": "https://www.minfor.gov.gy/"
+  },
+  {
+   "country": "NP",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs",
+   "home": "http://www.mofa.gov.np",
+   "page": "http://www.mofa.gov.np"
+  },
+  {
+   "country": "CZ",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs",
+   "home": "https://mzv.gov.cz",
+   "page": "https://mzv.gov.cz"
+  },
+  {
+   "country": "LR",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs",
+   "home": "http://www.mofa.gov.lr",
+   "page": "http://www.mofa.gov.lr"
+  },
+  {
+   "country": "MK",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs",
+   "home": "http://www.mfa.gov.mk",
+   "page": "http://www.mfa.gov.mk"
+  },
+  {
+   "country": "ME",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs and European Integration",
+   "home": "https://www.gov.me/mvp",
+   "page": "https://www.gov.me/mvp"
+  },
+  {
+   "country": "SY",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs and Expatriates",
+   "home": "https://mofaex.gov.sy/",
+   "page": "https://mofaex.gov.sy/"
+  },
+  {
+   "country": "JM",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs and Foreign Trade",
+   "home": "https://www.mfaft.gov.jm/",
+   "page": "https://www.mfaft.gov.jm/"
+  },
+  {
+   "country": "KH",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs and International Cooperation",
+   "home": "http://www.mfaic.gov.kh",
+   "page": "http://www.mfaic.gov.kh"
+  },
+  {
+   "country": "DJ",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs and International Cooperation of Djibouti",
+   "home": "https://diplomatie.gouv.dj/",
+   "page": "https://diplomatie.gouv.dj/"
+  },
+  {
+   "country": "RW",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs and International Cooperation of the Republic of Rwanda",
+   "home": "https://www.minaffet.gov.rw/",
+   "page": "https://www.minaffet.gov.rw/"
+  },
+  {
+   "country": "NZ",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs and Trade of New Zealand",
+   "home": "http://www.mfat.govt.nz/",
+   "page": "http://www.mfat.govt.nz/"
+  },
+  {
+   "country": "CR",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs and Worship of the Republic of Costa Rica",
+   "home": "http://www.rree.go.cr",
+   "page": "http://www.rree.go.cr"
+  },
+  {
+   "country": "AG",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Antigua & Barbuda",
+   "home": "https://foreignaffairs.gov.ag/index.php",
+   "page": "https://foreignaffairs.gov.ag/index.php"
+  },
+  {
+   "country": "AM",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Armenia",
+   "home": "https://mfa.am",
+   "page": "https://mfa.am"
+  },
+  {
+   "country": "AZ",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Azerbaijan",
+   "home": "http://www.mfa.gov.az/index.php",
+   "page": "http://www.mfa.gov.az/index.php"
+  },
+  {
+   "country": "BA",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Bosnia and Herzegovina",
+   "home": "http://www.mvp.gov.ba",
+   "page": "http://www.mvp.gov.ba"
+  },
+  {
+   "country": "BG",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Bulgaria",
+   "home": "https://www.mfa.bg/",
+   "page": "https://www.mfa.bg/"
+  },
+  {
+   "country": "CL",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Chile",
+   "home": "http://www.minrel.gob.cl/",
+   "page": "http://www.minrel.gob.cl/"
+  },
+  {
+   "country": "DK",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Denmark",
+   "home": "https://um.dk/",
+   "page": "https://um.dk/"
+  },
+  {
+   "country": "FI",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Finland",
+   "home": "https://um.fi/",
+   "page": "https://um.fi/"
+  },
+  {
+   "country": "GE",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Georgia",
+   "home": "https://mfa.gov.ge/en",
+   "page": "https://mfa.gov.ge/en"
+  },
+  {
+   "country": "GE",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Georgia",
+   "home": "https://mfa.gov.ge/",
+   "page": "https://mfa.gov.ge/"
+  },
+  {
+   "country": "IS",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Iceland",
+   "home": "https://www.government.is/ministries/ministry-for-foreign-affairs/",
+   "page": "https://www.government.is/ministries/ministry-for-foreign-affairs/"
+  },
+  {
+   "country": "IR",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Iran",
+   "home": "https://mfa.gov.ir/",
+   "page": "https://mfa.gov.ir/"
+  },
+  {
+   "country": "MY",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Malaysia",
+   "home": "http://www.kln.gov.my/web/guest/home",
+   "page": "http://www.kln.gov.my/web/guest/home"
+  },
+  {
+   "country": "MN",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Mongolia",
+   "home": "https://mfa.gov.mn/",
+   "page": "https://mfa.gov.mn/"
+  },
+  {
+   "country": "PE",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Peru",
+   "home": "https://www.gob.pe/rree",
+   "page": "https://www.gob.pe/rree"
+  },
+  {
+   "country": "PT",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Portugal",
+   "home": "https://portaldiplomatico.mne.gov.pt/",
+   "page": "https://portaldiplomatico.mne.gov.pt/"
+  },
+  {
+   "country": "TM",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Turkmenistan",
+   "home": "http://www.mfa.gov.tm/",
+   "page": "http://www.mfa.gov.tm/"
+  },
+  {
+   "country": "VE",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of Venezuela",
+   "home": "http://mppre.gob.ve/",
+   "page": "http://mppre.gob.ve/"
+  },
+  {
+   "country": "KP",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of the Democratic People's Republic of Korea",
+   "home": "http://www.mfa.gov.kp/",
+   "page": "http://www.mfa.gov.kp/"
+  },
+  {
+   "country": "NG",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of the Federal Republic of Nigeria",
+   "home": "http://www.foreignaffairs.gov.ng/",
+   "page": "http://www.foreignaffairs.gov.ng/"
+  },
+  {
+   "country": "JO",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of the Kingdom of Jordan",
+   "home": "http://www.mfa.gov.jo/",
+   "page": "http://www.mfa.gov.jo/"
+  },
+  {
+   "country": "CN",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of the People's Republic of China",
+   "home": "https://www.mfa.gov.cn/eng/",
+   "page": "https://www.mfa.gov.cn/eng/"
+  },
+  {
+   "country": "CN",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of the People's Republic of China",
+   "home": "https://www.mfa.gov.cn/rus/",
+   "page": "https://www.mfa.gov.cn/rus/"
+  },
+  {
+   "country": "SM",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of the Republic of San Marino",
+   "home": "http://www.esteri.sm/on-line/home.html",
+   "page": "http://www.esteri.sm/on-line/home.html"
+  },
+  {
+   "country": "SG",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of the Republic of Singapore",
+   "home": "http://www.mfa.gov.sg/",
+   "page": "http://www.mfa.gov.sg/"
+  },
+  {
+   "country": "VN",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of the Socialist Republic of Vietnam",
+   "home": "https://mofa.gov.vn/",
+   "page": "https://mofa.gov.vn/"
+  },
+  {
+   "country": "AE",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs of the UAE",
+   "home": "https://www.mofaic.gov.ae/",
+   "page": "https://www.mofaic.gov.ae/"
+  },
+  {
+   "country": "MR",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs, Cooperation and Mauritanians Abroad",
+   "home": "https://www.diplomatie.gov.mr",
+   "page": "https://www.diplomatie.gov.mr"
+  },
+  {
+   "country": "MR",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs, Cooperation and Mauritanians Abroad",
+   "home": "https://www.diplomatie.gov.mr/fr",
+   "page": "https://www.diplomatie.gov.mr/fr"
+  },
+  {
+   "country": "ES",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs, European Union and Cooperation of Spain",
+   "home": "http://www.exteriores.gob.es/",
+   "page": "http://www.exteriores.gob.es/"
+  },
+  {
+   "country": "AR",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Affairs, International Trade and Worship of Argentina",
+   "home": "https://www.cancilleria.gob.ar/",
+   "page": "https://www.cancilleria.gob.ar/"
+  },
+  {
+   "country": "UY",
+   "kind": "foreign",
+   "name": "Ministry of Foreign Relations",
+   "home": "https://www.gub.uy/ministerio-relaciones-exteriores",
+   "page": "https://www.gub.uy/ministerio-relaciones-exteriores"
+  },
+  {
+   "country": "KE",
+   "kind": "foreign",
+   "name": "Ministry of Foreign and Diaspora Affairs of the Republic of Kenya",
+   "home": "https://www.mfa.go.ke/",
+   "page": "https://www.mfa.go.ke/"
+  },
+  {
+   "country": "HR",
+   "kind": "foreign",
+   "name": "Ministry of Foreign and European Affairs",
+   "home": "https://mvep.gov.hr/",
+   "page": "https://mvep.gov.hr/"
+  },
+  {
+   "country": "US",
+   "kind": "foreign",
+   "name": "United States Department of State",
+   "home": "https://www.state.gov/",
+   "page": "https://www.state.gov/"
+  },
+  {
+   "country": "CA",
+   "kind": "foreign",
+   "name": "ministère des Relations internationales, de la Francophonie et du Commerce extérieur",
+   "home": "https://mrif.gouv.qc.ca",
+   "page": "https://mrif.gouv.qc.ca"
+  },
+  {
+   "country": "BE",
+   "kind": "defence",
+   "name": "Defence",
+   "home": "https://www.mil.be/fr/",
+   "page": "https://www.mil.be/fr/"
+  },
+  {
+   "country": "BE",
+   "kind": "defence",
+   "name": "Defence",
+   "home": "http://www.mil.be/",
+   "page": "http://www.mil.be/"
+  },
+  {
+   "country": "AU",
+   "kind": "defence",
+   "name": "Department of Defence",
+   "home": "https://www.defence.gov.au/",
+   "page": "https://www.defence.gov.au/"
+  },
+  {
+   "country": "IE",
+   "kind": "defence",
+   "name": "Department of Defence of Ireland",
+   "home": "https://www.gov.ie/en/organisation/department-of-defence/",
+   "page": "https://www.gov.ie/en/organisation/department-of-defence/"
+  },
+  {
+   "country": "CH",
+   "kind": "defence",
+   "name": "Federal Department of Defence, Civil Protection and Sports",
+   "home": "https://www.vbs.admin.ch/",
+   "page": "https://www.vbs.admin.ch/"
+  },
+  {
+   "country": "AT",
+   "kind": "defence",
+   "name": "Federal Ministry of Defence",
+   "home": "http://www.bmlvs.gv.at/",
+   "page": "http://www.bmlvs.gv.at/"
+  },
+  {
+   "country": "DE",
+   "kind": "defence",
+   "name": "Federal Ministry of Defence of Germany",
+   "home": "https://www.bmvg.de/en",
+   "page": "https://www.bmvg.de/en"
+  },
+  {
+   "country": "DE",
+   "kind": "defence",
+   "name": "Federal Ministry of Defence of Germany",
+   "home": "https://www.bmvg.de/",
+   "page": "https://www.bmvg.de/"
+  },
+  {
+   "country": "PK",
+   "kind": "defence",
+   "name": "Ministry of Defence",
+   "home": "https://www.mod.gov.pk",
+   "page": "https://www.mod.gov.pk"
+  },
+  {
+   "country": "MM",
+   "kind": "defence",
+   "name": "Ministry of Defence",
+   "home": "http://www.mod.gov.mm",
+   "page": "http://www.mod.gov.mm"
+  },
+  {
+   "country": "AL",
+   "kind": "defence",
+   "name": "Ministry of Defence",
+   "home": "https://www.mod.gov.al/",
+   "page": "https://www.mod.gov.al/"
+  },
+  {
+   "country": "NZ",
+   "kind": "defence",
+   "name": "Ministry of Defence",
+   "home": "https://www.defence.govt.nz",
+   "page": "https://www.defence.govt.nz"
+  },
+  {
+   "country": "BD",
+   "kind": "defence",
+   "name": "Ministry of Defence",
+   "home": "https://mod.gov.bd/",
+   "page": "https://mod.gov.bd/"
+  },
+  {
+   "country": "NP",
+   "kind": "defence",
+   "name": "Ministry of Defence",
+   "home": "https://mod.gov.np/",
+   "page": "https://mod.gov.np/"
+  },
+  {
+   "country": "CI",
+   "kind": "defence",
+   "name": "Ministry of Defence",
+   "home": "http://www.defense.gouv.ci",
+   "page": "http://www.defense.gouv.ci"
+  },
+  {
+   "country": "RW",
+   "kind": "defence",
+   "name": "Ministry of Defence",
+   "home": "http://www.mod.gov.rw/",
+   "page": "http://www.mod.gov.rw/"
+  },
+  {
+   "country": "SG",
+   "kind": "defence",
+   "name": "Ministry of Defence Singapore",
+   "home": "https://www.mindef.gov.sg",
+   "page": "https://www.mindef.gov.sg"
+  },
+  {
+   "country": "TZ",
+   "kind": "defence",
+   "name": "Ministry of Defence and National Service",
+   "home": "https://www.modans.go.tz/",
+   "page": "https://www.modans.go.tz/"
+  },
+  {
+   "country": "LK",
+   "kind": "defence",
+   "name": "Ministry of Defence and Urban Development",
+   "home": "https://www.defence.lk/",
+   "page": "https://www.defence.lk/"
+  },
+  {
+   "country": "AM",
+   "kind": "defence",
+   "name": "Ministry of Defence of Armenia",
+   "home": "https://mil.am",
+   "page": "https://mil.am"
+  },
+  {
+   "country": "BG",
+   "kind": "defence",
+   "name": "Ministry of Defence of Bulgaria",
+   "home": "https://www.mod.bg/",
+   "page": "https://www.mod.bg/"
+  },
+  {
+   "country": "DK",
+   "kind": "defence",
+   "name": "Ministry of Defence of Denmark",
+   "home": "https://www.fmn.dk/",
+   "page": "https://www.fmn.dk/"
+  },
+  {
+   "country": "ES",
+   "kind": "defence",
+   "name": "Ministry of Defence of Spain",
+   "home": "https://www.defensa.gob.es/",
+   "page": "https://www.defensa.gob.es/"
+  },
+  {
+   "country": "SE",
+   "kind": "defence",
+   "name": "Ministry of Defence of Sweden",
+   "home": "https://regeringen.se/sveriges-regering/forsvarsdepartementet/",
+   "page": "https://regeringen.se/sveriges-regering/forsvarsdepartementet/"
+  },
+  {
+   "country": "BY",
+   "kind": "defence",
+   "name": "Ministry of Defence of the Republic of Belarus",
+   "home": "https://www.mil.by/by/",
+   "page": "https://www.mil.by/by/"
+  },
+  {
+   "country": "IL",
+   "kind": "defence",
+   "name": "Ministry of Defense",
+   "home": "https://mod.gov.il/",
+   "page": "https://mod.gov.il/"
+  },
+  {
+   "country": "JP",
+   "kind": "defence",
+   "name": "Ministry of Defense",
+   "home": "https://www.mod.go.jp/en/",
+   "page": "https://www.mod.go.jp/en/"
+  },
+  {
+   "country": "MD",
+   "kind": "defence",
+   "name": "Ministry of Defense",
+   "home": "https://www.army.md/",
+   "page": "https://www.army.md/"
+  },
+  {
+   "country": "JP",
+   "kind": "defence",
+   "name": "Ministry of Defense",
+   "home": "https://www.mod.go.jp/",
+   "page": "https://www.mod.go.jp/"
+  },
+  {
+   "country": "BR",
+   "kind": "defence",
+   "name": "Ministry of Defense of Brazil",
+   "home": "http://www.defesa.gov.br/",
+   "page": "http://www.defesa.gov.br/"
+  },
+  {
+   "country": "TL",
+   "kind": "defence",
+   "name": "Ministry of Defense of East Timor",
+   "home": "https://defesa.gov.tl/",
+   "page": "https://defesa.gov.tl/"
+  },
+  {
+   "country": "MK",
+   "kind": "defence",
+   "name": "Ministry of Defense of North Macedonia",
+   "home": "https://mod.gov.mk/",
+   "page": "https://mod.gov.mk/"
+  },
+  {
+   "country": "PE",
+   "kind": "defence",
+   "name": "Ministry of Defense of Peru",
+   "home": "https://www.gob.pe/mindef",
+   "page": "https://www.gob.pe/mindef"
+  },
+  {
+   "country": "KG",
+   "kind": "defence",
+   "name": "Ministry of Defense of the Kyrgyz Republic",
+   "home": "https://mil.gov.kg",
+   "page": "https://mil.gov.kg"
+  },
+  {
+   "country": "RS",
+   "kind": "defence",
+   "name": "Ministry of Defense of the Republic of Serbia",
+   "home": "http://www.mod.gov.rs",
+   "page": "http://www.mod.gov.rs"
+  },
+  {
+   "country": "UY",
+   "kind": "defence",
+   "name": "Ministry of National Defense",
+   "home": "https://www.gub.uy/ministerio-defensa-nacional/",
+   "page": "https://www.gub.uy/ministerio-defensa-nacional/"
+  },
+  {
+   "country": "TR",
+   "kind": "defence",
+   "name": "Ministry of National Defense",
+   "home": "https://www.msb.gov.tr/",
+   "page": "https://www.msb.gov.tr/"
+  },
+  {
+   "country": "CN",
+   "kind": "defence",
+   "name": "Ministry of National Defense of the People's Republic of China",
+   "home": "http://www.mod.gov.cn",
+   "page": "http://www.mod.gov.cn"
+  },
+  {
+   "country": "CN",
+   "kind": "defence",
+   "name": "Ministry of National Defense of the People's Republic of China",
+   "home": "http://eng.mod.gov.cn/",
+   "page": "http://eng.mod.gov.cn/"
+  },
+  {
+   "country": "NG",
+   "kind": "defence",
+   "name": "Nigerian Ministry of Defence",
+   "home": "http://defence.gov.ng",
+   "page": "http://defence.gov.ng"
+  },
+  {
+   "country": "MX",
+   "kind": "defence",
+   "name": "Secretariat of National Defense",
+   "home": "https://www.gob.mx/sedena",
+   "page": "https://www.gob.mx/sedena"
+  },
+  {
+   "country": "VA",
+   "kind": "bank",
+   "name": "Administration of the Patrimony of the Apostolic See",
+   "home": "http://www.vatican.va/roman_curia/uffici/apsa/index_it.htm",
+   "page": "http://www.vatican.va/roman_curia/uffici/apsa/index_it.htm"
+  },
+  {
+   "country": "AT",
+   "kind": "bank",
+   "name": "Austrian National Bank",
+   "home": "https://www.oenb.at/",
+   "page": "https://www.oenb.at/"
+  },
+  {
+   "country": "TL",
+   "kind": "bank",
+   "name": "Banco Central de Timor-Leste",
+   "home": "https://www.bancocentral.tl/en",
+   "page": "https://www.bancocentral.tl/en"
+  },
+  {
+   "country": "MA",
+   "kind": "bank",
+   "name": "Bank Al-Maghrib",
+   "home": "https://www.bkam.ma/",
+   "page": "https://www.bkam.ma/"
+  },
+  {
+   "country": "BW",
+   "kind": "bank",
+   "name": "Bank of Botswana",
+   "home": "https://www.bankofbotswana.bw/",
+   "page": "https://www.bankofbotswana.bw/"
+  },
+  {
+   "country": "GB",
+   "kind": "bank",
+   "name": "Bank of England",
+   "home": "https://www.bankofengland.co.uk/",
+   "page": "https://www.bankofengland.co.uk/"
+  },
+  {
+   "country": "EE",
+   "kind": "bank",
+   "name": "Bank of Estonia",
+   "home": "https://www.eestipank.ee/",
+   "page": "https://www.eestipank.ee/"
+  },
+  {
+   "country": "FI",
+   "kind": "bank",
+   "name": "Bank of Finland",
+   "home": "https://www.suomenpankki.fi/",
+   "page": "https://www.suomenpankki.fi/"
+  },
+  {
+   "country": "FR",
+   "kind": "bank",
+   "name": "Bank of France",
+   "home": "http://www.banque-france.fr/",
+   "page": "http://www.banque-france.fr/"
+  },
+  {
+   "country": "GT",
+   "kind": "bank",
+   "name": "Bank of Guatemala",
+   "home": "http://www.banguat.gob.gt",
+   "page": "http://www.banguat.gob.gt"
+  },
+  {
+   "country": "IT",
+   "kind": "bank",
+   "name": "Bank of Italy",
+   "home": "https://www.bancaditalia.it",
+   "page": "https://www.bancaditalia.it"
+  },
+  {
+   "country": "KR",
+   "kind": "bank",
+   "name": "Bank of Korea",
+   "home": "http://www.bok.or.kr/",
+   "page": "http://www.bok.or.kr/"
+  },
+  {
+   "country": "LV",
+   "kind": "bank",
+   "name": "Bank of Latvia",
+   "home": "https://www.bank.lv/",
+   "page": "https://www.bank.lv/"
+  },
+  {
+   "country": "MX",
+   "kind": "bank",
+   "name": "Bank of Mexico",
+   "home": "http://www.banxico.org.mx/",
+   "page": "http://www.banxico.org.mx/"
+  },
+  {
+   "country": "MN",
+   "kind": "bank",
+   "name": "Bank of Mongolia",
+   "home": "https://www.mongolbank.mn/mn/",
+   "page": "https://www.mongolbank.mn/mn/"
+  },
+  {
+   "country": "MN",
+   "kind": "bank",
+   "name": "Bank of Mongolia",
+   "home": "https://www.mongolbank.mn/en/",
+   "page": "https://www.mongolbank.mn/en/"
+  },
+  {
+   "country": "NA",
+   "kind": "bank",
+   "name": "Bank of Namibia",
+   "home": "https://www.bon.com.na/",
+   "page": "https://www.bon.com.na/"
+  },
+  {
+   "country": "SI",
+   "kind": "bank",
+   "name": "Bank of Slovenia",
+   "home": "http://www.bsi.si/",
+   "page": "http://www.bsi.si/"
+  },
+  {
+   "country": "ES",
+   "kind": "bank",
+   "name": "Bank of Spain",
+   "home": "https://www.bde.es/",
+   "page": "https://www.bde.es/"
+  },
+  {
+   "country": "KY",
+   "kind": "bank",
+   "name": "Cayman Islands Monetary Authority",
+   "home": "https://www.cima.ky/",
+   "page": "https://www.cima.ky/"
+  },
+  {
+   "country": "AR",
+   "kind": "bank",
+   "name": "Central Bank of Argentina",
+   "home": "https://www.bcra.gob.ar/",
+   "page": "https://www.bcra.gob.ar/"
+  },
+  {
+   "country": "BB",
+   "kind": "bank",
+   "name": "Central Bank of Barbados",
+   "home": "http://www.centralbank.org.bb",
+   "page": "http://www.centralbank.org.bb"
+  },
+  {
+   "country": "BA",
+   "kind": "bank",
+   "name": "Central Bank of Bosnia and Herzegovina",
+   "home": "https://www.cbbh.ba/",
+   "page": "https://www.cbbh.ba/"
+  },
+  {
+   "country": "CR",
+   "kind": "bank",
+   "name": "Central Bank of Costa Rica",
+   "home": "http://www.bccr.fi.cr/",
+   "page": "http://www.bccr.fi.cr/"
+  },
+  {
+   "country": "CY",
+   "kind": "bank",
+   "name": "Central Bank of Cyprus",
+   "home": "http://www.centralbank.cy",
+   "page": "http://www.centralbank.cy"
+  },
+  {
+   "country": "DJ",
+   "kind": "bank",
+   "name": "Central Bank of Djibouti",
+   "home": "http://www.banque-centrale.dj",
+   "page": "http://www.banque-centrale.dj"
+  },
+  {
+   "country": "EG",
+   "kind": "bank",
+   "name": "Central Bank of Egypt",
+   "home": "https://www.cbe.org.eg/",
+   "page": "https://www.cbe.org.eg/"
+  },
+  {
+   "country": "HN",
+   "kind": "bank",
+   "name": "Central Bank of Honduras",
+   "home": "http://www.bch.hn/",
+   "page": "http://www.bch.hn/"
+  },
+  {
+   "country": "IS",
+   "kind": "bank",
+   "name": "Central Bank of Iceland",
+   "home": "https://www.sedlabanki.is/",
+   "page": "https://www.sedlabanki.is/"
+  },
+  {
+   "country": "IS",
+   "kind": "bank",
+   "name": "Central Bank of Iceland",
+   "home": "http://cb.is/",
+   "page": "http://cb.is/"
+  },
+  {
+   "country": "IQ",
+   "kind": "bank",
+   "name": "Central Bank of Iraq",
+   "home": "http://www.cbi.iq",
+   "page": "http://www.cbi.iq"
+  },
+  {
+   "country": "IE",
+   "kind": "bank",
+   "name": "Central Bank of Ireland",
+   "home": "https://www.centralbank.ie/",
+   "page": "https://www.centralbank.ie/"
+  },
+  {
+   "country": "JO",
+   "kind": "bank",
+   "name": "Central Bank of Jordan",
+   "home": "http://www.cbj.gov.jo/",
+   "page": "http://www.cbj.gov.jo/"
+  },
+  {
+   "country": "XK",
+   "kind": "bank",
+   "name": "Central Bank of Kosovo",
+   "home": "https://bqk-kos.org/",
+   "page": "https://bqk-kos.org/"
+  },
+  {
+   "country": "LR",
+   "kind": "bank",
+   "name": "Central Bank of Liberia",
+   "home": "http://www.cbl.org.lr/index.php",
+   "page": "http://www.cbl.org.lr/index.php"
+  },
+  {
+   "country": "NG",
+   "kind": "bank",
+   "name": "Central Bank of Nigeria",
+   "home": "http://www.cbn.gov.ng/",
+   "page": "http://www.cbn.gov.ng/"
+  },
+  {
+   "country": "RU",
+   "kind": "bank",
+   "name": "Central Bank of Russia",
+   "home": "https://cbr.ru/",
+   "page": "https://cbr.ru/"
+  },
+  {
+   "country": "WS",
+   "kind": "bank",
+   "name": "Central Bank of Samoa",
+   "home": "http://www.cbs.gov.ws",
+   "page": "http://www.cbs.gov.ws"
+  },
+  {
+   "country": "SY",
+   "kind": "bank",
+   "name": "Central Bank of Syria",
+   "home": "https://cb.gov.sy/",
+   "page": "https://cb.gov.sy/"
+  },
+  {
+   "country": "ST",
+   "kind": "bank",
+   "name": "Central Bank of São Tomé and Príncipe",
+   "home": "http://www.bcstp.st/",
+   "page": "http://www.bcstp.st/"
+  },
+  {
+   "country": "BS",
+   "kind": "bank",
+   "name": "Central Bank of The Bahamas",
+   "home": "http://www.centralbankbahamas.com/",
+   "page": "http://www.centralbankbahamas.com/"
+  },
+  {
+   "country": "GM",
+   "kind": "bank",
+   "name": "Central Bank of The Gambia",
+   "home": "http://www.cbg.gm/",
+   "page": "http://www.cbg.gm/"
+  },
+  {
+   "country": "TM",
+   "kind": "bank",
+   "name": "Central Bank of Turkmenistan",
+   "home": "http://www.cbt.tm",
+   "page": "http://www.cbt.tm"
+  },
+  {
+   "country": "KM",
+   "kind": "bank",
+   "name": "Central Bank of the Comoros",
+   "home": "http://www.banque-comores.km/",
+   "page": "http://www.banque-comores.km/"
+  },
+  {
+   "country": "DO",
+   "kind": "bank",
+   "name": "Central Bank of the Dominican Republic",
+   "home": "https://www.bancentral.gov.do/",
+   "page": "https://www.bancentral.gov.do/"
+  },
+  {
+   "country": "TR",
+   "kind": "bank",
+   "name": "Central Bank of the Republic of Turkey",
+   "home": "http://www.tcmb.gov.tr",
+   "page": "http://www.tcmb.gov.tr"
+  },
+  {
+   "country": "AE",
+   "kind": "bank",
+   "name": "Central Bank of the United Arab Emirates",
+   "home": "https://www.centralbank.ae/en",
+   "page": "https://www.centralbank.ae/en"
+  },
+  {
+   "country": "HR",
+   "kind": "bank",
+   "name": "Croatian National Bank",
+   "home": "https://www.hnb.hr",
+   "page": "https://www.hnb.hr"
+  },
+  {
+   "country": "CZ",
+   "kind": "bank",
+   "name": "Czech National Bank",
+   "home": "https://www.cnb.cz/",
+   "page": "https://www.cnb.cz/"
+  },
+  {
+   "country": "DM",
+   "kind": "bank",
+   "name": "Eastern Caribbean Central Bank",
+   "home": "http://www.eccb-centralbank.org",
+   "page": "http://www.eccb-centralbank.org"
+  },
+  {
+   "country": "DE",
+   "kind": "bank",
+   "name": "European Central Bank",
+   "home": "https://www.ecb.europa.eu",
+   "page": "https://www.ecb.europa.eu"
+  },
+  {
+   "country": "US",
+   "kind": "bank",
+   "name": "Federal Reserve Bank of Atlanta",
+   "home": "https://www.atlantafed.org/",
+   "page": "https://www.atlantafed.org/"
+  },
+  {
+   "country": "US",
+   "kind": "bank",
+   "name": "Federal Reserve Bank of Boston",
+   "home": "https://www.bostonfed.org/",
+   "page": "https://www.bostonfed.org/"
+  },
+  {
+   "country": "US",
+   "kind": "bank",
+   "name": "Federal Reserve Bank of Chicago",
+   "home": "https://www.chicagofed.org/",
+   "page": "https://www.chicagofed.org/"
+  },
+  {
+   "country": "CN",
+   "kind": "bank",
+   "name": "Hong Kong Monetary Authority",
+   "home": "https://www.hkma.gov.hk/gb_chi/",
+   "page": "https://www.hkma.gov.hk/gb_chi/"
+  },
+  {
+   "country": "CN",
+   "kind": "bank",
+   "name": "Hong Kong Monetary Authority",
+   "home": "https://www.hkma.gov.hk/eng/",
+   "page": "https://www.hkma.gov.hk/eng/"
+  },
+  {
+   "country": "HU",
+   "kind": "bank",
+   "name": "Hungarian National Bank",
+   "home": "https://www.mnb.hu/",
+   "page": "https://www.mnb.hu/"
+  },
+  {
+   "country": "MV",
+   "kind": "bank",
+   "name": "Maldives Monetary Authority",
+   "home": "http://mma.gov.mv",
+   "page": "http://mma.gov.mv"
+  },
+  {
+   "country": "SG",
+   "kind": "bank",
+   "name": "Monetary Authority of Singapore",
+   "home": "http://www.mas.gov.sg/",
+   "page": "http://www.mas.gov.sg/"
+  },
+  {
+   "country": "ET",
+   "kind": "bank",
+   "name": "National Bank of Ethiopia",
+   "home": "https://nbe.gov.et/",
+   "page": "https://nbe.gov.et/"
+  },
+  {
+   "country": "GE",
+   "kind": "bank",
+   "name": "National Bank of Georgia",
+   "home": "https://nbg.gov.ge/en",
+   "page": "https://nbg.gov.ge/en"
+  },
+  {
+   "country": "GE",
+   "kind": "bank",
+   "name": "National Bank of Georgia",
+   "home": "https://nbg.gov.ge/",
+   "page": "https://nbg.gov.ge/"
+  },
+  {
+   "country": "RS",
+   "kind": "bank",
+   "name": "National Bank of Serbia",
+   "home": "http://www.nbs.rs/",
+   "page": "http://www.nbs.rs/"
+  },
+  {
+   "country": "TJ",
+   "kind": "bank",
+   "name": "National Bank of Tajikistan",
+   "home": "http://www.nbt.tj",
+   "page": "http://www.nbt.tj"
+  },
+  {
+   "country": "UA",
+   "kind": "bank",
+   "name": "National Bank of Ukraine",
+   "home": "https://bank.gov.ua/en/",
+   "page": "https://bank.gov.ua/en/"
+  },
+  {
+   "country": "UA",
+   "kind": "bank",
+   "name": "National Bank of Ukraine",
+   "home": "https://bank.gov.ua/",
+   "page": "https://bank.gov.ua/"
+  },
+  {
+   "country": "TO",
+   "kind": "bank",
+   "name": "National Reserve Bank of Tonga",
+   "home": "http://www.reservebank.to",
+   "page": "http://www.reservebank.to"
+  },
+  {
+   "country": "NP",
+   "kind": "bank",
+   "name": "Nepal Rastra Bank",
+   "home": "http://www.nrb.org.np/",
+   "page": "http://www.nrb.org.np/"
+  },
+  {
+   "country": "NO",
+   "kind": "bank",
+   "name": "Norges Bank",
+   "home": "http://www.norges-bank.no/",
+   "page": "http://www.norges-bank.no/"
+  },
+  {
+   "country": "IN",
+   "kind": "bank",
+   "name": "Reserve Bank of India",
+   "home": "https://website.rbi.org.in/web/rbi",
+   "page": "https://website.rbi.org.in/web/rbi"
+  },
+  {
+   "country": "PK",
+   "kind": "bank",
+   "name": "State Bank of Pakistan",
+   "home": "http://www.sbp.org.pk/",
+   "page": "http://www.sbp.org.pk/"
+  },
+  {
+   "country": "VN",
+   "kind": "bank",
+   "name": "State Bank of Vietnam",
+   "home": "https://www.sbv.gov.vn",
+   "page": "https://www.sbv.gov.vn"
+  },
+  {
+   "country": "CH",
+   "kind": "bank",
+   "name": "Swiss National Bank",
+   "home": "https://www.snb.ch/",
+   "page": "https://www.snb.ch/"
+  },
+  {
+   "country": "BA",
+   "kind": "statistics",
+   "name": "Agency for Statistics of Bosnia and Herzegovina",
+   "home": "https://bhas.gov.ba/",
+   "page": "https://bhas.gov.ba/"
+  },
+  {
+   "country": "AI",
+   "kind": "statistics",
+   "name": "Anguilla Statistics Department",
+   "home": "http://www.gov.ai/statistics",
+   "page": "http://www.gov.ai/statistics"
+  },
+  {
+   "country": "BD",
+   "kind": "statistics",
+   "name": "Bangladesh Bureau of Educational Information and Statistics",
+   "home": "http://www.banbeis.gov.bd/",
+   "page": "http://www.banbeis.gov.bd/"
+  },
+  {
+   "country": "GY",
+   "kind": "statistics",
+   "name": "Bureau of Statistics",
+   "home": "http://www.statisticsguyana.gov.gy/",
+   "page": "http://www.statisticsguyana.gov.gy/"
+  },
+  {
+   "country": "LY",
+   "kind": "statistics",
+   "name": "Bureau of Statistics and Census Libya",
+   "home": "http://www.bsc.ly/",
+   "page": "http://www.bsc.ly/"
+  },
+  {
+   "country": "BI",
+   "kind": "statistics",
+   "name": "Burundi Institute of Statistics and Economic Studies",
+   "home": "https://burundistats.org/",
+   "page": "https://burundistats.org/"
+  },
+  {
+   "country": "CY",
+   "kind": "statistics",
+   "name": "CYSTAT",
+   "home": "http://www.cystat.gov.cy/",
+   "page": "http://www.cystat.gov.cy/"
+  },
+  {
+   "country": "CN",
+   "kind": "statistics",
+   "name": "Census and Statistics Department",
+   "home": "https://www.censtatd.gov.hk/en/",
+   "page": "https://www.censtatd.gov.hk/en/"
+  },
+  {
+   "country": "LB",
+   "kind": "statistics",
+   "name": "Central Administration of Statistics",
+   "home": "http://cas.gov.lb/",
+   "page": "http://cas.gov.lb/"
+  },
+  {
+   "country": "KW",
+   "kind": "statistics",
+   "name": "Central Statistical Bureau",
+   "home": "https://csb.gov.kw/",
+   "page": "https://csb.gov.kw/"
+  },
+  {
+   "country": "GD",
+   "kind": "statistics",
+   "name": "Central Statistical Office",
+   "home": "http://stats.gov.gd/",
+   "page": "http://stats.gov.gd/"
+  },
+  {
+   "country": "MM",
+   "kind": "statistics",
+   "name": "Central Statistical Organization",
+   "home": "http://www.csostat.gov.mm/",
+   "page": "http://www.csostat.gov.mm/"
+  },
+  {
+   "country": "IE",
+   "kind": "statistics",
+   "name": "Central Statistics Office",
+   "home": "https://www.cso.ie/",
+   "page": "https://www.cso.ie/"
+  },
+  {
+   "country": "BW",
+   "kind": "statistics",
+   "name": "Central Statistics Office",
+   "home": "http://www.statsbots.org.bw",
+   "page": "http://www.statsbots.org.bw"
+  },
+  {
+   "country": "CL",
+   "kind": "statistics",
+   "name": "Chile Open Data Portal",
+   "home": "https://datos.gob.cl/",
+   "page": "https://datos.gob.cl/"
+  },
+  {
+   "country": "HR",
+   "kind": "statistics",
+   "name": "Croatian Bureau of Statistics",
+   "home": "http://www.dzs.hr/",
+   "page": "http://www.dzs.hr/"
+  },
+  {
+   "country": "CZ",
+   "kind": "statistics",
+   "name": "Czech Statistical Office",
+   "home": "https://csu.gov.cz/",
+   "page": "https://csu.gov.cz/"
+  },
+  {
+   "country": "CO",
+   "kind": "statistics",
+   "name": "Departamento Administrativo Nacional de Estadística",
+   "home": "http://www.dane.gov.co/",
+   "page": "http://www.dane.gov.co/"
+  },
+  {
+   "country": "LK",
+   "kind": "statistics",
+   "name": "Department of Census and Statistics",
+   "home": "http://www.statistics.gov.lk/",
+   "page": "http://www.statistics.gov.lk/"
+  },
+  {
+   "country": "BM",
+   "kind": "statistics",
+   "name": "Department of Statistics",
+   "home": "https://www.gov.bm/department/statistics",
+   "page": "https://www.gov.bm/department/statistics"
+  },
+  {
+   "country": "BS",
+   "kind": "statistics",
+   "name": "Department of Statistics",
+   "home": "https://stats.gov.bs/",
+   "page": "https://stats.gov.bs/"
+  },
+  {
+   "country": "MY",
+   "kind": "statistics",
+   "name": "Department of Statistics Malaysia",
+   "home": "https://open.dosm.gov.my/",
+   "page": "https://open.dosm.gov.my/"
+  },
+  {
+   "country": "SG",
+   "kind": "statistics",
+   "name": "Department of Statistics Singapore",
+   "home": "http://www.singstat.gov.sg/",
+   "page": "http://www.singstat.gov.sg/"
+  },
+  {
+   "country": "GA",
+   "kind": "statistics",
+   "name": "Direction Générale des Statistiques",
+   "home": "http://www.stat-gabon.org/",
+   "page": "http://www.stat-gabon.org/"
+  },
+  {
+   "country": "SO",
+   "kind": "statistics",
+   "name": "Directorate of National Statistics",
+   "home": "http://www.dns.org.so/",
+   "page": "http://www.dns.org.so/"
+  },
+  {
+   "country": "MH",
+   "kind": "statistics",
+   "name": "Economic Policy, Planning and Statistics Office",
+   "home": "https://www.rmieppso.org/",
+   "page": "https://www.rmieppso.org/"
+  },
+  {
+   "country": "KY",
+   "kind": "statistics",
+   "name": "Economics and Statistics Office",
+   "home": "https://www.eso.ky/",
+   "page": "https://www.eso.ky/"
+  },
+  {
+   "country": "LU",
+   "kind": "statistics",
+   "name": "Eurostat",
+   "home": "https://ec.europa.eu/eurostat/fr/home",
+   "page": "https://ec.europa.eu/eurostat/fr/home"
+  },
+  {
+   "country": "LU",
+   "kind": "statistics",
+   "name": "Eurostat",
+   "home": "https://ec.europa.eu/eurostat/de/home",
+   "page": "https://ec.europa.eu/eurostat/de/home"
+  },
+  {
+   "country": "CH",
+   "kind": "statistics",
+   "name": "Federal Statistical Office",
+   "home": "https://statistik.admin.ch",
+   "page": "https://statistik.admin.ch"
+  },
+  {
+   "country": "CH",
+   "kind": "statistics",
+   "name": "Federal Statistical Office",
+   "home": "https://www.bfs.admin.ch",
+   "page": "https://www.bfs.admin.ch"
+  },
+  {
+   "country": "GH",
+   "kind": "statistics",
+   "name": "Ghana Statistical Service",
+   "home": "https://statsghana.gov.gh/",
+   "page": "https://statsghana.gov.gh/"
+  },
+  {
+   "country": "GB",
+   "kind": "statistics",
+   "name": "Government Statistical Service",
+   "home": "https://gss.civilservice.gov.uk/",
+   "page": "https://gss.civilservice.gov.uk/"
+  },
+  {
+   "country": "HU",
+   "kind": "statistics",
+   "name": "Hungarian Central Statistical Office",
+   "home": "http://www.ksh.hu/",
+   "page": "http://www.ksh.hu/"
+  },
+  {
+   "country": "CF",
+   "kind": "statistics",
+   "name": "ICASEES",
+   "home": "http://www.stat-centrafrique.com/",
+   "page": "http://www.stat-centrafrique.com/"
+  },
+  {
+   "country": "TG",
+   "kind": "statistics",
+   "name": "INSEED-TOGO",
+   "home": "http://www.inseed.tg",
+   "page": "http://www.inseed.tg"
+  },
+  {
+   "country": "HT",
+   "kind": "statistics",
+   "name": "Institut Haïtien de Statistique et d'Informatique",
+   "home": "https://ihsi.gouv.ht",
+   "page": "https://ihsi.gouv.ht"
+  },
+  {
+   "country": "MG",
+   "kind": "statistics",
+   "name": "Institut National de la Statistique",
+   "home": "https://www.instat.mg/",
+   "page": "https://www.instat.mg/"
+  },
+  {
+   "country": "ML",
+   "kind": "statistics",
+   "name": "Institut National de la Statistique",
+   "home": "http://www.instat-mali.org/",
+   "page": "http://www.instat-mali.org/"
+  },
+  {
+   "country": "GN",
+   "kind": "statistics",
+   "name": "Institut National de la Statistique",
+   "home": "http://www.stat-guinee.org/",
+   "page": "http://www.stat-guinee.org/"
+  },
+  {
+   "country": "AL",
+   "kind": "statistics",
+   "name": "Institute of Statistics",
+   "home": "http://www.instat.gov.al/en/",
+   "page": "http://www.instat.gov.al/en/"
+  },
+  {
+   "country": "AL",
+   "kind": "statistics",
+   "name": "Institute of Statistics",
+   "home": "http://www.instat.gov.al",
+   "page": "http://www.instat.gov.al"
+  },
+  {
+   "country": "UY",
+   "kind": "statistics",
+   "name": "Instituto Nacional de Estadística",
+   "home": "https://www.gub.uy/instituto-nacional-estadistica/",
+   "page": "https://www.gub.uy/instituto-nacional-estadistica/"
+  },
+  {
+   "country": "GT",
+   "kind": "statistics",
+   "name": "Instituto Nacional de Estadística",
+   "home": "https://sen.ine.gob.gt/",
+   "page": "https://sen.ine.gob.gt/"
+  },
+  {
+   "country": "PE",
+   "kind": "statistics",
+   "name": "Instituto Nacional de Estadística e Informática",
+   "home": "https://www.inei.gob.pe/",
+   "page": "https://www.inei.gob.pe/"
+  },
+  {
+   "country": "CL",
+   "kind": "statistics",
+   "name": "Instituto Nacional de Estadísticas",
+   "home": "http://www.ine.cl/",
+   "page": "http://www.ine.cl/"
+  },
+  {
+   "country": "ST",
+   "kind": "statistics",
+   "name": "Instituto Nacional de Estatística",
+   "home": "http://ine.st/",
+   "page": "http://ine.st/"
+  },
+  {
+   "country": "IT",
+   "kind": "statistics",
+   "name": "Italian National Institute of Statistics",
+   "home": "http://demo.istat.it",
+   "page": "http://demo.istat.it"
+  },
+  {
+   "country": "KI",
+   "kind": "statistics",
+   "name": "Kiribati National Statistics Office",
+   "home": "https://nso.gov.ki/",
+   "page": "https://nso.gov.ki/"
+  },
+  {
+   "country": "LS",
+   "kind": "statistics",
+   "name": "Lesotho Bureau of Statistics",
+   "home": "http://www.bos.gov.ls/",
+   "page": "http://www.bos.gov.ls/"
+  },
+  {
+   "country": "TH",
+   "kind": "statistics",
+   "name": "Ministry of Commerce",
+   "home": "http://www.moc.go.th/",
+   "page": "http://www.moc.go.th/"
+  },
+  {
+   "country": "KR",
+   "kind": "statistics",
+   "name": "Ministry of Data and Statistics",
+   "home": "http://www.kostat.go.kr/",
+   "page": "http://www.kostat.go.kr/"
+  },
+  {
+   "country": "DJ",
+   "kind": "statistics",
+   "name": "Ministry of Economy and Finances",
+   "home": "http://www.ministere-finances.dj/ANNUAIRE%20STATISTIQUE.html",
+   "page": "http://www.ministere-finances.dj/ANNUAIRE%20STATISTIQUE.html"
+  },
+  {
+   "country": "NG",
+   "kind": "statistics",
+   "name": "National Bureau of Statistics",
+   "home": "https://www.nigerianstat.gov.ng/",
+   "page": "https://www.nigerianstat.gov.ng/"
+  },
+  {
+   "country": "SS",
+   "kind": "statistics",
+   "name": "National Bureau of Statistics",
+   "home": "http://www.ssnbs.org/",
+   "page": "http://www.ssnbs.org/"
+  },
+  {
+   "country": "OM",
+   "kind": "statistics",
+   "name": "National Centre for Statistics & Information",
+   "home": "https://www.ncsi.gov.om/",
+   "page": "https://www.ncsi.gov.om/"
+  },
+  {
+   "country": "NI",
+   "kind": "statistics",
+   "name": "National Institute of Development Information",
+   "home": "http://www.inide.gob.ni",
+   "page": "http://www.inide.gob.ni"
+  },
+  {
+   "country": "PT",
+   "kind": "statistics",
+   "name": "National Institute of Statistics",
+   "home": "https://www.ine.pt/",
+   "page": "https://www.ine.pt/"
+  },
+  {
+   "country": "AR",
+   "kind": "statistics",
+   "name": "National Institute of Statistics and Censuses",
+   "home": "https://www.indec.gob.ar/",
+   "page": "https://www.indec.gob.ar/"
+  },
+  {
+   "country": "FR",
+   "kind": "statistics",
+   "name": "National Institute of Statistics and Economic Studies",
+   "home": "https://www.insee.fr/",
+   "page": "https://www.insee.fr/"
+  },
+  {
+   "country": "GW",
+   "kind": "statistics",
+   "name": "National Institute of Statistics of Guinea-Bissau",
+   "home": "https://ine.gw/",
+   "page": "https://ine.gw/"
+  },
+  {
+   "country": "KG",
+   "kind": "statistics",
+   "name": "National Statistical Committee",
+   "home": "http://stat.kg/",
+   "page": "http://stat.kg/"
+  },
+  {
+   "country": "BG",
+   "kind": "statistics",
+   "name": "National Statistical Institute",
+   "home": "http://www.nsi.bg/",
+   "page": "http://www.nsi.bg/"
+  },
+  {
+   "country": "BG",
+   "kind": "statistics",
+   "name": "National Statistical Institute",
+   "home": "http://www.nsi.bg/en",
+   "page": "http://www.nsi.bg/en"
+  },
+  {
+   "country": "AM",
+   "kind": "statistics",
+   "name": "National Statistical Service",
+   "home": "https://armstat.am",
+   "page": "https://armstat.am"
+  },
+  {
+   "country": "GE",
+   "kind": "statistics",
+   "name": "National Statistics Office of Georgia",
+   "home": "http://www.geostat.ge/",
+   "page": "http://www.geostat.ge/"
+  },
+  {
+   "country": "GB",
+   "kind": "statistics",
+   "name": "Northern Ireland Statistics and Research Agency",
+   "home": "http://www.nisra.gov.uk/",
+   "page": "http://www.nisra.gov.uk/"
+  },
+  {
+   "country": "US",
+   "kind": "statistics",
+   "name": "Population Estimates Program",
+   "home": "https://www.census.gov/programs-surveys/popest.html",
+   "page": "https://www.census.gov/programs-surveys/popest.html"
+  },
+  {
+   "country": "AZ",
+   "kind": "statistics",
+   "name": "State Statistical Committee",
+   "home": "http://www.stat.gov.az/",
+   "page": "http://www.stat.gov.az/"
+  },
+  {
+   "country": "MK",
+   "kind": "statistics",
+   "name": "State Statistical Office of North Macedonia",
+   "home": "http://www.stat.gov.mk/",
+   "page": "http://www.stat.gov.mk/"
+  },
+  {
+   "country": "UA",
+   "kind": "statistics",
+   "name": "State Statistics Service of Ukraine",
+   "home": "https://stat.gov.ua",
+   "page": "https://stat.gov.ua"
+  },
+  {
+   "country": "SI",
+   "kind": "statistics",
+   "name": "Statistical Office of the Republic of Slovenia",
+   "home": "http://www.stat.si/",
+   "page": "http://www.stat.si/"
+  },
+  {
+   "country": "DE",
+   "kind": "statistics",
+   "name": "Statistical office Berlin-Brandenburg",
+   "home": "https://www.statistik-berlin-brandenburg.de/",
+   "page": "https://www.statistik-berlin-brandenburg.de/"
+  },
+  {
+   "country": "TR",
+   "kind": "statistics",
+   "name": "Statistical, Economic and Social Research and Training Centre for Islamic Countries",
+   "home": "http://www.sesric.org/",
+   "page": "http://www.sesric.org/"
+  },
+  {
+   "country": "AT",
+   "kind": "statistics",
+   "name": "Statistics Austria",
+   "home": "https://www.statistik.at",
+   "page": "https://www.statistik.at"
+  },
+  {
+   "country": "AE",
+   "kind": "statistics",
+   "name": "Statistics Centre - Abu Dhabi",
+   "home": "https://scad.gov.ae/ar/",
+   "page": "https://scad.gov.ae/ar/"
+  },
+  {
+   "country": "AE",
+   "kind": "statistics",
+   "name": "Statistics Centre - Abu Dhabi",
+   "home": "https://scad.gov.ae/en/",
+   "page": "https://scad.gov.ae/en/"
+  },
+  {
+   "country": "EE",
+   "kind": "statistics",
+   "name": "Statistics Estonia",
+   "home": "https://www.stat.ee/",
+   "page": "https://www.stat.ee/"
+  },
+  {
+   "country": "FI",
+   "kind": "statistics",
+   "name": "Statistics Finland",
+   "home": "https://tilastokeskus.fi/",
+   "page": "https://tilastokeskus.fi/"
+  },
+  {
+   "country": "FI",
+   "kind": "statistics",
+   "name": "Statistics Finland",
+   "home": "https://www.stat.fi/",
+   "page": "https://www.stat.fi/"
+  },
+  {
+   "country": "GL",
+   "kind": "statistics",
+   "name": "Statistics Greenland",
+   "home": "https://stat.gl/default.asp?lang=en",
+   "page": "https://stat.gl/default.asp?lang=en"
+  },
+  {
+   "country": "IS",
+   "kind": "statistics",
+   "name": "Statistics Iceland",
+   "home": "http://www.statice.is/",
+   "page": "http://www.statice.is/"
+  },
+  {
+   "country": "IS",
+   "kind": "statistics",
+   "name": "Statistics Iceland",
+   "home": "https://hagstofa.is/",
+   "page": "https://hagstofa.is/"
+  },
+  {
+   "country": "JP",
+   "kind": "statistics",
+   "name": "Statistics Japan",
+   "home": "https://www.stat.go.jp/",
+   "page": "https://www.stat.go.jp/"
+  },
+  {
+   "country": "JP",
+   "kind": "statistics",
+   "name": "Statistics Japan",
+   "home": "https://www.stat.go.jp/english/index.html",
+   "page": "https://www.stat.go.jp/english/index.html"
+  },
+  {
+   "country": "NO",
+   "kind": "statistics",
+   "name": "Statistics Norway",
+   "home": "https://ssb.no/",
+   "page": "https://ssb.no/"
+  },
+  {
+   "country": "SY",
+   "kind": "statistics",
+   "name": "Syrian Planning and Statistics Commission",
+   "home": "https://psc.gov.sy/",
+   "page": "https://psc.gov.sy/"
+  },
+  {
+   "country": "TR",
+   "kind": "statistics",
+   "name": "Turkish Statistical Institute",
+   "home": "https://www.tuik.gov.tr/",
+   "page": "https://www.tuik.gov.tr/"
+  },
+  {
+   "country": "TM",
+   "kind": "statistics",
+   "name": "TÜRKMENSTAT",
+   "home": "http://www.stat.gov.tm/",
+   "page": "http://www.stat.gov.tm/"
+  },
+  {
+   "country": "AU",
+   "kind": "finance",
+   "name": "Department for Treasury and Finance",
+   "home": "http://www.treasury.sa.gov.au/",
+   "page": "http://www.treasury.sa.gov.au/"
+  },
+  {
+   "country": "AU",
+   "kind": "finance",
+   "name": "Department of Finance",
+   "home": "https://www.finance.gov.au/",
+   "page": "https://www.finance.gov.au/"
+  },
+  {
+   "country": "CN",
+   "kind": "finance",
+   "name": "Department of Finance of Guangdong Province",
+   "home": "https://czt.gd.gov.cn/",
+   "page": "https://czt.gd.gov.cn/"
+  },
+  {
+   "country": "IE",
+   "kind": "finance",
+   "name": "Department of Public Expenditure, National Development Plan Delivery and Reform",
+   "home": "https://www.gov.ie/en/organisation/department-of-public-expenditure-and-reform/",
+   "page": "https://www.gov.ie/en/organisation/department-of-public-expenditure-and-reform/"
+  },
+  {
+   "country": "CH",
+   "kind": "finance",
+   "name": "Federal Department of Finance",
+   "home": "https://www.efd.admin.ch",
+   "page": "https://www.efd.admin.ch"
+  },
+  {
+   "country": "NG",
+   "kind": "finance",
+   "name": "Federal Ministry of Finance",
+   "home": "https://www.finance.gov.ng/",
+   "page": "https://www.finance.gov.ng/"
+  },
+  {
+   "country": "AT",
+   "kind": "finance",
+   "name": "Federal Ministry of Finance",
+   "home": "https://www.bmf.gv.at/",
+   "page": "https://www.bmf.gv.at/"
+  },
+  {
+   "country": "DE",
+   "kind": "finance",
+   "name": "Finanzministerium",
+   "home": "https://fm.baden-wuerttemberg.de/",
+   "page": "https://fm.baden-wuerttemberg.de/"
+  },
+  {
+   "country": "DE",
+   "kind": "finance",
+   "name": "Finanzministerium des Landes Mecklenburg-Vorpommern",
+   "home": "https://www.regierung-mv.de/Landesregierung/fm",
+   "page": "https://www.regierung-mv.de/Landesregierung/fm"
+  },
+  {
+   "country": "CN",
+   "kind": "finance",
+   "name": "Fujian Provincial Finance Department",
+   "home": "https://czt.fujian.gov.cn/",
+   "page": "https://czt.fujian.gov.cn/"
+  },
+  {
+   "country": "IT",
+   "kind": "finance",
+   "name": "Ministry of Economy and Finance",
+   "home": "https://www.mef.gov.it/",
+   "page": "https://www.mef.gov.it/"
+  },
+  {
+   "country": "UY",
+   "kind": "finance",
+   "name": "Ministry of Economy and Finance",
+   "home": "https://www.gub.uy/ministerio-economia-finanzas",
+   "page": "https://www.gub.uy/ministerio-economia-finanzas"
+  },
+  {
+   "country": "KR",
+   "kind": "finance",
+   "name": "Ministry of Economy and Finance",
+   "home": "http://www.moef.go.kr/",
+   "page": "http://www.moef.go.kr/"
+  },
+  {
+   "country": "BJ",
+   "kind": "finance",
+   "name": "Ministry of Economy and Finance",
+   "home": "https://finances.bj/",
+   "page": "https://finances.bj/"
+  },
+  {
+   "country": "TT",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "http://www.finance.gov.tt/",
+   "page": "http://www.finance.gov.tt/"
+  },
+  {
+   "country": "SA",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://mof.gov.sa/",
+   "page": "https://mof.gov.sa/"
+  },
+  {
+   "country": "HU",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://kormany.hu/kormanyzat/penzugyminiszterium",
+   "page": "https://kormany.hu/kormanyzat/penzugyminiszterium"
+  },
+  {
+   "country": "MY",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://mof.sabah.gov.my/",
+   "page": "https://mof.sabah.gov.my/"
+  },
+  {
+   "country": "SG",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "http://www.mof.gov.sg",
+   "page": "http://www.mof.gov.sg"
+  },
+  {
+   "country": "ZW",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://zimtreasury.co.zw/",
+   "page": "https://zimtreasury.co.zw/"
+  },
+  {
+   "country": "AM",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://minfin.am",
+   "page": "https://minfin.am"
+  },
+  {
+   "country": "MV",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "http://www.finance.gov.mv/",
+   "page": "http://www.finance.gov.mv/"
+  },
+  {
+   "country": "LV",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://www.fm.gov.lv/",
+   "page": "https://www.fm.gov.lv/"
+  },
+  {
+   "country": "TZ",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "http://mof.go.tz",
+   "page": "http://mof.go.tz"
+  },
+  {
+   "country": "EE",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://www.fin.ee/ru",
+   "page": "https://www.fin.ee/ru"
+  },
+  {
+   "country": "BS",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://www.mof.gov.bs/",
+   "page": "https://www.mof.gov.bs/"
+  },
+  {
+   "country": "BM",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://www.gov.bm/ministry/finance",
+   "page": "https://www.gov.bm/ministry/finance"
+  },
+  {
+   "country": "RS",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "http://www.mfin.gov.rs/",
+   "page": "http://www.mfin.gov.rs/"
+  },
+  {
+   "country": "AZ",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://maliyye.gov.az",
+   "page": "https://maliyye.gov.az"
+  },
+  {
+   "country": "BD",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "http://www.mof.gov.bd/",
+   "page": "http://www.mof.gov.bd/"
+  },
+  {
+   "country": "EG",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "https://mof.gov.eg/ar",
+   "page": "https://mof.gov.eg/ar"
+  },
+  {
+   "country": "OM",
+   "kind": "finance",
+   "name": "Ministry of Finance",
+   "home": "http://www.mof.gov.om",
+   "page": "http://www.mof.gov.om"
+  },
+  {
+   "country": "IQ",
+   "kind": "finance",
+   "name": "Ministry of Finance (Iraq)",
+   "home": "http://www.mof.gov.iq",
+   "page": "http://www.mof.gov.iq"
+  },
+  {
+   "country": "MY",
+   "kind": "finance",
+   "name": "Ministry of Finance Malaysia",
+   "home": "https://www.mof.gov.my/",
+   "page": "https://www.mof.gov.my/"
+  },
+  {
+   "country": "IS",
+   "kind": "finance",
+   "name": "Ministry of Finance and Economic Affairs",
+   "home": "https://www.government.is/ministries/ministry-of-finance-and-economic-affairs/",
+   "page": "https://www.government.is/ministries/ministry-of-finance-and-economic-affairs/"
+  },
+  {
+   "country": "MU",
+   "kind": "finance",
+   "name": "Ministry of Finance and Economic Development",
+   "home": "http://mof.govmu.org",
+   "page": "http://mof.govmu.org"
+  },
+  {
+   "country": "GH",
+   "kind": "finance",
+   "name": "Ministry of Finance and Economic Planning",
+   "home": "https://www.mofep.gov.gh/",
+   "page": "https://www.mofep.gov.gh/"
+  },
+  {
+   "country": "TM",
+   "kind": "finance",
+   "name": "Ministry of Finance and Economy of Turkmenistan",
+   "home": "https://fineconomic.gov.tm/ru",
+   "page": "https://fineconomic.gov.tm/ru"
+  },
+  {
+   "country": "DO",
+   "kind": "finance",
+   "name": "Ministry of Finance and Economy of the Dominican Republic",
+   "home": "http://finance.gov.dm/",
+   "page": "http://finance.gov.dm/"
+  },
+  {
+   "country": "LK",
+   "kind": "finance",
+   "name": "Ministry of Finance and Planning",
+   "home": "http://www.treasury.gov.lk/",
+   "page": "http://www.treasury.gov.lk/"
+  },
+  {
+   "country": "GE",
+   "kind": "finance",
+   "name": "Ministry of Finance of Georgia",
+   "home": "https://www.mof.ge/en",
+   "page": "https://www.mof.ge/en"
+  },
+  {
+   "country": "GE",
+   "kind": "finance",
+   "name": "Ministry of Finance of Georgia",
+   "home": "https://mof.ge/",
+   "page": "https://mof.ge/"
+  },
+  {
+   "country": "GD",
+   "kind": "finance",
+   "name": "Ministry of Finance of Grenada",
+   "home": "https://www.finance.gd/",
+   "page": "https://www.finance.gd/"
+  },
+  {
+   "country": "JP",
+   "kind": "finance",
+   "name": "Ministry of Finance of Japan",
+   "home": "https://www.mof.go.jp/english/",
+   "page": "https://www.mof.go.jp/english/"
+  },
+  {
+   "country": "JP",
+   "kind": "finance",
+   "name": "Ministry of Finance of Japan",
+   "home": "https://www.mof.go.jp/",
+   "page": "https://www.mof.go.jp/"
+  },
+  {
+   "country": "PT",
+   "kind": "finance",
+   "name": "Ministry of Finance of Portugal",
+   "home": "http://www.min-financas.pt/",
+   "page": "http://www.min-financas.pt/"
+  },
+  {
+   "country": "SE",
+   "kind": "finance",
+   "name": "Ministry of Finance of Sweden",
+   "home": "https://regeringen.se/sveriges-regering/finansdepartementet/",
+   "page": "https://regeringen.se/sveriges-regering/finansdepartementet/"
+  },
+  {
+   "country": "TW",
+   "kind": "finance",
+   "name": "Ministry of Finance of Taiwan",
+   "home": "https://www.mof.gov.tw/",
+   "page": "https://www.mof.gov.tw/"
+  },
+  {
+   "country": "CZ",
+   "kind": "finance",
+   "name": "Ministry of Finance of the Czech Republic",
+   "home": "https://mf.gov.cz",
+   "page": "https://mf.gov.cz"
+  },
+  {
+   "country": "NZ",
+   "kind": "finance",
+   "name": "New Zealand Treasury",
+   "home": "http://www.treasury.govt.nz/",
+   "page": "http://www.treasury.govt.nz/"
+  },
+  {
+   "country": "TW",
+   "kind": "finance",
+   "name": "Penghu Branch, National Taxation of Southern Area, Ministry of Finance (ROC)",
+   "home": "https://www.ntbsa.gov.tw/multiplehtml/65cfa1f0b20e4f0987eb15f28b692b19",
+   "page": "https://www.ntbsa.gov.tw/multiplehtml/65cfa1f0b20e4f0987eb15f28b692b19"
+  },
+  {
+   "country": "VA",
+   "kind": "finance",
+   "name": "Secretariat for the Economy",
+   "home": "http://www.vatican.va/roman_curia/segreterie/segreteria-economia/index_fr.htm",
+   "page": "http://www.vatican.va/roman_curia/segreterie/segreteria-economia/index_fr.htm"
+  },
+  {
+   "country": "VA",
+   "kind": "finance",
+   "name": "Secretariat for the Economy",
+   "home": "http://www.vatican.va/roman_curia/segreterie/segreteria-economia/index_en.htm",
+   "page": "http://www.vatican.va/roman_curia/segreterie/segreteria-economia/index_en.htm"
+  },
+  {
+   "country": "MX",
+   "kind": "finance",
+   "name": "Secretaría de Finanzas de la Ciudad de México",
+   "home": "https://www.finanzas.cdmx.gob.mx/",
+   "page": "https://www.finanzas.cdmx.gob.mx/"
+  },
+  {
+   "country": "ZA",
+   "kind": "health",
+   "name": "Department of Health",
+   "home": "https://www.health.gov.za/",
+   "page": "https://www.health.gov.za/"
+  },
+  {
+   "country": "AU",
+   "kind": "health",
+   "name": "Department of Health",
+   "home": "https://www.health.tas.gov.au",
+   "page": "https://www.health.tas.gov.au"
+  },
+  {
+   "country": "IM",
+   "kind": "health",
+   "name": "Department of Health and Social Care",
+   "home": "http://www.gov.im/dhsc",
+   "page": "http://www.gov.im/dhsc"
+  },
+  {
+   "country": "DE",
+   "kind": "health",
+   "name": "Federal Ministry of Health of Germany",
+   "home": "https://www.bundesgesundheitsministerium.de/",
+   "page": "https://www.bundesgesundheitsministerium.de/"
+  },
+  {
+   "country": "MX",
+   "kind": "health",
+   "name": "Instituto de Servicios de Salud del Estado de Aguascalientes",
+   "home": "https://www.issea.gob.mx",
+   "page": "https://www.issea.gob.mx"
+  },
+  {
+   "country": "MX",
+   "kind": "health",
+   "name": "Instituto de Servicios de Salud del Estado de Aguascalientes",
+   "home": "https://www.issea.gob.mx/Default.aspx",
+   "page": "https://www.issea.gob.mx/Default.aspx"
+  },
+  {
+   "country": "ES",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "https://www.sanidad.gob.es/",
+   "page": "https://www.sanidad.gob.es/"
+  },
+  {
+   "country": "BB",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "http://www.health.gov.bb/",
+   "page": "http://www.health.gov.bb/"
+  },
+  {
+   "country": "OM",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "https://www.moh.gov.om/",
+   "page": "https://www.moh.gov.om/"
+  },
+  {
+   "country": "SG",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "http://www.moh.gov.sg",
+   "page": "http://www.moh.gov.sg"
+  },
+  {
+   "country": "NP",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "https://moh.koshi.gov.np/",
+   "page": "https://moh.koshi.gov.np/"
+  },
+  {
+   "country": "AU",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "https://www.health.nsw.gov.au/",
+   "page": "https://www.health.nsw.gov.au/"
+  },
+  {
+   "country": "PH",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "http://moh.bangsamoro.gov.ph/",
+   "page": "http://moh.bangsamoro.gov.ph/"
+  },
+  {
+   "country": "MN",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "https://moh.gov.mn/home",
+   "page": "https://moh.gov.mn/home"
+  },
+  {
+   "country": "RO",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "http://www.ms.ro/",
+   "page": "http://www.ms.ro/"
+  },
+  {
+   "country": "MA",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "http://www.sante.gov.ma/Pages/Accueil.aspx",
+   "page": "http://www.sante.gov.ma/Pages/Accueil.aspx"
+  },
+  {
+   "country": "GH",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "https://www.moh.gov.gh/",
+   "page": "https://www.moh.gov.gh/"
+  },
+  {
+   "country": "KH",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "http://www.hiscambodia.org/public/homepage_kh.php",
+   "page": "http://www.hiscambodia.org/public/homepage_kh.php"
+  },
+  {
+   "country": "SY",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "https://www.moh.gov.sy/",
+   "page": "https://www.moh.gov.sy/"
+  },
+  {
+   "country": "BJ",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "https://sante.gouv.bj/",
+   "page": "https://sante.gouv.bj/"
+  },
+  {
+   "country": "SC",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "https://www.health.gov.sc/",
+   "page": "https://www.health.gov.sc/"
+  },
+  {
+   "country": "MA",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "http://www.sante.gov.ma",
+   "page": "http://www.sante.gov.ma"
+  },
+  {
+   "country": "BM",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "https://www.gov.bm/ministry/health",
+   "page": "https://www.gov.bm/ministry/health"
+  },
+  {
+   "country": "LV",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "https://www.vm.gov.lv/",
+   "page": "https://www.vm.gov.lv/"
+  },
+  {
+   "country": "BH",
+   "kind": "health",
+   "name": "Ministry of Health",
+   "home": "http://www.moh.gov.bh/en/",
+   "page": "http://www.moh.gov.bh/en/"
+  },
+  {
+   "country": "GR",
+   "kind": "health",
+   "name": "Ministry of Health (Greece)",
+   "home": "https://www.moh.gov.gr",
+   "page": "https://www.moh.gov.gr"
+  },
+  {
+   "country": "NP",
+   "kind": "health",
+   "name": "Ministry of Health and Population",
+   "home": "http://mohp.gov.np",
+   "page": "http://mohp.gov.np"
+  },
+  {
+   "country": "PY",
+   "kind": "health",
+   "name": "Ministry of Health and Social Affairs",
+   "home": "https://www.mspbs.gov.py",
+   "page": "https://www.mspbs.gov.py"
+  },
+  {
+   "country": "CO",
+   "kind": "health",
+   "name": "Ministry of Health and Social Protection",
+   "home": "https://www.minsalud.gov.co/",
+   "page": "https://www.minsalud.gov.co/"
+  },
+  {
+   "country": "CA",
+   "kind": "health",
+   "name": "Ministry of Health and Social Services",
+   "home": "https://www.msss.gouv.qc.ca/",
+   "page": "https://www.msss.gouv.qc.ca/"
+  },
+  {
+   "country": "TW",
+   "kind": "health",
+   "name": "Ministry of Health and Welfare",
+   "home": "https://www.mohw.gov.tw/",
+   "page": "https://www.mohw.gov.tw/"
+  },
+  {
+   "country": "KR",
+   "kind": "health",
+   "name": "Ministry of Health and Welfare",
+   "home": "http://www.mohw.go.kr/",
+   "page": "http://www.mohw.go.kr/"
+  },
+  {
+   "country": "TW",
+   "kind": "health",
+   "name": "Ministry of Health and Welfare",
+   "home": "http://english.doh.gov.taipei/",
+   "page": "http://english.doh.gov.taipei/"
+  },
+  {
+   "country": "BS",
+   "kind": "health",
+   "name": "Ministry of Health and Wellness",
+   "home": "https://www.mohw.gov.bs",
+   "page": "https://www.mohw.gov.bs"
+  },
+  {
+   "country": "BR",
+   "kind": "health",
+   "name": "Ministry of Health of Brasil",
+   "home": "https://www.gov.br/saude/pt-br",
+   "page": "https://www.gov.br/saude/pt-br"
+  },
+  {
+   "country": "BG",
+   "kind": "health",
+   "name": "Ministry of Health of Bulgaria",
+   "home": "https://www.mh.government.bg/en/",
+   "page": "https://www.mh.government.bg/en/"
+  },
+  {
+   "country": "BG",
+   "kind": "health",
+   "name": "Ministry of Health of Bulgaria",
+   "home": "https://www.mh.government.bg/bg/",
+   "page": "https://www.mh.government.bg/bg/"
+  },
+  {
+   "country": "CR",
+   "kind": "health",
+   "name": "Ministry of Health of Costa Rica",
+   "home": "https://www.ministeriodesalud.go.cr",
+   "page": "https://www.ministeriodesalud.go.cr"
+  },
+  {
+   "country": "HR",
+   "kind": "health",
+   "name": "Ministry of Health of Croatia",
+   "home": "https://zdravlje.gov.hr/",
+   "page": "https://zdravlje.gov.hr/"
+  },
+  {
+   "country": "ID",
+   "kind": "health",
+   "name": "Ministry of Health of Indonesia",
+   "home": "https://www.kemkes.go.id/index.php?lg=LN02",
+   "page": "https://www.kemkes.go.id/index.php?lg=LN02"
+  },
+  {
+   "country": "ID",
+   "kind": "health",
+   "name": "Ministry of Health of Indonesia",
+   "home": "https://www.kemkes.go.id/",
+   "page": "https://www.kemkes.go.id/"
+  },
+  {
+   "country": "NI",
+   "kind": "health",
+   "name": "Ministry of Health of Nicaragua",
+   "home": "https://www.minsa.gob.ni/",
+   "page": "https://www.minsa.gob.ni/"
+  },
+  {
+   "country": "PS",
+   "kind": "health",
+   "name": "Ministry of Health of Palestine",
+   "home": "http://www.moh.ps/",
+   "page": "http://www.moh.ps/"
+  },
+  {
+   "country": "PE",
+   "kind": "health",
+   "name": "Ministry of Health of Peru",
+   "home": "https://www.gob.pe/minsa",
+   "page": "https://www.gob.pe/minsa"
+  },
+  {
+   "country": "RW",
+   "kind": "health",
+   "name": "Ministry of Health of Rwanda",
+   "home": "https://www.moh.gov.rw/",
+   "page": "https://www.moh.gov.rw/"
+  },
+  {
+   "country": "TR",
+   "kind": "health",
+   "name": "Ministry of Health of Turkey",
+   "home": "https://www.saglik.gov.tr",
+   "page": "https://www.saglik.gov.tr"
+  },
+  {
+   "country": "SK",
+   "kind": "health",
+   "name": "Ministry of Health of the Slovak Republic",
+   "home": "https://www.health.gov.sk/",
+   "page": "https://www.health.gov.sk/"
+  },
+  {
+   "country": "JP",
+   "kind": "health",
+   "name": "Ministry of Health, Labour and Welfare",
+   "home": "https://www.mhlw.go.jp",
+   "page": "https://www.mhlw.go.jp"
+  },
+  {
+   "country": "AZ",
+   "kind": "health",
+   "name": "Ministry of Healthcare",
+   "home": "http://www.sehiyye.gov.az/",
+   "page": "http://www.sehiyye.gov.az/"
+  },
+  {
+   "country": "UA",
+   "kind": "health",
+   "name": "Ministry of Healthcare of Ukraine",
+   "home": "http://www.moz.gov.ua",
+   "page": "http://www.moz.gov.ua"
+  },
+  {
+   "country": "PK",
+   "kind": "health",
+   "name": "Ministry of National Health Services, Regulation and Coordination",
+   "home": "https://www.nhsrc.gov.pk/",
+   "page": "https://www.nhsrc.gov.pk/"
+  },
+  {
+   "country": "UY",
+   "kind": "health",
+   "name": "Ministry of Public Health",
+   "home": "https://www.gub.uy/ministerio-salud-publica/",
+   "page": "https://www.gub.uy/ministerio-salud-publica/"
+  },
+  {
+   "country": "ML",
+   "kind": "health",
+   "name": "Ministry of Public Health and Hygiene",
+   "home": "http://www.sante.gov.ml/",
+   "page": "http://www.sante.gov.ml/"
+  },
+  {
+   "country": "BI",
+   "kind": "health",
+   "name": "Ministry of Public Health of Burundi",
+   "home": "https://minisante.gov.bi/",
+   "page": "https://minisante.gov.bi/"
+  },
+  {
+   "country": "KP",
+   "kind": "health",
+   "name": "Ministry of Public Health of North Korea",
+   "home": "http://www.moph.gov.kp/en/",
+   "page": "http://www.moph.gov.kp/en/"
+  },
+  {
+   "country": "KP",
+   "kind": "health",
+   "name": "Ministry of Public Health of North Korea",
+   "home": "http://www.moph.gov.kp/ko/",
+   "page": "http://www.moph.gov.kp/ko/"
+  },
+  {
+   "country": "EG",
+   "kind": "government",
+   "name": "Ministry of Awqaf",
+   "home": "https://awkafonline.gov.eg/",
+   "page": "https://awkafonline.gov.eg/"
+  },
+  {
+   "country": "AU",
+   "kind": "interior",
+   "name": "Australian Department of Home Affairs",
+   "home": "http://www.homeaffairs.gov.au/",
+   "page": "http://www.homeaffairs.gov.au/"
+  },
+  {
+   "country": "NZ",
+   "kind": "interior",
+   "name": "Department of Internal Affairs",
+   "home": "https://www.dia.govt.nz/",
+   "page": "https://www.dia.govt.nz/"
+  },
+  {
+   "country": "CH",
+   "kind": "interior",
+   "name": "Direktion der Justiz und des Innern, Kanton Zürich",
+   "home": "https://www.zh.ch/de/direktion-der-justiz-und-des-innern.html",
+   "page": "https://www.zh.ch/de/direktion-der-justiz-und-des-innern.html"
+  },
+  {
+   "country": "CH",
+   "kind": "interior",
+   "name": "Direktion der Justiz und des Innern, Kanton Zürich",
+   "home": "https://www.zh.ch/en/direktion-der-justiz-und-des-innern.html",
+   "page": "https://www.zh.ch/en/direktion-der-justiz-und-des-innern.html"
+  },
+  {
+   "country": "AT",
+   "kind": "interior",
+   "name": "Federal Ministry of the Interior",
+   "home": "https://www.bmi.gv.at",
+   "page": "https://www.bmi.gv.at"
+  },
+  {
+   "country": "BE",
+   "kind": "interior",
+   "name": "Federal Public Service Interior",
+   "home": "https://www.ibz.be/",
+   "page": "https://www.ibz.be/"
+  },
+  {
+   "country": "DJ",
+   "kind": "interior",
+   "name": "Interior ministry of Djibouti",
+   "home": "https://www.presidence.dj/",
+   "page": "https://www.presidence.dj/"
+  },
+  {
+   "country": "MY",
+   "kind": "interior",
+   "name": "Ministry of Home Affairs",
+   "home": "http://www.moha.gov.my/",
+   "page": "http://www.moha.gov.my/"
+  },
+  {
+   "country": "BM",
+   "kind": "interior",
+   "name": "Ministry of Home Affairs",
+   "home": "https://www.gov.bm/ministry/home-affairs",
+   "page": "https://www.gov.bm/ministry/home-affairs"
+  },
+  {
+   "country": "BD",
+   "kind": "interior",
+   "name": "Ministry of Home Affairs",
+   "home": "http://www.mha.gov.bd",
+   "page": "http://www.mha.gov.bd"
+  },
+  {
+   "country": "ID",
+   "kind": "interior",
+   "name": "Ministry of Home Affairs",
+   "home": "http://www.kemendagri.go.id/",
+   "page": "http://www.kemendagri.go.id/"
+  },
+  {
+   "country": "IN",
+   "kind": "interior",
+   "name": "Ministry of Home Affairs",
+   "home": "https://गृहमंत्रालय.सरकार.भारत/en",
+   "page": "https://गृहमंत्रालय.सरकार.भारत/en"
+  },
+  {
+   "country": "ES",
+   "kind": "interior",
+   "name": "Ministry of Home Affairs of Catalonia",
+   "home": "http://interior.gencat.cat/",
+   "page": "http://interior.gencat.cat/"
+  },
+  {
+   "country": "SG",
+   "kind": "interior",
+   "name": "Ministry of Home Affairs, Singapore",
+   "home": "http://www.mha.gov.sg",
+   "page": "http://www.mha.gov.sg"
+  },
+  {
+   "country": "QA",
+   "kind": "interior",
+   "name": "Ministry of Interior",
+   "home": "https://portal.moi.gov.qa/wps/portal/en",
+   "page": "https://portal.moi.gov.qa/wps/portal/en"
+  },
+  {
+   "country": "KW",
+   "kind": "interior",
+   "name": "Ministry of Interior",
+   "home": "http://www.moi.gov.kw/portal/venglish/",
+   "page": "http://www.moi.gov.kw/portal/venglish/"
+  },
+  {
+   "country": "BG",
+   "kind": "interior",
+   "name": "Ministry of Interior of Bulgaria",
+   "home": "https://www.mvr.bg/",
+   "page": "https://www.mvr.bg/"
+  },
+  {
+   "country": "TR",
+   "kind": "interior",
+   "name": "Ministry of Interior of Turkey",
+   "home": "https://www.icisleri.gov.tr/",
+   "page": "https://www.icisleri.gov.tr/"
+  },
+  {
+   "country": "RS",
+   "kind": "interior",
+   "name": "Ministry of Interior of the Republic of Serbia",
+   "home": "https://www.mup.gov.rs/",
+   "page": "https://www.mup.gov.rs/"
+  },
+  {
+   "country": "SK",
+   "kind": "interior",
+   "name": "Ministry of Interior of the Slovak Republic",
+   "home": "https://www.minv.sk/",
+   "page": "https://www.minv.sk/"
+  },
+  {
+   "country": "AZ",
+   "kind": "interior",
+   "name": "Ministry of Internal Affairs",
+   "home": "http://www.mia.gov.az",
+   "page": "http://www.mia.gov.az"
+  },
+  {
+   "country": "MD",
+   "kind": "interior",
+   "name": "Ministry of Internal Affairs",
+   "home": "https://mai.gov.md/",
+   "page": "https://mai.gov.md/"
+  },
+  {
+   "country": "JP",
+   "kind": "interior",
+   "name": "Ministry of Internal Affairs and Communications",
+   "home": "https://www.soumu.go.jp/english/index.html",
+   "page": "https://www.soumu.go.jp/english/index.html"
+  },
+  {
+   "country": "JP",
+   "kind": "interior",
+   "name": "Ministry of Internal Affairs and Communications",
+   "home": "https://www.soumu.go.jp/",
+   "page": "https://www.soumu.go.jp/"
+  },
+  {
+   "country": "NP",
+   "kind": "interior",
+   "name": "Ministry of Internal Affairs and Law",
+   "home": "https://moial.koshi.gov.np/",
+   "page": "https://moial.koshi.gov.np/"
+  },
+  {
+   "country": "AM",
+   "kind": "interior",
+   "name": "Ministry of Internal Affairs of Armenia",
+   "home": "https://mia.gov.am",
+   "page": "https://mia.gov.am"
+  },
+  {
+   "country": "XK",
+   "kind": "interior",
+   "name": "Ministry of Internal Affairs of Kosovo",
+   "home": "https://mpb.rks-gov.net",
+   "page": "https://mpb.rks-gov.net"
+  },
+  {
+   "country": "CL",
+   "kind": "interior",
+   "name": "Ministry of the Interior",
+   "home": "http://www.interior.gob.cl/",
+   "page": "http://www.interior.gob.cl/"
+  },
+  {
+   "country": "TW",
+   "kind": "interior",
+   "name": "Ministry of the Interior",
+   "home": "https://www.moi.gov.tw/",
+   "page": "https://www.moi.gov.tw/"
+  },
+  {
+   "country": "UY",
+   "kind": "interior",
+   "name": "Ministry of the Interior",
+   "home": "https://www.gub.uy/ministerio-interior/",
+   "page": "https://www.gub.uy/ministerio-interior/"
+  },
+  {
+   "country": "KG",
+   "kind": "interior",
+   "name": "Ministry of the Interior",
+   "home": "http://www.mvd.kg/",
+   "page": "http://www.mvd.kg/"
+  },
+  {
+   "country": "AO",
+   "kind": "interior",
+   "name": "Ministry of the Interior of Angola",
+   "home": "http://www.minint.gov.ao/",
+   "page": "http://www.minint.gov.ao/"
+  },
+  {
+   "country": "GT",
+   "kind": "interior",
+   "name": "Ministry of the Interior of Guatemala",
+   "home": "http://www.mingob.gob.gt/",
+   "page": "http://www.mingob.gob.gt/"
+  },
+  {
+   "country": "IT",
+   "kind": "interior",
+   "name": "Ministry of the Interior of Italy",
+   "home": "https://www.interno.gov.it/",
+   "page": "https://www.interno.gov.it/"
+  },
+  {
+   "country": "LV",
+   "kind": "interior",
+   "name": "Ministry of the Interior of the Republic of Latvia",
+   "home": "https://www.iem.gov.lv/",
+   "page": "https://www.iem.gov.lv/"
+  },
+  {
+   "country": "PT",
+   "kind": "interior",
+   "name": "Ministry of the Internal Administration",
+   "home": "https://www.portugal.gov.pt/en/gc21/ministries/internal-administration",
+   "page": "https://www.portugal.gov.pt/en/gc21/ministries/internal-administration"
+  },
+  {
+   "country": "MX",
+   "kind": "interior",
+   "name": "Secretariat of the Interior",
+   "home": "https://www.gob.mx/segob/",
+   "page": "https://www.gob.mx/segob/"
+  },
+  {
+   "country": "MX",
+   "kind": "interior",
+   "name": "Secretaría de Seguridad y Protección Ciudadana",
+   "home": "http://www.gob.mx/sspc",
+   "page": "http://www.gob.mx/sspc"
+  },
+  {
+   "country": "RW",
+   "kind": "interior",
+   "name": "ministry of Interior",
+   "home": "https://www.mininter.gov.rw/",
+   "page": "https://www.mininter.gov.rw/"
+  },
+  {
+   "country": "TW",
+   "kind": "defence",
+   "name": "Armed Forces Reserve Command, All-Out Defense Mobilization Agency, MND",
+   "home": "https://afrc.mnd.gov.tw/AFRCWeb/",
+   "page": "https://afrc.mnd.gov.tw/AFRCWeb/"
+  },
+  {
+   "country": "AT",
+   "kind": "defence",
+   "name": "Austrian Armed Forces",
+   "home": "http://www.bundesheer.at/",
+   "page": "http://www.bundesheer.at/"
+  },
+  {
+   "country": "BZ",
+   "kind": "defence",
+   "name": "Belize Defence Force",
+   "home": "https://www.bdf.mil.bz/",
+   "page": "https://www.bdf.mil.bz/"
+  },
+  {
+   "country": "NO",
+   "kind": "defence",
+   "name": "Bergenhus homeguard district",
+   "home": "https://www.forsvaret.no/heimevernet/om-heimevernet",
+   "page": "https://www.forsvaret.no/heimevernet/om-heimevernet"
+  },
+  {
+   "country": "VE",
+   "kind": "defence",
+   "name": "Bolivarian Army",
+   "home": "http://www.ejercito.mil.ve/",
+   "page": "http://www.ejercito.mil.ve/"
+  },
+  {
+   "country": "EC",
+   "kind": "defence",
+   "name": "Ecuadorian Army",
+   "home": "http://www.ejercitoecuatoriano.mil.ec",
+   "page": "http://www.ejercitoecuatoriano.mil.ec"
+  },
+  {
+   "country": "TR",
+   "kind": "defence",
+   "name": "Gendarmerie General Command",
+   "home": "https://www.jandarma.gov.tr/",
+   "page": "https://www.jandarma.gov.tr/"
+  },
+  {
+   "country": "SN",
+   "kind": "defence",
+   "name": "Gendarmerie of Senegal",
+   "home": "https://www.gendarmerie.sn/",
+   "page": "https://www.gendarmerie.sn/"
+  },
+  {
+   "country": "GH",
+   "kind": "defence",
+   "name": "Ghana Armed Forces",
+   "home": "https://gafonline.mil.gh/",
+   "page": "https://gafonline.mil.gh/"
+  },
+  {
+   "country": "IT",
+   "kind": "defence",
+   "name": "Guardia di Finanza",
+   "home": "https://www.gdf.gov.it/",
+   "page": "https://www.gdf.gov.it/"
+  },
+  {
+   "country": "AZ",
+   "kind": "defence",
+   "name": "Internal Troops of Azerbaijan",
+   "home": "https://dq.mia.gov.az",
+   "page": "https://dq.mia.gov.az"
+  },
+  {
+   "country": "LS",
+   "kind": "defence",
+   "name": "Lesotho Defence Force",
+   "home": "https://ldf.gov.ls",
+   "page": "https://ldf.gov.ls"
+  },
+  {
+   "country": "MX",
+   "kind": "defence",
+   "name": "Mexican National Guard",
+   "home": "https://www.gob.mx/guardianacional",
+   "page": "https://www.gob.mx/guardianacional"
+  },
+  {
+   "country": "CZ",
+   "kind": "defence",
+   "name": "Military Police of the Czech Republic",
+   "home": "https://vp.army.cz/",
+   "page": "https://vp.army.cz/"
+  },
+  {
+   "country": "ME",
+   "kind": "defence",
+   "name": "Military of Montenegro",
+   "home": "https://www.gov.me/mod/vojska-crne-gore",
+   "page": "https://www.gov.me/mod/vojska-crne-gore"
+  },
+  {
+   "country": "CY",
+   "kind": "defence",
+   "name": "National Guard",
+   "home": "https://www.gov.cy/army/",
+   "page": "https://www.gov.cy/army/"
+  },
+  {
+   "country": "LV",
+   "kind": "defence",
+   "name": "National Guard",
+   "home": "https://www.zs.mil.lv/",
+   "page": "https://www.zs.mil.lv/"
+  },
+  {
+   "country": "NE",
+   "kind": "defence",
+   "name": "National Guard of Niger",
+   "home": "http://www.garde-nationale.interieur.gouv.ne/",
+   "page": "http://www.garde-nationale.interieur.gouv.ne/"
+  },
+  {
+   "country": "PT",
+   "kind": "defence",
+   "name": "National Republican Guard",
+   "home": "http://www.gnr.pt/",
+   "page": "http://www.gnr.pt/"
+  },
+  {
+   "country": "NP",
+   "kind": "defence",
+   "name": "Nepalese Army",
+   "home": "http://www.nepalarmy.mil.np/",
+   "page": "http://www.nepalarmy.mil.np/"
+  },
+  {
+   "country": "NL",
+   "kind": "defence",
+   "name": "Netherlands armed forces",
+   "home": "https://www.defensie.nl/",
+   "page": "https://www.defensie.nl/"
+  },
+  {
+   "country": "NZ",
+   "kind": "defence",
+   "name": "New Zealand Army",
+   "home": "http://army.mil.nz",
+   "page": "http://army.mil.nz"
+  },
+  {
+   "country": "NG",
+   "kind": "defence",
+   "name": "Niger Delta Avengers",
+   "home": "http://www.nigerdeltaavengers.org",
+   "page": "http://www.nigerdeltaavengers.org"
+  },
+  {
+   "country": "NO",
+   "kind": "defence",
+   "name": "Norwegian Armed Forces",
+   "home": "https://forsvaret.no/en",
+   "page": "https://forsvaret.no/en"
+  },
+  {
+   "country": "PK",
+   "kind": "defence",
+   "name": "Pakistan Customs",
+   "home": "http://www.fbr.gov.pk",
+   "page": "http://www.fbr.gov.pk"
+  },
+  {
+   "country": "VA",
+   "kind": "defence",
+   "name": "Pontifical Swiss Guard",
+   "home": "https://schweizergarde.ch",
+   "page": "https://schweizergarde.ch"
+  },
+  {
+   "country": "GB",
+   "kind": "defence",
+   "name": "RAF Benevolent Fund",
+   "home": "https://www.rafbf.org",
+   "page": "https://www.rafbf.org"
+  },
+  {
+   "country": "LK",
+   "kind": "defence",
+   "name": "Sri Lanka Army Volunteer Force",
+   "home": "https://alt.army.lk/slavf/",
+   "page": "https://alt.army.lk/slavf/"
+  },
+  {
+   "country": "CH",
+   "kind": "defence",
+   "name": "Swiss Armed Forces",
+   "home": "https://www.armee.ch/",
+   "page": "https://www.armee.ch/"
+  },
+  {
+   "country": "VU",
+   "kind": "defence",
+   "name": "Vanuatu Mobile Forces",
+   "home": "https://police.gov.vu/about-us/vanuatu-mobile-force",
+   "page": "https://police.gov.vu/about-us/vanuatu-mobile-force"
+  },
+  {
+   "country": "HK",
+   "kind": "government",
+   "name": "Hong Kong Government news",
+   "home": "https://www.info.gov.hk/gia/rss/general_en.xml",
+   "feed": "https://www.info.gov.hk/gia/rss/general_en.xml"
+  },
+  {
+   "country": "HK",
+   "kind": "bank",
+   "name": "Hong Kong Monetary Authority",
+   "home": "https://www.hkma.gov.hk/eng/other-information/rss/rss_press-release.xml",
+   "feed": "https://www.hkma.gov.hk/eng/other-information/rss/rss_press-release.xml"
+  },
+  {
+   "country": "FO",
+   "kind": "government",
+   "name": "Government of the Faroe Islands",
+   "home": "https://www.government.fo/en/news",
+   "page": "https://www.government.fo/en/news"
+  },
+  {
+   "country": "NR",
+   "kind": "government",
+   "name": "Government of Nauru",
+   "home": "https://www.nauru.gov.nr/",
+   "page": "https://www.nauru.gov.nr/"
+  },
+  {
+   "country": "KR",
+   "kind": "government",
+   "name": "Korea.net",
+   "home": "https://www.korea.net/NewsFocus/policies",
+   "page": "https://www.korea.net/NewsFocus/policies"
+  },
+  {
+   "country": "SG",
+   "kind": "foreign",
+   "name": "Singapore MFA",
+   "home": "https://www.mfa.gov.sg/Newsroom",
+   "page": "https://www.mfa.gov.sg/Newsroom"
+  }
+ ]
+}

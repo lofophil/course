@@ -157,12 +157,20 @@ JUNK = re.compile(r'^(log ?in|sign ?up|home|explore|settings|follow(ing)?|repl(y
 
 def read_pages(day):
     """The words of the pages that Phil had read in the window with his own sign-ins: one text per platform and question."""
+    import voices
     posts, report = [], []
     names = {p['site']: p['name'] for p in config()['platforms']}
     for f in sorted((folder(day) / 'social').glob('*.json')):
         d = read_json(f, {}) or {}
         lines = list(dict.fromkeys(x for l in str(d.get('text') or '').splitlines() if 12 <= len(x := l.strip()) <= 600 or 5 <= len(x) and re.search(r'[\u4e00-\u9fff]{5}', x)))
         lines = [l for l in lines if not JUNK.match(l)][:150]
+        who = dict(voice=d['what'].split('：')[1], who='politician' if d['what'].startswith('政要') else 'voice') if re.match('大V：|政要：', str(d.get('what'))) else {}
+        if who:  # the page of one person: only their own words of the last two days
+            own, seen = voices.said(d, moment(d.get('time')) or datetime.now(timezone.utc))
+            posts += [dict(platform=names.get(d.get('site'), d.get('site')), text=t, heat=0, url=d.get('url'), time=at.isoformat(), **who) for t, at in own]
+            report.append(dict(platform=names.get(d.get('site'), d.get('site')), items=len(own), ok=bool(seen), why='' if seen else '没有读到本人的帖子', signed=True, what=d.get('what'),
+                               **(dict(account=f"{d.get('site')}:{handle}", read=day, last=seen and seen.date().isoformat()) if (handle := str(d.get('url')).rstrip('/').split('/')[-1].lstrip('@').lower()) in str(d.get('text')).lower() else {})))
+            continue
         posts += [dict(platform=names.get(d.get('site'), d.get('site')), text=l[:400], heat=0, url=d.get('url')) for l in lines]
         gate = 'captcha' in str(d.get('url')).lower()  # only Phil answers such a question
         if gate:
@@ -183,22 +191,66 @@ def signed_in(day, events=()):
     return '' if rows else 'OmniDeck 里没有找到登录的账号'
 
 
+def again(day, found):
+    """The reports that the search editor (N8) found on the web for what the feeds missed. Each is opened by the program: it counts only when
+    its page answers, tells what its title says, and is of these hours."""
+    c, items, src = get(day, 'collect.json'), get(day, 'items.json'), sources()['countries']
+    seen, start, end = {x['url'] for x in items}, utc(c['start']), utc(c['end']) + timedelta(minutes=60)
+
+    def one(r):
+        when = moment(r['time'])
+        if r['url'] in seen or not when or not start <= when <= end:
+            return None
+        try:
+            page = plain(fetch(r['url'], timeout=25, headers={**AGENT, 'Accept': 'text/html,*/*'}).decode('utf-8', 'ignore'), MOST).lower()
+        except Exception:
+            return None
+        words = {w for w in re.findall(r'\w{4,}', r['title'].lower())} or {r['title'].lower()}
+        if sum(w in page for w in words) < 0.6 * len(words):
+            return None
+        return dict(id=hashlib.sha1(r['url'].encode()).hexdigest()[:12], title=plain(r['title'], 300), text='', url=r['url'], time=when.isoformat(), outlet=plain(r['outlet'], 80), country=r['country'], continent=src[r['country']]['continent'], lang=r['lang'], kind='search', world=False)
+    with ThreadPoolExecutor(10) as pool:
+        rows = list(pool.map(one, found))
+    new = list({x['url']: x for x in rows if x}.values())
+    put(day, 'items.json', items + new)
+    events = list(dict.fromkeys(r['event'] for r in found))
+    put(day, 'collect.json', dict(c, items=len(items) + len(new), again=[dict(q=e, items=sum(bool(x) for r, x in zip(found, rows) if r['event'] == e)) for e in events]))
+    return len(new)
+
+
 def run(day, note=lambda t: None):
+    import official, voices
     cfg, end = config(), datetime.now(timezone.utc)
     start = end - timedelta(hours=cfg['window_hours'])
-    note('同时读取六大洲的新闻媒体和社交媒体')
-    with ThreadPoolExecutor(3) as pool:
+    note('同时读取六大洲的新闻媒体、社交媒体、新闻大V和主要政治人物')
+    with ThreadPoolExecutor(4) as pool:
+        famous = pool.submit(voices.public, end)
         papers, public, own = pool.submit(media, start, end + timedelta(minutes=30), options()['off']), pool.submit(social, cfg), pool.submit(signed_in, day)
-        (items, feeds), (posts, places), trouble = papers.result(), public.result(), own.result()
+        (items, feeds), (posts, places) = papers.result(), public.result()
+        note('读取各国政府、军队、央行和统计机构的官方发布')
+        try:
+            releases, bodies = official.read(start, end)  # after the media, so that the connection is not overloaded
+        except Exception as e:
+            releases, bodies = [], [dict(body='全部', country='', kind='', ok=False, items=0, why=type(e).__name__)]
+        try:
+            said, people = famous.result()
+        except Exception as e:
+            said, people = [], [dict(name='全部', platform='', ok=False, items=0, why=type(e).__name__)]
+        trouble = own.result()
+    posts = posts + said
     mine, pages = read_pages(day)
+    voices.remember(pages)
     places = places + pages
     if len(items) < 200:
         raise ValueError(f'只读到 {len(items)} 条新闻，请检查网络后重试')
     put(day, 'items.json', items)
     put(day, 'social.json', posts)
+    put(day, 'official.json', releases)
     per = {c: sum(f['items'] > 0 for f in feeds if f['continent'] == c) for c in CONT}
     answered = {c: sum(f['ok'] for f in feeds if f['continent'] == c) for c in CONT}
     out = dict(start=start.isoformat(), end=end.isoformat(), items=len(items), outlets=sum(f['items'] > 0 for f in feeds), asked=len(feeds), answered=sum(f['ok'] for f in feeds), continents=per, continents_answered=answered,
-               low=[c for c in CONT if answered[c] < cfg['min_outlets_per_continent']], social=places, omnideck=trouble, failed=[f for f in feeds if not f['ok']])
+               low=[c for c in CONT if answered[c] < cfg['min_outlets_per_continent']], social=places, omnideck=trouble,
+               official=dict(asked=len(bodies), answered=sum(b['ok'] for b in bodies), countries=len({b['country'] for b in bodies if b['ok']} - {'INT'}), items=len(releases), failed=[b for b in bodies if not b['ok']]),
+               voices=dict(asked=len({p['name'] for p in people}), posts=len(said), read=sorted({p['name'] for p in people if p['ok']} | {p['voice'] for p in mine if p.get('voice')}), failed=[p for p in people if not p['ok']]), failed=[f for f in feeds if not f['ok']])
     put(day, 'collect.json', out)
-    return f'{out["outlets"]} 家媒体的 {len(items)} 条新闻，{len(posts) + len(mine)} 条社交媒体内容（{len({p["platform"] for p in mine})} 个登录的平台）' + (f'；{trouble}' if trouble else '') + (f'；{"、".join(out["low"])} 读到的媒体少于 10 家' if out['low'] else '')
+    return f'{out["outlets"]} 家媒体的 {len(items)} 条新闻，{len(posts) + len(mine)} 条社交媒体内容（{len({p["platform"] for p in mine})} 个登录的平台），{len(out["voices"]["read"])} 位新闻大V和政治人物，{out["official"]["countries"]} 个国家的 {len(releases)} 条官方发布' + (f'；{trouble}' if trouble else '') + (f'；{"、".join(out["low"])} 读到的媒体少于 10 家' if out['low'] else '')
