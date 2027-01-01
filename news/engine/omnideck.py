@@ -45,7 +45,12 @@ def pages(p, events, day):
     return voices.pages(day, p['site']) + [dict(file=f'{p["site"]}--0.json', what='热点' if p.get('hot') else '新闻', url=p.get('hot') or p['search'] + quote('国际新闻' if lang == 'zh' else 'world news'))]
 
 
-def read(day, events=(), timeout=420):
+def patience(sites):
+    """Seconds to wait: the pages of one platform open one after another, ten to twenty seconds each."""
+    return max(420, 120 + max(sum(12 + 2 * p.get('scrolls', 3) for p in s['pages']) for s in sites))
+
+
+def read(day, events=(), timeout=None):
     """Reads once and says how it went: [{site, name, pages, words, why}]."""
     if os.environ.get('AIWF_NOSPAWN'):
         return []  # tests never touch Phil's sign-ins
@@ -53,6 +58,16 @@ def read(day, events=(), timeout=420):
     sites = [dict(site=p['site'], name=p['name'], profile=have[p['site']], pages=pages(p, list(events), day)) for p in config()['platforms'] if p['site'] in have]
     if not sites or not READER.is_file():
         return []
+    rows = ask(day, sites, language, timeout)
+    if all(not r['pages'] and OTHER in str(r['why']) for r in rows):   # OmniDeck is open and its browser still has the language from before Phil changed it
+        rows = ask(day, sites, {'zh-CN': 'en-US'}.get(language, 'zh-CN'), timeout)
+    return rows
+
+
+OTHER = '0x8007139F'   # the browser runs with other options than these
+
+
+def ask(day, sites, language, timeout=None):
     box = folder(day) / 'social'
     box.mkdir(parents=True, exist_ok=True)
     job, report = box / 'job.tmp', box / 'report.tmp'
@@ -60,7 +75,7 @@ def read(day, events=(), timeout=420):
     write_json(job, dict(folder=str(HOME_OF / 'WebView2'), language=language, out=str(box), report=str(report), sites=sites))
     p = subprocess.Popen([str(READER), str(job)], creationflags=NO_WINDOW)
     try:
-        p.wait(timeout)
+        p.wait(timeout or patience(sites))
     except subprocess.TimeoutExpired:
         p.kill()
         p.wait()

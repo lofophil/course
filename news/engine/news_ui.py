@@ -43,10 +43,10 @@ def auto():
 
 def wider():
     """How many sources there are beside the media."""
-    b, p, n = official.bodies(), voices.people(), (config().get('voices_a_day') or {}).get('x') or {}
+    b, p = official.bodies(), voices.people()
     import firms
     f, b = firms.companies(), [x for x in b if x['kind'] != 'company']
-    return dict(companies=len(f), rooms=sum(bool(c.get('feed') or c.get('page')) for c in f), chiefs=sum(bool(c.get('ceo')) for c in f), chiefs_x=sum(x['group'] == 'business' for x in p), official=len(b), lands=len({x['country'] for x in b} - {'INT'}), voices=sum(x['group'] == 'voice' for x in p), politicians=sum(x['group'] == 'politician' for x in p), x=n.get('voice', 0) + n.get('politician', 0) + n.get('business', 0))
+    return dict(companies=len(f), rooms=sum(bool(c.get('feed') or c.get('page')) for c in f), chiefs=sum(bool(c.get('ceo')) for c in f), chiefs_x=sum(x['group'] == 'business' for x in p), official=len(b), lands=len({x['country'] for x in b} - {'INT'}), voices=sum(x['group'] == 'voice' for x in p), politicians=sum(x['group'] == 'politician' for x in p), x=len(voices.accounts('x')))
 
 
 def signed(day):

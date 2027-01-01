@@ -178,11 +178,22 @@ def read_pages(day):
         lines = list(dict.fromkeys(x for l in str(d.get('text') or '').splitlines() if 12 <= len(x := l.strip()) <= 600 or 5 <= len(x) and re.search(r'[\u4e00-\u9fff]{5}', x)))
         lines = [l for l in lines if not JUNK.match(l)][:150]
         who = dict(voice=d['what'].split('：')[1], who={'政要': 'politician', '企业': 'business'}.get(d['what'][:2], 'voice')) if re.match('大V：|政要：|企业：', str(d.get('what'))) else {}
+        if str(d.get('what')).startswith('账号组：'):   # the newest posts of many people on one page
+            now_, asked, all_ = moment(d.get('time')) or datetime.now(timezone.utc), voices.members(d.get('url')), voices.accounts(d.get('site'))
+            own, seen = voices.posts_of(d, now_, {k.split(':', 1)[1] for k in asked})
+            count = {}
+            for by, *_ in own:
+                count[f"{d.get('site')}:{by}"] = count.get(f"{d.get('site')}:{by}", 0) + 1
+            shown = len(str(d.get('text'))) > 200 and not voices.SHUT.search(str(d.get('text')))
+            posts += [dict(platform=names.get(d.get('site'), d.get('site')), text=t, heat=0, url=f'https://x.com/{by}', time=at.isoformat(), voice=p['name'], who=p['group']) for by, t, at in own if (p := all_.get(f"{d.get('site')}:{by}"))]
+            report.append(dict(platform=names.get(d.get('site'), d.get('site')), items=len(own), ok=shown, why='' if shown else '平台没有给出结果', signed=True, what=d.get('what'), **(dict(group=asked, day=date_of(day), seen={f"{d.get('site')}:{h}": w.date().isoformat() for h, w in seen.items()}, seen_posts=count) if shown else {})))
+            continue
         if who:  # the page of one person: only their own words of the last two days
             account = f"{d.get('site')}:" + str(d.get('url')).rstrip('/').split('/')[-1].lstrip('@').lower()
             own, seen = voices.said(d, moment(d.get('time')) or datetime.now(timezone.utc))
             posts += [dict(platform=names.get(d.get('site'), d.get('site')), text=t, heat=0, url=d.get('url'), time=at.isoformat(), **who) for t, at in own]
             report.append(dict(platform=names.get(d.get('site'), d.get('site')), items=len(own), ok=bool(seen), why='' if seen else '没有读到本人的帖子', signed=True, what=d.get('what'), key=whose.get(account), gone=not seen and bool(upkeep.GONE.search(str(d.get('text')))),
+                               **(dict(opened=account, day=date_of(day)) if len(str(d.get('text'))) > 200 and not voices.SHUT.search(str(d.get('text')) + str(d.get('url'))) else {}),
                                **(dict(account=account, read=date_of(day), last=seen and seen.date().isoformat()) if account.split(':', 1)[1] in str(d.get('text')).lower() else {})))
             continue
         posts += [dict(platform=names.get(d.get('site'), d.get('site')), text=l[:400], heat=0, url=d.get('url')) for l in lines]
@@ -202,6 +213,8 @@ def signed_in(day, events=()):
         rows = omnideck.read(day, events)
     except Exception as e:
         return str(e) or type(e).__name__
+    if rows and not any(r['pages'] for r in rows):
+        return 'OmniDeck 的登录这次打不开，没有读到社交媒体'
     return '' if rows else 'OmniDeck 里没有找到登录的账号'
 
 

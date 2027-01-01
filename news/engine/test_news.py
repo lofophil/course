@@ -593,7 +593,7 @@ class Making(unittest.TestCase):
         self.assertNotIn(d, publish.due())
         with self.assertRaisesRegex(ValueError, '不能发布'):
             publish.approve(d, ['youtube'])
-        self.assertEqual(voices.turn(d, 'x', 'voice', 5), voices.turn(d[:10], 'x', 'voice', 5))
+        self.assertEqual(voices.turn(d, 'x'), voices.turn(d[:10], 'x'))
         self.assertIn(f'新闻日期：{d[:10]}（', tasks.head(core.config()['roles'][0], core.config(), None, d))
         self.assertEqual(news.next_trial()[-3:], '-t2')
         for x in (d, d[:-1] + '2'):
@@ -606,10 +606,9 @@ class Making(unittest.TestCase):
         self.assertEqual((len(c), len({x['key'] for x in c})), (500, 500))
         self.assertTrue(all(x['country'] in core.sources()['countries'] and x['zh'] and x['name'] for x in c))
         self.assertTrue(sum(b['kind'] == 'company' for b in official.bodies()) > 50 and sum(p['group'] == 'business' for p in voices.people()) > 50)
-        self.assertEqual(len([p for p in voices.pages(DAY, 'x') if p['what'].startswith('企业：')]), core.config()['voices_a_day']['x']['business'])
-        self.assertEqual([p['name'] != p['company'] for p in voices.turn(DAY, 'x', 'business', 4)], [True, True, False, False])
-        about = voices.pages(DAY, 'x', [dict(place=dict(countries=['US']), title=dict(en='Nvidia halts chip sales'), search=dict(en='Nvidia chips', zh='英伟达'))])
-        self.assertEqual((about[0]['what'], sum(x['what'].startswith('企业：') for x in about)), ('企业：Jensen Huang', 1))   # only the company that it is about
+        self.assertEqual((omnideck.patience([dict(pages=[{}])]), omnideck.patience([dict(pages=[{}]), dict(pages=[dict(scrolls=10)] * 26)]) > 26 * 25), (420, True))   # forty accounts a day need more time
+        (about,) = voices.pages(DAY, 'x', [dict(place=dict(countries=['US']), title=dict(en='Nvidia halts chip sales'), search=dict(en='Nvidia chips', zh='英伟达'))])
+        self.assertEqual([k for k in voices.members(about['url']) if voices.accounts('x')[k]['group'] == 'business'], ['x:jensenhuang'])   # only the company that it is about
         for t, want in (('Sam Old (Chairman) • Ann Lee (President & CEO)', 'Ann Lee'), (firms.flat('{{ubl|[[Ann Lee (manager)|Ann Lee]] {{small|(CEO)}}|Bo Ray (former CEO)}}'), 'Ann Lee'), ('Bo Ray (vice chairman & president)', ''), ('Cy Roe (chairman)', '')):
             self.assertEqual(firms.chief(t), want)
         value = lambda v, **q: [dict(rank='normal', mainsnak=dict(datavalue=dict(value=v)), qualifiers={k: [dict(datavalue=dict(value=dict(time=x)))] for k, x in q.items()})]
@@ -735,24 +734,78 @@ class Making(unittest.TestCase):
             self.assertTrue(mask.width > 30 and none is None and rest.strip().endswith('CC0'), name)
         self.assertEqual(draw.pieces('Ömer 山田 · CC0', 24), [('Ömer 山田 · CC0', None)])
 
+    def test_omnideck_in_another_language(self):
+        """Phil changed OmniDeck's language while it was open: its browser keeps the old one until it starts again."""
+        asked, shut = [], [dict(site='x', name='X', pages=0, words=0, why='COMException: (0x8007139F)')]
+
+        def ask(day, sites, language, timeout=None):
+            asked.append(language)
+            return shut if language == 'zh-CN' or len(asked) > 2 else [dict(shut[0], pages=3, why='')]
+        with mock.patch.dict(os.environ), mock.patch.object(omnideck, 'accounts', lambda: ({'x': 'acc-1'}, 'zh-CN')), mock.patch.object(omnideck, 'ask', ask), mock.patch.object(omnideck, 'READER', Path(__file__)):
+            del os.environ['AIWF_NOSPAWN']
+            self.assertEqual(collect.signed_in(DAY), '')
+            self.assertEqual(asked, ['zh-CN', 'en-US'])
+            self.assertIn('没有读到社交媒体', collect.signed_in(DAY))   # neither works: said, and the day goes on
+
+    def test_what_cannot_be_read_is_left_out(self):
+        """Phil, 2027-01-01: when something cannot be read, the news is made from what can be read."""
+        half = dict(site='x', url='https://x.com/a', what='政要：Some One', time='2027-01-02T09:00:00+00:00', text='Some One\n@a\nSomething went wrong. Try reloading.\n' + 'x' * 300)
+        core.put(DAY, 'social/x--v1.json', half)
+        row = next(p for p in collect.read_pages(DAY)[1] if p.get('what') == half['what'])
+        self.assertEqual((row['ok'], 'opened' in row), (False, False))   # asked again tomorrow
+        (core.folder(DAY) / 'social/x--v1.json').unlink()
+        for trouble in (ValueError('OmniDeck 的登录没有读成：超过时间'), OSError('no browser')):
+            with mock.patch.object(omnideck, 'read', side_effect=trouble):
+                self.assertEqual(collect.signed_in(DAY), str(trouble))   # only a note, never a stop
+
     def test_voices_take_turns(self):
         import voices
         known = {k for p in voices.people() for k in p if k in ('x', 'youtube', 'bluesky', 'telegram', 'tiktok', 'truthsocial')}
         self.assertTrue(known and all(p['group'] in ('voice', 'politician', 'business') and p['country'] in core.sources()['countries'] and set(p) & known for p in voices.people()))
-        one, two = ([p['url'] for p in voices.pages(d, 'x')] for d in ('2027-01-02', '2027-01-03'))
-        self.assertTrue(one and len(set(one)) == len(one) and not set(one) & set(two))
-        got = voices.pages(DAY, 'x', [dict(place=dict(countries=['IR', 'US']))])
-        self.assertTrue(got and all(g['what'].startswith('政要：') for g in got[:2]) and all(re.fullmatch(r'x--p\d\.json', g['file']) for g in got))
+        memo = core.HOME / 'voices-seen.json'
+        memo.unlink(missing_ok=True)
+        got, everybody = voices.pages(DAY, 'x'), set(voices.accounts('x'))
+        many = [g for g in got if g['what'].startswith('账号组：')]
+        self.assertEqual({k for g in many for k in voices.members(g['url'])}, everybody)   # Phil, 2027-01-01: everything within five days; X reads everybody every day
+        self.assertTrue(len(many) < 35 and all(len(voices.unquote(g['url']).split('q=')[1]) <= 512 for g in many))
+        self.assertEqual((got[:len(many)], len(got) - len(many)), (many, core.config()['voices']['checks']))   # the searches first
+        (event,) = voices.pages(DAY, 'x', [dict(place=dict(countries=['IR', 'US']))])
+        self.assertTrue({voices.accounts('x')[k]['country'] for k in voices.members(event['url'])} <= {'IR', 'US'} and event['file'] == 'x--p1.json')
         core.put(DAY, 'social/x--v1.json', dict(site='x', url='https://x.com/a', what='政要：Some One', time='2027-01-02T09:00:00+00:00', text='\n'.join(['Home', 'Some One', '12 posts', 'Some One', '@A', 'President', 'Joined May 2011', 'Some One', '@A', '·', '5h', 'We will answer this decision tomorrow', '1.2K', 'Some One reposted', 'Other', '@other', '2h', 'The words of somebody else entirely', '7', 'Some One', '@A', 'Dec 18, 2026', 'An old post that is not news any more', '9', 'Some One', '@A', '1月1日', 'A second answer, longer than the first', 'Quote', 'Third', '@third', 'Jan 1', 'What was quoted is not their own word', 'You might like', 'World Body', '@wb', 'Recommended by the platform, not said'])))
         post = next(p for p in collect.read_pages(DAY)[0] if p.get('voice'))
         self.assertEqual((post['voice'], post['who']), ('Some One', 'politician'))
         self.assertEqual([p['text'] for p in collect.read_pages(DAY)[0] if p.get('voice')], ['We will answer this decision tomorrow', 'A second answer, longer than the first'])
-        first = voices.turn('2027-01-02', 'x', 'voice', 1)[0]
-        voices.remember([dict(account=f"x:{first['x']}".lower(), read='2027-01-01', last='2024-11-06'), dict(platform='X')])
-        self.assertNotIn(first, voices.turn('2027-01-02', 'x', 'voice', 500))
-        self.assertIn(first, voices.turn('2027-04-02', 'x', 'voice', 500))   # looked at again later
-        (core.HOME / 'voices-seen.json').unlink()
         (core.folder(DAY) / 'social/x--v1.json').unlink()
+        a, b = (next(p for p in voices.people() if p.get('x') and p['group'] == g) for g in ('politician', 'business'))
+        url = voices.together('x', 'g1', [f"x:{a['x']}".lower(), f"x:{b['x']}".lower()])
+        words = ['Home', 'Latest', a['name'], '@' + a['x'], '3h', 'Translated from Polish', 'The first statement of the day', '4', b['name'], '@' + b['x'], '5h', 'We close two of our five plants', 'Quote', 'Third', '@third', 'Jan 1', 'What a stranger said about it', '7', 'Else', '@else', '6h', 'Nobody asked for this one here', '=== AI NEWS ===', 'Home', a['name'], '@' + a['x'], '3h', 'The first statement of the day', '4', '=== AI NEWS ===', *['.'] * 120]
+        core.put(DAY, 'social/x--g1.json', dict(site='x', url=url['url'], what=url['what'], time='2027-01-02T09:00:00+00:00', text='\n'.join(words)))
+        posts, rows = collect.read_pages(DAY)
+        self.assertEqual([(p['voice'], p['who'], p['text']) for p in posts if p.get('voice')], [(a['name'], 'politician', 'The first statement of the day'), (b['name'], 'business', 'We close two of our five plants')])
+        voices.remember(rows)
+        first = lambda: voices.members(voices.pages('2027-01-06', 'x')[0]['url'])
+        self.assertEqual(voices.read_json(memo)[f"x:{a['x']}".lower()], dict(tried=DAY, read=DAY, last='2027-01-02', posts=1))
+        with mock.patch.object(voices, 'LOUD', 1):   # whoever writes very much moves to the last group
+            together = next(g for g in voices.groups('2027-01-06', 'x') if f"x:{a['x']}".lower() in g)
+            self.assertEqual(set(together[-2:]), {f"x:{a['x']}".lower(), f"x:{b['x']}".lower()})
+        done = first()
+        voices.remember([dict(group=done, day='2027-01-05', seen={})])
+        self.assertNotEqual(first(), done)   # what was not read on the last day comes first
+        memo.unlink()
+        gone = f"x:{a['x']}".lower()
+        voices.remember([dict(account=gone, read='2027-01-01', last='2024-11-06'), dict(platform='X')])   # abandoned: its own page is looked at again later
+        self.assertEqual((gone in voices.quiet('2027-01-02'), gone in voices.quiet('2027-04-02')), (True, False))
+        look, had = [f"truthsocial:{n}" for n in range(12)], []
+        with mock.patch.object(voices, 'accounts', lambda site: {k: k for k in look}):   # a platform without such a search: everybody within five days
+            for n in range(5):
+                day = f'2027-03-0{n + 1}'
+                today = voices.turn(day, 'truthsocial')
+                voices.remember([dict(opened=k, day=day) for k in today])
+                self.assertEqual(voices.turn(day, 'truthsocial'), today)
+                had += today
+        self.assertEqual(sorted(had[:12]), sorted(look))
+        memo.unlink()
+        (core.folder(DAY) / 'social/x--g1.json').unlink()
 
     def test_social_media_through_omnideck(self):
         import sqlite3
@@ -767,7 +820,7 @@ class Making(unittest.TestCase):
         self.assertEqual(omnideck.accounts(), (dict(x=have[0], weibo=have[1]), 'en-US'))
         self.assertEqual(omnideck.linked()['have'], ['X', '微博'])
         x = next(p for p in core.config()['platforms'] if p['site'] == 'x')
-        self.assertEqual([p['url'] for p in omnideck.pages(x, [], DAY) if '--v' not in p['file']], ['https://x.com/explore/tabs/trending'])
+        self.assertEqual([p['url'] for p in omnideck.pages(x, [], DAY) if not re.search('--[vg]', p['file'])], ['https://x.com/explore/tabs/trending'])
         self.assertEqual([p['file'] for p in omnideck.pages(x, [event(n) for n in range(1, 6)], DAY) if '--p' not in p['file']], ['x--1.json', 'x--2.json', 'x--3.json'])
         core.put(DAY, 'social/x--1.json', dict(site='x', url='https://x.com/captcha/?a', text='Please prove that you are a human being'))
         core.put(DAY, 'social/x--2.json', dict(site='x', url='https://x.com/search', text='A long enough line about the ceasefire'))
