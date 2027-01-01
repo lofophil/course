@@ -240,6 +240,22 @@ def card(size, spec, lang):
     return im
 
 
+def agenda(size, spec, lang, shown):
+    """The stories of the day with their numbers, for the opening. shown: how many of them are there already."""
+    im = canvas(size)
+    d, (x0, y0, x1, y1), n = ImageDraw.Draw(im), area(size), len(spec['lines'])
+    tall = size[0] < size[1]
+    y = fit(d, (x0, y0), spec['title'][lang], x1 - x0, 54, AMBER, True, lines=1) + 22
+    down = n if tall or n < 7 else -(-n // 2)  # two columns in the wide picture when there are many
+    wide, high = (x1 - x0) if down == n else (x1 - x0) / 2, min((y1 - y) / down, 130)
+    for k, r in enumerate(spec['lines'][:shown]):
+        x, top = x0 + wide * (k // down), y + high * (k % down)
+        d.rounded_rectangle([x, top + 8, x + 62, top + 70], 12, fill=HOT)
+        d.text((x + 31, top + 38), str(k + 1), font=font(36, True), fill=INK, anchor='mm')
+        fit(d, (x + 84, top + 12), r[lang], wide - 110, min(38, int((high - 12) / 2.4)), INK, lines=2, gap=1.2, low=24)
+    return im
+
+
 def still(size, path):
     """A photo in full, over its own blurred copy."""
     im = Image.open(path).convert('RGB')

@@ -630,13 +630,13 @@ def sync_repo():
 # ---------------------------------------------------------------- the approved day
 
 def clear(day):
-    """When every channel is online, what was downloaded or made on the way goes. The four films, the analysis, the sources and
-    the records stay, and so do the clips that Phil brought in."""
+    """When every channel is online, what was downloaded or made on the way goes at once, and the four films some hours later: by then
+    they can be watched online. The analysis, the scripts, the sources and the records stay, and so do the clips that Phil brought in."""
     d, plan = folder(day), plan_of(day)
     if load(day)['status'] != 'PUBLISHED' or not plan or any(x != 'ONLINE' for x in plan['state'].values()):
         return False
-    size = 0
-    for name in ('raw', 'work', 'voice', 'strips', 'review', 'items.json', 'vectors.npy', 'official.json', 'official.npy', 'social', 'social.json', 'search.json'):
+    size, old = 0, datetime.now().astimezone() - datetime.fromisoformat(max(plan.get('at') or '', plan['approved'])) > timedelta(hours=config()['limits']['film_hours'])
+    for name in (*(('video',) if old else ()), 'raw', 'work', 'voice', 'strips', 'review', 'items.json', 'vectors.npy', 'official.json', 'official.npy', 'social', 'social.json', 'search.json'):
         p = d / name
         if p.is_symlink() or not p.exists():
             continue
@@ -644,7 +644,7 @@ def clear(day):
         p.unlink() if p.is_file() else shutil.rmtree(p, ignore_errors=True)
     if size:
         with edit(day) as r:
-            say(r, f'已全部发布，删除了当天的下载和临时文件，腾出 {size / 1e6:.0f} MB')
+            say(r, f'已全部发布，自动删除了{"成片、" if old else ""}下载的素材和临时文件，腾出 {size / 1e6:.0f} MB')
     return True
 
 

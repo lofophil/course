@@ -9,7 +9,7 @@ shutil.copy(HERE.parents[1] / '00_Platform/07_System_Configuration/agents.json',
 os.environ.update(AIWF_ROOT=str(TMP / 'root'), AINEWS_HOME=str(TMP / 'home'), AIWF_NOSPAWN='1')  # another root: the real connections refuse to work
 sys.path.insert(0, str(HERE))
 import numpy as np
-import core, news, publish, publisher, youtube, gitsync, keys, tasks, analyse, myvoice, clone, news_ui
+import core, news, publish, publisher, youtube, gitsync, keys, tasks, analyse, narrator, clone, news_ui
 import omnideck, collect, network
 omnideck.HOME_OF = TMP / 'OmniDeck'  # never Phil's own
 from datetime import datetime, timedelta, timezone
@@ -208,6 +208,12 @@ class Publishing(unittest.TestCase):
         self.assertTrue(publish.clear(DAY))
         self.assertEqual([x for x in ('raw', 'work', 'voice', 'items.json', 'vectors.npy') if (d / x).exists()], [])
         self.assertEqual(len(list((d / 'video').glob('*.mp4'))), 4)
+        plan['approved'] = (datetime.now().astimezone() - timedelta(hours=core.config()['limits']['film_hours'] + 1)).isoformat()
+        core.put(DAY, 'publish.json', plan)
+        news.tidy()  # the next morning, by itself: the films go too
+        self.assertFalse((d / 'video').exists())
+        self.assertIn('自动删除了成片', core.load(DAY)['history'][-1]['text'])
+        self.assertTrue(news_ui.answer(dict(cmd='day', day=DAY, req=1))['films_gone'])
         self.assertTrue((d / 'import/own.mp4').is_file() and (d / 'analysis/e1.json').is_file() and (d / 'assets.json').is_file())
 
     def test_pages(self):
@@ -486,16 +492,18 @@ class Making(unittest.TestCase):
             self.assertEqual(r.wait(50), 0, (core.HOME / 'logs/schedule.log').read_text('utf-8') if (core.HOME / 'logs/schedule.log').is_file() else 'no log')
         self.assertIn(' due', (core.HOME / 'logs/schedule.log').read_text('utf-8'))
 
-    def test_only_the_voice_of_phil(self):
+    def test_one_voice_that_never_changes(self):
         import film
+        v = core.config()['voice']
+        for l in ('zh', 'en'):
+            self.assertEqual((narrator.reference(l)['key'], narrator.reference(l)['lang']), (v[l]['sha256'][:12], l))
+        self.assertNotEqual(v['zh']['sha256'], v['en']['sha256'])  # an English voice never speaks Chinese
+        self.assertRegex(v['zh']['text'], r'^[\u4e00-\u9fff，。：、？]+$')
         make_day()
-        kept = film.myvoice.ready
-        film.myvoice.ready = lambda: {}
-        try:
-            with self.assertRaisesRegex(ValueError, '没有改用其他声音'):
+        for gone in (TMP / 'none.wav', core.folder(DAY) / 'day.json'):  # missing, or another file
+            with mock.patch.object(narrator, 'sample_file', lambda lang: gone), self.assertRaisesRegex(ValueError, '没有改用其他声音'):
                 film.speak(DAY)
-        finally:
-            film.myvoice.ready = kept
+        self.assertFalse({'voice_en', 'voice_zh', 'my_voice'} & set(core.options()))
 
     def test_window(self):
         ask = lambda **q: news_ui.answer(dict(q, req=1))
@@ -707,7 +715,7 @@ def script_of(i, k, n=5):
         parts = ['news', 'causes', 'view', 'outlook'] if kind == 'full' else ['news']
         a, b, c, d = share[kind]
         w, z = round((a + b) / 2 / len(parts) / 3), round((c + d) / 2 / len(parts) / 3)
-        kinds[kind] = [dict(id=f'{i}{kind[0]}{m}', event=i, part=p, head=two('Head', '标题'), en=['word ' * w] * 3, zh=['字' * z] * 3, visuals=[dict(type='chart', chart='time', event=i), dict(type='map', event=i)] if p == 'view' else [dict(type='image', asset=f'{i}a01') if m == 1 else dict(type='map', event=i)]) for m, p in enumerate(parts, 1)]
+        kinds[kind] = [dict(id=f'{i}{kind[0]}{m}', event=i, part=p, head=two('Head', '标题'), en=[(tasks.number(core.config(), k, kind)['en'] + ' ' if m == 1 else '') + 'we ' * (w - 4 * (m == 1)), *['word ' * w] * 2], zh=[(tasks.number(core.config(), k, kind)['zh'] if m == 1 else '') + '我' * (z - 8 * (m == 1)), *['字' * z] * 2], visuals=[dict(type='chart', chart='time', event=i), dict(type='map', event=i)] if p == 'view' else [dict(type='image', asset=f'{i}a01') if m == 1 else dict(type='map', event=i)]) for m, p in enumerate(parts, 1)]
     return kinds
 
 
@@ -771,7 +779,7 @@ class Lines(unittest.TestCase):
         elif step == 'frame':
             shot = lambda **v: dict(head=two('H', '标'), en=['One.'], zh=['一。'], visuals=[v])
             post = lambda: dict(title='Title', text='Text', tags=[])
-            core.put(DAY, 'frame.json', dict(open=shot(type='map', event='e1'), links=shot(type='chart', chart='clusters'), close=shot(type='card', title=two('a', '一'), lines=[two('b', '二')]), posts={k: two(post(), post()) for k in ('full', 'short')}))
+            core.put(DAY, 'frame.json', dict(open=dict(head=two('H', '标'), en=['One.'], zh=['一。']), links=shot(type='chart', chart='clusters'), close=shot(type='card', title=two('a', '一'), lines=[two('b', '二')]), posts={k: two(post(), post()) for k in ('full', 'short')}))
         return dict(usage={}, seconds=1)
 
     def go(self):
@@ -791,7 +799,7 @@ class Lines(unittest.TestCase):
         import film as f
         film = core.get(DAY, 'film.json')
         self.assertEqual((film['posts']['full']['en']['title'], [v['type'] for v in f.edited(DAY, film)['full'][3]['visuals']]), ('Better title', [v['type'] for v in film['full'][3]['visuals']][::-1]))
-        self.assertEqual((film['full'][0]['part'], film['full'][-1]['part'], len(film['full']), len(film['short'])), ('open', 'close', 5 * 4 + 3, 5))
+        self.assertEqual((film['full'][0]['part'], film['full'][-1]['part'], len(film['full']), len(film['short'])), ('open', 'close', 5 * 4 + 3, 6))
         self.assertIn('film', self.calls)
         with core.edit(DAY) as x:  # Phil wants another script for one event
             news.reset(x, 'script', '短一点', event='e2')
@@ -823,7 +831,7 @@ class Rest(unittest.TestCase):
         def wrong(part, zh, **v):
             f = copy.deepcopy(ok)
             s = next(s for s in f['full'] if s['part'] == part)
-            s['zh'][0] = zh + s['zh'][0][len(zh):]
+            s['zh'][1] = zh + s['zh'][1][len(zh):]  # the first sentence begins with the number of the story
             s['visuals'] = [*s['visuals'][1:], v] if v else s['visuals']
             return '；'.join(tasks.script_problems(DAY, core.config(), event(2), f))
         for t in ('我们预计会打', '概率约为', '有35%的可能'):
@@ -870,8 +878,8 @@ class Rest(unittest.TestCase):
 
     def test_pictures_follow_the_sentences(self):
         import film
-        s, row = dict(visuals=[1, 2], starts=[1, 3], en=['a'] * 3), dict(frames=300, said=[2.0, 3.0, 5.0])
-        self.assertEqual(film.spans(s, row), [int((film.LEAD + 5 + 2 * film.GAP - film.EXTRA) * 25), 300 - int((film.LEAD + 5 + 2 * film.GAP - film.EXTRA) * 25)])
+        s, row = dict(visuals=[1, 2], starts=[1, 3], en=['a'] * 3), dict(frames=300, marks=[[0, 2], [2.2, 5], [5.4, 11]])
+        self.assertEqual(film.spans(s, row), [int((5.4 - film.EXTRA) * 25), 300 - int((5.4 - film.EXTRA) * 25)])
         self.assertEqual(film.spans(dict(s, starts=None), row), [150, 150])
 
     def test_second_search(self):
@@ -925,42 +933,107 @@ class Rest(unittest.TestCase):
         self.assertEqual((t['state'], t['last6'], t['peak'], sum(t['hours'])), ('rising', 5, 23, 6))
 
 
+def tone(*parts):
+    """Sound made of (seconds, loud or not)."""
+    rng = np.random.default_rng(1)
+    return np.concatenate([np.sin(np.arange(int(t * 24000)) / 24000 * 2 * np.pi * 110) * 0.3 if loud else rng.normal(0, 0.0003, int(t * 24000)) for t, loud in parts]).astype('float32')
+
+
 class Voice(unittest.TestCase):
-    def record(self, lang, name, parts):
-        d = myvoice.BOX / myvoice.SIDES[lang]
-        d.mkdir(parents=True, exist_ok=True)
-        rng = np.random.default_rng(1)
-        a = np.concatenate([np.concatenate([np.sin(np.arange(int(s * 24000)) / 24000 * 2 * np.pi * 180) * 0.3, rng.normal(0, 0.0004, 14400)]) for s in parts])
-        with wave.open(str(d / name), 'wb') as f:
-            f.setnchannels(1), f.setsampwidth(2), f.setframerate(24000)
-            f.writeframes((a * 32767).astype('<i2').tobytes())
+    def test_no_holes_inside_a_shot(self):
+        raw, out, most = TMP / 'raw.wav', TMP / 'flow.wav', core.config()['voice']['pause']
+        narrator.write(raw, tone((0.5, 0), (2, 1), (0.9, 0), (1, 1), (0.2, 0), (1, 1), (1.4, 0)))
+        narrator.flow(raw, out, most)
+        a = narrator.read(out)
+        pauses = [(e - s) / 24000 for s, e in narrator.still(a, 0.05) if s and e < len(a) - 240]
+        self.assertEqual(len(pauses), 2)
+        self.assertLessEqual(max(pauses), most + 0.03)
+        self.assertAlmostEqual(min(pauses), 0.2, delta=0.03)  # a short breath stays as it was
+        self.assertAlmostEqual(len(a) / 24000, 4 + most + 0.2 + 0.06, delta=0.06)
 
-    def setUp(self):
-        shutil.rmtree(myvoice.BOX, ignore_errors=True)
-        myvoice.CLONE, myvoice.HEAR = TMP / 'clone', TMP / 'hear'
-        myvoice.installed = lambda: True
+    def test_no_holes_between_shots(self):
+        import film
+        v, shots = core.config()['voice'], [dict(event=e) for e in (None, 'e1', 'e1', 'e2', None)]
+        p = [film.after(shots, k) for k in range(5)]
+        self.assertEqual(p, [v['between_stories'], v['between_shots'], v['between_stories'], v['between_stories'], v['end']])
+        self.assertLess(max(p[:-1]) + film.LEAD + 0.06, 0.6)
 
-    def test_recordings(self):
-        self.assertEqual(myvoice.ready(), {})
-        self.record('zh', '短.wav', [2])
-        self.assertEqual(myvoice.ready(), {})
-        self.record('zh', '01.wav', [6, 5])
-        (myvoice.BOX / '中文/01.txt').write_bytes('大家好'.encode('gb18030'))
-        self.assertEqual(myvoice.ready(), dict(zh='zh', en='zh'))
-        r = myvoice.reference('zh')
-        self.assertEqual(r['text'], '大家好')
-        self.assertTrue(Path(r['path']).is_file())
+    def test_every_sentence_is_found_in_the_passage(self):
+        a = tone((2, 1), (0.25, 0), (1.5, 1), (0.25, 0), (1, 1))
+        words = [[0, .7, '美国'], [.7, 1.4, '轰炸'], [1.4, 2, '哈瓦那'], [2.3, 3, '2027'], [3, 3.2, '年'], [3.2, 3.75, '开始'], [4, 5, '没有人知道']]
+        m = narrator.sentences(['美国轰炸哈瓦那。', '二零二七年开始。', '没有人知道。'], dict(words=words), 'zh', a)
+        for (x, y), q in zip(((0, 2), (2.25, 3.75), (4, 5)), m):
+            self.assertAlmostEqual(q['a'], x, delta=0.05)
+            self.assertAlmostEqual(q['b'], y, delta=0.05)
+            self.assertEqual(q['alike'], 1)
+        m = narrator.sentences(['美国轰炸哈瓦那。', '二零二七年开始。', '没有人知道。'], dict(words=words[:3] + words[6:]), 'zh', a)
+        self.assertLess(m[1]['alike'], 0.8)  # a sentence that was left out is noticed
+        self.assertTrue(all(x['a'] < x['b'] for x in m))
 
-    def test_long_recording_is_cut_at_a_pause_and_loses_its_text(self):
-        self.record('zh', '01.wav', [9, 9, 9, 9, 9])
-        (myvoice.BOX / '中文/01.txt').write_text('整段的文字', encoding='utf-8')
-        r = myvoice.reference('zh')
-        with wave.open(r['path']) as f:
-            self.assertLess(f.getnframes() / 24000, 21)
-        self.assertEqual(r['text'], '')
+    def test_a_shot_is_spoken_in_one_go(self):
+        import film
+        make_day()
+        s = dict(zh=['先说这件事', '“它”很重要。'], en=['First this', 'It matters.'])
+        self.assertEqual([film.passage(DAY, s, l) for l in ('zh', 'en')], ['先说这件事。它很重要。', 'First this. It matters.'])
+        self.assertEqual([film.spoken('PL&RS', l) for l in ('zh', 'en')], ['P L 和 R S', 'P L and R S'])  # the channel's name is heard every day
+        self.assertEqual(narrator.alike(film.spoken('这里是 PL&RS 频道。', 'zh'), '这里是PL和RS频道', 'zh'), 1)
+
+    def test_opening_and_numbers_are_fixed(self):
+        cfg = core.config()
+        g = tasks.greeting('2027-01-02', cfg, 9, 'full')
+        self.assertIn('PL&RS', g['zh'][0] + g['en'][0])
+        self.assertIn('2027年1月2日，星期六', g['zh'][1])
+        self.assertIn('Saturday, January 2nd, 2027', g['en'][1])
+        self.assertTrue('九件新闻' in g['zh'][2] and 'nine stories' in g['en'][2])
+        for kind in ('full', 'short'):
+            for n in range(cfg['events'][0], cfg['events'][1] + 1):
+                x = tasks.greeting('2027-01-11-t1', cfg, n, kind)
+                self.assertTrue(all(len(x['zh']) == len(x['en']) < 4 for _ in x))
+                self.assertIn('1月11日', ''.join(x['zh']))
+                self.assertIn('January 11th', ' '.join(x['en']))
+            self.assertIn('第十件新闻', tasks.number(cfg, 9, kind)['zh'])
+
+    def test_a_story_without_its_number_is_refused(self):
+        make_day()
+        core.put(DAY, 'picks/e2.json', dict(id='e2', picks=[dict(asset='e2a01', **{'from': 0, 'to': 0}, shows='x', use='both')])), core.put(DAY, 'assets/e2.json', [dict(id='e2a01', kind='image', seconds=0)])
+        ok = script_of('e2', 1)
+        self.assertEqual(tasks.script_problems(DAY, core.config(), event(2), ok), [])
+        for kind, l in (('full', 'zh'), ('full', 'en'), ('short', 'zh'), ('short', 'en')):
+            f = copy.deepcopy(ok)
+            f[kind][0][l][0] = f[kind][0][l][1]
+            self.assertIn('的第一句必须以', '；'.join(tasks.script_problems(DAY, core.config(), event(2), f)))
+        f = copy.deepcopy(ok)
+        for x in f['full']:
+            x['zh'] = [t.replace('我', '字') for t in x['zh']]
+        self.assertIn('听起来像播报', '；'.join(tasks.script_problems(DAY, core.config(), event(2), f)))
+
+    def test_no_two_stories_sound_alike(self):
+        make_day()
+        core.put(DAY, 'picks/e2.json', dict(id='e2', picks=[dict(asset='e2a01', **{'from': 0, 'to': 0}, shows='x', use='both')])), core.put(DAY, 'assets/e2.json', [dict(id='e2a01', kind='image', seconds=0)])
+        for l, t in (('zh', '我一直在想这件事'), ('en', 'So I keep coming back to it'), ('zh', '最有力的反对意见是这样'), ('en', 'The best argument against me')):
+            f = copy.deepcopy(script_of('e2', 1))
+            f['full'][2][l][1] = t + f['full'][2][l][1][len(t):]
+            self.assertIn('套话', '；'.join(tasks.script_problems(DAY, core.config(), event(2), f)), t)
+        ways = [tasks.script(DAY, core.config(), event(n), []) for n in range(1, 6)]
+        self.assertTrue(all(tasks.WAYS[k] in w and tasks.DOUBTS[k] in w for k, w in enumerate(ways)))
+        self.assertEqual((len(set(tasks.WAYS)), len(set(tasks.DOUBTS))), (10, 10))
+
+    def test_new_rules_for_the_language_mean_new_scripts(self):
+        was = tasks.style()
+        with mock.patch.object(tasks, 'SPOKEN', tasks.SPOKEN + '.'):
+            self.assertNotEqual(was, tasks.style())
+
+    def test_the_opening_shows_every_story(self):
+        import draw
+        spec = dict(title=two('Today: ten stories', '今天分享十件新闻'), lines=[two('A rather long headline of forty-eight letters max', '一条比较长的新闻标题')] * 10)
+        for size in ((1920, 1080), (1080, 1920)):
+            pages = [draw.agenda(size, spec, 'en', k) for k in (0, 5, 10)]
+            self.assertEqual(len({x.tobytes() for x in pages}), 3)
+            box = __import__('PIL.ImageChops', fromlist=['x']).difference(pages[0], pages[2]).getbbox()
+            self.assertLessEqual(box[3], draw.area(size)[3] + 6)
 
     def test_misread_is_told_from_misspelt(self):
-        same = lambda a, b, l='zh': myvoice.alike(a, b, l)
+        same = lambda a, b, l='zh': narrator.alike(a, b, l)
         self.assertEqual(same('到2027年3月，概率约为35%', '到二零二七年三月概率约为百分之三十五'), 1)
         self.assertEqual(same('特朗普致函国会', '特朗普至涵国会'), 1)
         self.assertLess(same('停火于周四生效', '停火'), 0.8)

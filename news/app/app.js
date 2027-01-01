@@ -165,13 +165,13 @@ function day() {
   if (!X || X.day !== dayId) return page === 'today' && !D.days.some(x => x.day === D.today) ? fresh() : `<div class="card"><p>${esc(dayId)} 还没有记录。</p></div>`;
   const live = ['RUNNING', 'PAUSED', 'QUEUED', 'REVIEW'].includes(X.status), done = X.status === 'WAITING', src = n => `../days/${X.day}/video/${n}`;
   const steps = PHASES.map(([t, ks], n) => { const mine = ks.filter(k => X.order.includes(k)); return mine.length ? `<div class="phase">${n + 1}　${t}${n === 1 && X.lines && Object.keys(X.lines).length ? '<span>各件大事同时进行</span>' : ''}</div><div class="steps">${mine.map(step).join('')}${n === 3 ? release() : ''}</div>` : ''; }).join('');
-  const v = X.videos && Object.entries(FILMS).map(([k, t]) => { const x = X.videos[k], [kind, lang] = k.split('-'); return [kind, `<div><h3>${t} <span class="muted small">${Math.floor(x.seconds / 60)}:${String(Math.floor(x.seconds % 60)).padStart(2, '0')}</span></h3><video controls preload="metadata" src="${src(k)}.mp4#t=1"></video><p class="small">${esc(X.posts[kind][lang].title)}</p></div>`]; });
+  const v = X.videos && !X.films_gone && Object.entries(FILMS).map(([k, t]) => { const x = X.videos[k], [kind, lang] = k.split('-'); return [kind, `<div><h3>${t} <span class="muted small">${Math.floor(x.seconds / 60)}:${String(Math.floor(x.seconds % 60)).padStart(2, '0')}</span></h3><video controls preload="metadata" src="${src(k)}.mp4#t=1"></video><p class="small">${esc(X.posts[kind][lang].title)}</p></div>`]; });
   const p = X.publish;
   return `<div class="card"><div class="row spread"><div class="row"><span class="st ${X.status}">${STATUS[X.status]}</span><span class="muted small">AI 工作 ${X.usage.calls} 次，${Math.round(X.usage.seconds / 60)} 分钟</span></div><div class="row">
       ${live ? '<button data-act="pause">暂停</button>' : ''}${['STOPPED', 'BLOCKED'].includes(X.status) ? '<button class="primary" data-act="start">继续</button>' : ''}<button data-act="folder">打开文件夹</button></div></div>
       ${X.error && !p ? `<p style="color:var(--bad)">${esc(X.error)}</p>` : ''}${X.resume_at ? `<p class="small">${esc(X.resume_at.slice(5, 16).replace('T', ' '))} 自动继续</p>` : ''}${working()}${steps}${board()}</div>${review()}
-    ${v ? `<h2>视频</h2><div class="card"><div class="films">${v.filter(x => x[0] === 'full').map(x => x[1]).join('')}</div><div class="shorts" style="margin-top:16px">${v.filter(x => x[0] === 'short').map(x => x[1]).join('')}</div>
-      <p class="small muted">配音：${['zh', 'en'].map(l => `${l === 'zh' ? '中文' : '英文'}用${(X.voice || {})[l] === 'mine' ? '你的声音' : '通用声音'}`).join('，')}</p>${X.unsure.length ? `<details><summary class="small">有 ${X.unsure.length} 句配音，机器听到的和原文不同，请留意（多半是人名、地名）</summary>${X.unsure.map(u => `<div class="issue">原文：${esc(u.text)}<br>听到：${esc(u.heard)}</div>`).join('')}</details>` : ''}</div>` : ''}
+    ${X.films_gone ? '<h2>视频</h2><div class="card"><p>已经发布，电脑里的视频和下载的素材已自动删除。请用上面「发布」中的链接观看。</p></div>' : ''}${v ? `<h2>视频</h2><div class="card"><div class="films">${v.filter(x => x[0] === 'full').map(x => x[1]).join('')}</div><div class="shorts" style="margin-top:16px">${v.filter(x => x[0] === 'short').map(x => x[1]).join('')}</div>
+      <p class="small muted">配音：${X.voice && X.voice.zh ? `中文 ${esc(X.voice.zh)}，英文 ${esc(X.voice.en)}` : '旧版声音'}</p>${X.unsure.length ? `<details><summary class="small">有 ${X.unsure.length} 句配音，机器听到的和原文不同，请留意（多半是人名、地名）</summary>${X.unsure.map(u => `<div class="issue">原文：${esc(u.text)}<br>听到：${esc(u.heard)}</div>`).join('')}</details>` : ''}</div>` : ''}
     ${X.open_issues.length && done ? `<h2>核查员留下的意见</h2><div class="card">${X.open_issues.map(i => `<div class="issue ${esc(i.severity)}">${esc(i.detail)}</div>`).join('')}</div>` : ''}
     ${done && X.day.length > 10 ? '<h2>手动测试</h2><div class="card"><p>这是测试，不会发布。需要修改的地方可以在下面写明。</p></div>' : done ? `<h2>你的决定</h2><div class="card gate"><h3>批准并发布</h3>${X.held ? `<p style="color:var(--warn)">没有自动发布：${esc(X.held)}</p>` : ''}<p class="small">公开之后不能在这里撤回。</p><div class="picks2">${Object.entries(X.channel_names).map(([k, t]) => `<label title="${esc(X.cannot[k] || '')}"><input type="checkbox" name="ch" value="${k}" ${X.cannot[k] ? 'disabled' : D.options.channels.includes(k) ? 'checked' : ''}>${esc(t)}${X.cannot[k] ? ` <span class="muted small">${esc(X.cannot[k])}</span>` : ''}</label>`).join('')}</div>
       <div class="row" style="margin-top:8px">${X.publish_at && new Date(X.publish_at) > new Date() ? `<button class="primary" data-act="approve" data-timed="1">批准，${when(X.publish_at)} 发布</button><button data-act="approve">批准，立即发布</button>` : '<button class="primary" data-act="approve">批准，立即发布</button>'}</div></div>` : ''}
@@ -230,12 +230,9 @@ function roles() {
 function settings() {
   if (!S) return '';
   const o = S.options, side = {zh: '中文', en: '英文'}, prof = conns && conns.social.profiles || [];
-  return `<h2 style="margin-top:0">你的声音</h2><div class="card"><p>把录音放进 <a data-act="voicebox">我的声音</a> 文件夹。每种语言一段 10–30 秒就能用。只放你自己的声音，录音不会离开这台电脑。</p>
-      <p><b>所有视频只用你的声音。</b>录音或声音克隆程序不能用时，制作会停下来告诉你，不会改用其他声音。</p>
-      ${!S.installed ? '<p style="color:var(--bad)">声音克隆程序没有装好。</p>' : ''}
-      ${['zh', 'en'].map(l => `<h3 style="margin-top:12px">${side[l]}视频：${S.use[l] ? `你的声音${S.use[l] !== l ? `（没有${side[l]}录音，借用${side[S.use[l]]}录音，口音会不自然）` : ''}` : '没有可用的录音，不能配音'}</h3>
-        ${S.mine[l].map(r => `<div class="rec"><b>${esc(r.name)}</b> <span class="muted small">${r.seconds} 秒</span> ${r.notes.map(n => `<span class="tag">${esc(n)}</span>`).join(' ')}<label>录音里说的原话（不填会自动识别，识别错的字可以在这里改正）</label><textarea data-side="${l}" data-name="${esc(r.name)}">${esc(r.text)}</textarea><button data-act="script" data-side="${l}" data-name="${esc(r.name)}">保存文字稿</button></div>`).join('') || `<p class="small muted">「${side[l]}」文件夹里还没有录音。</p>`}
-        ${S.use[l] ? `<div class="row"><button data-act="sample" data-lang="${l}">生成${side[l]}试听</button>${S.tests[l] ? `<audio controls preload="none" src="../days/voice-test-${l}.wav?${Date.now()}"></audio>` : ''}</div>` : ''}`).join('')}</div>
+  return `<h2 style="margin-top:0">配音</h2><div class="card"><p>中文：<b>${esc(S.voice.zh)}</b></p><p>英文：<b>${esc(S.voice.en)}</b></p><p class="small muted">两个声音每天不变，由电脑合成，不是任何真人的录音。</p>
+      ${S.voice_error ? `<p style="color:var(--bad)">${esc(S.voice_error)}</p>` : ''}
+      ${['zh', 'en'].map(l => `<div class="row" style="margin-top:8px"><button data-act="sample" data-lang="${l}">生成${side[l]}试听</button>${S.tests[l] ? `<audio controls preload="none" src="../days/voice-test-${l}.wav?${Date.now()}"></audio>` : ''}</div>`).join('')}</div>
     <h2>发布账号</h2><div class="card"><p>${[['youtube', 'YouTube'], ['social', 'Socialync'], ['github', '网站'], ['research', '代码库']].map(([k, t]) => `${t}：${S.bound[k] ? '已绑定' : '<span style="color:var(--bad)">未绑定</span>'}`).join('　')}</p><p class="small muted">和 AI Course 共用同一套账号。绑定和更换请在 AI Course 的「设置」中操作。</p>
       <div class="row" style="margin-top:8px"><button data-act="accounts">读取账号</button>${conns ? `<span class="small">${conns.youtube.ok ? 'YouTube 频道：' + esc(conns.youtube.channel) : esc(conns.youtube.error || '')}　${conns.social.ok ? `Socialync 今天还能发 ${esc(conns.social.remaining ?? '')} 条` : esc(conns.social.error || '')}</span>` : ''}</div>
       <div class="grid g2"><div><label>Socialync 资料组（TikTok、Instagram、Facebook、X）</label><select id="profile">${prof.length ? `<option value="">不使用</option>` + prof.map(p => `<option value="${esc(p.id)}" ${p.id === o.profile ? 'selected' : ''}>${esc(p.name || p.id)}（${Object.keys(p.accounts).join('、') || '没有连接平台'}）</option>`).join('') : `<option>${o.profile ? '已选择：' + esc(Object.keys(o.accounts).join('、')) : '先点「读取账号」'}</option>`}</select></div>
@@ -280,7 +277,7 @@ document.addEventListener('click', async e => {
   }
   else if (a === 'readNow') act({cmd: 'readNow', day: d}, t);
   else if (a === 'folder') request({cmd: 'show', what: 'day', day: dayId}).catch(() => 0);
-  else if (a === 'voicebox') request({cmd: 'show', what: 'voice'}).catch(() => 0);
+ 
   else if (['pause', 'retry', 'look', 'recall'].includes(a)) act({cmd: a, day: dayId}, t);
   else if (a === 'approve') {
     const ch = $$('input[name=ch]:checked').map(x => x.value);
@@ -292,7 +289,6 @@ document.addEventListener('click', async e => {
   else if (a === 'remake') act({cmd: 'redo', day: dayId, step: 'material', note: '优先使用 Phil 新导入的素材'}, t);
   else if (a === 'footage') { if (!$('#fCredit').value.trim()) return toast('请先写明来源或作者', true); act({cmd: 'footage', day: dayId, credit: $('#fCredit').value, about: $('#fAbout').value, page: $('#fPage').value, event: $('#fEvent').value}, t); }
   else if (a === 'drop') act({cmd: 'drop', day: dayId, file: t.dataset.file}, t);
-  else if (a === 'script') act({cmd: 'script', side: t.dataset.side, name: t.dataset.name, text: $$('textarea[data-name]').find(x => x.dataset.name === t.dataset.name && x.dataset.side === t.dataset.side).value}, t);
   else if (a === 'sample') act({cmd: 'sample', lang: t.dataset.lang}, t);
   else if (a === 'planOn' || a === 'planOff') {
     const mode = ($('input[name=mode]:checked') || {}).value;

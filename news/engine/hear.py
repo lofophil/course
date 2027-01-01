@@ -1,6 +1,6 @@
 """Writes down what is said in sound files, offline, with faster-whisper-medium in the media environment.
 
-    python hear.py <job.json> with {model, lang, files: [...], out}"""
+    python hear.py <job.json> with {model, lang, files: [...], out}. Every file: its text, and every word with its time."""
 import sys, os, json, warnings
 from pathlib import Path
 
@@ -21,7 +21,10 @@ def main(job):
             m = None
     m = m or WhisperModel(job['model'], device='cpu', compute_type='int8', cpu_threads=8)
     hint = dict(zh='以下是普通话新闻，使用简体中文和标点符号。常见词：遥感、地理信息系统。', en=None)[job['lang']]
-    out = {f: ''.join(s.text for s in m.transcribe(f, language=job['lang'], initial_prompt=hint, beam_size=5, temperature=0, without_timestamps=True, condition_on_previous_text=False)[0]).strip() for f in job['files']}
+    out = {}
+    for f in job['files']:
+        parts = list(m.transcribe(f, language=job['lang'], initial_prompt=hint, beam_size=5, temperature=0, word_timestamps=True, condition_on_previous_text=False)[0])
+        out[f] = dict(text=''.join(s.text for s in parts).strip(), words=[[round(w.start, 3), round(w.end, 3), w.word] for s in parts for w in s.words or []])
     Path(job['out']).write_text(json.dumps(out, ensure_ascii=False), encoding='utf-8')
 
 

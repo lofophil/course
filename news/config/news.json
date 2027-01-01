@@ -1,25 +1,30 @@
 {
  "schema": "ai-news/1",
  "name": "AI News",
- "version": "2.0.0",
+ "version": "2.1.0",
  "file": "10_AI_News/config/news.json",
  "every_day": {"since": "2027-01-01", "rule": "每天同时检索六大洲的新闻媒体、Phil 在 OmniDeck 里登录的全部社交媒体、各平台的新闻大V和各国主要政治人物，以及世界各国的新闻办公室、政府发布、军事报告、经济报告和社会报告，再用这些内容选大事、做新闻。官方发布是一方的说法，大V的话是线索和观点，政治人物的话是当事一方的说法，都要核对。", "continents": ["EU", "AF", "AS", "OC", "NA", "SA"], "social_media": "omnideck"},
  "voices_a_day": {"x": {"politician": 5, "voice": 5, "events": 6}, "truthsocial": {"politician": 1}},
- "own_voice_only": true,
+ "voice": {"rule": "中文用一个普通话母语的男声，英文用一个英语母语的深沉男声，各自固定，每天不变。两个声音都由电脑合成，不是任何真人的录音。不能用英语声音念中文，也不能用中文声音念英文。样板文件缺失或被改动就停下，不改用其他声音。每个镜头整段念完，停顿不超过下面的秒数，声音要像人在讲话一样连贯。", "since": "2027-01-01", "zh": {"name": "普通话男声（固定）", "file": "narrator/narrator-zh.wav", "sha256": "848c76d2c2c1e1083f208207dd7c09b0e730288adcbb5118ae3a2c5a523dbeb8", "text": "每天晚上，我都会把这一天的新闻重新看一遍。有些事发生在很远的地方，可是仔细想想，它和我们的生活其实离得很近。所以今天，我想慢慢讲给你听：到底发生了什么，为什么会这样，接下来我们又该留意什么。"}, "en": {"name": "英语深沉男声（固定）", "file": "narrator/narrator-en.wav", "sha256": "07577fcf90dfcf88f4ace393f30e088a9e94f15335f635bb80058188387fe2b6", "text": "When I look back at a week like this one, I keep coming to the same simple question. Who decides, and who has to live with it? Let me walk you through what happened, step by step, and then I'll tell you honestly what I make of it."}, "pause": 0.28, "between_shots": 0.2, "between_stories": 0.45, "end": 0.9},
+ "telling": {
+  "rule": "语气像在哈佛、耶鲁这类大学的毕业典礼上作分享。每个视频先介绍频道，再说日期，再说今天分享几件新闻；每件新闻的第一句先说这是第几件，再说具体内容。下面的话由程序写入或检查，AI 不能改。", "since": "2027-01-01",
+  "opening": {
+   "full": {"zh": ["大家好，欢迎来到 {channel} 频道。每天，我们在这里和你分享正在改变世界的大事。", "今天是{year}年{month}月{day}日，{week}。", "今天，我想和你分享{count}件新闻。"],
+            "en": ["Hello, and welcome to {channel}, where every day we share the stories that are changing our world.", "Today is {week}, {month} {day}, {year}.", "And today, I'd like to share {count} stories with you."]},
+   "short": {"zh": ["大家好，这里是 {channel} 频道。", "今天是{month}月{day}日，我想和你分享{count}件新闻。"], "en": ["Hello, this is {channel}.", "It's {month} {day}, and I'd like to share {count} stories with you."]}
+  },
+  "story": {"full": {"zh": "今天分享的第{n}件新闻，", "en": "Our {n} story today"}, "short": {"zh": "第{n}件新闻，", "en": "Our {n} story"}}
+ },
  "commentary": {"rule": "评论不能只列观点和数据。每个观点要有过往的新闻或事实作论据，写明当时发生了什么、结果怎样；再用证据之间的逻辑关系，一步一步推出事件未来的走向。对走向只作评论员的判断，不写成计算机的预测，不出现概率。", "precedents": [2, 4], "steps": [3, 6]},
  "window_hours": 24,
  "events": [5, 10],
  "candidates": 45,
  "min_outlets_per_continent": 10,
- "limits": {"attempts": 3, "agents": 8, "timeout": 2400, "rounds": 2, "keep_days": 30, "screens": 1, "footage_minutes": 25, "late_hours": 12, "fewest_events": 3, "extra_searches": 8, "fewest_pictures": 6},
+ "limits": {"attempts": 3, "agents": 8, "timeout": 2400, "rounds": 2, "keep_days": 30, "film_hours": 20, "screens": 1, "footage_minutes": 25, "late_hours": 12, "fewest_events": 3, "extra_searches": 8, "fewest_pictures": 6},
  "video": {
   "fps": 25, "width": 1920, "height": 1080, "short_width": 1080, "short_height": 1920, "loudness": -16,
   "full_minutes": [5, 14], "short_seconds": [90, 170], "x_seconds": 139,
   "label": {"en": "AI voice · AI-assisted analysis", "zh": "AI 配音 · AI 辅助分析"}, "view_label": {"en": "Commentary · our view", "zh": "评论 · 本频道观点"}
- },
- "voices": {
-  "en": [{"id": "af_heart", "name": "Heart（美式女声）"}, {"id": "am_michael", "name": "Michael（美式男声）"}, {"id": "bm_george", "name": "George（英式男声）"}],
-  "zh": [{"id": "zf_001", "name": "中文女声 1"}, {"id": "zf_017", "name": "中文女声 2"}, {"id": "zm_009", "name": "中文男声 1"}, {"id": "zm_010", "name": "中文男声 2"}]
  },
  "publishing": {
   "youtube_channel": "PL&RS", "youtube_category": "25", "youtube_synthetic": true,
@@ -31,13 +36,13 @@
   {"id": "N2", "name": "分析评论员", "en": "Analyst & Commentator", "executor": "claude", "cross": "off", "network": true, "mission": "每人负责一件大事：打开原始报道查证事实，写清前因后果，提出自己的观点并用证据证明，再据此判断走势。", "duties": ["至少核对两个国家的来源", "区分事实、各方说法和自己的观点", "从最合适的评论视角提出一个明确、可以被反驳的观点，用有来源的证据证明", "找出至少两件过往的新闻或事实作论据：当时发生了什么、结果怎样、和这次哪里相同、哪里不同", "把事实、往事和证据连成一步一步的推理，由推理得出未来走向，每条判断都说明来自哪一步", "写出最有力的反对意见，并说明为什么仍然这样判断", "区分先后发生和因果关系", "对走势的判断说明依据，以及什么情况会推翻它"], "forbidden": ["把社交媒体帖子当作事实来源", "把只有一家报道的写成已证实", "给投资建议", "模仿或冒充某位真实评论员本人，照搬别人的原话", "没有证据的断言，或两边都对的空话", "只列观点和数字，不写过往事实，也不说明证据怎样推出结论"]},
   {"id": "N3", "name": "核查员", "en": "Fact Checker", "executor": "claude", "cross": "off", "review": true, "network": true, "mission": "用新会话独立核对每件大事的事实、来源、走势判断、来龙去脉图和脚本，有错就退回作者。", "duties": ["实际打开来源，看它是否支持这句话", "检查数字、日期、统计范围和归属", "核对评论引用的往事是否属实、是否可比，推理的每一步能不能由前面的证据得出", "检查中英文是否一致，争议是否写出双方", "一次提完全部问题，按严重程度排列"], "forbidden": ["修改被核查的文件", "审查自己写的内容", "为了显得严格而提无关紧要的问题"]},
   {"id": "N4", "name": "影像编辑", "en": "Picture Editor", "executor": "claude", "cross": "off", "network": false, "mission": "每件大事看完全部真实素材，挑出能用的片段，写明从第几秒开始、画面里是什么。", "duties": ["按时间条看完整段视频，不只看一张缩略图", "优先用最近几周的现场影像", "找准关键时刻，例如爆炸的那一秒", "写明素材能配哪类句子，不能配哪类句子"], "forbidden": ["选用夹有宣传口号、台标大字或 LIVE 字样的片段", "用别处或以前的灾难画面冒充当天", "选用血腥或能辨认普通受害者的画面"]},
-  {"id": "N5", "name": "编导", "en": "Writer & Director", "executor": "claude", "cross": "off", "network": false, "mission": "每件大事写一段中英文稿子，像把今天的事讲给朋友听，并把真实画面和来龙去脉图放到对应的句子上。", "duties": ["只用核查过的内容，一句一个意思", "长度守住分配的字数", "真实影像优先，文字卡只放事实、数字和各方说法", "完整版讲清因果，短视频只讲新闻本身"], "forbidden": ["写没有依据的句子", "把判断说成定论，或说成计算机的预测", "统计有多少家媒体报道", "用形容词渲染伤亡"]},
-  {"id": "N6", "name": "发布编辑", "en": "Publishing Editor", "executor": "claude", "cross": "off", "network": false, "mission": "写全片的开头、几件大事的联系和结尾，以及各平台的标题、简介和标签。成片出来后再对照定稿一次。发布本身由程序按你的设置执行。", "duties": ["开头一句话说清今天最重要的事", "用程序算出的网络说明大事之间的联系", "标题说清事实，不夸张", "中英文各自自然"], "forbidden": ["标题党", "编造播放量或评价", "在标题中使用未证实的说法"]},
+  {"id": "N5", "name": "编导", "en": "Writer & Director", "executor": "claude", "cross": "off", "network": false, "mission": "每件大事写一段中英文稿子，语气像在大学毕业典礼上作分享，并把真实画面和来龙去脉图放到对应的句子上。", "duties": ["只用核查过的内容，一句一个意思", "长度守住分配的字数", "每件新闻第一句先说这是第几件，再说具体内容", "真实影像优先，文字卡只放事实、数字和各方说法", "完整版讲清因果，短视频只讲新闻本身"], "forbidden": ["写没有依据的句子", "把判断说成定论，或说成计算机的预测", "统计有多少家媒体报道", "用形容词渲染伤亡"]},
+  {"id": "N6", "name": "发布编辑", "en": "Publishing Editor", "executor": "claude", "cross": "off", "network": false, "mission": "写全片的开头、几件大事的联系和结尾，以及各平台的标题、简介和标签。成片出来后再对照定稿一次。发布本身由程序按你的设置执行。", "duties": ["频道介绍、日期和件数之后，用一句话把听众带进今天的内容", "用程序算出的网络说明大事之间的联系", "标题说清事实，不夸张", "中英文各自自然"], "forbidden": ["标题党", "编造播放量或评价", "在标题中使用未证实的说法"]},
   {"id": "N7", "name": "审片员", "en": "Screening Editor", "executor": "claude", "cross": "off", "review": true, "network": false, "mission": "看程序量出的检查结果，再像观众一样看完成片，找出画面、字幕、口播和内容对不上的地方。", "duties": ["逐个镜头看画面、标题、字幕和来源标注", "检查画面是否和正在说的话相符", "检查字幕换行、遮挡、黑屏和看不清的文字", "写明时间点、哪个视频和怎样改"], "forbidden": ["因为个人喜好要求返工", "修改脚本或视频", "只看文件不看画面"]},
   {"id": "N8", "name": "检索员", "en": "Search Editor", "executor": "claude", "cross": "off", "network": true, "mission": "程序读完六大洲的媒体、你登录的社交媒体、新闻大V、政治人物和各国官方发布后，检查有没有漏掉影响世界的事，并补充检索。", "duties": ["看哪个洲、哪个领域明显偏少", "看各国政府、军队、央行和统计机构的官方发布，挑出重要的", "看各平台新闻大V和政治人物在谈什么，当作线索去找来源", "对照通讯社当天的要闻", "对照社交媒体上在谈、媒体标题里却没有的大事", "找到各国媒体的报道，逐个打开，交给程序核对后加入", "每周为失效的媒体、官方网站和账号查找新地址，交给程序核对后替换"], "forbidden": ["用体育、娱乐和名人新闻凑数", "没有漏也凑数", "按记忆补写新闻"]},
   {"id": "N9", "name": "网络分析员", "en": "Network Analyst", "executor": "claude", "cross": "off", "network": false, "mission": "把聚类和热度走势合在一起看，整理出今天真正的事件；再为每件大事画出来龙去脉图，让观众看见推理的依据。", "duties": ["合并同一件事的候选，挑出内容混杂的候选", "说明热度从哪里来：新进展，还是重复旧消息", "用核查过的往事、事实和证据排出先后和因果", "让反复出现的规律在图上一眼看得出来"], "forbidden": ["加入分析里没有的事实", "把先后画成因果", "把图画得太满，看不清"]},
   {"id": "N10", "name": "素材研究员", "en": "Footage Researcher", "executor": "claude", "cross": "off", "network": false, "mission": "为每件大事想好该找什么真实画面、用什么词去找；第一次找得太少时换一批词。", "duties": ["先想观众该看到什么", "按摄影者给文件起名的方式写短词", "前面写当事人和地点，后面写背景和同类设备"], "forbidden": ["写抽象概念", "写整句标题", "重复已经没有结果的词"]},
-  {"id": "N11", "name": "配音导演", "en": "Voice Director", "executor": "claude", "cross": "off", "network": false, "mission": "把稿子改成像人说话的口语，再处理机器听着可能读错的句子。只用你自己的声音。", "duties": ["中文和英文都从头念到尾", "改掉公文腔、拗口和一口气念不完的句子", "难念的名字和缩写给声音程序写出读法", "守住事实、数字和把握的程度"], "forbidden": ["增减事实", "把“很可能”改成肯定", "改动画面", "换成别人的声音"]},
+  {"id": "N11", "name": "配音导演", "en": "Voice Director", "executor": "claude", "cross": "off", "network": false, "mission": "把稿子改成像在毕业典礼上分享的语气，再处理机器听着可能读错的句子。中文用普通话母语的固定男声，英文用英语母语的固定男声，不能混用。", "duties": ["中文和英文都从头念到尾", "改掉公文腔、拗口和一口气念不完的句子", "难念的名字和缩写给声音程序写出读法", "守住事实、数字和把握的程度"], "forbidden": ["增减事实", "把“很可能”改成肯定", "改动画面", "换成别的声音"]},
   {"id": "N12", "name": "剪辑师", "en": "Film Editor", "executor": "claude", "cross": "off", "network": false, "mission": "决定每个画面从哪一句话开始，让画面和正在说的内容对上。合成由程序完成。", "duties": ["说到谁就出现谁，说到哪里就出现哪里", "来龙去脉图留够时间", "资料画面配讲背景和往事的句子"], "forbidden": ["用以前的灾难画面配今天的事", "平均分配时间了事", "修改台词"]}
  ],
  "rules": [
@@ -47,6 +52,7 @@
   "报道和分析分开。对走势只作判断，用“很可能”“多半”“也有可能”，不写概率，不说“我们预测”，不写成定论。",
   "报道部分语气中立，不站队，不渲染伤亡。评论部分必须有自己的明确观点，但要标明是观点、有证据、写出最有力的反对意见，对事不对人，不替任何国家、政党或公司宣传。不给投资建议，不猜测个人是否犯罪或患病。未成年人和普通受害者不写姓名。",
   "程序算出的数字（报道量、国家数、影响力）只供判断轻重，不写进稿子和标题。",
+  "声音是固定的：中文由普通话母语的男声念，英文由英语母语的男声念，不能混用，也不能换。中文稿要写成中国人平时说的话，不写成英文翻译过来的句子。",
   "只写本步骤要求的文件，不修改其他文件。"
  ],
  "gtrends": ["US", "GB", "DE", "FR", "IN", "JP", "AU", "NZ", "ZA", "NG", "KE", "EG", "BR", "AR", "MX"],

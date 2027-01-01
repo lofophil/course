@@ -5,13 +5,11 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from core import *
 from material import SITE, TURN, probe
-import draw, myvoice, network
+import draw, narrator, network
 
 KINDS, LANGS = ('full', 'short'), ('en', 'zh')
-LEAD, GAP, TAIL, RATE = 0.25, 0.22, 0.4, 24000
-SPEED = dict(full=dict(en=1.0, zh=1.0), short=dict(en=1.08, zh=1.08))
+LEAD, RATE = 0.04, 24000
 EXTRA = 0.1  # a picture changes a moment before its sentence
-PACE = dict(en=1.15, zh=1.05)  # Phil's own voice, read a little faster at the same pitch
 
 
 def ffmpeg(*args, data=None, timeout=1800):
@@ -25,9 +23,10 @@ def seconds(p):
         return f.getnframes() / f.getframerate()
 
 
-def frames(shot):
-    """How long a shot lasts, in whole pictures of 1/25 s."""
-    return int(np.ceil((LEAD + sum(shot['said']) + GAP * (len(shot['said']) - 1) + TAIL) * 25))
+def after(shots, k):
+    """The pause behind a shot, in seconds: a breath inside a story, a little more before the next one. Never a hole."""
+    v = config()['voice']
+    return v['end'] if k == len(shots) - 1 else v['between_stories'] if shots[k]['event'] != shots[k + 1]['event'] else v['between_shots']
 
 
 def spoken(text, lang):
@@ -35,7 +34,7 @@ def spoken(text, lang):
     text = re.sub(r'[“”"«»]', '', text)
     if lang == 'zh':
         text = re.sub(r'(\d)\s*[–—~-]\s*(\d)', r'\1至\2', text).replace('AI', 'A I').replace('·', '，')
-    return text.replace('PL&RS', 'P L and R S')
+    return text.replace('PL&RS', 'P L 和 R S' if lang == 'zh' else 'P L and R S')
 
 
 def heard_as(day, text, lang):
@@ -43,67 +42,49 @@ def heard_as(day, text, lang):
     return spoken((get(day, 'say.json') or {}).get(text, text), lang)
 
 
-def speak(day, note=lambda t: None, stop=lambda: False, only=None):
-    """Dubs the film and writes down how long every shot is. only: some shots, spoken ahead while other events are still being written."""
-    cfg, film, opt, root = config(), only or get(day, 'film.json'), options(), folder(day)
-    jobs, table = [], {}
-    side = myvoice.ready() if opt['my_voice'] or cfg.get('own_voice_only') else {}
-    if cfg.get('own_voice_only') and (gone := [l for l in LANGS if l not in side]):  # Phil: only his own voice, never another one
-        raise ValueError('没有可用的你的录音（' + '、'.join(dict(en='英文', zh='中文')[l] for l in gone) + '），已停下，没有改用其他声音。请检查「我的声音」文件夹和声音克隆程序，再点继续')
-    mine, refs = {}, {l: myvoice.reference(side[l]) for l in side}
-    (root / 'voice').mkdir(exist_ok=True)
-    for lang in LANGS:
-        for kind in KINDS:
-            voice, items = 'mine-' + refs[lang]['key'] if lang in refs else opt['voice_' + lang], []
-            for s in film[kind]:
-                for n, text in enumerate(s[lang]):
-                    said = heard_as(day, text, lang)
-                    p = root / 'voice' / (hashlib.sha1(f'{voice}|{SPEED[kind][lang]}|{said}'.encode()).hexdigest()[:16] + '.wav')
-                    table[kind, lang, s['id'], n] = p
-                    if not p.is_file():
-                        items.append(dict(text=said, path=str(p)))
-            if lang in refs:
-                mine.setdefault(lang, {}).update({x['path']: x for x in items})
-                continue
-            for k in range(0, len(items), 40):
-                jobs.append(dict(lang=lang, voice=voice, voices=str(VOICES), speed=SPEED[kind][lang], items=items[k:k + 40]))
+def passage(day, shot, lang):
+    """A whole shot as one text, so that it is spoken in one go."""
+    rows = [t if re.search(r'[.!?。！？…，；：,;:]$', t) else t + ('。' if lang == 'zh' else '.') for t in (heard_as(day, x, lang).strip() for x in shot[lang])]
+    return ('' if lang == 'zh' else ' ').join(rows)
 
-    def one(nj):
-        n, job = nj
-        p = root / 'voice' / f'job{n}.json'
-        write_json(p, job)
-        r = subprocess.run([str(MEDIA_PY), '-I', '-B', '-X', 'utf8', str(HERE / 'speak.py'), str(p)], capture_output=True, timeout=3000, creationflags=NO_WINDOW)
-        if r.returncode:
-            raise RuntimeError('配音没有完成：' + r.stderr.decode('utf-8', 'replace')[-400:])
-    note('配音')
-    with ThreadPoolExecutor(5) as pool:
-        list(pool.map(one, enumerate(jobs)))
-    for lang, items in mine.items():
-        myvoice.speak(list(items.values()), lang, refs[lang], root / 'voice', note, stop)
-    unsure = listen(day, film, table, refs, note, stop)
+
+def speak(day, note=lambda t: None, stop=lambda: False, only=None):
+    """Dubs the film and writes down when every sentence is said. only: some shots, spoken ahead while other events are still being written."""
+    cfg, film, root = config(), only or get(day, 'film.json'), folder(day)
+    v, most = cfg['video'], cfg['voice']['pause']
+    key = {lang: narrator.reference(lang)['key'] for lang in LANGS}  # both are there before the first word
+    (root / 'voice').mkdir(exist_ok=True)
+    table, marks, unsure = {}, {}, []
+    for lang in LANGS:
+        rows = {}  # {file: sentences}; a passage that is in both films is spoken once
+        for kind in KINDS:
+            for s in film[kind]:
+                text = passage(day, s, lang)
+                p = root / 'voice' / (hashlib.sha1(f'{key[lang]}|{most}|{text}'.encode()).hexdigest()[:16] + '.wav')
+                table[kind, lang, s['id']] = p
+                rows[p] = (text, s[lang])
+        found = said(day, lang, rows, most, note, stop)
+        marks.update(found)
+        unsure += [dict(lang=lang, text=t, heard=m['heard'], alike=m['alike']) for p, ms in found.items() for t, m in zip(rows[p][1], ms) if m['alike'] < 0.8]
     if only:
         return
-    with ThreadPoolExecutor(8) as pool:
-        table = dict(zip(table, pool.map(lambda k: quick(table[k], PACE[k[1]]) if k[1] in refs else table[k], table)))
-    timing, total, v = {}, {}, cfg['video']
+    timing, total = {}, {}
     for kind in KINDS:
         for lang in LANGS:
-            most = v['short_seconds'][1] if kind == 'short' else v['full_minutes'][1] * 60
-            long = sum(frames(dict(said=[seconds(table[kind, lang, s['id'], n]) for n in range(len(s[lang]))])) for s in film[kind]) / 25
-            if most < long <= most * 1.09:  # a little too long: read a little faster instead of writing everything again
-                for s in film[kind]:
-                    for n in range(len(s[lang])):
-                        table[kind, lang, s['id'], n] = quick(table[kind, lang, s['id'], n], min(long / most + 0.02, 1.1))
+            longest = v['short_seconds'][1] if kind == 'short' else v['full_minutes'][1] * 60
+            pace, files = 1, [table[kind, lang, s['id']] for s in film[kind]]
+            long = sum(seconds(f) + LEAD + after(film[kind], k) for k, f in enumerate(files))
+            if longest < long <= longest * 1.09:  # a little too long: read a little faster instead of writing everything again
+                pace = min(round(long / longest + 0.02, 2), 1.1)
             rows, at = [], 0
-            for s in film[kind]:
-                files = [table[kind, lang, s['id'], n] for n in range(len(s[lang]))]
-                row = dict(id=s['id'], event=s['event'], part=s['part'], files=[f.name for f in files], said=[round(seconds(f), 3) for f in files])
-                row['frames'], row['start'] = frames(row), round(at / 25, 2)
-                at += row['frames']
-                rows.append(row)
+            for k, (s, f) in enumerate(zip(film[kind], files)):
+                g = quick(f, pace) if pace > 1 else f
+                n = int(np.ceil((LEAD + seconds(g) + after(film[kind], k)) * 25))
+                rows.append(dict(id=s['id'], event=s['event'], part=s['part'], file=g.name, marks=[[round(LEAD + m['a'] / pace, 3), round(LEAD + m['b'] / pace, 3)] for m in marks[f]], frames=n, start=round(at / 25, 2)))
+                at += n
             timing[f'{kind}-{lang}'] = rows
             total[f'{kind}-{lang}'] = round(at / 25, 1)
-    put(day, 'timing.json', dict(unsure=unsure, shots=timing, seconds=total, voice={l: 'mine' if l in refs else opt['voice_' + l] for l in LANGS}))
+    put(day, 'timing.json', dict(unsure=sorted({(u['lang'], u['text']): u for u in unsure}.values(), key=lambda x: x['alike']), shots=timing, seconds=total, voice={lang: cfg['voice'][lang]['name'] for lang in LANGS}))
     bad = []
     for lang, word in (('en', '英文'), ('zh', '中文')):
         n, (lo, hi) = total[f'short-{lang}'], v['short_seconds']
@@ -125,30 +106,40 @@ def quick(p, pace):
     return out
 
 
-def listen(day, film, table, refs, note, stop):
-    """Every sentence is heard by a machine. One in Phil's voice that does not sound like its text is spoken again, twice at most.
-    What still differs is shown to Phil, because names are often misheard although they are said well."""
-    if not myvoice.listening():
-        return []
-    root, out = folder(day) / 'voice', []
+def said(day, lang, rows, most, note, stop):
+    """Speaks what is not spoken yet, and has a machine listen to all of it. A passage with a sentence that does not sound like its text is
+    spoken again, twice at most, and the best of the three stays. {file: when each sentence is said}"""
+    root = folder(day) / 'voice'
     kept = read_json(root / 'heard.json', {}) or {}
-    for lang in LANGS:
-        plain = {table[k, l, s, n]: next(x for x in film[k] if x['id'] == s)[l][n] for k, l, s, n in table if l == lang}
-        text = {p: spoken(t, lang) for p, t in plain.items()}  # what must be heard; what the voice is given may be spelt otherwise
-        for turn in range(3):
-            new = [str(p) for p in text if p.name not in kept]
-            if new:
-                note(f'检查{"中文" if lang == "zh" else "英文"}配音有没有读错（{len(new)} 句）')
-                kept.update({Path(f).name: t for f, t in myvoice.hear(new, lang, root).items()})
-                write_json(root / 'heard.json', kept)
-            bad = {p: r for p, t in text.items() if (r := myvoice.alike(t, kept[p.name], lang)) < 0.8}
-            if not bad or lang not in refs or turn == 2:
-                break
-            for p in bad:
-                kept.pop(p.name)
-            myvoice.speak([dict(text=heard_as(day, plain[p], lang), path=str(p)) for p in bad], lang, refs[lang], root, note, stop, seed=40 + 20 * turn)
-        out += [dict(lang=lang, text=plain[p], heard=kept[p.name], alike=round(r, 2)) for p, r in bad.items()]
-    return sorted(out, key=lambda x: x['alike'])
+
+    def take(todo, seed):
+        """{file wanted: (new file, its sentences)}"""
+        raw = {p: p.with_name(f'{p.stem}-raw{seed}.wav') for p in todo}
+        narrator.speak([dict(text=rows[p][0], path=str(q)) for p, q in raw.items() if not q.is_file()], lang, root, note, stop, seed)
+        new = {p: p.with_name(f'{p.stem}-new.wav') for p in todo}
+        with ThreadPoolExecutor(8) as pool:
+            list(pool.map(lambda p: narrator.flow(raw[p], new[p], most), todo))
+        heard = {}
+        if narrator.listening():
+            note(f'检查{"中文" if lang == "zh" else "英文"}配音有没有读错（{len(todo)} 段）')
+            heard = narrator.hear([str(x) for x in new.values()], lang, root)
+        out = {p: (new[p], narrator.sentences([spoken(t, lang) for t in rows[p][1]], heard.get(str(new[p])) or {}, lang, narrator.read(new[p]))) for p in todo}
+        for q in raw.values():
+            q.unlink(missing_ok=True)
+        return out
+    worst = lambda p: min(m['alike'] for m in kept[p.name])
+    for seed in (20, 40, 60):
+        todo = [p for p in rows if not p.is_file() or p.name not in kept or len(kept[p.name]) != len(rows[p][1])] if seed == 20 else [p for p in rows if worst(p) < 0.8]
+        if not todo or seed > 20 and not narrator.listening():
+            continue
+        for p, (new, ms) in take(todo, seed).items():
+            if seed == 20 or min(m['alike'] for m in ms) > worst(p):
+                os.replace(new, p)
+                kept[p.name] = ms
+            else:
+                new.unlink()
+        write_json(root / 'heard.json', kept)
+    return {p: kept[p.name] for p in rows}
 
 
 # ---------------------------------------------------------------- pictures
@@ -249,6 +240,10 @@ def piece(day, size, x, n, lang, target, assets, events, metrics):
         return grown(target, size, draw.map_frames(size, events[x['event']]['place'], lang, n / 25))
     if kind == 'chart':
         return grown(target, size, network.frames(size, x['chart'], net_of(day, x, metrics), lang, n / 25))
+    if kind == 'agenda':  # one story after the other appears while the day is introduced
+        m = len(x['lines'])
+        pages = [draw.agenda(size, x, lang, k) for k in range(m + 1)]
+        return grown(target, size, (pages[min(int(t / max(n * 0.75, 1) * m) + 1, m)] for t in range(n)))
     if kind == 'clip' and assets[x['asset']]['kind'] == 'image':
         kind = 'image'
     if kind == 'clip':
@@ -296,7 +291,7 @@ def spans(s, row):
     n, k, starts = row['frames'], len(s['visuals']), s.get('starts')
     if not starts or len(starts) != k:
         return [n // k + (i < n % k) for i in range(k)]
-    at = [0, *(int((LEAD + sum(row['said'][:q - 1]) + GAP * (q - 1) - EXTRA) * 25) for q in starts[1:]), n]
+    at = [0, *(int((row['marks'][q - 1][0] - EXTRA) * 25) for q in starts[1:]), n]
     return [b - a for a, b in zip(at, at[1:])]
 
 
@@ -326,10 +321,9 @@ def shot(day, kind, lang, s, row, work, assets, events, metrics, label):
             texts.append((draw.credit(size, c, old_of(x, assets, lang)), at / 25, (at + m) / 25))
         at += m
     texts.insert(0, (draw.title(size, s['head'][lang], tag, date_of(day), label), 0, n / 25))
-    t = LEAD
-    for text, d in zip(s[lang], row['said']):
-        texts.append((draw.subtitle(size, text), max(t - 0.1, 0), t + d + GAP - 0.1))
-        t += d + GAP
+    begins = [a for a, _ in row['marks']]
+    for text, a, b in zip(s[lang], begins, [*begins[1:], n / 25 + 0.05]):
+        texts.append((draw.subtitle(size, text), max(a - 0.05, 0), b - 0.05))
     args, graph, last = [], f'{"".join(f"[{i}:v]" for i in range(len(parts)))}concat=n={len(parts)}:v=1[v]', 'v'
     for p in parts:
         args += ['-i', p]
@@ -397,14 +391,9 @@ def make(day, note=lambda t: None):
         sound = np.zeros(int(sum(r['frames'] for r in rows) / 25 * RATE) + 1, 'int16')
         lines, at = [], 0
         for r, s in zip(rows, film[k]):
-            t = at / 25 + LEAD
-            for f, d, text in zip(r['files'], r['said'], s[l]):
-                with wave.open(str(root / 'voice' / f)) as w:
-                    a = np.frombuffer(w.readframes(w.getnframes()), '<i2')
-                i = int(t * RATE)
-                sound[i:i + len(a)] = a[:len(sound) - i]
-                lines.append((t, t + d, text))
-                t += d + GAP
+            a, i = (narrator.read(root / 'voice' / r['file']) * 32767).astype('int16'), int((at / 25 + LEAD) * RATE)
+            sound[i:i + len(a)] = a[:len(sound) - i]
+            lines += [(at / 25 + x, at / 25 + y, text) for (x, y), text in zip(r['marks'], s[l])]
             at += r['frames']
         with wave.open(str(work / f'{name}.wav'), 'wb') as w:
             w.setnchannels(1)
@@ -421,6 +410,10 @@ def make(day, note=lambda t: None):
     return '4 个视频已合成：' + '，'.join(f'{k} {(out / (k + ".mp4")).stat().st_size / 1e6:.0f} MB' for k in timing['seconds']) + (f'；{len(set(lost))} 段视频没有下载成功，用它的截图代替' if lost else '')
 
 
+def clock(x):
+    return f'{int(x // 60)}:{int(x % 60):02d}'
+
+
 def check(day, note=lambda t: None):
     """Decodes every film completely, and measures what a viewer would notice."""
     root, cfg, timing, problems, result = folder(day), config()['video'], get(day, 'timing.json'), [], {}
@@ -430,7 +423,7 @@ def check(day, note=lambda t: None):
         info = probe(p)
         v = next(s for s in info['streams'] if s['codec_type'] == 'video')
         long, size = float(info['format']['duration']), (v['width'], v['height'])
-        r = subprocess.run([str(FFMPEG), '-v', 'info', '-nostats', '-threads', '8', '-i', str(p), '-vf', 'scale=320:-2,blackdetect=d=0.6:pix_th=0.04', '-af', 'ebur128,silencedetect=n=-45dB:d=2.5', '-f', 'null', '-'], capture_output=True, timeout=1200, creationflags=NO_WINDOW)
+        r = subprocess.run([str(FFMPEG), '-v', 'info', '-nostats', '-threads', '8', '-i', str(p), '-vf', 'scale=320:-2,blackdetect=d=0.6:pix_th=0.04', '-af', 'ebur128,silencedetect=n=-38dB:d=0.8', '-f', 'null', '-'], capture_output=True, timeout=1200, creationflags=NO_WINDOW)
         log = r.stderr.decode('utf-8', 'replace')
         loud = float((re.findall(r'I:\s+(-?[\d.]+) LUFS', log) or ['-99'])[-1])
         if r.returncode or re.search(r'Error|Invalid data', log):
@@ -445,8 +438,8 @@ def check(day, note=lambda t: None):
             bad.append(f'响度 {loud} LUFS')
         if 'black_start' in log:
             bad.append('有黑屏：' + '、'.join(re.findall(r'black_start:([\d.]+)', log)[:4]) + ' 秒')
-        if 'silence_start' in log:
-            bad.append('有超过 2.5 秒的静音')
+        if holes := [float(x) for x in re.findall(r'silence_start: ([\d.]+)', log) if float(x) < long - 2]:  # Phil: it has to flow like someone talking
+            bad.append('声音有明显的间隔：' + '、'.join(clock(x) for x in holes[:6]))
         sheet = root / f'video/{name}-sheet.jpg'
         n = 24 if name.startswith('full') else 12
         ffmpeg('-i', p, '-vf', f'fps={n}/{long:.2f},scale={"480:-2" if name.startswith("full") else "270:-2"},tile={"4x6" if n == 24 else "6x2"}', '-frames:v', '1', '-q:v', '4', sheet)

@@ -49,7 +49,7 @@ def sources():
 
 def options():
     """What Phil chose in the window."""
-    return {**dict(voice_en='af_heart', voice_zh='zf_001', my_voice=True, off=[], channels=['youtube', 'website', 'tiktok', 'instagram', 'facebook'], profile='', accounts={}, tiktok_privacy='PUBLIC_TO_EVERYONE', repo_sync=True, review_topics=True, omnideck=True, lens='auto', schedule=dict(on=False, start='07:00', publish='19:00', mode='manual')), **(read_json(HOME / 'options.json', {}) or {})}
+    return {**dict(off=[], channels=['youtube', 'website', 'tiktok', 'instagram', 'facebook'], profile='', accounts={}, tiktok_privacy='PUBLIC_TO_EVERYONE', repo_sync=True, review_topics=True, omnideck=True, lens='auto', schedule=dict(on=False, start='07:00', publish='19:00', mode='manual')), **(read_json(HOME / 'options.json', {}) or {})}
 
 
 def save_options(**change):

@@ -20,7 +20,7 @@ import agent_cli as cli
 import collect, analyse, tasks, network
 
 STEPS = [('collect', '检索', 'N8'), ('cluster', '聚类和趋势', 'N9'), ('select', '选大事', 'N1'), ('topics', '审核选题', 'Phil'),
-         ('analyse', '分析和评论', 'N2'), ('verify', '核查分析', 'N3'), ('network', '来龙去脉图', 'N9'), ('material', '找真实素材', 'N10'), ('pick', '挑选画面', 'N4'), ('script', '分段脚本', 'N5'), ('polish', '改成口语', 'N11'), ('proof', '核查脚本', 'N3'), ('frame', '开头、联系和结尾', 'N6'),
+         ('analyse', '分析和评论', 'N2'), ('verify', '核查分析', 'N3'), ('network', '来龙去脉图', 'N9'), ('material', '找真实素材', 'N10'), ('pick', '挑选画面', 'N4'), ('script', '分段脚本', 'N5'), ('polish', '改成演讲分享的语气', 'N11'), ('proof', '核查脚本', 'N3'), ('frame', '开头、联系和结尾', 'N6'),
          ('voice', '配音', 'N11'), ('film', '剪辑合成', 'N12'), ('check', '检查视频', 'N7'), ('posts', '标题和简介定稿', 'N6'), ('screen', '审片', 'N7')]
 LINES = ('analyse', 'verify', 'network', 'material', 'pick', 'script', 'polish', 'proof', 'frame')  # side by side, event by event
 ORDER, TITLE = [x[0] for x in STEPS], {x[0]: x[1] for x in STEPS}
@@ -444,7 +444,7 @@ class Runner:
         def write():
             self.networked(e)
             notes = self.notes('script', k)
-            by = self.piece('script', k, digest(self.read(f'analysis/{k}.json'), self.read(f'networks/{k}.json'), self.read(f'picks/{k}.json'), notes, tasks.place(self.day, e)), lambda: self.drafted(k, name, self.make('script', 'N5', tasks.script(self.day, self.cfg, e, notes), lambda: tasks.script_problems(self.day, self.cfg, e), f'script-{k}', name)), lambda: self.read(f'drafts/{k}.json') is not None and not tasks.script_problems(self.day, self.cfg, e))
+            by = self.piece('script', k, digest(self.read(f'analysis/{k}.json'), self.read(f'networks/{k}.json'), self.read(f'picks/{k}.json'), notes, tasks.place(self.day, e), tasks.style()), lambda: self.drafted(k, name, self.make('script', 'N5', tasks.script(self.day, self.cfg, e, notes), lambda: tasks.script_problems(self.day, self.cfg, e), f'script-{k}', name)), lambda: self.read(f'drafts/{k}.json') is not None and not tasks.script_problems(self.day, self.cfg, e))
             return self.polished(k, name, by, lambda: tasks.script_problems(self.day, self.cfg, e))
         self.reviewed(write, lambda by: self.piece('proof', k, digest(self.read(name), self.read(f'networks/{k}.json')), lambda: self.judge('proof', 'script', k, f'script-{k}', tasks.proof(self.day, self.cfg, e), str(by).split('+'))))
         self.speakable.put(k)
@@ -455,7 +455,7 @@ class Runner:
 
         def write():
             notes = self.notes('frame')
-            by = self.piece('frame', 'all', digest([self.read(f'analysis/{k}.json') for k in self.ids], notes), lambda: self.drafted('frame', 'frame.json', self.make('frame', 'N6', tasks.frame(self.day, self.cfg, notes), lambda: tasks.frame_problems(self.day, self.cfg), 'frame', 'frame.json')), lambda: self.read('drafts/frame.json') is not None and not tasks.frame_problems(self.day, self.cfg))
+            by = self.piece('frame', 'all', digest([self.read(f'analysis/{k}.json') for k in self.ids], notes, tasks.style()), lambda: self.drafted('frame', 'frame.json', self.make('frame', 'N6', tasks.frame(self.day, self.cfg, notes), lambda: tasks.frame_problems(self.day, self.cfg), 'frame', 'frame.json')), lambda: self.read('drafts/frame.json') is not None and not tasks.frame_problems(self.day, self.cfg))
             return self.polished('all', 'frame.json', by, lambda: tasks.frame_problems(self.day, self.cfg))
         self.reviewed(write, lambda by: self.piece('proof', 'all', digest(self.read('frame.json')), lambda: self.judge('proof', 'frame', 'all', 'script-frame', tasks.proof_frame(self.day, self.cfg), str(by).split('+'))))
 
@@ -727,11 +727,11 @@ def spawn(*args):
 
 
 def tidy():
-    """Days that are out are cleared. Raw downloads of days that never went out are removed after some weeks."""
+    """Days that are out are cleared of everything large, every morning. Days that never went out, and trials, after some weeks."""
     import publish
     for d in sorted(DAYS.iterdir()) if DAYS.is_dir() else []:
         try:
-            if DAY.fullmatch(d.name) and (d / 'items.json').is_file() and load(d.name)['status'] == 'PUBLISHED' and not publish.clear(d.name):
+            if DAY.fullmatch(d.name) and ((d / 'items.json').is_file() or (d / 'video').is_dir()) and load(d.name)['status'] == 'PUBLISHED' and not publish.clear(d.name):
                 publish.look(d.name)
                 publish.clear(d.name)
         except Exception:
@@ -739,7 +739,7 @@ def tidy():
     keep = (datetime.now() - timedelta(days=config()['limits']['keep_days'])).strftime('%Y-%m-%d')
     for d in DAYS.iterdir() if DAYS.is_dir() else []:
         if DAY.fullmatch(d.name) and d.name < keep and d.is_dir() and not d.is_symlink():
-            for sub in ('raw', 'work', 'voice'):
+            for sub in ('raw', 'work', 'voice', 'video', 'strips', 'review'):
                 shutil.rmtree(d / sub, ignore_errors=True)
             (d / 'vectors.npy').unlink(missing_ok=True)
 

@@ -1,4 +1,4 @@
-"""Speaks sentences in Phil's own voice with Qwen3-TTS, offline, in voices/clone/env. Only for recordings of the person who runs this program.
+"""Speaks passages in the voice of the narrator with Qwen3-TTS, offline, in voices/clone/env.
 
     python clone.py <job.json> with {model, ref: {path, text, lang}, lang, items: [{text, path}]}"""
 import sys, os, json, wave

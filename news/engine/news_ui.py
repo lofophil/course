@@ -7,7 +7,7 @@ import news, keys, omnideck, agent_cli as cli, official, upkeep, voices
 
 TASK, TASK_OUT = 'AI News', 'AI News Publish'
 FOOTAGE = {'.mp4', '.mov', '.webm', '.mkv', '.jpg', '.jpeg', '.png', '.webp'}
-TRY = dict(zh='各位好，这里是每日世界大事。今天我们先看三件影响世界的新闻，再看它们接下来可能怎样发展。', en='Hello, and welcome to World News, Analysed. Today we begin with three events that matter to the whole world.')
+TRY = dict(zh='大家好，欢迎来到我们的频道。我一直在想一个问题：当一件事发生在很远的地方，它为什么还是和我们有关？今天，我想和你一起找找答案。', en="Hello, and welcome. I keep coming back to one question: when something happens far away, why does it still matter to us? Today, I'd like to look for the answer with you.")
 
 
 def need(ok, why):
@@ -96,7 +96,7 @@ def day(q):
         out['assets'] = [dict({k: a.get(k) for k in ('id', 'kind', 'name', 'author', 'license', 'page', 'taken', 'event', 'fresh', 'mine')}, used=a['id'] in used) for a in get(d, 'assets.json', [])]
     if r['steps']['check']['status'] == 'done':
         out['videos'], out['posts'], out['voice'] = get(d, 'check.json'), get(d, 'film.json')['posts'], get(d, 'timing.json').get('voice')
-        out['unsure'] = get(d, 'timing.json').get('unsure') or []
+        out['unsure'], out['films_gone'] = get(d, 'timing.json').get('unsure') or [], not (folder(d) / 'video/full-zh.mp4').is_file()
         import publish
         out['cannot'], out['channel_names'] = publish.problems(d), publish.NAMES
     out['texts'] = manuscript(d, out['events'], r) if ev else {}
@@ -119,7 +119,9 @@ def manuscript(d, events, r):
         if x.get('full'):
             out[e['id']] = {k: [show(s) for s in x.get(k) or []] for k in ('full', 'short')}
     if frame.get('open') and (r['steps'].get('frame') or {}).get('status') == 'done':
-        out['all'] = dict(full=[show(dict(frame[k], part=k)) for k in ('open', 'links', 'close') if frame.get(k)], short=[])
+        import tasks
+        said = tasks.greeting(d, config(), len(events), 'full')  # the program puts it in front
+        out['all'] = dict(full=[show(dict(frame[k], part=k, **({l: [*said[l], *frame[k][l]] for l in said} if k == 'open' and len(frame[k]['zh']) == 1 else {}))) for k in ('open', 'links', 'close') if frame.get(k)], short=[])
     elif film and 'frame' not in r['steps']:
         out['all'] = dict(full=[show(s) for s in film.get('full', []) if not s.get('event')], short=[])
     return out
@@ -286,21 +288,26 @@ def drop(q):
 
 # ---------------------------------------------------------------- settings
 
+def voice_error():
+    import narrator
+    try:
+        for lang in ('zh', 'en'):
+            narrator.reference(lang)
+    except ValueError as e:
+        return str(e)
+
+
 def setup(q):
-    import myvoice
+    import narrator
     st, cfg, src = settings(), config(), sources()
     count = {c: sum(src['countries'][s['country']]['continent'] == c for s in src['outlets']) for c in CONT}
-    return dict(options=options(), voices=cfg['voices'], mine={l: myvoice.look(l) for l in myvoice.SIDES}, installed=myvoice.installed(), use=myvoice.ready(), box=str(myvoice.BOX), platforms=cfg['platforms'], outlets=count,
+    return dict(options=options(), voice={l: cfg['voice'][l]['name'] for l in ('zh', 'en')}, voice_error=voice_error(), platforms=cfg['platforms'], outlets=count,
                 lenses=__import__('tasks').LENSES, roles=[dict({k: r[k] for k in ('id', 'name', 'en', 'mission', 'executor', 'duties', 'forbidden', 'network')}, pick=st.get('role_provider', {}).get(r['id']) or '', cross=st.get('role_cross', {}).get(r['id']) or '', usual=cross_policy(dict(st, role_cross={}), r, role_choice(st, r)[0] or r['executor']), note=st.get('role_notes', {}).get(r['id']) or '', steps=[[k, t] for k, t, who in news.STEPS if who == r['id']]) for r in cfg['roles']], models=cli.model_options(),
-                wider=wider(), upkeep=dict(upkeep.summary(), busy=upkeep.busy()), bound={k: keys.bound(k) for k in ('youtube', 'social', 'github', 'research')}, sync=read_json(HOME / 'sync.json'), auto=auto(), tests={l: (DAYS / f'voice-test-{l}.wav').is_file() for l in myvoice.SIDES}, publishing=cfg['publishing'])
+                wider=wider(), upkeep=dict(upkeep.summary(), busy=upkeep.busy()), bound={k: keys.bound(k) for k in ('youtube', 'social', 'github', 'research')}, sync=read_json(HOME / 'sync.json'), auto=auto(), tests={l: (DAYS / f'voice-test-{l}.wav').is_file() for l in narrator.SIDES}, publishing=cfg['publishing'])
 
 
 def save(q):
-    cfg, change = config(), {}
-    if q.get('voice_en') in {v['id'] for v in cfg['voices']['en']}:
-        change['voice_en'] = q['voice_en']
-    if q.get('voice_zh') in {v['id'] for v in cfg['voices']['zh']}:
-        change['voice_zh'] = q['voice_zh']
+    change = {}
     if q.get('lens') in ('auto', *__import__('tasks').LENSES):
         change['lens'] = q['lens']
     for k in ('repo_sync', 'review_topics', 'omnideck'):
@@ -341,19 +348,10 @@ def role(q):
     return dict(message=f'{rid} 已保存')
 
 
-def script(q):
-    """What Phil says in a recording, kept as a text file beside it."""
-    import myvoice
-    p = next((p for p in myvoice.files(q['side']) if p.name == q['name']), None)
-    need(p, '没有这段录音')
-    p.with_suffix('.txt').write_text(str(q.get('text') or '').strip()[:5000], encoding='utf-8')
-    return dict(message='文字稿已保存')
-
-
 def sample(q):
-    import myvoice
+    import narrator
     need(q['lang'] in TRY, '语言无效')
-    myvoice.sample(q['lang'], TRY[q['lang']])
+    narrator.audition(q['lang'], TRY[q['lang']])
     return dict(message='试听已生成')
 
 
@@ -417,19 +415,18 @@ def sources_(q):
 
 
 def show(q):
-    import myvoice
     what = q['what']
     if what == 'url':
         need(re.match(r'https://[^\s"<>]+$', str(q.get('url'))), '链接无效')
         os.startfile(q['url'])
     else:
-        p = {'voice': myvoice.BOX, 'day': DAYS / 'x', 'plan': HERE.parent / '设计方案.md'}[what] if what != 'day' else folder(q['day'])
+        p = {'day': DAYS / 'x', 'plan': HERE.parent / '设计方案.md'}[what] if what != 'day' else folder(q['day'])
         need(p.exists(), '还没有这个文件夹')
         os.startfile(p)
     return {}
 
 
-CALLS = dict(state=state, day=day, start=start, tryOut=try_out, pause=pause, redo=redo, approve=approve, retry=retry, look=look, footage=footage, drop=drop, setup=setup, save=save, accounts=accounts, role=role, script=script, sample=sample, schedule=schedule, topics=topics, again=again, recall=recall, readNow=read_now, rolesDefault=roles_default, sync=sync, sources=sources_, show=show)
+CALLS = dict(state=state, day=day, start=start, tryOut=try_out, pause=pause, redo=redo, approve=approve, retry=retry, look=look, footage=footage, drop=drop, setup=setup, save=save, accounts=accounts, role=role, sample=sample, schedule=schedule, topics=topics, again=again, recall=recall, readNow=read_now, rolesDefault=roles_default, sync=sync, sources=sources_, show=show)
 
 
 def answer(q):
