@@ -521,6 +521,89 @@ class Making(unittest.TestCase):
         text = official.digest([dict(id='a', title='T', body='B', country='INT', kind='defence', time='1')], {})
         self.assertIn('- a [International · B] T', text)
 
+    def test_sources_renew_themselves(self):
+        import upkeep, voices, official
+        for p in (upkeep.HEALTH, upkeep.UPDATE):
+            p.unlink(missing_ok=True)
+        o, b = core.sources()['outlets'][0], next(b for b in official.bodies() if b.get('wikidata') and b.get('page'))
+        p = next(p for p in voices.people() if p.get('bluesky') and p.get('wikidata') and p.get('role') and not p.get('youtube'))
+        days = [f'2027-02-{n:02}' for n in range(1, 29)]
+        seen = lambda d, ok, n=1: upkeep.record(d, [dict(key=o['key'], ok=ok, why='HTTPError', newest=None)] + [dict(key=f'm:{i}', ok=True, why='') for i in range(n * 3)], [], [dict(key=f'{p["key"]}:bluesky', ok=ok, why='HTTPError'), dict(key='p:z:youtube', ok=True, why='')], [])
+        seen(days[0], False), seen(days[0], False), seen(days[1], False, 0)   # the same day counts once; a day without any connection does not count
+        self.assertEqual(core.read_json(upkeep.HEALTH)[o['key']]['bad'], 1)
+        seen(days[1], False), seen(days[2], False)
+        upkeep.record(days[3], [dict(key='m:old', ok=True, why='', newest='2026-12-01')], [], [], [])
+        self.assertIn('没有新内容', core.read_json(upkeep.HEALTH)['m:old']['why'])
+        t, home = datetime.now(timezone.utc), o['home']
+        feed = ('<rss><channel>' + ''.join(f'<item><title>Story {n}</title><link>{home}/{n}</link><pubDate>{(t - timedelta(hours=n)).strftime("%a, %d %b %Y %H:%M:%S GMT")}</pubDate></item>' for n in range(6)) + '</channel></rss>').encode()
+        new, web = home.rstrip('/') + '/new-feed.xml', {}
+        web = {new: (new, feed), home: (home, f'<html><link rel="alternate" type="application/rss+xml" href="/new-feed.xml"></html>'.encode())}
+
+        def look(url, timeout=12):
+            if url not in web:
+                raise ValueError(url)
+            return web[url]
+        person = lambda **c: dict(labels=dict(en=dict(value=p['name'])), descriptions={}, claims={k: [dict(rank='normal', mainsnak=dict(datavalue=dict(value=v)))] for k, v in c.items()})
+        facts = {p['wikidata']: person(P12361='new.name'), 'Q1': person(P31=dict(id='Q5'), P2002='newleader')}
+        facts['Q1']['labels']['en']['value'] = 'New Leader'
+        answers = dict(off=p['wikidata'])
+        land = dict(P6=dict(id=p['wikidata']))
+        with mock.patch.object(upkeep, 'look', look), mock.patch.object(upkeep, 'wikidata', lambda ids, props='': {i: facts.get(i) or (person(**land) if i == 'Q900' else {}) for i in ids}), \
+                mock.patch.object(upkeep, 'sparql', lambda q: [dict(n='Q900', iso=p['country'])] if 'P297 ?iso}' in q and 'P39' not in q else []), mock.patch.object(upkeep, 'alive', lambda k, h: (h == 'new.name', p['name'])):
+            out = upkeep.run(days[3], ai=False)
+            self.assertEqual(out['faults'], [])
+            self.assertEqual(next(x for x in core.sources()['outlets'] if x['key'] == o['key'])['feed'], new)   # the new address is in use, under the old key
+            who = lambda: next(x for x in voices.people() if x['key'] == p['key'])
+            self.assertEqual(who()['bluesky'], 'new.name')
+            land['P6'] = dict(id='Q1')   # a new head of government: believed at the second look
+            upkeep.run(days[4], ai=False)
+            self.assertNotIn('New Leader', [x['name'] for x in voices.people()])
+            upkeep.run(days[7], ai=False)
+            self.assertEqual(next((x['role'], x['x']) for x in voices.people() if x['name'] == 'New Leader'), ('政府首脑', 'newleader'))
+            self.assertNotIn('政府首脑', who().get('role') or '')
+            web.clear()   # now the medium is gone for good: after three weeks it rests, and comes back by itself
+            for d in days[5:]:
+                seen(d, False)
+            upkeep.run(days[27], ai=False)
+            self.assertNotIn(o['key'], [x['key'] for x in core.sources()['outlets']])
+            web[new] = (new, feed)
+            upkeep.run('2027-03-10', ai=False)
+            self.assertIn(o['key'], [x['key'] for x in core.sources()['outlets']])
+            web[home] = ('https://parked.example/', b'buy this domain')   # an expired domain is never followed
+            self.assertEqual(upkeep.addresses([home], {upkeep.site(home)}, 30, False), (None, 'https://parked.example/'))
+            a = lambda base, n: ''.join(f'<a href="{base}/{i}">A long headline about the event number {i} of today</a>' for i in range(n))
+            gov = 'https://gov.example/'
+            front = f'<a href="/press-release/prices-rose-by-five-percent-in-may-9252">Press release</a><a href="/news/contact">News contact</a><a href="/newsroom">Newsroom</a>{a("/top", 9)}'.encode()
+            web.update({gov: (gov, front), gov + 'newsroom': (gov + 'newsroom', (a('/top', 9) + a('/item', 7)).encode()), gov + 'press-release/prices-rose-by-five-percent-in-may-9252': (gov + 'press-release/x', a('/else', 20).encode())})
+            self.assertEqual(upkeep.newsroom(gov, front), gov + 'newsroom')   # the list, not one article
+            k = b['key']
+            web[b['page']] = (b['page'], a(b['page'].rstrip('/'), 9).encode())   # the old page answers again: it stays
+            u, h = upkeep.updates(), {k: dict(bad=3, why='ConnectionError')}
+            self.assertEqual(upkeep.mend(u, h, days[9], lambda t: None), [])
+            self.assertEqual((k in u['change'], h[k]['bad']), (False, 0))
+            row = [dict(key=o['key'], kind='media', name='Daily Star', country='XX', home=home, why='')]
+            u, h = upkeep.updates(), {o['key']: dict(bad=5)}
+            web.update({'https://star.example/rss': ('https://star.example/rss', feed), 'https://proof.example/': ('https://proof.example/', b'The Daily Star is now at star.example'), 'https://liar.example/': ('https://liar.example/', b'nothing')})
+            for evidence, want in (('https://liar.example/', None), ('https://star.example/rss', None), ('https://proof.example/', 'https://star.example/rss')):
+                u['change'].pop(o['key'], None)
+                upkeep.accept(u, h, days[9], row, dict(found=[dict(key=o['key'], what='feed', value='https://star.example/rss', evidence=evidence)], closed=[]))
+                self.assertEqual((u['change'].get(o['key']) or {}).get('feed'), want)
+        self.assertTrue(upkeep.summary()['history'])
+        import agent_cli   # no quota left: the day that waits for its publishing hour stays as it is
+        day = news.create('2027-02-11')
+        with core.edit(day) as r:
+            r['status'] = 'APPROVED'
+
+        def empty(*a, **k):
+            raise agent_cli.ServiceError('claude', 'network', 'no connection')
+        lost = [dict(key=o['key'], kind='media', name='Daily Star', country='XX', home=home, why='')]
+        with mock.patch.object(upkeep, 'mend', lambda *a: lost), mock.patch.object(upkeep, 'persons', lambda *a: []), mock.patch.object(agent_cli, 'invoke', empty), mock.patch.object(news.Runner, 'platform', lambda *a, **k: ('claude', None)):
+            self.assertEqual(upkeep.run(day)['faults'], ['检索员：RuntimeError'])
+        self.assertEqual((core.load(day)['status'], upkeep.updates().get('asked')), ('APPROVED', None))
+        shutil.rmtree(core.folder(day))
+        for f in (upkeep.HEALTH, upkeep.UPDATE):
+            f.unlink(missing_ok=True)
+
     def test_authors_in_every_script(self):
         import draw
         for name in ('درفش کاویانی', 'नरेन्द्र मोदी', '김철수'):

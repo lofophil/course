@@ -764,12 +764,17 @@ if __name__ == '__main__':
         if options()['repo_sync']:
             publish.sync_repo()  # the programs go to GitHub every day, also when nothing is published
         print(publish.decide(day))
+        import upkeep  # last, so that the films never wait for it
+        print(upkeep.run(day))
     elif cmd == 'due':
         import publish
         print(publish.due())
     elif cmd == 'publish':
         import publish
         print(publish.finish(day))
+    elif cmd == 'sources':
+        import upkeep
+        print(upkeep.run(max(d.name for d in DAYS.iterdir() if (d / 'day.json').is_file())))
     elif cmd == 'sync':
         import publish
         print(json.dumps(publish.sync_repo(), ensure_ascii=False))

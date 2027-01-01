@@ -64,6 +64,18 @@ def parse(data):
     return out
 
 
+def patient(one, todo, threads, stop=None):
+    """[(source, rows, why)]. So many connections at once make some fail that are in order: those are asked again, slowly, before anybody is called broken."""
+    with ThreadPoolExecutor(threads) as pool:
+        answers = list(pool.map(one, todo))
+    lame = [n for n, a in enumerate(answers) if a[2] in ('ConnectionError', 'ConnectTimeout', 'ReadTimeout', 'ChunkedEncodingError', 'SSLError')]
+    if lame and (stop is None or time.monotonic() < stop):
+        with ThreadPoolExecutor(10) as pool:
+            for n, a in zip(lame, pool.map(lambda n: one(todo[n]), lame)):
+                answers[n] = a if a[2] != '时间不够' else answers[n]
+    return answers
+
+
 def media(start, end, off=()):
     src, report = sources(), []
 
@@ -75,19 +87,19 @@ def media(start, end, off=()):
         return o, rows, ''
     items, seen = [], set()
     todo = [o for o in src['outlets'] if f'{o["country"]}/{o["name"]}' not in off]
-    with ThreadPoolExecutor(48) as pool:
-        for o, rows, why in pool.map(one, todo):
-            kept = 0
-            for title, text, link, when in rows or []:
-                if not when or not start <= when <= end or not link.startswith('http'):
-                    continue
-                key = hashlib.sha1(f'{o["name"]}|{title}'.encode()).hexdigest()[:12]
-                if key in seen:
-                    continue
-                seen.add(key)
-                kept += 1
-                items.append(dict(id=key, title=title, text=text, url=link, time=when.isoformat(), outlet=o['name'], country=o['country'], continent=src['countries'][o['country']]['continent'], lang=o['lang'], kind=o['kind'], world=o['world']))
-            report.append(dict(outlet=o['name'], country=o['country'], continent=src['countries'][o['country']]['continent'], ok=bool(rows), items=kept, why=why or ('' if rows else '没有条目')))
+    for o, rows, why in patient(one, todo, 48):
+        kept = 0
+        for title, text, link, when in rows or []:
+            if not when or not start <= when <= end or not link.startswith('http'):
+                continue
+            key = hashlib.sha1(f'{o["name"]}|{title}'.encode()).hexdigest()[:12]
+            if key in seen:
+                continue
+            seen.add(key)
+            kept += 1
+            items.append(dict(id=key, title=title, text=text, url=link, time=when.isoformat(), outlet=o['name'], country=o['country'], continent=src['countries'][o['country']]['continent'], lang=o['lang'], kind=o['kind'], world=o['world']))
+        newest = max((w for *_, w in rows or [] if w), default=None)
+        report.append(dict(key=o.get('key'), newest=newest and min(newest, end).date().isoformat(), outlet=o['name'], country=o['country'], continent=src['countries'][o['country']]['continent'], ok=bool(rows), items=kept, why=why or ('' if rows else '没有条目')))
     return items, report
 
 
@@ -157,8 +169,9 @@ JUNK = re.compile(r'^(log ?in|sign ?up|home|explore|settings|follow(ing)?|repl(y
 
 def read_pages(day):
     """The words of the pages that Phil had read in the window with his own sign-ins: one text per platform and question."""
-    import voices
+    import upkeep, voices
     posts, report = [], []
+    whose = {f'{s}:{p[s]}'.lower(): f"{p['key']}:{s}" for p in voices.people() for s in voices.PROFILE if p.get(s)}
     names = {p['site']: p['name'] for p in config()['platforms']}
     for f in sorted((folder(day) / 'social').glob('*.json')):
         d = read_json(f, {}) or {}
@@ -166,10 +179,11 @@ def read_pages(day):
         lines = [l for l in lines if not JUNK.match(l)][:150]
         who = dict(voice=d['what'].split('：')[1], who='politician' if d['what'].startswith('政要') else 'voice') if re.match('大V：|政要：', str(d.get('what'))) else {}
         if who:  # the page of one person: only their own words of the last two days
+            account = f"{d.get('site')}:" + str(d.get('url')).rstrip('/').split('/')[-1].lstrip('@').lower()
             own, seen = voices.said(d, moment(d.get('time')) or datetime.now(timezone.utc))
             posts += [dict(platform=names.get(d.get('site'), d.get('site')), text=t, heat=0, url=d.get('url'), time=at.isoformat(), **who) for t, at in own]
-            report.append(dict(platform=names.get(d.get('site'), d.get('site')), items=len(own), ok=bool(seen), why='' if seen else '没有读到本人的帖子', signed=True, what=d.get('what'),
-                               **(dict(account=f"{d.get('site')}:{handle}", read=day, last=seen and seen.date().isoformat()) if (handle := str(d.get('url')).rstrip('/').split('/')[-1].lstrip('@').lower()) in str(d.get('text')).lower() else {})))
+            report.append(dict(platform=names.get(d.get('site'), d.get('site')), items=len(own), ok=bool(seen), why='' if seen else '没有读到本人的帖子', signed=True, what=d.get('what'), key=whose.get(account), gone=not seen and bool(upkeep.GONE.search(str(d.get('text')))),
+                               **(dict(account=account, read=day, last=seen and seen.date().isoformat()) if account.split(':', 1)[1] in str(d.get('text')).lower() else {})))
             continue
         posts += [dict(platform=names.get(d.get('site'), d.get('site')), text=l[:400], heat=0, url=d.get('url')) for l in lines]
         gate = 'captcha' in str(d.get('url')).lower()  # only Phil answers such a question
@@ -219,7 +233,7 @@ def again(day, found):
 
 
 def run(day, note=lambda t: None):
-    import official, voices
+    import official, upkeep, voices
     cfg, end = config(), datetime.now(timezone.utc)
     start = end - timedelta(hours=cfg['window_hours'])
     note('同时读取六大洲的新闻媒体、社交媒体、新闻大V和主要政治人物')
@@ -241,6 +255,7 @@ def run(day, note=lambda t: None):
     mine, pages = read_pages(day)
     voices.remember(pages)
     places = places + pages
+    upkeep.record(day, feeds, bodies, people, pages)  # what answered today; the repair comes after the films
     if len(items) < 200:
         raise ValueError(f'只读到 {len(items)} 条新闻，请检查网络后重试')
     put(day, 'items.json', items)

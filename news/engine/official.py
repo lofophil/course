@@ -8,7 +8,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import timedelta
 from urllib.parse import urljoin, urlparse
 from lxml import html as page_of
-from collect import fetch, parse, plain, AGENT
+from collect import fetch, parse, plain, AGENT, patient
 from core import *
 
 KINDS = dict(world='国际组织', government='政府和首脑', defence='国防和军队', foreign='外交', finance='财政和经济', bank='中央银行', statistics='统计', interior='内政', health='卫生', society='社会')
@@ -18,7 +18,7 @@ MANY = 30     # so many new links at once: the page was rebuilt
 
 
 def bodies():
-    return (read_json(HERE.parent / 'config/official.json', {}) or {}).get('bodies', [])
+    return renewed('official', (read_json(HERE.parent / 'config/official.json', {}) or {}).get('bodies', []))
 
 
 def site_of(host):
@@ -63,27 +63,27 @@ def read(start, end, limit=240):
         except Exception as e:
             return b, None, type(e).__name__
     out, report, had = [], [], set()
-    with ThreadPoolExecutor(32) as pool:
-        for b, rows, why in pool.map(one, todo):
-            new = []
-            if rows and b.get('feed'):
-                new = [(t, s, u, w.isoformat()) for t, s, u, w in rows if w and since <= w <= end + timedelta(minutes=30) and not DULL.search(t)]
-            elif rows:
-                old, first = seen.get(b['page']) or {}, b['page'] not in seen
-                keys = {hashlib.sha1(u.encode()).hexdigest()[:10]: (t, u) for t, u in rows}
-                fresh = [k for k in keys if k not in old]
-                quiet = first or len(fresh) > MANY
-                old = {**old, **{k: '' if quiet else end.isoformat() for k in fresh}}
-                seen[b['page']] = dict(list(old.items())[-900:])
-                new = [(keys[k][0], '', keys[k][1], old[k]) for k in keys if old[k] and utc(old[k]) >= end - timedelta(hours=24)]
-            kept = 0
-            for title, text, url, when in new[:15]:
-                key = hashlib.sha1(url.encode()).hexdigest()[:12]
-                if key not in had:
-                    had.add(key)
-                    kept += 1
-                    out.append(dict(id=key, title=title, text=text[:300], url=url, time=when, body=b['name'], country=b['country'], continent=countries[b['country']]['continent'] if b['country'] in countries else '', kind=b['kind'], dated=bool(b.get('feed'))))
-            report.append(dict(body=b['name'], country=b['country'], kind=b['kind'], ok=bool(rows), items=kept, why=why or ('' if rows else '没有内容')))
+    for b, rows, why in patient(one, todo, 32, stop):
+        new = []
+        if rows and b.get('feed'):
+            new = [(t, s, u, w.isoformat()) for t, s, u, w in rows if w and since <= w <= end + timedelta(minutes=30) and not DULL.search(t)]
+        elif rows:
+            old, first = seen.get(b['page']) or {}, b['page'] not in seen
+            keys = {hashlib.sha1(u.encode()).hexdigest()[:10]: (t, u) for t, u in rows}
+            fresh = [k for k in keys if k not in old]
+            quiet = first or len(fresh) > MANY
+            old = {**old, **{k: '' if quiet else end.isoformat() for k in fresh}}
+            seen[b['page']] = dict(list(old.items())[-900:])
+            new = [(keys[k][0], '', keys[k][1], old[k]) for k in keys if old[k] and utc(old[k]) >= end - timedelta(hours=24)]
+        kept = 0
+        for title, text, url, when in new[:15]:
+            key = hashlib.sha1(url.encode()).hexdigest()[:12]
+            if key not in had:
+                had.add(key)
+                kept += 1
+                out.append(dict(id=key, title=title, text=text[:300], url=url, time=when, body=b['name'], country=b['country'], continent=countries[b['country']]['continent'] if b['country'] in countries else '', kind=b['kind'], dated=bool(b.get('feed'))))
+        newest = max((w for *_, w in rows or [] if w), default=None) if b.get('feed') else max((utc(w) for w in (seen.get(b['page']) or {}).values() if w), default=None)
+        report.append(dict(key=b.get('key'), newest=newest and min(newest, end).date().isoformat(), body=b['name'], country=b['country'], kind=b['kind'], ok=bool(rows), items=kept, why=why or ('' if rows else '没有内容')))
     write_json(memo, seen)
     return out, report
 

@@ -15,7 +15,7 @@ PROFILE = dict(x='https://x.com/{}', truthsocial='https://truthsocial.com/@{}') 
 
 
 def people():
-    return (read_json(HERE.parent / 'config/voices.json', {}) or {}).get('people', [])
+    return renewed('people', (read_json(HERE.parent / 'config/voices.json', {}) or {}).get('people', []))
 
 
 def youtube(h):
@@ -57,7 +57,8 @@ def public(end):
             new = [(plain(t, 400), u, w) for t, u, w in rows if w and end - timedelta(hours=HOURS) <= w <= end + timedelta(minutes=30)]
             new = [x for x in new if len(x[0]) >= 15][:10]
             posts += [dict(platform=PUBLIC[k][0], text=t, url=u, heat=0, voice=p['name'], who=p['group'], country=p['country'], time=w.isoformat()) for t, u, w in new]
-            report.append(dict(name=p['name'], platform=PUBLIC[k][0], ok=bool(rows), items=len(new), why=why))
+            newest = max((w for *_, w in rows if w), default=None)
+            report.append(dict(key=f"{p.get('key')}:{k}", newest=newest and min(newest, end).date().isoformat(), name=p['name'], platform=PUBLIC[k][0], ok=bool(rows), items=len(new), why=why))
     return posts, report
 
 

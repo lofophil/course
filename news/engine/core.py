@@ -21,8 +21,29 @@ def config():
     return json.loads((HERE.parent / 'config/news.json').read_text(encoding='utf-8'))
 
 
+def key_of(kind, x):
+    """The name under which a source keeps its record, whatever its address becomes: always made from the entry in config/."""
+    return {'media': 'm:', 'official': 'o:', 'people': 'p:'}[kind] + str(x.get('wikidata') or x['name'] if kind == 'people' else x.get('feed') or x['page'])
+
+
+def renewed(kind, rows):
+    """The list with what upkeep.py found out since: new addresses and accounts, new people, without what rests."""
+    u, out, had = read_json(HOME / 'sources-update.json', {}) or {}, [], set()
+    for x in rows + (u.get('added') or [] if kind == 'people' else []):
+        k = key_of(kind, x)
+        change = (u.get('change') or {}).get(k, {})
+        y = {a: b for a, b in {**x, **change, 'key': k}.items() if b is not None}
+        where = kind != 'people' and (y.get('feed') or y.get('page'))
+        if k in (u.get('rest') or {}) or change and where and where in had:
+            continue   # rests, or two entries have come to the same new address
+        had.add(where)
+        out.append(y)
+    return out
+
+
 def sources():
-    return json.loads((HERE.parent / 'config/sources.json').read_text(encoding='utf-8'))
+    d = json.loads((HERE.parent / 'config/sources.json').read_text(encoding='utf-8'))
+    return dict(d, outlets=renewed('media', d['outlets']))
 
 
 def options():

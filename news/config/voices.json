@@ -1,6 +1,11 @@
 {
  "note": "各平台上有影响力的记者、评论员和分析者（group voice），以及各国和国际组织的主要政治人物（group politician）。账号和职务取自 Wikidata。大V的话是线索和观点，政治人物的话是当事一方的说法，都不能单独作为事实来源。职务会变，使用前要核对。",
  "checked": "2027-01-01",
+ "without": {
+  "Q10853588": [
+   "x"
+  ]
+ },
  "people": [
   {
    "name": "Rachel Maddow",

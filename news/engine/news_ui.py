@@ -3,7 +3,7 @@ import sys, shutil, subprocess, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from core import *
-import news, keys, omnideck, agent_cli as cli, official, voices
+import news, keys, omnideck, agent_cli as cli, official, upkeep, voices
 
 TASK, TASK_OUT = 'AI News', 'AI News Publish'
 FOOTAGE = {'.mp4', '.mov', '.webm', '.mkv', '.jpg', '.jpeg', '.png', '.webp'}
@@ -285,7 +285,7 @@ def setup(q):
     count = {c: sum(src['countries'][s['country']]['continent'] == c for s in src['outlets']) for c in CONT}
     return dict(options=options(), voices=cfg['voices'], mine={l: myvoice.look(l) for l in myvoice.SIDES}, installed=myvoice.installed(), use=myvoice.ready(), box=str(myvoice.BOX), platforms=cfg['platforms'], outlets=count,
                 lenses=__import__('tasks').LENSES, roles=[dict({k: r[k] for k in ('id', 'name', 'en', 'mission', 'executor', 'duties', 'forbidden', 'network')}, pick=st.get('role_provider', {}).get(r['id']) or '', cross=st.get('role_cross', {}).get(r['id']) or '', usual=cross_policy(dict(st, role_cross={}), r, role_choice(st, r)[0] or r['executor']), note=st.get('role_notes', {}).get(r['id']) or '', steps=[[k, t] for k, t, who in news.STEPS if who == r['id']]) for r in cfg['roles']], models=cli.model_options(),
-                wider=wider(), bound={k: keys.bound(k) for k in ('youtube', 'social', 'github', 'research')}, sync=read_json(HOME / 'sync.json'), auto=auto(), tests={l: (DAYS / f'voice-test-{l}.wav').is_file() for l in myvoice.SIDES}, publishing=cfg['publishing'])
+                wider=wider(), upkeep=dict(upkeep.summary(), busy=upkeep.busy()), bound={k: keys.bound(k) for k in ('youtube', 'social', 'github', 'research')}, sync=read_json(HOME / 'sync.json'), auto=auto(), tests={l: (DAYS / f'voice-test-{l}.wav').is_file() for l in myvoice.SIDES}, publishing=cfg['publishing'])
 
 
 def save(q):
@@ -402,6 +402,13 @@ def sync(q):
     return dict(message=f'已同步，更新了 {r["changed"]} 个文件' if r['changed'] else '已是最新')
 
 
+def sources_(q):
+    need(not upkeep.busy(), '正在检查')
+    need(any((d / 'collect.json').is_file() for d in DAYS.iterdir()) if DAYS.is_dir() else False, '还没有检索过，做完第一天的新闻后再检查')
+    news.spawn('sources')
+    return dict(message='已开始检查，关闭窗口也会继续')
+
+
 def show(q):
     import myvoice
     what = q['what']
@@ -415,7 +422,7 @@ def show(q):
     return {}
 
 
-CALLS = dict(state=state, day=day, start=start, pause=pause, redo=redo, approve=approve, retry=retry, look=look, footage=footage, drop=drop, setup=setup, save=save, accounts=accounts, role=role, script=script, sample=sample, schedule=schedule, topics=topics, again=again, recall=recall, readNow=read_now, rolesDefault=roles_default, sync=sync, show=show)
+CALLS = dict(state=state, day=day, start=start, pause=pause, redo=redo, approve=approve, retry=retry, look=look, footage=footage, drop=drop, setup=setup, save=save, accounts=accounts, role=role, script=script, sample=sample, schedule=schedule, topics=topics, again=again, recall=recall, readNow=read_now, rolesDefault=roles_default, sync=sync, sources=sources_, show=show)
 
 
 def answer(q):
