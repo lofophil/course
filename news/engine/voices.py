@@ -15,7 +15,11 @@ PROFILE = dict(x='https://x.com/{}', truthsocial='https://truthsocial.com/@{}') 
 
 
 def people():
-    return renewed('people', (read_json(HERE.parent / 'config/voices.json', {}) or {}).get('people', []))
+    """Journalists and politicians of config/voices.json, and who leads the largest companies (firms.py)."""
+    import firms
+    rows = renewed('people', (read_json(HERE.parent / 'config/voices.json', {}) or {}).get('people', []))
+    had = {(s, str(p[s]).lower()) for p in rows for s in firms.ACCOUNTS if p.get(s)}
+    return rows + [p for p in firms.people() if not any((s, str(p.get(s)).lower()) in had for s in firms.ACCOUNTS)]
 
 
 def youtube(h):
@@ -81,14 +85,22 @@ def turn(day, site, group, many):
     """Whose pages are opened on a platform on this day: everybody gets a turn, and every day brings different parts of the world."""
     still = quiet(day)
     rows = [p for p in people() if p.get(site) and p['group'] == group and f'{site}:{p[site]}'.lower() not in still]
-    if not rows or not many:
-        return []
-    n = date.fromisoformat(date_of(day)).toordinal() * many % len(rows)
-    return [(rows + rows)[n + i] for i in range(min(many, len(rows)))]
+    def some(rows, many):
+        n = date.fromisoformat(date_of(day)).toordinal() * many % max(len(rows), 1)
+        return [(rows + rows)[n + i] for i in range(min(many, len(rows)))]
+    if group != 'business':
+        return some(rows, many)
+    chiefs = some([p for p in rows if p['name'] != p['company']], many // 2)   # half of them the people themselves, who say more than an advertising account
+    return chiefs + some([p for p in rows if p['name'] == p['company']], many - len(chiefs))
+
+
+def firm(name):
+    import firms
+    return firms.short(name).lower()
 
 
 def label(p):
-    return ('政要：' if p['group'] == 'politician' else '大V：') + p['name']
+    return dict(politician='政要：', business='企业：').get(p['group'], '大V：') + p['name']
 
 
 def pages(day, site, events=()):
@@ -99,11 +111,13 @@ def pages(day, site, events=()):
     if events:
         lands = list(dict.fromkeys(c for e in events for c in e['place']['countries']))
         still = quiet(day)
-        rows = sorted((p for p in people() if p.get(site) and p['country'] in lands and f'{site}:{p[site]}'.lower() not in still), key=lambda p: (p['group'] != 'politician', not p.get('role')))
+        told = ' '.join(str(t) for e in events for t in (*(e.get('title') or {}).values(), *(e.get('search') or {}).values())).lower()
+        named = [p for p in people() if p.get(site) and p['group'] == 'business' and re.search(r'\b' + re.escape(firm(p['company'])) + r'\b', told)][:2]   # the companies that the events are about
+        rows = sorted((p for p in people() if p.get(site) and p['group'] != 'business' and p['country'] in lands and f'{site}:{p[site]}'.lower() not in still), key=lambda p: (p['group'] != 'politician', not p.get('role')))
         rows, mark = [[p for p in rows if p['country'] == c] for c in lands], 'p'   # one of every country, then a second one
-        rows = [r[n] for n in range(3) for r in rows if len(r) > n][:plan.get('events', 0)]
+        rows = (named + [r[n] for n in range(3) for r in rows if len(r) > n])[:plan.get('events', 0)]
     else:
-        rows, mark = [p for g in ('politician', 'voice') for p in turn(day, site, g, plan.get(g, 0))], 'v'
+        rows, mark = [p for g in ('politician', 'voice', 'business') for p in turn(day, site, g, plan.get(g, 0))], 'v'
     return [dict(file=f'{site}--{mark}{n}.json', what=label(p), url=PROFILE[site].format(p[site])) for n, p in enumerate(rows, 1)]
 
 

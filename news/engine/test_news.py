@@ -599,8 +599,54 @@ class Making(unittest.TestCase):
         for x in (d, d[:-1] + '2'):
             shutil.rmtree(core.folder(x))
 
+    def test_largest_companies(self):
+        """Phil, 2027-01-01: the 500 largest companies and their chief executives are a source too, looked at again every month."""
+        import firms, official, upkeep, voices
+        c = firms.companies()
+        self.assertEqual((len(c), len({x['key'] for x in c})), (500, 500))
+        self.assertTrue(all(x['country'] in core.sources()['countries'] and x['zh'] and x['name'] for x in c))
+        self.assertTrue(sum(b['kind'] == 'company' for b in official.bodies()) > 50 and sum(p['group'] == 'business' for p in voices.people()) > 50)
+        self.assertEqual(len([p for p in voices.pages(DAY, 'x') if p['what'].startswith('企业：')]), core.config()['voices_a_day']['x']['business'])
+        self.assertEqual([p['name'] != p['company'] for p in voices.turn(DAY, 'x', 'business', 4)], [True, True, False, False])
+        about = voices.pages(DAY, 'x', [dict(place=dict(countries=['US']), title=dict(en='Nvidia halts chip sales'), search=dict(en='Nvidia chips', zh='英伟达'))])
+        self.assertEqual((about[0]['what'], sum(x['what'].startswith('企业：') for x in about)), ('企业：Jensen Huang', 1))   # only the company that it is about
+        for t, want in (('Sam Old (Chairman) • Ann Lee (President & CEO)', 'Ann Lee'), (firms.flat('{{ubl|[[Ann Lee (manager)|Ann Lee]] {{small|(CEO)}}|Bo Ray (former CEO)}}'), 'Ann Lee'), ('Bo Ray (vice chairman & president)', ''), ('Cy Roe (chairman)', '')):
+            self.assertEqual(firms.chief(t), want)
+        value = lambda v, **q: [dict(rank='normal', mainsnak=dict(datavalue=dict(value=v)), qualifiers={k: [dict(datavalue=dict(value=dict(time=x)))] for k, x in q.items()})]
+        human = lambda n, **k: dict(labels=dict(en=dict(value=n)), claims={a: value(b) for a, b in k.items()})
+        base = [dict(name='Acme', zh='甲', listed='ACME', country='US', wikidata='Q1', home='https://acme.example', ceo=dict(name='Ann Lee', wikidata='Q11')), dict(name='Bolt', zh='乙', listed='BOLT', country='DE', wikidata='Q2', home='https://bolt.example', page='https://bolt.example/news', ceo=dict(name='Bo Ray', wikidata='Q12')),
+                dict(name='Cord', zh='丙', listed='CORD', country='JP', wikidata='Q3', page='https://cord.example/news')]
+        facts = dict(Q1=human('Acme', P169=dict(id='Q21')), Q2=human('Bolt', P169=dict(id='Q12')), Q3=human('Cord'), Q11=human('Ann Lee'), Q12=human('Bo Ray', P2002='boray'), Q21=human('Dee New', P2002='deenew'))
+        told = dict(Q1='', Q2='Eve Next (CEO)', Q3='')
+        with mock.patch.object(firms, 'listed', lambda: dict(list='2026', checked='2027-01-01', companies=base)), mock.patch.object(upkeep, 'wikidata', lambda ids, props='': {i: facts[i] for i in ids if i in facts}), mock.patch.object(firms, 'key_people', lambda d: {i: t for i, t in told.items() if i in d}), \
+                mock.patch.object(firms, 'search', lambda t, l: []), mock.patch.object(firms, 'newsrooms', lambda rows: {x['key']: dict(page=x['home'] + '/press') for x in rows}), mock.patch.object(firms, 'ranking', lambda known: ('', [])):
+            u, ceo = upkeep.updates(), lambda n: (firms.companies()[n].get('ceo') or {}).get('name')
+            go = lambda day: (firms.refresh(u, {}, day, lambda t: None), core.write_json(upkeep.UPDATE, u))
+            go('2027-01-20')
+            self.assertNotIn('checked', u['firms'])   # not yet a month
+            go('2027-02-01')
+            self.assertEqual((ceo(0), ceo(1), u['firms']['ask']), ('Ann Lee', 'Bo Ray', ['c:Q1', 'c:Q3']))   # new names wait for the second look; nobody knows who leads Cord
+            self.assertEqual(firms.companies()[0]['page'], 'https://acme.example/press')
+            go('2027-02-04')
+            self.assertEqual((ceo(0), ceo(1)), ('Dee New', 'Eve Next'))
+            self.assertIn('deenew', [p.get('x') for p in firms.people()])
+            self.assertEqual([k for k in u['pending'] if k.startswith(('ceo:', 'name:'))], [])
+            page = {'https://cord.example/team': b'Cord Board: Finn Oak, President', 'https://other.example/': b'nothing about it'}
+            with mock.patch.object(upkeep, 'look', lambda a, timeout=12: (a, page[a])):
+                rows = [q for q in firms.questions(u) if q['key'] == 'c:Q3']
+                answer = lambda url: firms.accept(rows, dict(ceo=[dict(key='c:Q3', name='Finn Oak', title='President', evidence=url)]), '2027-02-04')
+                self.assertEqual((answer('https://other.example/'), answer('https://cord.example/team')['c:Q3']['name']), ({}, 'Finn Oak'))
+            new = [dict(zh='甲', en='ACME', country='US'), dict(zh='乙', en='BOLT', country='DE'), dict(zh='丁', en='DUNE', country='FR')]
+            facts['Q4'] = human('Dune', P856='https://dune.example', P17=dict(id='Q142'), P1128='5', P2139='7')
+            with mock.patch.object(firms, 'ranking', lambda known: ('2027', new)), mock.patch.object(firms, 'search', lambda t, l: ['Q4']):
+                go('2027-03-10')
+            self.assertEqual([x['name'] for x in firms.companies()], ['Acme', 'Bolt', 'Dune'])   # one came in, one left
+        upkeep.UPDATE.unlink()
+
     def test_sources_renew_themselves(self):
-        import upkeep, voices, official
+        import firms, upkeep, voices, official
+        p_ = mock.patch.object(firms, 'refresh', lambda *a: [])   # has its own test
+        p_.start(), self.addCleanup(p_.stop)
         for p in (upkeep.HEALTH, upkeep.UPDATE):
             p.unlink(missing_ok=True)
         o, b = core.sources()['outlets'][0], next(b for b in official.bodies() if b.get('wikidata') and b.get('page'))
@@ -692,7 +738,7 @@ class Making(unittest.TestCase):
     def test_voices_take_turns(self):
         import voices
         known = {k for p in voices.people() for k in p if k in ('x', 'youtube', 'bluesky', 'telegram', 'tiktok', 'truthsocial')}
-        self.assertTrue(known and all(p['group'] in ('voice', 'politician') and p['country'] in core.sources()['countries'] and set(p) & known for p in voices.people()))
+        self.assertTrue(known and all(p['group'] in ('voice', 'politician', 'business') and p['country'] in core.sources()['countries'] and set(p) & known for p in voices.people()))
         one, two = ([p['url'] for p in voices.pages(d, 'x')] for d in ('2027-01-02', '2027-01-03'))
         self.assertTrue(one and len(set(one)) == len(one) and not set(one) & set(two))
         got = voices.pages(DAY, 'x', [dict(place=dict(countries=['IR', 'US']))])

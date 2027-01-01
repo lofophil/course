@@ -240,14 +240,14 @@ function settings() {
     <h2>社交媒体</h2><div class="card"><label class="inline"><input type="checkbox" data-save="omnideck" ${o.omnideck ? 'checked' : ''}>每天自动使用 OmniDeck 里的登录读取社交媒体</label><p class="small muted">只打开热点页和当天大事的搜索页，不发帖、不点赞、不关注，也不读取或复制密码和 cookie。OmniDeck 开着或关着都可以。平台可能限制自动读取，每个平台每天只读约 4 页。</p><div class="row"><button data-act="readNow" data-day="${esc(D.today)}">现在读取一次</button><button data-act="reader">改用单独的窗口登录其他平台</button></div></div>
     <h2>代码同步</h2><div class="card"><p>每天制作结束后，程序、配置和说明同步到 GitHub 的 ${esc(S.publishing.repo)}/${esc(S.publishing.repo_folder)}。已经发布的日子，还上传当天的分析、统计数字、脚本和来源（days/日期/）。录音、视频、下载的素材、运行记录和密钥不上传。</p><label class="inline"><input type="checkbox" data-save="repo_sync" ${o.repo_sync ? 'checked' : ''}>每天自动同步</label> <button data-act="sync">现在同步</button>${S.sync ? `<p class="small ${S.sync.error ? '' : 'muted'}">${S.sync.error ? '没有成功：' + esc(S.sync.error) : `上次同步 ${esc(String(S.sync.last_ok).slice(0, 16).replace('T', ' '))}，共 ${S.sync.files} 个文件 <a data-url="${esc(S.sync.url)}">打开</a>`}</p>` : ''}</div>
     ${keeping()}
-    <h2>新闻媒体</h2><div class="card"><p>${Object.entries(S.outlets).map(([k, n]) => `${CONT[k]} ${n} 家`).join('，')}</p><p class="small muted">名单在 config/sources.json。</p>${S.wider ? `<p style="margin-top:8px">各国官方发布 ${S.wider.official} 个来源，${S.wider.lands} 个国家。</p><p class="small muted">政府、军队、外交、央行、财政、统计、卫生、内政和国际组织。名单在 config/official.json。</p><p style="margin-top:8px">新闻大V ${S.wider.voices} 人，政治人物 ${S.wider.politicians} 人。</p><p class="small muted">YouTube、Bluesky 和 Telegram 的公开内容每天全部读取；X 每天轮流读 ${S.wider.x} 人，选好大事后再读当事国的政治人物。名单在 config/voices.json。</p>` : ''}</div>`;
+    <h2>新闻媒体</h2><div class="card"><p>${Object.entries(S.outlets).map(([k, n]) => `${CONT[k]} ${n} 家`).join('，')}</p><p class="small muted">名单在 config/sources.json。</p>${S.wider ? `<p style="margin-top:8px">各国官方发布 ${S.wider.official} 个来源，${S.wider.lands} 个国家。</p><p class="small muted">政府、军队、外交、央行、财政、统计、卫生、内政和国际组织。名单在 config/official.json。</p><p style="margin-top:8px">世界500强企业 ${S.wider.companies} 家：能直接读的企业新闻页 ${S.wider.rooms} 个，已知 CEO ${S.wider.chiefs} 人，轮流读取的企业和 CEO 账号 ${S.wider.chiefs_x} 个。</p><p class="small muted">企业的话是企业一方的说法。每月核对一次 CEO 和新闻页。名单在 config/companies.json。</p><p style="margin-top:8px">新闻大V ${S.wider.voices} 人，政治人物 ${S.wider.politicians} 人。</p><p class="small muted">YouTube、Bluesky 和 Telegram 的公开内容每天全部读取；X 每天轮流读 ${S.wider.x} 人，选好大事后再读当事国的政治人物。名单在 config/voices.json。</p>` : ''}</div>`;
 }
 
 function keeping() {
   const k = S.upkeep;
   if (!k) return '';
   const line = h => `<div class="small">${esc(h.time.slice(5, 16).replace('T', ' '))}　${esc(h.text)}</div>`;
-  return `<h2>来源自动更新</h2><div class="card"><p>每天做完新闻后，自动检查全部媒体、官方机构、新闻大V和政治人物。读不到的会自动找新地址或新账号，打开核对后才替换；领导人换届也会更新。</p>
+  return `<h2>来源自动更新</h2><div class="card"><p>每天做完新闻后，自动检查全部媒体、官方机构、新闻大V和政治人物。读不到的会自动找新地址或新账号，打开核对后才替换；领导人换届也会更新。世界500强的名单、CEO 和新闻页每月核对一次。</p>
     <p class="small muted">${k.checked ? `上次检查 ${esc(k.checked.slice(0, 16).replace('T', ' '))}。正在跟踪 ${k.watched} 个来源和账号，最近读不到 ${k.failing} 个，停读 ${k.rest} 个（每周再试），等待再次确认 ${k.waiting} 项。` : '还没有检查过。'}</p>
     ${k.faults.length ? `<p class="small" style="color:var(--bad)">没有完成的部分：${esc(k.faults.join('，'))}。明天会再做。</p>` : ''}
     ${k.history.length ? `<details><summary>最近的更新</summary>${k.history.map(line).join('')}</details>` : ''}

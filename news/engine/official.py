@@ -11,14 +11,16 @@ from lxml import html as page_of
 from collect import fetch, parse, plain, AGENT, patient
 from core import *
 
-KINDS = dict(world='国际组织', government='政府和首脑', defence='国防和军队', foreign='外交', finance='财政和经济', bank='中央银行', statistics='统计', interior='内政', health='卫生', society='社会')
+KINDS = dict(world='国际组织', government='政府和首脑', defence='国防和军队', foreign='外交', finance='财政和经济', bank='中央银行', statistics='统计', interior='内政', health='卫生', society='社会', company='世界500强企业')
 DULL = re.compile(r'tender|vacanc|procurement|recruit|career|quotation|expression of interest|licitaci|licitaç|appel d.offres|avis de march|ausschreibung|cookie|privacy|sitemap|contact us|read more|accessib|招标|招聘|采购', re.I)
 HOURS = 48    # many releases carry only a date
 MANY = 30     # so many new links at once: the page was rebuilt
 
 
 def bodies():
-    return renewed('official', (read_json(HERE.parent / 'config/official.json', {}) or {}).get('bodies', []))
+    """Governments and international bodies, and the news pages of the largest companies (firms.py)."""
+    import firms
+    return renewed('official', (read_json(HERE.parent / 'config/official.json', {}) or {}).get('bodies', [])) + [dict(c, kind='company') for c in firms.companies() if c.get('feed') or c.get('page')]
 
 
 def site_of(host):

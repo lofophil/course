@@ -1,4 +1,4 @@
-"""Keeps the lists of sources alive by itself: media, official bodies, well-known voices and politicians.
+"""Keeps the lists of sources alive by itself: media, official bodies, well-known voices, politicians and the largest companies.
 
 The lists in config/ stay as they were made. What changed since then stands in sources-update.json and is laid over them by core.renewed(),
 so every change can be traced and taken back. Every day's search leaves a note of what answered (sources-health.json). After the day's films
@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from urllib.parse import urljoin, urlparse
 import requests
-import official, voices
+import firms, official, voices
 from collect import AGENT, parse, plain
 from core import *
 
@@ -35,6 +35,14 @@ def updates():
     return {**dict(change={}, rest={}, added=[], pending={}, holders={}, history=[]), **(read_json(UPDATE, {}) or {})}
 
 
+def agent():
+    return {'User-Agent': f'OzAtlasNews/2.0 ({options().get("contact") or "https://ozatlas.github.io/"})'}
+
+
+def every_company(u):
+    return [dict(c, key=key_of('company', c)) for c in firms.listed().get('companies', []) + ((u.get('firms') or {}).get('added') or [])]
+
+
 def log(u, text, kind='change'):
     u['history'] = (u['history'] + [dict(time=now(), kind=kind, text=text[:300])])[-300:]
 
@@ -43,7 +51,8 @@ def every():
     """{key: (kind, base entry)} of everything in the lists of config/."""
     return {**{key_of('media', o): ('media', o) for o in read_json(HERE.parent / 'config/sources.json')['outlets']},
             **{key_of('official', b): ('official', b) for b in read_json(HERE.parent / 'config/official.json')['bodies']},
-            **{key_of('people', p): ('people', p) for p in read_json(HERE.parent / 'config/voices.json')['people'] + updates()['added']}}
+            **{key_of('people', p): ('people', p) for p in read_json(HERE.parent / 'config/voices.json')['people'] + updates()['added']},
+            **{key_of('company', c): ('company', c) for c in every_company(updates())}}
 
 
 def record(day, feeds, bodies, people, pages):
@@ -185,7 +194,7 @@ def same_name(a, b):
 
 def wikidata(ids, props='claims|labels|descriptions'):
     """{id: entity}. It answers for the public; changes there can be wrong, so callers wait for a second look."""
-    h, out = {'User-Agent': f'OzAtlasNews/2.0 ({options().get("contact") or "https://ozatlas.github.io/"})'}, {}
+    h, out = agent(), {}
     for n in range(0, len(ids), 50):
         for again in (1, 2, 3):
             try:
@@ -197,7 +206,7 @@ def wikidata(ids, props='claims|labels|descriptions'):
 
 
 def sparql(q):
-    h = {'User-Agent': f'OzAtlasNews/2.0 ({options().get("contact") or "https://ozatlas.github.io/"})', 'Accept': 'application/sparql-results+json'}
+    h = {**agent(), 'Accept': 'application/sparql-results+json'}
     for again in (1, 2, 3):
         try:
             r = requests.get('https://query.wikidata.org/sparql', params=dict(query=q), headers=h, timeout=60)
@@ -246,7 +255,7 @@ def mend(u, h, day, say, failed=FAILED, most=80):
         kind, b = known[k]
         days, now_ = 30 if kind == 'media' else 150, {**b, **u['change'].get(k, {})}
         sites = own.get(b.get('wikidata'), [])
-        hosts = {site(x) for x in [b['home'], b.get('feed') or b['page'], *sites] if x}
+        hosts = {site(x) for x in [b['home'], b.get('feed') or b.get('page'), *sites] if x}
         if now_.get('feed') and feed_at(now_['feed'], hosts | {site(now_['feed'])}, days):
             return k, dict(feed=now_['feed']), None   # it was only a few bad days
         if now_.get('page') and '没有新内容' not in str(h[k].get('why')):
@@ -257,7 +266,7 @@ def mend(u, h, day, say, failed=FAILED, most=80):
                 pass
         if now_.get('feed') != b.get('feed') and b.get('feed') and feed_at(b['feed'], hosts, days):
             return k, dict(feed=b['feed'], page=None), None   # the first address works again
-        got, moved = addresses(list(dict.fromkeys([*sites, b['home'], '{0.scheme}://{0.netloc}'.format(urlparse(b['home']))])), hosts, days, kind == 'official')
+        got, moved = addresses(list(dict.fromkeys([*sites, b['home'], '{0.scheme}://{0.netloc}'.format(urlparse(b['home']))])), hosts, days, kind != 'media')
         return k, got, moved
     with ThreadPoolExecutor(16) as pool:
         for k, got, moved in pool.map(one, todo):
@@ -446,7 +455,7 @@ def accept(u, h, day, rows, d):
             if new != site(r['home']) and not proof(x['evidence'], r['name'], new, new):
                 continue
             try:
-                ok = feed_at(v, {new}, 30 if r['kind'] == 'media' else 150) if x['what'] == 'feed' else r['kind'] == 'official' and len(official.links(v, look(v)[1])) >= 5
+                ok = feed_at(v, {new}, 30 if r['kind'] == 'media' else 150) if x['what'] == 'feed' else r['kind'] != 'media' and len(official.links(v, look(v)[1])) >= 5
             except Exception:
                 ok = False
             if ok:
@@ -481,7 +490,7 @@ def _run(day, say, failed, ai):
     u, h, left, faults = updates(), read_json(HEALTH, {}) or {}, [], []
     before = len(u['history'])
     again(u, h, day)
-    for part in (mend, persons):
+    for part in (mend, persons, firms.refresh):
         try:
             left += part(u, h, day, say, failed)
         except Exception as e:
@@ -504,6 +513,26 @@ def _run(day, say, failed, ai):
             u['asked'] = day
         except Exception as e:
             faults.append(f'检索员：{type(e).__name__}')
+            if os.environ.get('AINEWS_TRACE'):
+                traceback.print_exc()
+    if ai and (rows := firms.questions(u)):
+        say(f'检索员正在查清 {len(rows)} 家大企业现在由谁领导')
+        try:
+            import news
+            put(day, 'firms-ask.json', rows)
+            (folder(day) / 'firms-found.json').unlink(missing_ok=True)
+            worker = news.Runner(day)
+            worker.wait = not_now
+            worker.ask('collect', 'N8', firms.prompt(rows), lambda: firms.problems(day, rows), 'firms')
+            had = {r['key']: r for r in rows}
+            for k, c in firms.accept(rows, get(day, 'firms-found.json'), day).items():
+                u['change'].setdefault(k, {})['ceo'] = c
+                u['pending'].pop('ceo:' + k, None)
+                if (old := (had[k]['known'] or {}).get('name')) != c['name']:
+                    log(u, f'{had[k]["company"]} 的 CEO ' + (f'由 {old} 换成 {c["name"]}' if old else f'是 {c["name"]}') + f'（检索员找到，依据 {c["evidence"]}）', 'office')
+            u['firms']['ask'] = [k for k in u['firms']['ask'] if k not in had]   # the rest on the next days, 25 a day; everybody again next month
+        except Exception as e:
+            faults.append(f'检索员（企业）：{type(e).__name__}')
             if os.environ.get('AINEWS_TRACE'):
                 traceback.print_exc()
     u.update(checked=now(), faults=faults, left=[{k: r[k] for k in ('name', 'country', 'kind', 'why')} for r in left])

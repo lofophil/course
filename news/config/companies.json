@@ -1,0 +1,6276 @@
+{
+ "note": "世界500强企业（《财富》2026 年公开名单）的官网、新闻页、现任 CEO 和公开账号。官网、CEO 和账号取自 Wikidata 和维基百科，新闻页由程序在企业自己的网站上找到并打开核对。企业的发布是企业一方的说法，不计入报道媒体数。每月自动核对一次，变化记在 sources-update.json。",
+ "checked": "2027-01-01",
+ "list": "2026",
+ "companies": [
+  {
+   "name": "Amazon",
+   "zh": "亚马逊",
+   "listed": "AMAZON.COM",
+   "country": "US",
+   "wikidata": "Q3884",
+   "home": "https://www.amazon.com/",
+   "x": "amazon",
+   "ceo": {
+    "name": "Andy Jassy",
+    "wikidata": "Q41812531",
+    "checked": "2027-01-01",
+    "x": "ajassy"
+   },
+   "page": "https://www.aboutamazon.com/news"
+  },
+  {
+   "name": "Walmart",
+   "zh": "沃尔玛",
+   "listed": "WALMART",
+   "country": "US",
+   "wikidata": "Q483551",
+   "home": "https://www.walmart.com/",
+   "x": "Walmart",
+   "ceo": {
+    "name": "John Furner",
+    "wikidata": "Q99670302",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "State Grid Corporation of China",
+   "zh": "国家电网有限公司",
+   "listed": "STATE GRID",
+   "country": "CN",
+   "wikidata": "Q209078",
+   "home": "http://www.sgcc.com.cn/",
+   "ceo": {
+    "name": "Shu Yinbiao",
+    "wikidata": "Q27063165",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "UnitedHealth Group",
+   "zh": "联合健康集团",
+   "listed": "UNITEDHEALTH GROUP",
+   "country": "US",
+   "wikidata": "Q2103926",
+   "home": "http://www.unitedhealthgroup.com/",
+   "x": "unitedhealthgrp",
+   "ceo": {
+    "name": "Stephen J. Hemsley",
+    "wikidata": "Q2344783",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.unitedhealthgroup.com/newsroom.html"
+  },
+  {
+   "name": "Saudi Aramco",
+   "zh": "沙特阿美公司",
+   "listed": "SAUDI ARAMCO",
+   "country": "SA",
+   "wikidata": "Q679322",
+   "home": "https://www.aramco.com//",
+   "x": "Saudi_Aramco",
+   "ceo": {
+    "name": "Amin H. Al-Nasser",
+    "wikidata": "Q19938961",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Apple Inc.",
+   "zh": "苹果公司",
+   "listed": "APPLE",
+   "country": "US",
+   "wikidata": "Q312",
+   "home": "https://apple.com/at/",
+   "x": "Apple",
+   "ceo": {
+    "name": "John Ternus",
+    "wikidata": "Q106028933",
+    "checked": "2027-01-01",
+    "x": "johnternus"
+   },
+   "feed": "https://www.apple.com/newsroom/rss-feed.rss"
+  },
+  {
+   "name": "McKesson",
+   "zh": "麦克森公司",
+   "listed": "MCKESSON",
+   "country": "US",
+   "wikidata": "Q570473",
+   "home": "https://www.mckesson.com/",
+   "x": "mckesson",
+   "ceo": {
+    "name": "Brian S. Tyler",
+    "wikidata": "Q107769686",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.mckesson.com/about-us/newsroom/"
+  },
+  {
+   "name": "Alphabet Inc.",
+   "zh": "Alphabet公司",
+   "listed": "ALPHABET",
+   "country": "US",
+   "wikidata": "Q20800404",
+   "home": "https://abc.xyz/",
+   "ceo": {
+    "name": "Sundar Pichai",
+    "wikidata": "Q3503829",
+    "checked": "2027-01-01",
+    "x": "sundarpichai"
+   },
+   "feed": "https://blog.google/rss/"
+  },
+  {
+   "name": "CVS Health",
+   "zh": "CVS Health公司",
+   "listed": "CVS HEALTH",
+   "country": "US",
+   "wikidata": "Q624375",
+   "home": "https://cvshealth.com/",
+   "x": "CVSHealth",
+   "ceo": {
+    "name": "David Joyner",
+    "wikidata": "Q130783979",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.cvshealth.com/news.html"
+  },
+  {
+   "name": "China National Petroleum Corporation",
+   "zh": "中国石油天然气集团有限公司",
+   "listed": "CHINA NATIONAL PETROLEUM",
+   "country": "CN",
+   "wikidata": "Q588786",
+   "home": "http://www.cnpc.com.cn/",
+   "ceo": {
+    "name": "Hou Qijun",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://news.cnpc.com.cn/"
+  },
+  {
+   "name": "Berkshire Hathaway",
+   "zh": "伯克希尔－哈撒韦公司",
+   "listed": "BERKSHIRE HATHAWAY",
+   "country": "US",
+   "wikidata": "Q217583",
+   "home": "https://www.berkshirehathaway.com/",
+   "ceo": {
+    "name": "Greg Abel",
+    "wikidata": "Q47168572",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Sinopec",
+   "zh": "中国石油化工集团有限公司",
+   "listed": "SINOPEC GROUP",
+   "country": "CN",
+   "wikidata": "Q831445",
+   "home": "http://www.sinopecgroup.com",
+   "x": "sinopecnews"
+  },
+  {
+   "name": "Volkswagen Group",
+   "zh": "大众公司",
+   "listed": "VOLKSWAGEN",
+   "country": "DE",
+   "wikidata": "Q156578",
+   "home": "https://www.volkswagenag.com/",
+   "ceo": {
+    "name": "Oliver Blume",
+    "wikidata": "Q21032599",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Toyota",
+   "zh": "丰田汽车公司",
+   "listed": "TOYOTA MOTOR",
+   "country": "JP",
+   "wikidata": "Q53268",
+   "home": "https://global.toyota",
+   "x": "ToyotaMotorCorp",
+   "ceo": {
+    "name": "Kenta Kon",
+    "wikidata": "Q108777264",
+    "checked": "2027-01-01"
+   },
+   "feed": "https://global.toyota/export/en/allnews_rss.xml"
+  },
+  {
+   "name": "ExxonMobil",
+   "zh": "埃克森美孚",
+   "listed": "EXXON MOBIL",
+   "country": "US",
+   "wikidata": "Q156238",
+   "home": "https://corporate.exxonmobil.com/",
+   "x": "exxonmobil",
+   "ceo": {
+    "name": "Darren Woods",
+    "wikidata": "Q28018191",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Cencora",
+   "zh": "Cencora公司",
+   "listed": "CENCORA",
+   "country": "US",
+   "wikidata": "Q470156",
+   "home": "http://www.cencora.com/",
+   "x": "healthcare_abc",
+   "ceo": {
+    "name": "Robert P. Mauch",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q28501080"
+   },
+   "page": "https://www.cencora.com/newsroom"
+  },
+  {
+   "name": "China State Construction Engineering Corporation",
+   "zh": "中国建筑集团有限公司",
+   "listed": "CHINA STATE CONSTRUCTION ENGINEERING",
+   "country": "CN",
+   "wikidata": "Q1073519",
+   "home": "http://www.cscec.com.cn/"
+  },
+  {
+   "name": "Microsoft",
+   "zh": "微软",
+   "listed": "MICROSOFT",
+   "country": "US",
+   "wikidata": "Q2283",
+   "home": "https://www.microsoft.com/",
+   "x": "Microsoft",
+   "ceo": {
+    "name": "Satya Nadella",
+    "wikidata": "Q7426870",
+    "checked": "2027-01-01",
+    "x": "satyanadella"
+   },
+   "feed": "https://news.microsoft.com/source/feed/"
+  },
+  {
+   "name": "JPMorgan Chase",
+   "zh": "摩根大通公司",
+   "listed": "JPMORGAN CHASE",
+   "country": "US",
+   "wikidata": "Q192314",
+   "home": "https://www.jpmorganchase.com/",
+   "ceo": {
+    "name": "Jamie Dimon",
+    "wikidata": "Q922169",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.jpmorganchase.com/ir/news"
+  },
+  {
+   "name": "Costco",
+   "zh": "开市客",
+   "listed": "COSTCO WHOLESALE",
+   "country": "US",
+   "wikidata": "Q715583",
+   "home": "https://www.costco.com/",
+   "x": "Costco",
+   "ceo": {
+    "name": "Ron Vachris",
+    "wikidata": "Q114361370",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "The Cigna Group",
+   "zh": "信诺集团",
+   "listed": "CIGNA GROUP",
+   "country": "US",
+   "wikidata": "Q642271",
+   "home": "https://www.cigna.com/",
+   "x": "Cigna",
+   "ceo": {
+    "name": "Brian Evanko",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://newsroom.cigna.com/"
+  },
+  {
+   "name": "Shell plc",
+   "zh": "壳牌公司",
+   "listed": "SHELL",
+   "country": "GB",
+   "wikidata": "Q154950",
+   "home": "https://www.shell.com/",
+   "x": "Shell",
+   "ceo": {
+    "name": "Wael Sawan",
+    "wikidata": "Q113988833",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Foxconn",
+   "zh": "鸿海精密工业股份有限公司",
+   "listed": "HON HAI PRECISION INDUSTRY",
+   "country": "CN",
+   "wikidata": "Q463094",
+   "home": "https://www.foxconn.com/",
+   "x": "HonHai_Foxconn",
+   "ceo": {
+    "name": "Young Liu",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q716830",
+    "wikidata": "Q109257537"
+   },
+   "page": "https://www.foxconn.com/en-us/press-center/press-releases/latest-news"
+  },
+  {
+   "name": "Glencore",
+   "zh": "嘉能可",
+   "listed": "GLENCORE",
+   "country": "CH",
+   "wikidata": "Q169339",
+   "home": "https://www.glencore.com/",
+   "x": "Glencore",
+   "ceo": {
+    "name": "Gary Nagle",
+    "wikidata": "Q103841566",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Trafigura",
+   "zh": "托克集团",
+   "listed": "TRAFIGURA GROUP",
+   "country": "SG",
+   "wikidata": "Q687508",
+   "home": "https://www.trafigura.com/",
+   "x": "trafigura",
+   "ceo": {
+    "name": "Richard Holtum",
+    "wikidata": "Q136027804",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Samsung Electronics",
+   "zh": "三星电子",
+   "listed": "SAMSUNG ELECTRONICS",
+   "country": "KR",
+   "wikidata": "Q20718",
+   "home": "https://samsung.com/",
+   "x": "samsungtomorrow",
+   "ceo": {
+    "name": "Roh Tae-Moon",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q624109",
+    "wikidata": "Q101771477"
+   }
+  },
+  {
+   "name": "Cardinal Health",
+   "zh": "嘉德诺健康集团",
+   "listed": "CARDINAL HEALTH",
+   "country": "US",
+   "wikidata": "Q902397",
+   "home": "https://www.cardinalhealth.com/",
+   "x": "cardinalhealth",
+   "ceo": {
+    "name": "Jason Hollar",
+    "wikidata": "Q114395111",
+    "checked": "2027-01-01"
+   },
+   "page": "https://newsroom.cardinalhealth.com/"
+  },
+  {
+   "name": "Nvidia",
+   "zh": "英伟达公司",
+   "listed": "NVIDIA",
+   "country": "US",
+   "wikidata": "Q182477",
+   "home": "https://www.nvidia.com/",
+   "x": "nvidia",
+   "ceo": {
+    "name": "Jensen Huang",
+    "wikidata": "Q305177",
+    "checked": "2027-01-01",
+    "x": "JensenHuang"
+   },
+   "feed": "https://nvidianews.nvidia.com/releases.xml"
+  },
+  {
+   "name": "Industrial and Commercial Bank of China",
+   "zh": "中国工商银行股份有限公司",
+   "listed": "INDUSTRIAL & COMMERCIAL BANK OF CHINA",
+   "country": "CN",
+   "wikidata": "Q26463",
+   "home": "https://www.icbc.com.cn",
+   "x": "ICBC_CN",
+   "ceo": {
+    "name": "Liu Jun",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Meta Platforms",
+   "zh": "Meta Platforms公司",
+   "listed": "META PLATFORMS",
+   "country": "US",
+   "wikidata": "Q380",
+   "home": "https://www.meta.com/",
+   "x": "Meta",
+   "ceo": {
+    "name": "Mark Zuckerberg",
+    "wikidata": "Q36215",
+    "checked": "2027-01-01",
+    "x": "finkd"
+   },
+   "feed": "https://about.fb.com/news/feed/"
+  },
+  {
+   "name": "Elevance Health",
+   "zh": "Elevance Health公司",
+   "listed": "ELEVANCE HEALTH",
+   "country": "US",
+   "wikidata": "Q677488",
+   "home": "https://www.elevancehealth.com",
+   "x": "ElevanceHealth",
+   "ceo": {
+    "name": "Gail Boudreaux",
+    "wikidata": "Q5517112",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.elevancehealth.com/newsroom"
+  },
+  {
+   "name": "Centene Corporation",
+   "zh": "Centene公司",
+   "listed": "CENTENE",
+   "country": "US",
+   "wikidata": "Q5059102",
+   "home": "https://www.centene.com/",
+   "x": "centene",
+   "ceo": {
+    "name": "Sarah London",
+    "wikidata": "Q109775839",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "BP",
+   "zh": "英国石油公司",
+   "listed": "BP",
+   "country": "GB",
+   "wikidata": "Q152057",
+   "home": "https://bp.com",
+   "x": "BP_plc",
+   "ceo": {
+    "name": "Meg O'Neill",
+    "wikidata": "Q130611962",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Bank of America",
+   "zh": "美国银行",
+   "listed": "BANK OF AMERICA",
+   "country": "US",
+   "wikidata": "Q487907",
+   "home": "https://www.bankofamerica.com/",
+   "x": "BankofAmerica",
+   "ceo": {
+    "name": "Brian Moynihan",
+    "wikidata": "Q912811",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Agricultural Bank of China",
+   "zh": "中国农业银行股份有限公司",
+   "listed": "AGRICULTURAL BANK OF CHINA",
+   "country": "CN",
+   "wikidata": "Q26298",
+   "home": "https://www.abchina.com",
+   "ceo": {
+    "name": "Zhao Huan",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.abchina.com/cn/businesses/custodian/News/"
+  },
+  {
+   "name": "Chevron Corporation",
+   "zh": "雪佛龙",
+   "listed": "CHEVRON",
+   "country": "US",
+   "wikidata": "Q319642",
+   "home": "https://www.chevron.com",
+   "x": "chevron",
+   "ceo": {
+    "name": "Mike Wirth",
+    "wikidata": "Q48562446",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.chevron.com/newsroom"
+  },
+  {
+   "name": "China Construction Bank",
+   "zh": "中国建设银行股份有限公司",
+   "listed": "CHINA CONSTRUCTION BANK",
+   "country": "CN",
+   "wikidata": "Q26299",
+   "home": "https://ccb.com",
+   "ceo": {
+    "name": "Zhang Jianguo",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Ford Motor Company",
+   "zh": "福特汽车公司",
+   "listed": "FORD MOTOR",
+   "country": "US",
+   "wikidata": "Q44294",
+   "home": "https://www.ford.com",
+   "x": "ford",
+   "ceo": {
+    "name": "Jim Farley",
+    "wikidata": "Q18921712",
+    "checked": "2027-01-01",
+    "x": "jimfarley98"
+   }
+  },
+  {
+   "name": "General Motors",
+   "zh": "通用汽车公司",
+   "listed": "GENERAL MOTORS",
+   "country": "US",
+   "wikidata": "Q81965",
+   "home": "https://www.gm.com/",
+   "x": "GM",
+   "ceo": {
+    "name": "Mary Barra",
+    "wikidata": "Q6779013",
+    "checked": "2027-01-01",
+    "x": "mtbarra"
+   }
+  },
+  {
+   "name": "TotalEnergies",
+   "zh": "道达尔能源公司",
+   "listed": "TOTALENERGIES",
+   "country": "FR",
+   "home": "https://totalenergies.com",
+   "page": "https://totalenergies.com/newsroom/fr/?lang=fra"
+  },
+  {
+   "name": "JD.com",
+   "zh": "京东集团股份有限公司",
+   "listed": "JD.COM",
+   "country": "CN",
+   "wikidata": "Q3598926",
+   "home": "https://jd.com/",
+   "ceo": {
+    "name": "Sandy Ran Xu",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://jdcorporateblog.com/feed/"
+  },
+  {
+   "name": "China Life Insurance Company",
+   "zh": "中国人寿保险（集团）公司",
+   "listed": "CHINA LIFE INSURANCE",
+   "country": "CN",
+   "wikidata": "Q1073306",
+   "home": "https://www.chinalife.com.cn",
+   "ceo": {
+    "name": "Dairen Lin",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Stellantis",
+   "zh": "Stellantis集团",
+   "listed": "STELLANTIS",
+   "country": "NL",
+   "wikidata": "Q97439162",
+   "home": "https://www.stellantis.com/",
+   "x": "stellantis",
+   "ceo": {
+    "name": "Antonio Filosa",
+    "wikidata": "Q134594834",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Bank of China",
+   "zh": "中国银行股份有限公司",
+   "listed": "BANK OF CHINA",
+   "country": "CN",
+   "wikidata": "Q790068",
+   "home": "https://www.boc.cn",
+   "ceo": {
+    "name": "Ge Haijiao",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q97193883"
+   }
+  },
+  {
+   "name": "Citigroup",
+   "zh": "花旗集团",
+   "listed": "CITIGROUP",
+   "country": "US",
+   "wikidata": "Q219508",
+   "home": "http://www.citigroup.com/",
+   "x": "Citi",
+   "ceo": {
+    "name": "Jane Fraser",
+    "wikidata": "Q21997525",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Home Depot",
+   "zh": "家得宝",
+   "listed": "HOME DEPOT",
+   "country": "US",
+   "wikidata": "Q864407",
+   "home": "https://www.homedepot.com/",
+   "x": "HomeDepot",
+   "ceo": {
+    "name": "Ted Decker",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q113632708"
+   },
+   "feed": "https://ir.homedepot.com/rss/news-releases.xml"
+  },
+  {
+   "name": "Fannie Mae",
+   "zh": "房利美",
+   "listed": "FANNIE MAE",
+   "country": "US",
+   "wikidata": "Q621096",
+   "home": "https://www.fanniemae.com/",
+   "x": "FannieMae",
+   "ceo": {
+    "name": "Peter Akwaboah",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q18085292"
+   },
+   "page": "https://www.fanniemae.com/newsroom/fannie-mae-news"
+  },
+  {
+   "name": "Ping An Insurance",
+   "zh": "中国平安保险（集团）股份有限公司",
+   "listed": "PING AN INSURANCE",
+   "country": "CN",
+   "wikidata": "Q1256188",
+   "home": "https://www.pingan.com",
+   "ceo": {
+    "name": "Xie Yonglin",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q6720788"
+   }
+  },
+  {
+   "name": "China Railway Engineering Corporation",
+   "zh": "中国铁路工程集团有限公司",
+   "listed": "CHINA RAILWAY ENGINEERING GROUP",
+   "country": "CN",
+   "wikidata": "Q20051446",
+   "home": "http://www.crecg.com",
+   "x": "CRECofficial"
+  },
+  {
+   "name": "BMW",
+   "zh": "宝马集团",
+   "listed": "BMW GROUP",
+   "country": "DE",
+   "wikidata": "Q26678",
+   "home": "https://www.bmw.com",
+   "x": "BMWGroup",
+   "ceo": {
+    "name": "Oliver Zipse",
+    "wikidata": "Q20243418",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.press.bmwgroup.com/global/rss"
+  },
+  {
+   "name": "Mercedes-Benz Group",
+   "zh": "梅赛德斯-奔驰集团",
+   "listed": "MERCEDES-BENZ GROUP",
+   "country": "DE",
+   "wikidata": "Q27530",
+   "home": "https://group.mercedes-benz.com/",
+   "ceo": {
+    "name": "Ola Källenius",
+    "wikidata": "Q19297571",
+    "checked": "2027-01-01"
+   },
+   "page": "https://group.mercedes-benz.com/investors/services/media-center/"
+  },
+  {
+   "name": "Kroger",
+   "zh": "克罗格",
+   "listed": "KROGER",
+   "country": "US",
+   "wikidata": "Q153417",
+   "home": "https://www.kroger.com/",
+   "x": "kroger",
+   "ceo": {
+    "name": "Greg Foran",
+    "wikidata": "Q70426295",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "China Mobile",
+   "zh": "中国移动通信集团有限公司",
+   "listed": "CHINA MOBILE COMMUNICATIONS",
+   "country": "CN",
+   "wikidata": "Q741618",
+   "home": "http://www.10086.cn/"
+  },
+  {
+   "name": "Santander Group",
+   "zh": "西班牙国家银行",
+   "listed": "BANCO SANTANDER",
+   "country": "ES",
+   "wikidata": "Q806215",
+   "home": "https://www.santander.com/en/home",
+   "x": "santanderuk",
+   "ceo": {
+    "name": "Hector Grisi",
+    "wikidata": "Q115735523",
+    "checked": "2027-01-01"
+   },
+   "feed": "https://www.santander.com/content/santander-corporate/san-global/en/stories.sitefeed.rss.xml"
+  },
+  {
+   "name": "Honda",
+   "zh": "本田汽车",
+   "listed": "HONDA MOTOR",
+   "country": "JP",
+   "wikidata": "Q9584",
+   "home": "https://global.honda",
+   "x": "Honda",
+   "ceo": {
+    "name": "Toshihiro Mibe",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q20855800",
+    "wikidata": "Q105704011"
+   },
+   "page": "https://global.honda/en/newsroom/?from=top_text_btn"
+  },
+  {
+   "name": "Alibaba Group",
+   "zh": "阿里巴巴集团控股有限公司",
+   "listed": "ALIBABA GROUP HOLDING",
+   "country": "CN",
+   "wikidata": "Q1359568",
+   "home": "https://www.alibabagroup.com/",
+   "x": "AlibabaGroup",
+   "ceo": {
+    "name": "Eddie Wu",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q18165291",
+    "wikidata": "Q125372971"
+   }
+  },
+  {
+   "name": "China Railway Construction Corporation",
+   "zh": "中国铁道建筑集团有限公司",
+   "listed": "CHINA RAILWAY CONSTRUCTION",
+   "country": "CN",
+   "wikidata": "Q1073482",
+   "home": "http://www.crcc.cn",
+   "x": "CRCCNews",
+   "ceo": {
+    "name": "Wang Lixin",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "BNP Paribas",
+   "zh": "法国巴黎银行",
+   "listed": "BNP PARIBAS",
+   "country": "FR",
+   "wikidata": "Q499707",
+   "home": "https://group.bnpparibas",
+   "x": "BNPParibas",
+   "ceo": {
+    "name": "Jean-Laurent Bonnafé",
+    "wikidata": "Q239216",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "CITIC Group",
+   "zh": "中国中信集团有限公司",
+   "listed": "CITIC GROUP",
+   "country": "CN",
+   "wikidata": "Q856322",
+   "home": "https://www.group.citic"
+  },
+  {
+   "name": "Verizon",
+   "zh": "威瑞森电信",
+   "listed": "VERIZON COMMUNICATIONS",
+   "country": "US",
+   "wikidata": "Q467752",
+   "home": "https://www.verizon.com/",
+   "x": "VerizonSupport",
+   "ceo": {
+    "name": "Dan Schulman",
+    "wikidata": "Q5214356",
+    "checked": "2027-01-01",
+    "x": "Dan_Schulman"
+   },
+   "page": "https://www.verizon.com/about/news"
+  },
+  {
+   "name": "Phillips 66",
+   "zh": "Phillips 66公司",
+   "listed": "PHILLIPS 66",
+   "country": "US",
+   "wikidata": "Q1656230",
+   "home": "https://www.phillips66.com",
+   "x": "Phillips66Co",
+   "ceo": {
+    "name": "Mark Lashier",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q20631101",
+    "wikidata": "Q114393056"
+   },
+   "feed": "https://www.phillips66.com/feed/"
+  },
+  {
+   "name": "HSBC",
+   "zh": "汇丰银行控股公司",
+   "listed": "HSBC HOLDINGS",
+   "country": "GB",
+   "wikidata": "Q190464",
+   "home": "https://hsbc.com/",
+   "x": "HSBC",
+   "ceo": {
+    "name": "Georges Elhedery",
+    "wikidata": "Q130464757",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.hsbc.com/news-and-views/news/media-releases"
+  },
+  {
+   "name": "Marathon Petroleum",
+   "zh": "马拉松原油公司",
+   "listed": "MARATHON PETROLEUM",
+   "country": "US",
+   "wikidata": "Q458363",
+   "home": "https://www.marathonpetroleum.com/",
+   "x": "MarathonPetroCo",
+   "ceo": {
+    "name": "Maryann Mannen",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Sberbank",
+   "zh": "俄罗斯联邦储蓄银行",
+   "listed": "SBERBANK",
+   "country": "RU",
+   "wikidata": "Q205012",
+   "home": "https://www.sberbank.ru",
+   "x": "sberbank",
+   "ceo": {
+    "name": "Herman Gref",
+    "wikidata": "Q465285",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Deutsche Telekom",
+   "zh": "德国电信",
+   "listed": "DEUTSCHE TELEKOM",
+   "country": "DE",
+   "wikidata": "Q9396",
+   "home": "https://www.telekom.com/",
+   "x": "deutschetelekom",
+   "ceo": {
+    "name": "Timotheus Höttges",
+    "wikidata": "Q1386366",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.telekom.com/en/media/media-information"
+  },
+  {
+   "name": "China Communications Construction Company",
+   "zh": "中国交通建设集团有限公司",
+   "listed": "CHINA COMMUNICATIONS CONSTRUCTION",
+   "country": "CN",
+   "wikidata": "Q1073236",
+   "home": "http://en.ccccltd.cn/",
+   "ceo": {
+    "name": "Song HaiLiang",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://en.ccccltd.cn/xwzx/ywfb/"
+  },
+  {
+   "name": "Allianz",
+   "zh": "安联保险集团",
+   "listed": "ALLIANZ",
+   "country": "DE",
+   "wikidata": "Q487292",
+   "home": "https://www.allianz.com/",
+   "ceo": {
+    "name": "Oliver Bäte",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "China Resources",
+   "zh": "中国华润有限公司",
+   "listed": "CHINA RESOURCES",
+   "country": "CN",
+   "wikidata": "Q1073501",
+   "home": "http://www.crc.com.hk"
+  },
+  {
+   "name": "StoneX Group Inc.",
+   "zh": "StoneX集团",
+   "listed": "STONEX GROUP",
+   "country": "US",
+   "wikidata": "Q1666331",
+   "home": "https://www.stonex.com/",
+   "ceo": {
+    "name": "Sean O’Connor",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q114842521",
+    "x": "SeanM_OConnor"
+   }
+  },
+  {
+   "name": "State Farm",
+   "zh": "州立农业保险公司",
+   "listed": "STATE FARM INSURANCE",
+   "country": "US",
+   "wikidata": "Q2007336",
+   "home": "https://www.statefarm.com/",
+   "x": "StateFarm",
+   "ceo": {
+    "name": "Jon Farney",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://newsroom.statefarm.com/"
+  },
+  {
+   "name": "Freddie Mac",
+   "zh": "房地美",
+   "listed": "FREDDIE MAC",
+   "country": "US",
+   "wikidata": "Q935969",
+   "home": "http://www.freddiemac.com",
+   "x": "FreddieMac",
+   "ceo": {
+    "name": "Kenny M. Smith",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q18084741"
+   },
+   "page": "https://www.freddiemac.com/media-room"
+  },
+  {
+   "name": "Hyundai Motor Company",
+   "zh": "现代汽车",
+   "listed": "HYUNDAI MOTOR",
+   "country": "KR",
+   "wikidata": "Q55931",
+   "home": "https://www.hyundai.com/",
+   "x": "Hyundai",
+   "ceo": {
+    "name": "Chung Eui-sun",
+    "wikidata": "Q5116286",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.hyundai.com/worldwide/en/newsroom"
+  },
+  {
+   "name": "Humana",
+   "zh": "哈门那公司",
+   "listed": "HUMANA",
+   "country": "US",
+   "wikidata": "Q910866",
+   "home": "https://www.humana.com/",
+   "x": "humana",
+   "ceo": {
+    "name": "Jim Rechtin",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q18379146"
+   },
+   "page": "https://news.humana.com/"
+  },
+  {
+   "name": "Électricité de France",
+   "zh": "法国电力公司",
+   "listed": "ELECTRICITÉ DE FRANCE",
+   "country": "FR",
+   "wikidata": "Q274591",
+   "home": "https://www.edf.fr/",
+   "x": "EDFofficiel",
+   "ceo": {
+    "name": "Bernard Fontana",
+    "wikidata": "Q33217248",
+    "checked": "2027-01-01"
+   },
+   "feed": "https://www.edf.fr/rss.xml"
+  },
+  {
+   "name": "AT&T",
+   "zh": "美国电话电报公司",
+   "listed": "AT&T",
+   "country": "US",
+   "wikidata": "Q35476",
+   "home": "https://www.att.com",
+   "x": "ATT",
+   "ceo": {
+    "name": "John Stankey",
+    "wikidata": "Q61985799",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Mitsubishi Corporation",
+   "zh": "三菱商事株式会社",
+   "listed": "MITSUBISHI",
+   "country": "JP",
+   "wikidata": "Q650745",
+   "home": "http://www.mitsubishicorp.com/",
+   "ceo": {
+    "name": "Katsuya Nakanishi",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Goldman Sachs",
+   "zh": "高盛集团",
+   "listed": "GOLDMAN SACHS GROUP",
+   "country": "US",
+   "wikidata": "Q193326",
+   "home": "https://www.goldmansachs.com/",
+   "x": "GoldmanSachs",
+   "ceo": {
+    "name": "David M. Solomon",
+    "wikidata": "Q29641838",
+    "checked": "2027-01-01",
+    "x": "davidsolomon",
+    "youtube": "UC8KAvzExljcHkpBDrYJ2hlQ"
+   },
+   "page": "https://www.goldmansachs.com/pressroom"
+  },
+  {
+   "name": "Hengli Group",
+   "zh": "恒力集团有限公司",
+   "listed": "HENGLI GROUP",
+   "country": "CN",
+   "wikidata": "Q70822135",
+   "home": "https://www.hengli.com/"
+  },
+  {
+   "name": "Comcast",
+   "zh": "美国康卡斯特电信公司",
+   "listed": "COMCAST",
+   "country": "US",
+   "wikidata": "Q1113804",
+   "home": "http://corporate.comcast.com",
+   "x": "comcast",
+   "ceo": {
+    "name": "Brian L. Roberts",
+    "wikidata": "Q4964404",
+    "checked": "2027-01-01",
+    "x": "bkroberts"
+   },
+   "feed": "https://corporate.comcast.com/rss"
+  },
+  {
+   "name": "Wells Fargo",
+   "zh": "美国富国银行",
+   "listed": "WELLS FARGO",
+   "country": "US",
+   "wikidata": "Q744149",
+   "home": "https://www.wellsfargo.com/",
+   "x": "WellsFargo",
+   "ceo": {
+    "name": "Charlie Scharf",
+    "wikidata": "Q18386868",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Huawei",
+   "zh": "华为投资控股有限公司",
+   "listed": "HUAWEI INVESTMENT & HOLDING",
+   "country": "CN",
+   "wikidata": "Q160120",
+   "home": "https://www.huawei.com/",
+   "x": "Huawei",
+   "ceo": {
+    "name": "Ren Zhengfei",
+    "wikidata": "Q712802",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.huawei.com/en/media-center"
+  },
+  {
+   "name": "TSMC",
+   "zh": "台积公司",
+   "listed": "TAIWAN SEMICONDUCTOR MANUFACTURING",
+   "country": "CN",
+   "wikidata": "Q713418",
+   "home": "https://www.tsmc.com/",
+   "x": "twsemicon",
+   "ceo": {
+    "name": "C. C. Wei",
+    "wikidata": "Q115649193",
+    "checked": "2027-01-01"
+   },
+   "page": "https://pr.tsmc.com/english/latest-news"
+  },
+  {
+   "name": "China National Offshore Oil Corporation",
+   "zh": "中国海洋石油集团有限公司",
+   "listed": "CHINA NATIONAL OFFSHORE OIL",
+   "country": "CN",
+   "wikidata": "Q795354",
+   "home": "https://www.cnooc.com.cn/",
+   "x": "cnoocpob",
+   "ceo": {
+    "name": "Huang Yongzhang",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Morgan Stanley",
+   "zh": "摩根士丹利",
+   "listed": "MORGAN STANLEY",
+   "country": "US",
+   "wikidata": "Q334204",
+   "home": "https://morganstanley.com",
+   "x": "MorganStanley",
+   "ceo": {
+    "name": "Ted Pick",
+    "wikidata": "Q123531962",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.morganstanley.com/about-us-newsroom"
+  },
+  {
+   "name": "Reliance Industries",
+   "zh": "信实工业公司",
+   "listed": "RELIANCE INDUSTRIES",
+   "country": "IN",
+   "wikidata": "Q908931",
+   "home": "https://www.ril.com/",
+   "x": "RIL_Updates",
+   "ceo": {
+    "name": "Mukesh Ambani",
+    "wikidata": "Q298547",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.ril.com/news-media/events"
+  },
+  {
+   "name": "China Southern Power Grid",
+   "zh": "中国南方电网有限责任公司",
+   "listed": "CHINA SOUTHERN POWER GRID",
+   "country": "CN",
+   "wikidata": "Q209039",
+   "home": "http://www.csg.cn/",
+   "ceo": {
+    "name": "Qian Chaoyang",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Shandong Energy Group",
+   "zh": "山东能源集团有限公司",
+   "listed": "SHANDONG ENERGY GROUP",
+   "country": "CN",
+   "home": "https://www.shandong-energy.com"
+  },
+  {
+   "name": "Valero Energy",
+   "zh": "瓦莱罗能源公司",
+   "listed": "VALERO ENERGY",
+   "country": "US",
+   "wikidata": "Q1283291",
+   "home": "https://www.valero.com",
+   "x": "valeroenergy",
+   "ceo": {
+    "name": "Lane Riggs",
+    "wikidata": "Q137210428",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Gazprom",
+   "zh": "俄罗斯天然气工业股份公司",
+   "listed": "GAZPROM",
+   "country": "RU",
+   "wikidata": "Q102673",
+   "home": "https://www.gazprom.ru/",
+   "x": "GazpromEn",
+   "ceo": {
+    "name": "Alexey Miller",
+    "wikidata": "Q467644",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Dell Technologies",
+   "zh": "戴尔科技公司",
+   "listed": "DELL TECHNOLOGIES",
+   "country": "US",
+   "wikidata": "Q27500963",
+   "home": "http://www.delltechnologies.com/",
+   "x": "DellTech",
+   "ceo": {
+    "name": "Michael Dell",
+    "wikidata": "Q218630",
+    "checked": "2027-01-01",
+    "x": "MichaelDell"
+   },
+   "feed": "https://investors.delltechnologies.com/rss/news-releases.xml"
+  },
+  {
+   "name": "BYD Company",
+   "zh": "比亚迪股份有限公司",
+   "listed": "BYD",
+   "country": "CN",
+   "wikidata": "Q2608329",
+   "home": "https://www.bydglobal.com/",
+   "x": "BYDCompany",
+   "ceo": {
+    "name": "Wang Chuanfu",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q716030"
+   }
+  },
+  {
+   "name": "Life Insurance Corporation",
+   "zh": "印度人寿保险公司",
+   "listed": "LIFE INSURANCE CORP. OF INDIA",
+   "country": "IN",
+   "wikidata": "Q2767170",
+   "home": "https://licindia.in/",
+   "x": "licindiaforever",
+   "ceo": {
+    "name": "R. Doraiswamy",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.licindia.in/news"
+  },
+  {
+   "name": "Nestlé",
+   "zh": "雀巢公司",
+   "listed": "NESTLÉ",
+   "country": "CH",
+   "wikidata": "Q160746",
+   "home": "https://www.nestle.com/",
+   "x": "Nestle",
+   "ceo": {
+    "name": "Philipp Navratil",
+    "wikidata": "Q136051736",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Axa",
+   "zh": "安盛",
+   "listed": "AXA",
+   "country": "FR",
+   "wikidata": "Q160054",
+   "home": "https://www.axa.com/",
+   "x": "AXA",
+   "ceo": {
+    "name": "Thomas Buberl",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q128205309",
+    "wikidata": "Q23560320",
+    "x": "thomasbuberl"
+   },
+   "feed": "https://www.axa.com/rss"
+  },
+  {
+   "name": "Equinor",
+   "zh": "Equinor公司",
+   "listed": "EQUINOR",
+   "country": "NO",
+   "wikidata": "Q1776022",
+   "home": "https://equinor.com",
+   "x": "equinor",
+   "ceo": {
+    "name": "Anders Opedal",
+    "wikidata": "Q28047991",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.equinor.com/news"
+  },
+  {
+   "name": "Target Corporation",
+   "zh": "塔吉特公司",
+   "listed": "TARGET",
+   "country": "US",
+   "wikidata": "Q1046951",
+   "home": "https://www.target.com",
+   "x": "Target",
+   "ceo": {
+    "name": "Michael Fiddelke",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://corporate.target.com/press"
+  },
+  {
+   "name": "Tencent",
+   "zh": "腾讯控股有限公司",
+   "listed": "TENCENT HOLDINGS",
+   "country": "CN",
+   "wikidata": "Q860580",
+   "home": "https://www.tencent.com/",
+   "x": "tencentglobal",
+   "ceo": {
+    "name": "Pony Ma",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q1739008",
+    "wikidata": "Q1739008"
+   }
+  },
+  {
+   "name": "Ahold Delhaize",
+   "zh": "皇家阿霍德德尔海兹集团",
+   "listed": "ROYAL AHOLD DELHAIZE",
+   "country": "NL",
+   "wikidata": "Q20539261",
+   "home": "https://www.aholddelhaize.com/",
+   "ceo": {
+    "name": "Frans Muller",
+    "wikidata": "Q55433901",
+    "checked": "2027-01-01"
+   },
+   "page": "https://newsroom.aholddelhaize.com/?h=1&t=press%20release"
+  },
+  {
+   "name": "China Minmetals",
+   "zh": "中国五矿集团有限公司",
+   "listed": "CHINA MINMETALS",
+   "country": "CN",
+   "wikidata": "Q846839",
+   "home": "http://www.minmetals.com/"
+  },
+  {
+   "name": "China Baowu Steel Group",
+   "zh": "中国宝武钢铁集团有限公司",
+   "listed": "CHINA BAOWU STEEL GROUP",
+   "country": "CN",
+   "wikidata": "Q249692",
+   "home": "http://www.baowugroup.com"
+  },
+  {
+   "name": "REWE Group",
+   "zh": "REWE集团",
+   "listed": "REWE GROUP",
+   "country": "DE",
+   "wikidata": "Q573266",
+   "home": "https://www.rewe-group.com/",
+   "x": "rewe_group"
+  },
+  {
+   "name": "Bosch",
+   "zh": "博世集团",
+   "listed": "BOSCH GROUP",
+   "country": "DE",
+   "wikidata": "Q234021",
+   "home": "https://www.bosch.com/",
+   "x": "BoschGlobal",
+   "ceo": {
+    "name": "Christian Fischer",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q108247496"
+   }
+  },
+  {
+   "name": "Société Générale",
+   "zh": "法国兴业银行",
+   "listed": "SOCIÉTÉ GÉNÉRALE",
+   "country": "FR",
+   "wikidata": "Q270363",
+   "home": "https://www.societegenerale.com/",
+   "x": "SocieteGenerale",
+   "ceo": {
+    "name": "Slawomir Krupa",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q116865148"
+   },
+   "page": "https://www.societegenerale.com/fr/communiques-de-presse"
+  },
+  {
+   "name": "Power Construction Corporation of China",
+   "zh": "中国电力建设集团有限公司",
+   "listed": "POWERCHINA",
+   "country": "CN",
+   "wikidata": "Q10873928",
+   "home": "http://www.powerchina.cn/"
+  },
+  {
+   "name": "Tesco",
+   "zh": "乐购",
+   "listed": "TESCO",
+   "country": "GB",
+   "wikidata": "Q487494",
+   "home": "https://www.tescoplc.com/",
+   "x": "tesco",
+   "ceo": {
+    "name": "Ken Murphy",
+    "wikidata": "Q69580854",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Carrefour",
+   "zh": "家乐福",
+   "listed": "CARREFOUR",
+   "country": "FR",
+   "wikidata": "Q217599",
+   "home": "https://www.carrefour.com",
+   "x": "CarrefourGroup",
+   "ceo": {
+    "name": "Alexandre Bompard",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q2833474",
+    "x": "bompard"
+   }
+  },
+  {
+   "name": "Itochu",
+   "zh": "日本伊藤忠商事株式会社",
+   "listed": "ITOCHU",
+   "country": "JP",
+   "wikidata": "Q717093",
+   "home": "https://www.itochu.co.jp",
+   "ceo": {
+    "name": "Okafuji Masahiro",
+    "wikidata": "Q30927408",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "CHN Energy Investment Group",
+   "zh": "国家能源投资集团有限责任公司",
+   "listed": "CHINA ENERGY INVESTMENT",
+   "country": "CN",
+   "wikidata": "Q38180956",
+   "home": "https://www.ceic.com/gjnyjtwwEn/"
+  },
+  {
+   "name": "Rosneft",
+   "zh": "俄罗斯石油公司",
+   "listed": "ROSNEFT OIL",
+   "country": "RU",
+   "wikidata": "Q1141123",
+   "home": "https://www.rosneft.com/",
+   "x": "RosneftRU",
+   "ceo": {
+    "name": "Igor Sechin",
+    "wikidata": "Q525666",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Royal Bank of Canada",
+   "zh": "加拿大皇家银行",
+   "listed": "ROYAL BANK OF CANADA",
+   "country": "CA",
+   "wikidata": "Q735261",
+   "home": "https://rbc.com",
+   "x": "RBC",
+   "ceo": {
+    "name": "David I. McKay",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q5585609"
+   }
+  },
+  {
+   "name": "Nippon Life Insurance",
+   "zh": "日本生命保险公司",
+   "listed": "NIPPON LIFE INSURANCE",
+   "country": "JP",
+   "home": "https://www.nissay.co.jp"
+  },
+  {
+   "name": "Xiamen C&D",
+   "zh": "厦门建发集团有限公司",
+   "listed": "XIAMEN C&D",
+   "country": "CN",
+   "wikidata": "Q10911437",
+   "home": "https://www.chinacnd.com/"
+  },
+  {
+   "name": "MUFG",
+   "zh": "三菱日联金融集团",
+   "listed": "MITSUBISHI UFJ FINANCIAL GROUP",
+   "country": "JP",
+   "wikidata": "Q1542175",
+   "home": "http://www.mufg.jp/",
+   "ceo": {
+    "name": "Jun'ichi Hanzawa",
+    "wikidata": "Q104538631",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.mufg.jp/pressrelease/index.html?link_id=gnavi_pressrelease"
+  },
+  {
+   "name": "NTT",
+   "zh": "日本电报电话公司",
+   "listed": "NTT",
+   "country": "JP",
+   "home": "https://group.ntt/en/",
+   "page": "https://group.ntt/en/newsrelease/"
+  },
+  {
+   "name": "Zhejiang Rongsheng Holding Group",
+   "zh": "浙江荣盛控股集团有限公司",
+   "listed": "ZHEJIANG RONGSHENG HOLDING GROUP",
+   "country": "CN",
+   "home": "https://www.cnrspc.com"
+  },
+  {
+   "name": "Tesla, Inc.",
+   "zh": "特斯拉",
+   "listed": "TESLA",
+   "country": "US",
+   "wikidata": "Q478214",
+   "home": "https://www.tesla.com/",
+   "x": "Tesla",
+   "ceo": {
+    "name": "Elon Musk",
+    "wikidata": "Q317521",
+    "checked": "2027-01-01",
+    "x": "elonmusk"
+   }
+  },
+  {
+   "name": "The Walt Disney Company",
+   "zh": "华特迪士尼公司",
+   "listed": "WALT DISNEY",
+   "country": "US",
+   "wikidata": "Q7414",
+   "home": "https://thewaltdisneycompany.com/",
+   "x": "Disney",
+   "ceo": {
+    "name": "Josh D'Amaro",
+    "wikidata": "Q69598904",
+    "checked": "2027-01-01"
+   },
+   "feed": "https://thewaltdisneycompany.com/feed/"
+  },
+  {
+   "name": "Eni",
+   "zh": "埃尼石油公司",
+   "listed": "ENI",
+   "country": "IT",
+   "wikidata": "Q565594",
+   "home": "https://www.eni.com/",
+   "x": "eni",
+   "ceo": {
+    "name": "Claudio Descalzi",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.eni.com/it-IT/media.html"
+  },
+  {
+   "name": "China Post",
+   "zh": "中国邮政集团有限公司",
+   "listed": "CHINA POST GROUP",
+   "country": "CN",
+   "wikidata": "Q1066476",
+   "home": "https://www.chinapost.com.cn"
+  },
+  {
+   "name": "Johnson & Johnson",
+   "zh": "强生",
+   "listed": "JOHNSON & JOHNSON",
+   "country": "US",
+   "wikidata": "Q333718",
+   "home": "https://www.jnj.com",
+   "x": "JNJNews",
+   "ceo": {
+    "name": "Joaquin Duato",
+    "wikidata": "Q113356474",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "PepsiCo",
+   "zh": "百事公司",
+   "listed": "PEPSICO",
+   "country": "US",
+   "wikidata": "Q334800",
+   "home": "https://www.pepsico.com/",
+   "x": "PepsiCo",
+   "ceo": {
+    "name": "Ramon Laguarta",
+    "wikidata": "Q56042353",
+    "checked": "2027-01-01",
+    "x": "ramonlaguarta"
+   }
+  },
+  {
+   "name": "DHL Group",
+   "zh": "敦豪集团",
+   "listed": "DHL GROUP",
+   "country": "DE",
+   "wikidata": "Q157645",
+   "home": "https://www.dpdhl.com/",
+   "x": "DeutschePostDHL",
+   "ceo": {
+    "name": "Tobias Meyer",
+    "wikidata": "Q115523514",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "People's Insurance Company of China",
+   "zh": "中国人民保险集团股份有限公司",
+   "listed": "PEOPLE'S INSURANCE CO. OF CHINA",
+   "country": "CN",
+   "wikidata": "Q1807264",
+   "home": "https://www.picc.com"
+  },
+  {
+   "name": "Mitsui & Co.",
+   "zh": "三井物产株式会社",
+   "listed": "MITSUI",
+   "country": "JP",
+   "wikidata": "Q904240",
+   "home": "https://www.mitsui.com/jp/ja",
+   "x": "mitsuiandco",
+   "ceo": {
+    "name": "Kenichi Hori",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.mitsui.com/jp/ja/release/2023/index.html"
+  },
+  {
+   "name": "SAIC Motor",
+   "zh": "上海汽车集团股份有限公司",
+   "listed": "SAIC MOTOR",
+   "country": "CN",
+   "wikidata": "Q910401",
+   "home": "https://www.saicmotor.com/english/index.shtml",
+   "ceo": {
+    "name": "Jia Jianxu",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.saicmotor.com/english/latest_news/saic_motor/index.shtml"
+  },
+  {
+   "name": "Dior",
+   "zh": "迪奥公司",
+   "listed": "CHRISTIAN DIOR",
+   "country": "FR",
+   "wikidata": "Q542767",
+   "home": "https://www.dior.com",
+   "x": "Dior"
+  },
+  {
+   "name": "Enel",
+   "zh": "意大利国家电力公司",
+   "listed": "ENEL",
+   "country": "IT",
+   "wikidata": "Q651222",
+   "home": "https://www.enel.com/",
+   "x": "enelgroup",
+   "ceo": {
+    "name": "Flavio Cattaneo",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.enel.com/media/explore"
+  },
+  {
+   "name": "Boeing",
+   "zh": "波音",
+   "listed": "BOEING",
+   "country": "US",
+   "wikidata": "Q66",
+   "home": "https://boeing.com/",
+   "x": "Boeing",
+   "ceo": {
+    "name": "Kelly Ortberg",
+    "wikidata": "Q109767256",
+    "checked": "2027-01-01"
+   },
+   "feed": "https://boeing.mediaroom.com/news-releases-statements?pagetemplate=rss"
+  },
+  {
+   "name": "Sinopharm",
+   "zh": "中国医药集团有限公司",
+   "listed": "SINOPHARM",
+   "country": "CN",
+   "home": "https://www.sinopharm.com",
+   "page": "https://www.sinopharm.com/mediaviews.html"
+  },
+  {
+   "name": "Indian Oil Corporation",
+   "zh": "印度石油公司",
+   "listed": "INDIAN OIL",
+   "country": "IN",
+   "wikidata": "Q1289348",
+   "home": "https://www.iocl.com/",
+   "x": "IndianOilcl"
+  },
+  {
+   "name": "Petrobras",
+   "zh": "巴西国家石油公司",
+   "listed": "PETROBRAS",
+   "country": "BR",
+   "wikidata": "Q210047",
+   "home": "https://www.petrobras.com.br",
+   "x": "petrobras",
+   "ceo": {
+    "name": "Magda Chambriard",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q16337823"
+   }
+  },
+  {
+   "name": "E.ON",
+   "zh": "意昂集团",
+   "listed": "E.ON",
+   "country": "DE",
+   "wikidata": "Q270223",
+   "home": "https://www.eon.com/",
+   "x": "EON_SE_en"
+  },
+  {
+   "name": "United Parcel Service",
+   "zh": "联合包裹速递服务公司",
+   "listed": "UNITED PARCEL SERVICE",
+   "country": "US",
+   "wikidata": "Q155026",
+   "home": "https://www.ups.com/",
+   "x": "UPS",
+   "ceo": {
+    "name": "Carol Tomé",
+    "wikidata": "Q21551443",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "China Telecommunications Corporation",
+   "zh": "中国电信集团有限公司",
+   "listed": "CHINA TELECOMMUNICATIONS",
+   "country": "CN",
+   "wikidata": "Q1073540",
+   "home": "http://www.chinatelecom.com.cn/"
+  },
+  {
+   "name": "RTX Corporation",
+   "zh": "雷神技术公司",
+   "listed": "RTX",
+   "country": "US",
+   "wikidata": "Q89368734",
+   "home": "https://www.rtx.com/",
+   "x": "RTX_News",
+   "ceo": {
+    "name": "Christopher T. Calio",
+    "wikidata": "Q127139878",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Rajesh Exports",
+   "zh": "Rajesh Exports公司",
+   "listed": "RAJESH EXPORTS",
+   "country": "IN",
+   "home": "https://www.rajeshindia.com"
+  },
+  {
+   "name": "FedEx",
+   "zh": "联邦快递",
+   "listed": "FEDEX",
+   "country": "US",
+   "wikidata": "Q459477",
+   "home": "https://www.fedex.com/",
+   "x": "fedex",
+   "ceo": {
+    "name": "Raj Subramaniam",
+    "wikidata": "Q109570254",
+    "checked": "2027-01-01"
+   },
+   "page": "https://newsroom.fedex.com/newsroom/global-english"
+  },
+  {
+   "name": "Zhejiang Geely Holding Group",
+   "zh": "浙江吉利控股集团有限公司",
+   "listed": "ZHEJIANG GEELY HOLDING GROUP",
+   "country": "CN",
+   "home": "https://www.zgh.com",
+   "page": "http://zgh.com/media-center/geely-story/?lang=zh-hans"
+  },
+  {
+   "name": "Progressive Corporation",
+   "zh": "前进保险公司",
+   "listed": "PROGRESSIVE",
+   "country": "US",
+   "wikidata": "Q7248721",
+   "home": "https://www.progressive.com/",
+   "x": "Progressive",
+   "ceo": {
+    "name": "Tricia Griffith",
+    "wikidata": "Q28062340",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Toronto-Dominion Bank",
+   "zh": "多伦多道明银行",
+   "listed": "TORONTO-DOMINION BANK",
+   "country": "CA",
+   "wikidata": "Q1194832",
+   "home": "http://www.td.com/",
+   "x": "TDBank_US",
+   "ceo": {
+    "name": "Raymond Chun",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://stories.td.com/ca/en/"
+  },
+  {
+   "name": "Sony",
+   "zh": "索尼",
+   "listed": "SONY",
+   "country": "JP",
+   "wikidata": "Q41187",
+   "home": "https://www.sony.com/en/",
+   "x": "SonyGroupGlobal",
+   "ceo": {
+    "name": "Hiroki Totoki",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q64783806",
+    "wikidata": "Q89449105"
+   }
+  },
+  {
+   "name": "SK",
+   "zh": "SK集团",
+   "listed": "SK",
+   "country": "KR",
+   "home": "https://www.sk.com"
+  },
+  {
+   "name": "Siemens",
+   "zh": "西门子",
+   "listed": "SIEMENS",
+   "country": "DE",
+   "wikidata": "Q81230",
+   "home": "https://www.siemens.com/",
+   "x": "Siemens",
+   "ceo": {
+    "name": "Roland Busch",
+    "wikidata": "Q66438345",
+    "checked": "2027-01-01"
+   },
+   "feed": "https://press.siemens.com/global/en/rss.xml"
+  },
+  {
+   "name": "BBVA",
+   "zh": "西班牙对外银行",
+   "listed": "BANCO BILBAO VIZCAYA ARGENTARIA",
+   "country": "ES",
+   "wikidata": "Q806189",
+   "home": "https://www.bbva.com/",
+   "x": "bbva",
+   "ceo": {
+    "name": "Onur Genç",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "feed": "https://www.bbva.com/en/rss/press-releases/"
+  },
+  {
+   "name": "Lowe's",
+   "zh": "美国劳氏公司",
+   "listed": "LOWE'S",
+   "country": "US",
+   "wikidata": "Q1373493",
+   "home": "http://lowes.com",
+   "x": "lowes",
+   "ceo": {
+    "name": "Marvin Ellison",
+    "wikidata": "Q22279080",
+    "checked": "2027-01-01",
+    "x": "MarvinREllison"
+   }
+  },
+  {
+   "name": "JBS",
+   "zh": "巴西JBS公司",
+   "listed": "JBS",
+   "country": "NL",
+   "home": "https://jbsglobal.com",
+   "feed": "https://www.jbsglobal.com:443/feed/"
+  },
+  {
+   "name": "Energy Transfer",
+   "zh": "Energy Transfer公司",
+   "listed": "ENERGY TRANSFER",
+   "country": "US",
+   "wikidata": "Q5377000",
+   "home": "https://www.energytransfer.com/",
+   "ceo": {
+    "name": "Thomas E. Long",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q6385527",
+    "wikidata": "Q114604964"
+   }
+  },
+  {
+   "name": "Lloyds Banking Group",
+   "zh": "英国劳埃德银行集团",
+   "listed": "LLOYDS BANKING GROUP",
+   "country": "GB",
+   "wikidata": "Q1152764",
+   "home": "https://lloydsbankinggroup.com/",
+   "ceo": {
+    "name": "Charlie Nunn",
+    "wikidata": "Q102783130",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Vinci SA",
+   "zh": "万喜集团",
+   "listed": "VINCI",
+   "country": "FR",
+   "wikidata": "Q1475312",
+   "home": "https://www.vinci.com/",
+   "x": "vinci",
+   "ceo": {
+    "name": "Pierre Anjolras",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q731462"
+   },
+   "page": "https://www.vinci.com/newsroom?f%5B0%5D=newsroom_content_type%3Aactu"
+  },
+  {
+   "name": "Crédit Agricole",
+   "zh": "法国农业信贷银行",
+   "listed": "CRÉDIT AGRICOLE",
+   "country": "FR",
+   "wikidata": "Q590952",
+   "home": "https://www.credit-agricole.com/",
+   "x": "CreditAgricole",
+   "ceo": {
+    "name": "Olivier Gavalda",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Procter & Gamble",
+   "zh": "宝洁公司",
+   "listed": "PROCTER & GAMBLE",
+   "country": "US",
+   "wikidata": "Q212405",
+   "home": "http://www.pg.com/",
+   "x": "ProcterGamble",
+   "ceo": {
+    "name": "Jon Moeller",
+    "wikidata": "Q16195693",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Albertsons",
+   "zh": "艾伯森公司",
+   "listed": "ALBERTSONS",
+   "country": "US",
+   "wikidata": "Q2831861",
+   "home": "https://albertsonscompanies.com/home/default.aspx",
+   "x": "Albertsons",
+   "ceo": {
+    "name": "Susan D. Morris",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q136207476"
+   }
+  },
+  {
+   "name": "Lenovo",
+   "zh": "联想集团有限公司",
+   "listed": "LENOVO GROUP",
+   "country": "CN",
+   "wikidata": "Q14799",
+   "home": "https://www.lenovo.com/",
+   "x": "Lenovo",
+   "ceo": {
+    "name": "Yang Yuanqing",
+    "wikidata": "Q740364",
+    "checked": "2027-01-01",
+    "x": "YuanqingYang"
+   },
+   "page": "https://news.lenovo.com/"
+  },
+  {
+   "name": "Wuchan Zhongda Group",
+   "zh": "物产中大集团股份有限公司",
+   "listed": "WUCHAN ZHONGDA GROUP",
+   "country": "CN",
+   "home": "https://www.wzgroup.cn"
+  },
+  {
+   "name": "Airbus",
+   "zh": "空中客车公司",
+   "listed": "AIRBUS",
+   "country": "NL",
+   "wikidata": "Q2311",
+   "home": "https://airbus.com",
+   "ceo": {
+    "name": "Guillaume Faury",
+    "wikidata": "Q33158035",
+    "checked": "2027-01-01",
+    "x": "GuillaumeFaury"
+   }
+  },
+  {
+   "name": "Shandong Weiqiao Pioneering Group",
+   "zh": "山东魏桥创业集团有限公司",
+   "listed": "SHANDONG WEIQIAO PIONEERING GROUP",
+   "country": "CN",
+   "wikidata": "Q17036101",
+   "home": "http://www.weiqiaocy.com/en/",
+   "ceo": {
+    "name": "Zhang Bo",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "http://www.weiqiaocy.com/en/news/8.html"
+  },
+  {
+   "name": "COFCO Group",
+   "zh": "中粮集团有限公司",
+   "listed": "COFCO",
+   "country": "CN",
+   "wikidata": "Q4382137",
+   "home": "https://www.cofco.com/en"
+  },
+  {
+   "name": "Shenghong Holding Group",
+   "zh": "盛虹控股集团有限公司",
+   "listed": "SHENGHONG HOLDING GROUP",
+   "country": "CN"
+  },
+  {
+   "name": "Sysco",
+   "zh": "西斯科公司",
+   "listed": "SYSCO",
+   "country": "US",
+   "wikidata": "Q2376711",
+   "home": "https://www.sysco.com/",
+   "x": "Sysco",
+   "ceo": {
+    "name": "Kevin Hourican",
+    "wikidata": "Q114593450",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Engie",
+   "zh": "Engie集团",
+   "listed": "ENGIE",
+   "country": "FR",
+   "wikidata": "Q13416787",
+   "home": "https://www.engie.com",
+   "x": "ENGIEgroup",
+   "ceo": {
+    "name": "Catherine MacGregor",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://en.newsroom.engie.com/"
+  },
+  {
+   "name": "PTT Public Company Limited",
+   "zh": "泰国国家石油有限公司",
+   "listed": "PTT",
+   "country": "TH",
+   "wikidata": "Q1810389",
+   "home": "https://www.pttplc.com",
+   "ceo": {
+    "name": "Kongkrapan Intarajang",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "State Bank of India",
+   "zh": "印度国家银行",
+   "listed": "STATE BANK OF INDIA",
+   "country": "IN",
+   "wikidata": "Q1340361",
+   "home": "https://sbi.bank.in",
+   "x": "TheOfficialSBI"
+  },
+  {
+   "name": "United States Postal Service",
+   "zh": "美国邮政",
+   "listed": "U.S. POSTAL SERVICE",
+   "country": "US",
+   "wikidata": "Q668687",
+   "home": "https://www.usps.com/",
+   "x": "usps",
+   "page": "https://about.usps.com/newsroom/"
+  },
+  {
+   "name": "Jiangxi Copper",
+   "zh": "江西铜业集团有限公司",
+   "listed": "JIANGXI COPPER",
+   "country": "CN",
+   "home": "https://www.jxcc.com",
+   "page": "https://www.jxcc.com/news.html"
+  },
+  {
+   "name": "American Express",
+   "zh": "美国运通公司",
+   "listed": "AMERICAN EXPRESS",
+   "country": "US",
+   "wikidata": "Q194360",
+   "home": "https://www.americanexpress.com/",
+   "x": "americanexpress",
+   "ceo": {
+    "name": "Stephen Squeri",
+    "wikidata": "Q52272598",
+    "checked": "2027-01-01"
+   },
+   "page": "https://about.americanexpress.com/newsroom/press-releases/default.aspx"
+  },
+  {
+   "name": "Kia",
+   "zh": "起亚公司",
+   "listed": "KIA",
+   "country": "KR",
+   "wikidata": "Q35349",
+   "home": "https://kia.com",
+   "x": "Kia",
+   "ceo": {
+    "name": "Song Ho-Sung",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Archer Daniels Midland",
+   "zh": "ADM公司",
+   "listed": "ARCHER DANIELS MIDLAND",
+   "country": "US",
+   "wikidata": "Q632694",
+   "home": "https://adm.com/",
+   "x": "admupdates",
+   "ceo": {
+    "name": "Juan Luciano",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Nissan",
+   "zh": "日产汽车",
+   "listed": "NISSAN MOTOR",
+   "country": "JP",
+   "wikidata": "Q20165",
+   "home": "https://www.nissan-global.com/",
+   "x": "NissanJP",
+   "ceo": {
+    "name": "Ivan Espinosa",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q70092183"
+   },
+   "feed": "https://global.nissannews.com/en/rss"
+  },
+  {
+   "name": "Pemex",
+   "zh": "墨西哥石油公司",
+   "listed": "PEMEX",
+   "country": "MX",
+   "wikidata": "Q871308",
+   "home": "http://www.pemex.com",
+   "x": "pemex"
+  },
+  {
+   "name": "Pacific Construction Group",
+   "zh": "太平洋建设集团有限公司",
+   "listed": "PACIFIC CONSTRUCTION GROUP",
+   "country": "CN",
+   "wikidata": "Q63148388",
+   "home": "http://www.cpcg.net.cn/en/",
+   "ceo": {
+    "name": "Yan Hao",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "BPCE Group",
+   "zh": "法国BPCE银行集团",
+   "listed": "GROUPE BPCE",
+   "country": "FR",
+   "wikidata": "Q806941",
+   "home": "https://www.groupebpce.com/",
+   "x": "GroupeBPCE",
+   "page": "https://newsroom.groupebpce.fr/"
+  },
+  {
+   "name": "UBS",
+   "zh": "瑞银集团",
+   "listed": "UBS GROUP",
+   "country": "CH",
+   "wikidata": "Q193199",
+   "home": "https://www.ubs.com/",
+   "x": "ubs",
+   "ceo": {
+    "name": "Sergio Ermotti",
+    "wikidata": "Q117289",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "MetLife",
+   "zh": "美国大都会集团",
+   "listed": "METLIFE",
+   "country": "US",
+   "wikidata": "Q607131",
+   "home": "https://www.metlife.com",
+   "x": "MetLife",
+   "ceo": {
+    "name": "Michel Khalaf",
+    "wikidata": "Q109819696",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Itaú Unibanco",
+   "zh": "伊塔乌联合银行控股公司",
+   "listed": "ITAÚ UNIBANCO HOLDING",
+   "country": "BR",
+   "wikidata": "Q1424293",
+   "home": "https://www.itau.com.br",
+   "x": "itau",
+   "ceo": {
+    "name": "Milton Maluhy Filho",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q115735706"
+   }
+  },
+  {
+   "name": "Toyota Tsusho",
+   "zh": "丰田通商公司",
+   "listed": "TOYOTA TSUSHO",
+   "country": "JP",
+   "wikidata": "Q716457",
+   "home": "http://www.toyota-tsusho.com/",
+   "x": "toyotatsusho",
+   "ceo": {
+    "name": "Ichiro Kashitani",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "feed": "https://www.toyota-tsusho.com/rss.xml"
+  },
+  {
+   "name": "Roche",
+   "zh": "瑞士罗氏公司",
+   "listed": "ROCHE GROUP",
+   "country": "CH",
+   "wikidata": "Q212646",
+   "home": "https://www.roche.com/",
+   "x": "roche",
+   "ceo": {
+    "name": "Thomas Schinecker",
+    "wikidata": "Q117122728",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Japan Post Holdings",
+   "zh": "日本邮政控股公司",
+   "listed": "JAPAN POST HOLDINGS",
+   "country": "JP",
+   "wikidata": "Q1372049",
+   "home": "https://www.japanpost.jp",
+   "x": "JapanPostHD_PR",
+   "ceo": {
+    "name": "Kazuyuki Negishi",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q738197"
+   },
+   "page": "https://www.japanpost.jp/news/information"
+  },
+  {
+   "name": "HCA Healthcare",
+   "zh": "HCA 医疗保健公司",
+   "listed": "HCA HEALTHCARE",
+   "country": "US",
+   "wikidata": "Q1630431",
+   "home": "https://hcahealthcare.com/",
+   "x": "HCAhealthcare",
+   "ceo": {
+    "name": "Sam Hazen",
+    "wikidata": "Q114643405",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "EP Group",
+   "zh": "EP集团",
+   "listed": "EP GROUP",
+   "country": "CZ",
+   "wikidata": "Q104245554",
+   "home": "https://epgroup.eu/",
+   "ceo": {
+    "name": "Daniel Křetínský",
+    "wikidata": "Q11774225",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Brookfield Corporation",
+   "zh": "博枫公司",
+   "listed": "BROOKFIELD",
+   "country": "CA",
+   "wikidata": "Q908324",
+   "home": "https://www.brookfield.com/",
+   "ceo": {
+    "name": "Bruce Flatt",
+    "wikidata": "Q20962718",
+    "checked": "2027-01-01"
+   },
+   "page": "https://bn.brookfield.com/press-releases"
+  },
+  {
+   "name": "Lockheed Martin",
+   "zh": "洛克希德－马丁",
+   "listed": "LOCKHEED MARTIN",
+   "country": "US",
+   "wikidata": "Q7240",
+   "home": "https://lockheedmartin.com",
+   "x": "lockheedmartin",
+   "ceo": {
+    "name": "James D. Taiclet",
+    "wikidata": "Q110610881",
+    "checked": "2027-01-01"
+   },
+   "feed": "https://news.lockheedmartin.com/news-releases?pagetemplate=rss"
+  },
+  {
+   "name": "Dai-ichi Life",
+   "zh": "第一生命保险集团",
+   "listed": "DAIICHI LIFE GROUP",
+   "country": "JP",
+   "home": "https://www.dai-ichi-life-hd.com"
+  },
+  {
+   "name": "FAW Group",
+   "zh": "中国第一汽车集团有限公司",
+   "listed": "CHINA FAW GROUP",
+   "country": "CN",
+   "wikidata": "Q1124351",
+   "home": "http://www.faw.com/",
+   "x": "faw_global",
+   "ceo": {
+    "name": "Liu Yigong",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "New York Life Insurance Company",
+   "zh": "美国纽约人寿保险公司",
+   "listed": "NEW YORK LIFE INSURANCE",
+   "country": "US",
+   "wikidata": "Q1039380",
+   "home": "http://newyorklife.com/",
+   "x": "NewYorkLife",
+   "ceo": {
+    "name": "Craig DeSanto",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q114711541"
+   },
+   "page": "https://www.newyorklife.com/newsroom"
+  },
+  {
+   "name": "Couche-Tard",
+   "zh": "Alimentation Couche-Tard公司",
+   "listed": "ALIMENTATION COUCHE-TARD",
+   "country": "CA",
+   "wikidata": "Q2836957",
+   "home": "https://www.couche-tard.com/",
+   "x": "couchetardqc",
+   "ceo": {
+    "name": "Alex Miller",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Barclays",
+   "zh": "巴克莱",
+   "listed": "BARCLAYS",
+   "country": "GB",
+   "wikidata": "Q245343",
+   "home": "https://home.barclays/",
+   "x": "Barclays",
+   "ceo": {
+    "name": "C. S. Venkatakrishnan",
+    "wikidata": "Q109609662",
+    "checked": "2027-01-01"
+   },
+   "page": "https://home.barclays/investor-relations/investor-news/"
+  },
+  {
+   "name": "ING Group",
+   "zh": "荷兰国际集团",
+   "listed": "ING GROUP",
+   "country": "NL",
+   "wikidata": "Q645708",
+   "home": "https://ing.com",
+   "x": "ING_news",
+   "ceo": {
+    "name": "Steven van Rijswijk",
+    "wikidata": "Q141125053",
+    "checked": "2027-01-01"
+   },
+   "page": "https://ing.com/pages/press-releases-archive"
+  },
+  {
+   "name": "Bank of Communications",
+   "zh": "交通银行股份有限公司",
+   "listed": "BANK OF COMMUNICATIONS",
+   "country": "CN",
+   "wikidata": "Q806680",
+   "home": "https://www.bankcomm.com/",
+   "ceo": {
+    "name": "Peng Chun",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q18234177"
+   }
+  },
+  {
+   "name": "Deutsche Bank",
+   "zh": "德意志银行",
+   "listed": "DEUTSCHE BANK",
+   "country": "DE",
+   "wikidata": "Q66048",
+   "home": "https://www.db.com",
+   "x": "deutschebank",
+   "ceo": {
+    "name": "Christian Sewing",
+    "wikidata": "Q51641672",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.db.com/media"
+  },
+  {
+   "name": "SMBC Group",
+   "zh": "日本三井住友金融集团",
+   "listed": "SUMITOMO MITSUI FINANCIAL GROUP",
+   "country": "JP",
+   "wikidata": "Q2094989",
+   "home": "http://www.smfg.co.jp/",
+   "ceo": {
+    "name": "Toru Nakashima",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.smfg.co.jp/news/"
+  },
+  {
+   "name": "BASF",
+   "zh": "巴斯夫公司",
+   "listed": "BASF",
+   "country": "DE",
+   "wikidata": "Q9401",
+   "home": "https://www.basf.com",
+   "x": "BASF",
+   "ceo": {
+    "name": "Markus Kamieth",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q129153196"
+   }
+  },
+  {
+   "name": "Aeon",
+   "zh": "日本永旺集团",
+   "listed": "AEON",
+   "country": "JP",
+   "wikidata": "Q271413",
+   "home": "https://www.aeon.info/",
+   "page": "https://www.aeon.info/company/hotpress/"
+  },
+  {
+   "name": "Orlen",
+   "zh": "波兰国营石油公司",
+   "listed": "ORLEN",
+   "country": "PL",
+   "wikidata": "Q971649",
+   "home": "https://www.orlen.pl/",
+   "x": "PKN_ORLEN",
+   "ceo": {
+    "name": "Ireneusz Fąfara",
+    "wikidata": "Q125424016",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.orlen.pl/pl/o-firmie/media/komunikaty-prasowe"
+  },
+  {
+   "name": "Pertamina",
+   "zh": "印尼国家石油公司",
+   "listed": "PERTAMINA",
+   "country": "ID",
+   "wikidata": "Q1641044",
+   "home": "http://www.pertamina.com",
+   "x": "pertamina",
+   "ceo": {
+    "name": "Mochamad Iriawan",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Wilmar International",
+   "zh": "丰益国际",
+   "listed": "WILMAR INTERNATIONAL",
+   "country": "SG",
+   "wikidata": "Q1786712",
+   "home": "https://www.wilmar-international.com/",
+   "ceo": {
+    "name": "Kuok Khoon Hong",
+    "wikidata": "Q16149275",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.wilmar-international.com/press-releases"
+  },
+  {
+   "name": "Bunge Global",
+   "zh": "邦吉公司",
+   "listed": "BUNGE GLOBAL",
+   "country": "CH",
+   "home": "https://www.bunge.com"
+  },
+  {
+   "name": "Hitachi",
+   "zh": "日立",
+   "listed": "HITACHI",
+   "country": "JP",
+   "wikidata": "Q53238",
+   "home": "https://www.hitachi.com/",
+   "x": "HitachiGlobal",
+   "ceo": {
+    "name": "Toshiaki Higashihara",
+    "wikidata": "Q56349725",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.hitachi.com/en/press/"
+  },
+  {
+   "name": "Wistron",
+   "zh": "纬创集团",
+   "listed": "WISTRON",
+   "country": "CN",
+   "wikidata": "Q441821",
+   "home": "http://www.wistron.com/",
+   "ceo": {
+    "name": "Jeff Lin",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "VTB Bank",
+   "zh": "俄罗斯外贸银行",
+   "listed": "VTB BANK",
+   "country": "RU",
+   "wikidata": "Q1549389",
+   "home": "https://vtb.com",
+   "x": "vtb"
+  },
+  {
+   "name": "Munich Re",
+   "zh": "慕尼黑再保险集团",
+   "listed": "MUNICH RE GROUP",
+   "country": "DE",
+   "wikidata": "Q166637",
+   "home": "http://www.munichre.com",
+   "x": "munichre",
+   "page": "https://www.munichre.com/en/company/media-relations.html"
+  },
+  {
+   "name": "Zhejiang Hengyi Group",
+   "zh": "浙江恒逸集团有限公司",
+   "listed": "ZHEJIANG HENGYI GROUP",
+   "country": "CN",
+   "home": "https://www.hengyi.com"
+  },
+  {
+   "name": "Zurich Insurance Group",
+   "zh": "苏黎世保险集团",
+   "listed": "ZURICH INSURANCE GROUP",
+   "country": "CH",
+   "wikidata": "Q230426",
+   "home": "https://www.zurich.com/",
+   "x": "Zurich",
+   "ceo": {
+    "name": "Mario Greco",
+    "wikidata": "Q1898801",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Koç Holding",
+   "zh": "KOC集团",
+   "listed": "KOÇ HOLDING",
+   "country": "TR",
+   "wikidata": "Q1306571",
+   "home": "http://www.koc.com.tr",
+   "x": "kocholding",
+   "ceo": {
+    "name": "Levent Cakiroglu",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.koc.com.tr/medya-merkezi/bizden-haberler"
+  },
+  {
+   "name": "Accenture",
+   "zh": "埃森哲",
+   "listed": "ACCENTURE",
+   "country": "IE",
+   "wikidata": "Q338825",
+   "home": "https://www.accenture.com/",
+   "x": "Accenture",
+   "ceo": {
+    "name": "Julie Sweet",
+    "wikidata": "Q65515703",
+    "checked": "2027-01-01",
+    "x": "juliesweet"
+   }
+  },
+  {
+   "name": "Seven & I Holdings",
+   "zh": "Seven & I 控股公司",
+   "listed": "SEVEN & I HOLDINGS",
+   "country": "JP",
+   "wikidata": "Q639447",
+   "home": "http://www.7andi.com/",
+   "x": "7andi_jp_pr",
+   "ceo": {
+    "name": "Stephen Hayes Dacus",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "feed": "https://www.7andi.com/rss/news.xml"
+  },
+  {
+   "name": "Capital One",
+   "zh": "第一资本金融公司",
+   "listed": "CAPITAL ONE FINANCIAL",
+   "country": "US",
+   "wikidata": "Q1034654",
+   "home": "https://www.capitalone.com/",
+   "x": "capitalone",
+   "ceo": {
+    "name": "Richard Fairbank",
+    "wikidata": "Q7325595",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.capitalone.com/about/newsroom/"
+  },
+  {
+   "name": "Chinalco",
+   "zh": "中国铝业集团有限公司",
+   "listed": "ALUMINUM CORP. OF CHINA",
+   "country": "CN",
+   "home": "https://www.chinalco.com.cn"
+  },
+  {
+   "name": "Oil and Natural Gas Corporation",
+   "zh": "印度石油天然气公司",
+   "listed": "OIL & NATURAL GAS",
+   "country": "IN",
+   "wikidata": "Q1430541",
+   "home": "https://www.ongcindia.com/",
+   "x": "ONGC_",
+   "ceo": {
+    "name": "Sunil Kumar",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://ongcindia.com/web/eng/media/press-release"
+  },
+  {
+   "name": "Uniper",
+   "zh": "Uniper公司",
+   "listed": "UNIPER",
+   "country": "DE",
+   "wikidata": "Q19839259",
+   "home": "https://www.uniper.energy/",
+   "x": "uniper_energy",
+   "ceo": {
+    "name": "Michael Lewis",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "SK Hynix",
+   "zh": "SK海力士公司",
+   "listed": "SK HYNIX",
+   "country": "KR",
+   "wikidata": "Q370719",
+   "home": "https://www.skhynix.com/",
+   "ceo": {
+    "name": "Kwak Noh-Jung",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "feed": "https://news.skhynix.com/feed/"
+  },
+  {
+   "name": "Quanta Computer",
+   "zh": "广达电脑公司",
+   "listed": "QUANTA COMPUTER",
+   "country": "CN",
+   "wikidata": "Q696743",
+   "home": "http://www.quantatw.com/"
+  },
+  {
+   "name": "China Poly Group",
+   "zh": "中国保利集团有限公司",
+   "listed": "CHINA POLY GROUP",
+   "country": "CN",
+   "wikidata": "Q5099859",
+   "home": "http://www.poly.com.cn/",
+   "ceo": {
+    "name": "Zhengao Zhang",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Jinchuan Group",
+   "zh": "金川集团股份有限公司",
+   "listed": "JINCHUAN GROUP",
+   "country": "CN",
+   "home": "https://www.jnmc.com"
+  },
+  {
+   "name": "Korea Electric Power Corporation",
+   "zh": "韩国电力公司",
+   "listed": "KOREA ELECTRIC POWER",
+   "country": "KR",
+   "wikidata": "Q486737",
+   "home": "http://home.kepco.co.kr/kepco/EN/main.do",
+   "ceo": {
+    "name": "Kim Dong-cheol",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q16080202"
+   }
+  },
+  {
+   "name": "Allstate",
+   "zh": "好事达",
+   "listed": "ALLSTATE",
+   "country": "US",
+   "wikidata": "Q2645636",
+   "home": "https://www.allstate.com/",
+   "x": "allstate",
+   "ceo": {
+    "name": "Tom Wilson",
+    "wikidata": "Q7791174",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Caterpillar Inc.",
+   "zh": "卡特彼勒",
+   "listed": "CATERPILLAR",
+   "country": "US",
+   "wikidata": "Q459965",
+   "home": "https://www.caterpillar.com/",
+   "x": "CaterpillarInc",
+   "ceo": {
+    "name": "Joseph E. Creed",
+    "wikidata": "Q137168946",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "IBM",
+   "zh": "国际商业机器公司",
+   "listed": "INTERNATIONAL BUSINESS MACHINES",
+   "country": "US",
+   "wikidata": "Q37156",
+   "home": "https://www.ibm.com/",
+   "x": "IBM",
+   "ceo": {
+    "name": "Arvind Krishna",
+    "wikidata": "Q84053114",
+    "checked": "2027-01-01",
+    "x": "ArvindKrishna"
+   },
+   "page": "https://newsroom.ibm.com/announcements"
+  },
+  {
+   "name": "Assicurazioni Generali",
+   "zh": "意大利忠利保险公司",
+   "listed": "ASSICURAZIONI GENERALI",
+   "country": "IT",
+   "wikidata": "Q670482",
+   "home": "https://www.generali.com/",
+   "x": "GENERALI",
+   "ceo": {
+    "name": "Philippe Donnet",
+    "wikidata": "Q28408022",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.generali.com/media/press-releases"
+  },
+  {
+   "name": "Nippon Steel",
+   "zh": "日本制铁公司",
+   "listed": "NIPPON STEEL",
+   "country": "JP",
+   "wikidata": "Q1151693",
+   "home": "https://www.nipponsteel.com/",
+   "ceo": {
+    "name": "Eiji Hashimoto",
+    "wikidata": "Q64782654",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.nipponsteel.com/product/newsandevents/"
+  },
+  {
+   "name": "Banco do Brasil",
+   "zh": "巴西银行",
+   "listed": "BANCO DO BRASIL",
+   "country": "BR",
+   "wikidata": "Q610817",
+   "home": "https://www.bb.com.br/",
+   "x": "bancodobrasil",
+   "ceo": {
+    "name": "Tarciana Medeiros",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q115933621"
+   }
+  },
+  {
+   "name": "China Merchants Bank",
+   "zh": "招商银行股份有限公司",
+   "listed": "CHINA MERCHANTS BANK",
+   "country": "CN",
+   "wikidata": "Q1073327",
+   "home": "https://www.cmbchina.com",
+   "ceo": {
+    "name": "Wang Liang",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Unilever",
+   "zh": "联合利华",
+   "listed": "UNILEVER",
+   "country": "GB",
+   "wikidata": "Q157062",
+   "home": "https://unilever.com",
+   "x": "Unilever",
+   "ceo": {
+    "name": "Fernando Fernández",
+    "wikidata": "Q204277",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Renault",
+   "zh": "雷诺",
+   "listed": "RENAULT",
+   "country": "FR",
+   "wikidata": "Q6686",
+   "home": "https://www.renaultgroup.com/",
+   "x": "Groupe_Renault",
+   "ceo": {
+    "name": "François Provost",
+    "wikidata": "Q135494457",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.renaultgroup.com/magazine/nos-actualites-groupe/"
+  },
+  {
+   "name": "Eli Lilly and Company",
+   "zh": "美国礼来公司",
+   "listed": "ELI LILLY",
+   "country": "US",
+   "wikidata": "Q632240",
+   "home": "https://www.lilly.com/",
+   "x": "EliLillyandCo",
+   "ceo": {
+    "name": "David A. Ricks",
+    "wikidata": "Q118706826",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Merck & Co.",
+   "zh": "默沙东",
+   "listed": "MERCK",
+   "country": "US",
+   "wikidata": "Q247489",
+   "home": "https://www.merck.com",
+   "x": "merck",
+   "ceo": {
+    "name": "Rob Davis",
+    "wikidata": "Q114706038",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Nationwide Mutual Insurance Company",
+   "zh": "美国全国保险公司",
+   "listed": "NATIONWIDE",
+   "country": "US",
+   "wikidata": "Q6979886",
+   "home": "https://www.nationwide.com/",
+   "x": "Nationwide",
+   "ceo": {
+    "name": "Kirt Walker",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://news.nationwide.com/"
+  },
+  {
+   "name": "Xiamen Xiangyu Group",
+   "zh": "厦门象屿集团有限公司",
+   "listed": "XMXYG",
+   "country": "CN",
+   "home": "https://www.xiangyu.cn"
+  },
+  {
+   "name": "ENEOS Holdings",
+   "zh": "引能仕控股株式会社",
+   "listed": "ENEOS HOLDINGS",
+   "country": "JP",
+   "wikidata": "Q128577",
+   "home": "https://www.hd.eneos.co.jp/",
+   "ceo": {
+    "name": "Tomohide Miyata",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.hd.eneos.co.jp/news/eneosways/"
+  },
+  {
+   "name": "Bouygues",
+   "zh": "法国布伊格集团",
+   "listed": "BOUYGUES",
+   "country": "FR",
+   "wikidata": "Q895325",
+   "home": "https://www.bouygues.com",
+   "x": "groupebouygues",
+   "ceo": {
+    "name": "Olivier Roussat",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q29108770",
+    "x": "OlivierRoussat"
+   }
+  },
+  {
+   "name": "Broadcom",
+   "zh": "博通公司",
+   "listed": "BROADCOM",
+   "country": "US",
+   "wikidata": "Q790060",
+   "home": "https://www.broadcom.com/",
+   "x": "Broadcom",
+   "ceo": {
+    "name": "Tan Hock Eng",
+    "wikidata": "Q47672827",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Midea Group",
+   "zh": "美的集团股份有限公司",
+   "listed": "MIDEA GROUP",
+   "country": "CN",
+   "wikidata": "Q2609533",
+   "home": "https://www.midea.com",
+   "x": "mideagulf",
+   "page": "https://www.midea.com/au/news"
+  },
+  {
+   "name": "Xiaomi",
+   "zh": "小米集团",
+   "listed": "XIAOMI",
+   "country": "CN",
+   "wikidata": "Q1636958",
+   "home": "https://www.mi.com/",
+   "x": "Xiaomi",
+   "ceo": {
+    "name": "Lei Jun",
+    "wikidata": "Q9000717",
+    "checked": "2027-01-01",
+    "x": "leijun"
+   }
+  },
+  {
+   "name": "Edeka",
+   "zh": "德国艾德卡公司",
+   "listed": "EDEKA ZENTRALE",
+   "country": "DE",
+   "home": "https://verbund.edeka"
+  },
+  {
+   "name": "China Energy Engineering Corporation",
+   "zh": "中国能源建设集团有限公司",
+   "listed": "CHINA ENERGY ENGINEERING GROUP",
+   "country": "CN",
+   "wikidata": "Q20724247",
+   "home": "http://en.ceec.net.cn/"
+  },
+  {
+   "name": "Delta Air Lines",
+   "zh": "达美航空",
+   "listed": "DELTA AIR LINES",
+   "country": "US",
+   "wikidata": "Q188920",
+   "home": "https://www.delta.com/",
+   "x": "Delta",
+   "ceo": {
+    "name": "Ed Bastian",
+    "wikidata": "Q32374551",
+    "checked": "2027-01-01"
+   },
+   "feed": "https://news.delta.com/rss.xml"
+  },
+  {
+   "name": "Publix",
+   "zh": "大众超级市场公司",
+   "listed": "PUBLIX SUPER MARKETS",
+   "country": "US",
+   "wikidata": "Q672170",
+   "home": "https://corporate.publix.com/",
+   "x": "publix",
+   "ceo": {
+    "name": "Kevin Murphy",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "COSCO Shipping Holdings",
+   "zh": "中国远洋海运集团有限公司",
+   "listed": "COSCO SHIPPING",
+   "country": "CN",
+   "wikidata": "Q5099614",
+   "home": "https://hold.coscoshipping.com/"
+  },
+  {
+   "name": "LG Electronics",
+   "zh": "LG电子",
+   "listed": "LG ELECTRONICS",
+   "country": "KR",
+   "wikidata": "Q162345",
+   "home": "https://lg.com/global/",
+   "x": "LGElectronics",
+   "ceo": {
+    "name": "Lyu Jae-cheol",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.lg.com:443/global/newsroom/news/"
+  },
+  {
+   "name": "Lukoil",
+   "zh": "卢克石油公司",
+   "listed": "LUKOIL",
+   "country": "RU",
+   "wikidata": "Q329347",
+   "home": "https://lukoil.com",
+   "x": "lukoilengl",
+   "ceo": {
+    "name": "Vadim Vorobyov",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.lukoil.com/InvestorAndShareholderCenter/ir-releases"
+  },
+  {
+   "name": "Pfizer",
+   "zh": "辉瑞制药有限公司",
+   "listed": "PFIZER",
+   "country": "US",
+   "wikidata": "Q206921",
+   "home": "https://www.pfizer.com/",
+   "x": "pfizer",
+   "ceo": {
+    "name": "Albert Bourla",
+    "wikidata": "Q63400080",
+    "checked": "2027-01-01",
+    "x": "albertbourla"
+   }
+  },
+  {
+   "name": "TD Synnex",
+   "zh": "TD Synnex公司",
+   "listed": "TD SYNNEX",
+   "country": "US",
+   "home": "https://www.tdsynnex.com"
+  },
+  {
+   "name": "Petronas",
+   "zh": "马来西亚国家石油公司",
+   "listed": "PETRONAS",
+   "country": "MY",
+   "wikidata": "Q221692",
+   "home": "https://www.petronas.com",
+   "x": "Petronas",
+   "ceo": {
+    "name": "Tengku Muhammad Taufik Tengku Aziz",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.petronas.com/media/media-releases"
+  },
+  {
+   "name": "ConocoPhillips",
+   "zh": "康菲石油公司",
+   "listed": "CONOCOPHILLIPS",
+   "country": "US",
+   "wikidata": "Q214763",
+   "home": "https://www.conocophillips.com/",
+   "x": "conocophillips",
+   "ceo": {
+    "name": "Ryan Lance",
+    "wikidata": "Q7384237",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.conocophillips.com/news-media/"
+  },
+  {
+   "name": "Galaxy Digital",
+   "zh": "Galaxy Digital公司",
+   "listed": "GALAXY DIGITAL",
+   "country": "US",
+   "home": "https://www.galaxy.com",
+   "page": "https://www.galaxy.com/all-news"
+  },
+  {
+   "name": "ArcelorMittal",
+   "zh": "安赛乐米塔尔",
+   "listed": "ARCELORMITTAL",
+   "country": "LU",
+   "wikidata": "Q27893",
+   "home": "https://corporate.arcelormittal.com/",
+   "x": "arcelormittal",
+   "ceo": {
+    "name": "Aditya Mittal",
+    "wikidata": "Q357616",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "AbbVie",
+   "zh": "艾伯维",
+   "listed": "ABBVIE",
+   "country": "US",
+   "wikidata": "Q14662364",
+   "home": "http://www.abbvie.com",
+   "x": "abbvie",
+   "ceo": {
+    "name": "Robert A. Michael",
+    "wikidata": "Q125257078",
+    "checked": "2027-01-01"
+   },
+   "feed": "https://news.abbvie.com/news-archive?pagetemplate=rss"
+  },
+  {
+   "name": "Prudential Financial",
+   "zh": "保德信金融集团",
+   "listed": "PRUDENTIAL FINANCIAL",
+   "country": "US",
+   "wikidata": "Q2114414",
+   "home": "http://prudential.com",
+   "x": "Prudential",
+   "ceo": {
+    "name": "Andy Sullivan",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q6259380"
+   }
+  },
+  {
+   "name": "China Pacific Insurance Company",
+   "zh": "中国太平洋保险(集团)股份有限公司",
+   "listed": "CHINA PACIFIC INSURANCE (GROUP)",
+   "country": "CN",
+   "wikidata": "Q1003813",
+   "home": "https://www.cpic.com.cn/"
+  },
+  {
+   "name": "Shaanxi Coal and Chemical Industry",
+   "zh": "陕西煤业化工集团有限责任公司",
+   "listed": "SHAANXI COAL & CHEMICAL INDUSTRY",
+   "country": "CN",
+   "wikidata": "Q27487446",
+   "home": "http://www.shccig.com"
+  },
+  {
+   "name": "Banco Bradesco",
+   "zh": "巴西布拉德斯科银行",
+   "listed": "BANCO BRADESCO",
+   "country": "BR",
+   "wikidata": "Q806181",
+   "home": "https://banco.bradesco/",
+   "x": "Bradesco",
+   "ceo": {
+    "name": "Marcelo de Araújo Noronha",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "TJX",
+   "zh": "TJX公司",
+   "listed": "TJX",
+   "country": "US",
+   "wikidata": "Q1285819",
+   "home": "http://www.tjx.com/",
+   "ceo": {
+    "name": "Ernie Herrman",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q5044471",
+    "wikidata": "Q114725827"
+   }
+  },
+  {
+   "name": "Xiamen ITG Holding Group",
+   "zh": "厦门国贸控股集团有限公司",
+   "listed": "XIAMEN ITG HOLDING GROUP",
+   "country": "CN",
+   "home": "https://www.itgholding.com.cn"
+  },
+  {
+   "name": "Mizuho Financial Group",
+   "zh": "日本瑞穗金融集团",
+   "listed": "MIZUHO FINANCIAL GROUP",
+   "country": "JP",
+   "wikidata": "Q166621",
+   "home": "http://www.mizuho-fg.co.jp/",
+   "x": "mizuhofg_promo",
+   "ceo": {
+    "name": "Masahiro Kihara",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Tsingshan Holding Group",
+   "zh": "青山控股集团有限公司",
+   "listed": "TSINGSHAN HOLDING GROUP",
+   "country": "CN",
+   "home": "https://www.tssgroup.com.cn",
+   "feed": "https://www.tssgroup.com.cn/feed/"
+  },
+  {
+   "name": "PDD Holdings",
+   "zh": "拼多多控股公司",
+   "listed": "PDD HOLDINGS",
+   "country": "CN",
+   "home": "https://www.pddholdings.com"
+  },
+  {
+   "name": "Performance Food Group",
+   "zh": "Performance Food Group公司",
+   "listed": "PERFORMANCE FOOD GROUP",
+   "country": "US",
+   "wikidata": "Q2070689",
+   "home": "http://www.performancefoodservice.com",
+   "ceo": {
+    "name": "Scott McPherson",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Chubb",
+   "zh": "安达保险公司",
+   "listed": "CHUBB",
+   "country": "CH",
+   "home": "https://www.chubb.com",
+   "feed": "https://news.chubb.com/news-releases?pagetemplate=rss"
+  },
+  {
+   "name": "AB InBev",
+   "zh": "百威英博",
+   "listed": "ANHEUSER-BUSCH INBEV",
+   "country": "BE",
+   "wikidata": "Q128738",
+   "home": "https://www.ab-inbev.com/",
+   "x": "abinbev_be",
+   "ceo": {
+    "name": "Michel Doukeris",
+    "wikidata": "Q111253511",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "United Airlines",
+   "zh": "联合航空控股公司",
+   "listed": "UNITED AIRLINES HOLDINGS",
+   "country": "US",
+   "wikidata": "Q174769",
+   "home": "https://www.united.com",
+   "x": "united",
+   "ceo": {
+    "name": "Scott Kirby",
+    "wikidata": "Q21072926",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "CATL",
+   "zh": "宁德时代新能源科技股份有限公司",
+   "listed": "CONTEMPORARY AMPEREX TECHNOLOGY",
+   "country": "CN",
+   "wikidata": "Q18653563",
+   "home": "https://www.catl.com",
+   "x": "catl_official",
+   "page": "https://www.catl.com/en/news/"
+  },
+  {
+   "name": "Tokio Marine",
+   "zh": "东京海上日动火灾保险公司",
+   "listed": "TOKIO MARINE HOLDINGS",
+   "country": "JP",
+   "wikidata": "Q1812086",
+   "home": "https://www.tokiomarinehd.com",
+   "ceo": {
+    "name": "Satoru Komiya",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q113493908"
+   }
+  },
+  {
+   "name": "AstraZeneca",
+   "zh": "阿斯利康",
+   "listed": "ASTRAZENECA",
+   "country": "GB",
+   "wikidata": "Q731938",
+   "home": "http://www.astrazeneca.com/",
+   "x": "AstraZeneca",
+   "ceo": {
+    "name": "Pascal Soriot",
+    "wikidata": "Q7141722",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Rio Tinto Group",
+   "zh": "力拓集团",
+   "listed": "RIO TINTO GROUP",
+   "country": "GB",
+   "wikidata": "Q821293",
+   "home": "https://www.riotinto.com/",
+   "x": "riotinto",
+   "ceo": {
+    "name": "Simon Trott",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q104249075"
+   },
+   "page": "https://www.riotinto.com/en/news/releases"
+  },
+  {
+   "name": "Crédit Mutuel",
+   "zh": "法国国民互助信贷银行集团",
+   "listed": "CRÉDIT MUTUEL GROUP",
+   "country": "FR",
+   "wikidata": "Q642627",
+   "home": "https://www.creditmutuel.fr/",
+   "x": "CreditMutuel"
+  },
+  {
+   "name": "Oracle Corporation",
+   "zh": "甲骨文公司",
+   "listed": "ORACLE",
+   "country": "US",
+   "wikidata": "Q19900",
+   "home": "https://www.oracle.com/",
+   "x": "Oracle",
+   "ceo": {
+    "name": "Clay Magouyrk",
+    "wikidata": "Q138570027",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "HBIS Group",
+   "zh": "河钢集团有限公司",
+   "listed": "HBIS GROUP",
+   "country": "CN",
+   "wikidata": "Q675867",
+   "home": "https://www.hbisco.com/",
+   "page": "https://www.hbisco.com/newsroom"
+  },
+  {
+   "name": "Novartis",
+   "zh": "诺华公司",
+   "listed": "NOVARTIS",
+   "country": "CH",
+   "wikidata": "Q507154",
+   "home": "http://www.novartis.com/",
+   "x": "Novartis",
+   "ceo": {
+    "name": "Vasant Narasimhan",
+    "wikidata": "Q38589106",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Cisco",
+   "zh": "思科公司",
+   "listed": "CISCO SYSTEMS",
+   "country": "US",
+   "wikidata": "Q173395",
+   "home": "https://www.cisco.com/",
+   "x": "Cisco",
+   "ceo": {
+    "name": "Chuck Robbins",
+    "wikidata": "Q21041473",
+    "checked": "2027-01-01",
+    "x": "ChuckRobbins"
+   }
+  },
+  {
+   "name": "Talanx",
+   "zh": "Talanx公司",
+   "listed": "TALANX",
+   "country": "DE",
+   "wikidata": "Q2389856",
+   "home": "http://www.talanx.com/",
+   "ceo": {
+    "name": "Torsten Leue",
+    "wikidata": "Q96756040",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "ACS",
+   "zh": "西班牙ACS集团",
+   "listed": "ACS",
+   "country": "ES",
+   "home": "https://www.grupoacs.com"
+  },
+  {
+   "name": "State Power Investment Corporation",
+   "zh": "国家电力投资集团有限公司",
+   "listed": "STATE POWER INVESTMENT",
+   "country": "CN",
+   "wikidata": "Q20062801",
+   "home": "http://www.spic.com.cn",
+   "page": "https://www.spic.com.cn/2021/xwzx/ttxw/"
+  },
+  {
+   "name": "HDFC Bank",
+   "zh": "HDFC银行",
+   "listed": "HDFC BANK",
+   "country": "IN",
+   "wikidata": "Q631047",
+   "home": "https://hdfc.bank.in/",
+   "x": "HDFC_Bank",
+   "ceo": {
+    "name": "Anup Bagchi",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q128298523"
+   }
+  },
+  {
+   "name": "Bank of Montreal",
+   "zh": "蒙特利尔银行",
+   "listed": "BANK OF MONTREAL",
+   "country": "CA",
+   "wikidata": "Q806693",
+   "home": "http://www.bmo.com/",
+   "x": "BMO",
+   "ceo": {
+    "name": "Darryl White",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Daimler Truck",
+   "zh": "戴姆勒卡车控股股份公司",
+   "listed": "DAIMLER TRUCK HOLDING",
+   "country": "DE",
+   "wikidata": "Q1157624",
+   "home": "https://www.daimlertruck.com/",
+   "ceo": {
+    "name": "Karin Rådström",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q33417338",
+    "wikidata": "Q11735709"
+   }
+  },
+  {
+   "name": "X5 Group",
+   "zh": "X5集团",
+   "listed": "X5 GROUP",
+   "country": "RU",
+   "wikidata": "Q258748",
+   "home": "http://www.x5.ru"
+  },
+  {
+   "name": "HP",
+   "zh": "惠普公司",
+   "listed": "HP",
+   "country": "US",
+   "home": "https://www.hp.com"
+  },
+  {
+   "name": "Marubeni",
+   "zh": "丸红株式会社",
+   "listed": "MARUBENI",
+   "country": "JP",
+   "home": "https://www.marubeni.com"
+  },
+  {
+   "name": "Charter Communications",
+   "zh": "特许通讯公司",
+   "listed": "CHARTER COMMUNICATIONS",
+   "country": "US",
+   "wikidata": "Q2961234",
+   "home": "https://www.spectrum.com/",
+   "x": "getspectrum",
+   "ceo": {
+    "name": "Chris Winfrey",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Sanofi",
+   "zh": "赛诺菲",
+   "listed": "SANOFI",
+   "country": "FR",
+   "wikidata": "Q158205",
+   "home": "https://www.sanofi.com/",
+   "x": "sanofi",
+   "ceo": {
+    "name": "Belén Garijo",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q67029500"
+   }
+  },
+  {
+   "name": "American Airlines Group",
+   "zh": "美国航空集团",
+   "listed": "AMERICAN AIRLINES GROUP",
+   "country": "US",
+   "wikidata": "Q4742937",
+   "home": "https://www.aa.com/",
+   "ceo": {
+    "name": "Robert Isom",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q5300803",
+    "wikidata": "Q120483943"
+   }
+  },
+  {
+   "name": "China Unicom",
+   "zh": "中国联合网络通信股份有限公司",
+   "listed": "CHINA UNITED NETWORK COMMUNICATIONS",
+   "country": "CN",
+   "wikidata": "Q1068485",
+   "home": "http://www.chinaunicom.com/"
+  },
+  {
+   "name": "Repsol",
+   "zh": "雷普索尔公司",
+   "listed": "REPSOL",
+   "country": "ES",
+   "wikidata": "Q174747",
+   "home": "https://www.repsol.com/",
+   "x": "repsolworldwide",
+   "ceo": {
+    "name": "Josu Jon Imaz",
+    "wikidata": "Q953601",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Tyson Foods",
+   "zh": "泰森食品",
+   "listed": "TYSON FOODS",
+   "country": "US",
+   "wikidata": "Q1325987",
+   "home": "http://www.tyson.com",
+   "x": "TysonFoods",
+   "ceo": {
+    "name": "Jeff Schomburger",
+    "wikidata": "Q114819227",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Maersk",
+   "zh": "马士基集团",
+   "listed": "MAERSK GROUP",
+   "country": "DK",
+   "wikidata": "Q18224",
+   "home": "https://www.maersk.com/",
+   "x": "Maersk",
+   "ceo": {
+    "name": "Vincent Clerc",
+    "wikidata": "Q123296981",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "China Huaneng Group",
+   "zh": "中国华能集团有限公司",
+   "listed": "CHINA HUANENG GROUP",
+   "country": "CN",
+   "wikidata": "Q842509",
+   "home": "http://www.chng.com.cn"
+  },
+  {
+   "name": "Panasonic",
+   "zh": "松下控股公司",
+   "listed": "PANASONIC HOLDINGS",
+   "country": "JP",
+   "wikidata": "Q53247",
+   "home": "https://holdings.panasonic/",
+   "x": "Panasonic_cp",
+   "ceo": {
+    "name": "Yuki Kusumi",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q11556379"
+   }
+  },
+  {
+   "name": "Louis Dreyfus Company",
+   "zh": "路易达孚集团",
+   "listed": "LOUIS DREYFUS",
+   "country": "NL",
+   "wikidata": "Q833111",
+   "home": "http://www.louisdreyfus.com/",
+   "ceo": {
+    "name": "Michael Gelchie",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Industrial Bank",
+   "zh": "兴业银行股份有限公司",
+   "listed": "INDUSTRIAL BANK",
+   "country": "CN",
+   "home": "https://www.cib.com.cn"
+  },
+  {
+   "name": "Intel",
+   "zh": "英特尔公司",
+   "listed": "INTEL",
+   "country": "US",
+   "wikidata": "Q248",
+   "home": "https://www.intel.com",
+   "x": "intel",
+   "ceo": {
+    "name": "Lip-Bu Tan",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q131981722",
+    "wikidata": "Q19561225",
+    "x": "LipBuTan1"
+   }
+  },
+  {
+   "name": "Scotiabank",
+   "zh": "加拿大丰业银行",
+   "listed": "BANK OF NOVA SCOTIA",
+   "country": "CA",
+   "wikidata": "Q451476",
+   "home": "https://www.scotiabank.com/",
+   "x": "scotiabank",
+   "ceo": {
+    "name": "L. Scott Thomson",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q127534236"
+   }
+  },
+  {
+   "name": "Hanwha Group",
+   "zh": "韩华集团",
+   "listed": "HANWHA",
+   "country": "KR",
+   "wikidata": "Q489202",
+   "home": "http://www.hanwha.com/"
+  },
+  {
+   "name": "Enterprise Products",
+   "zh": "Enterprise Products Partners公司",
+   "listed": "ENTERPRISE PRODUCTS PARTNERS",
+   "country": "US",
+   "wikidata": "Q5380346",
+   "home": "https://enterpriseproducts.com/",
+   "ceo": {
+    "name": "W. Randall Fowler",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q114877333"
+   }
+  },
+  {
+   "name": "Ingram Micro",
+   "zh": "英迈公司",
+   "listed": "INGRAM MICRO HOLDING",
+   "country": "US",
+   "wikidata": "Q324616",
+   "home": "http://www.ingrammicro.com/",
+   "ceo": {
+    "name": "Paul Bay",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "General Dynamics",
+   "zh": "通用动力",
+   "listed": "GENERAL DYNAMICS",
+   "country": "US",
+   "wikidata": "Q502940",
+   "home": "https://www.gd.com/",
+   "x": "generaldynamics",
+   "ceo": {
+    "name": "Phebe Novakovic",
+    "wikidata": "Q4970379",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Saint-Gobain",
+   "zh": "圣戈班集团",
+   "listed": "SAINT-GOBAIN",
+   "country": "FR",
+   "wikidata": "Q678565",
+   "home": "https://www.saint-gobain.com/",
+   "x": "saintgobain",
+   "ceo": {
+    "name": "Benoit Bazin",
+    "wikidata": "Q33161719",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Uber",
+   "zh": "Uber Technologies公司",
+   "listed": "UBER TECHNOLOGIES",
+   "country": "US",
+   "wikidata": "Q780442",
+   "home": "https://www.uber.com/",
+   "x": "Uber",
+   "ceo": {
+    "name": "Dara Khosrowshahi",
+    "wikidata": "Q5221979",
+    "checked": "2027-01-01",
+    "x": "dkhos"
+   }
+  },
+  {
+   "name": "Taikang Insurance Group",
+   "zh": "泰康保险集团股份有限公司",
+   "listed": "TAIKANG INSURANCE GROUP",
+   "country": "CN",
+   "home": "https://www.taikang.com"
+  },
+  {
+   "name": "Bharat Petroleum",
+   "zh": "巴拉特石油公司",
+   "listed": "BHARAT PETROLEUM",
+   "country": "IN",
+   "wikidata": "Q854826",
+   "home": "https://www.bharatpetroleum.in",
+   "x": "BPCLimited"
+  },
+  {
+   "name": "Guangzhou Automobile Industry Group",
+   "zh": "广州汽车工业集团有限公司",
+   "listed": "GUANGZHOU AUTOMOBILE INDUSTRY GROUP",
+   "country": "CN",
+   "wikidata": "Q15807676",
+   "home": "http://www.gagc.com.cn/"
+  },
+  {
+   "name": "SoftBank Group",
+   "zh": "软银集团",
+   "listed": "SOFTBANK GROUP",
+   "country": "JP",
+   "wikidata": "Q201653",
+   "home": "https://group.softbank/",
+   "x": "SoftBank_Group",
+   "ceo": {
+    "name": "Masayoshi Son",
+    "wikidata": "Q717038",
+    "checked": "2027-01-01",
+    "x": "masason"
+   },
+   "page": "https://group.softbank/en/news/press"
+  },
+  {
+   "name": "USAA",
+   "zh": "联合服务汽车协会",
+   "listed": "UNITED SERVICES AUTOMOBILE ASSN.",
+   "country": "US",
+   "wikidata": "Q7865722",
+   "home": "https://www.usaa.com/",
+   "x": "USAA",
+   "ceo": {
+    "name": "Juan Andrade",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q33843537",
+    "wikidata": "Q114918625"
+   }
+  },
+  {
+   "name": "Olam Group",
+   "zh": "新加坡奥兰集团",
+   "listed": "OLAM GROUP",
+   "country": "SG",
+   "home": "https://www.olamgroup.com"
+  },
+  {
+   "name": "Intesa Sanpaolo",
+   "zh": "意大利联合圣保罗银行",
+   "listed": "INTESA SANPAOLO",
+   "country": "IT",
+   "wikidata": "Q1343118",
+   "home": "https://www.intesasanpaolo.com/",
+   "x": "intesasanpaolo",
+   "ceo": {
+    "name": "Carlo Messina",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://group.intesasanpaolo.com/it/sala-stampa"
+  },
+  {
+   "name": "Bayer",
+   "zh": "拜耳集团",
+   "listed": "BAYER",
+   "country": "DE",
+   "wikidata": "Q152051",
+   "home": "https://bayer.com",
+   "x": "Bayer",
+   "ceo": {
+    "name": "Bill Anderson",
+    "wikidata": "Q121148056",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.bayer.com/media/en-us/"
+  },
+  {
+   "name": "Iberdrola",
+   "zh": "Iberdrola公司",
+   "listed": "IBERDROLA",
+   "country": "ES",
+   "home": "https://www.iberdrola.com"
+  },
+  {
+   "name": "Jingye Group",
+   "zh": "敬业集团有限公司",
+   "listed": "JINGYE GROUP",
+   "country": "CN",
+   "wikidata": "Q88313722",
+   "home": "http://www.hbjyjt.com/",
+   "page": "https://www.hbjyjt.com/news/2.html"
+  },
+  {
+   "name": "BHP",
+   "zh": "必和必拓集团",
+   "listed": "BHP GROUP",
+   "country": "AU",
+   "wikidata": "Q625713",
+   "home": "https://www.bhp.com/",
+   "x": "bhp",
+   "ceo": {
+    "name": "Brandon Craig",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q81071198"
+   }
+  },
+  {
+   "name": "Caixa Econômica Federal",
+   "zh": "巴西联邦储蓄银行",
+   "listed": "CAIXA ECONÔMICA FEDERAL",
+   "country": "BR",
+   "wikidata": "Q835283",
+   "home": "https://www.caixa.gov.br",
+   "x": "Caixa"
+  },
+  {
+   "name": "Zhejiang Communications Investment Group",
+   "zh": "浙江省交通投资集团有限公司",
+   "listed": "ZHEJIANG COMMUNICATIONS INVESTMENT GROUP",
+   "country": "CN",
+   "home": "https://www.cncico.com"
+  },
+  {
+   "name": "MS&AD Insurance Group",
+   "zh": "MS&AD保险集团控股有限公司",
+   "listed": "MS&AD INSURANCE GROUP HOLDINGS",
+   "country": "JP",
+   "wikidata": "Q5215769",
+   "home": "https://www.ms-ad-hd.com/",
+   "ceo": {
+    "name": "Noriyuki Hara",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.ms-ad-hd.com/ja/news.html"
+  },
+  {
+   "name": "Meituan",
+   "zh": "美团公司",
+   "listed": "MEITUAN",
+   "country": "CN",
+   "wikidata": "Q15907772",
+   "home": "https://www.meituan.com/",
+   "x": "meituan",
+   "page": "https://www.meituan.com/news"
+  },
+  {
+   "name": "TIAA",
+   "zh": "美国教师退休基金会",
+   "listed": "TIAA",
+   "country": "US",
+   "wikidata": "Q740999",
+   "home": "https://www.tiaa.org",
+   "x": "TIAA"
+  },
+  {
+   "name": "Liberty Mutual",
+   "zh": "美国利宝互助保险集团",
+   "listed": "LIBERTY MUTUAL INSURANCE GROUP",
+   "country": "US",
+   "wikidata": "Q1516450",
+   "home": "https://www.libertymutualgroup.com",
+   "x": "LibertyMutual",
+   "ceo": {
+    "name": "Timothy M. Sweeney",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q114785056"
+   }
+  },
+  {
+   "name": "HD Hyundai",
+   "zh": "HD现代公司",
+   "listed": "HD HYUNDAI",
+   "country": "KR",
+   "home": "https://www.hd.com"
+  },
+  {
+   "name": "Veolia",
+   "zh": "法国威立雅环境集团",
+   "listed": "VEOLIA ENVIRONNEMENT",
+   "country": "FR",
+   "wikidata": "Q1632461",
+   "home": "http://www.veolia.com/",
+   "x": "Veolia",
+   "ceo": {
+    "name": "Estelle Brachlianoff",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q111208905"
+   }
+  },
+  {
+   "name": "Denso",
+   "zh": "电装公司",
+   "listed": "DENSO",
+   "country": "JP",
+   "wikidata": "Q176508",
+   "home": "https://www.denso.com/",
+   "ceo": {
+    "name": "Shinnosuke Hayashi",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q121354982"
+   }
+  },
+  {
+   "name": "L'Oréal",
+   "zh": "欧莱雅",
+   "listed": "L'ORÉAL",
+   "country": "FR",
+   "wikidata": "Q156077",
+   "home": "http://www.loreal.com",
+   "x": "Loreal",
+   "ceo": {
+    "name": "Nicolas Hieronimus",
+    "wikidata": "Q33119793",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.loreal.com/en/mediaroom/"
+  },
+  {
+   "name": "Meiji Yasuda Life",
+   "zh": "日本明治安田生命保险公司",
+   "listed": "MEIJI YASUDA LIFE INSURANCE",
+   "country": "JP",
+   "wikidata": "Q174081",
+   "home": "https://www.meijiyasuda.co.jp/",
+   "x": "meijiyasuda_ad",
+   "ceo": {
+    "name": "Hideki Nagashima",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.meijiyasuda.co.jp/profile/news/topics/disaster.html"
+  },
+  {
+   "name": "Dongfeng Motor Corporation",
+   "zh": "东风汽车集团有限公司",
+   "listed": "DONGFENG MOTOR",
+   "country": "CN",
+   "wikidata": "Q1138452",
+   "home": "https://www.dfmc.com.cn/"
+  },
+  {
+   "name": "América Móvil",
+   "zh": "美洲电信",
+   "listed": "AMÉRICA MÓVIL",
+   "country": "MX",
+   "wikidata": "Q482267",
+   "home": "http://www.americamovil.com/amx/en/",
+   "ceo": {
+    "name": "Daniel Hajj Aboumrad",
+    "wikidata": "Q5798429",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "The Travelers Companies",
+   "zh": "Travelers公司",
+   "listed": "TRAVELERS",
+   "country": "US",
+   "wikidata": "Q942471",
+   "home": "http://www.travelers.com/",
+   "x": "Travelers",
+   "ceo": {
+    "name": "Alan D. Schnitzer",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q1405941",
+    "wikidata": "Q20687084",
+    "x": "AlanSchnitzer"
+   }
+  },
+  {
+   "name": "Volvo",
+   "zh": "沃尔沃集团",
+   "listed": "VOLVO GROUP",
+   "country": "SE",
+   "wikidata": "Q163810",
+   "home": "https://www.volvogroup.com/en/",
+   "x": "VolvoCarUSA",
+   "ceo": {
+    "name": "Martin Lundstedt",
+    "wikidata": "Q15544602",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.volvogroup.com/en/news-and-media/press-releases.html"
+  },
+  {
+   "name": "Heraeus",
+   "zh": "贺利氏控股集团",
+   "listed": "HERAEUS HOLDING",
+   "country": "DE",
+   "wikidata": "Q553935",
+   "home": "http://www.heraeus.de/",
+   "ceo": {
+    "name": "Frank Stietz",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Sumitomo Corporation",
+   "zh": "住友商事",
+   "listed": "SUMITOMO",
+   "country": "JP",
+   "wikidata": "Q716979",
+   "home": "https://www.sumitomocorp.co.jp/",
+   "ceo": {
+    "name": "Masayuki Hyodo",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q115671077"
+   }
+  },
+  {
+   "name": "Zijin Mining",
+   "zh": "紫金矿业集团股份有限公司",
+   "listed": "ZIJIN MINING GROUP",
+   "country": "CN",
+   "wikidata": "Q202841",
+   "home": "http://www.zjky.cn",
+   "page": "http://www.zjky.cn/news/news_list.jsp"
+  },
+  {
+   "name": "POSCO Holdings",
+   "zh": "浦项制铁控股公司",
+   "listed": "POSCO HOLDINGS",
+   "country": "KR",
+   "home": "https://www.posco-inc.com"
+  },
+  {
+   "name": "SNCF",
+   "zh": "法国国营铁路集团",
+   "listed": "SNCF GROUP",
+   "country": "FR",
+   "wikidata": "Q13646",
+   "home": "https://www.groupe-sncf.com/",
+   "x": "GroupeSNCF"
+  },
+  {
+   "name": "Bristol Myers Squibb",
+   "zh": "百时美施贵宝公司",
+   "listed": "BRISTOL-MYERS SQUIBB",
+   "country": "US",
+   "wikidata": "Q266423",
+   "home": "https://www.bms.com/",
+   "x": "bmsnews",
+   "ceo": {
+    "name": "Chris Boerner",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q63975443"
+   },
+   "page": "https://www.bms.com/news-and-media.html"
+  },
+  {
+   "name": "The Coca-Cola Company",
+   "zh": "可口可乐公司",
+   "listed": "COCA-COLA",
+   "country": "US",
+   "wikidata": "Q3295867",
+   "home": "https://www.coca-colacompany.com/",
+   "x": "CocaColaCo",
+   "ceo": {
+    "name": "Henrique Braun",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q27839505"
+   },
+   "page": "https://www.coca-colacompany.com/media-center"
+  },
+  {
+   "name": "Idemitsu Kosan",
+   "zh": "日本出光兴产株式会社",
+   "listed": "IDEMITSU KOSAN",
+   "country": "JP",
+   "wikidata": "Q2216770",
+   "home": "https://www.idemitsu.com/jp/",
+   "ceo": {
+    "name": "Shunichi Kito",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Vodafone",
+   "zh": "沃达丰集团",
+   "listed": "VODAFONE GROUP",
+   "country": "GB",
+   "wikidata": "Q122141",
+   "home": "https://www.vodafone.com/",
+   "x": "VodafoneGroup",
+   "ceo": {
+    "name": "Margherita Della Valle",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q47524652",
+    "wikidata": "Q108467047"
+   },
+   "page": "https://www.vodafone.com/news"
+  },
+  {
+   "name": "George Weston Limited",
+   "zh": "乔治威斯顿公司",
+   "listed": "GEORGE WESTON",
+   "country": "CA",
+   "wikidata": "Q833217",
+   "home": "http://www.weston.ca",
+   "ceo": {
+    "name": "Galen Weston Jr.",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Novo Nordisk",
+   "zh": "诺和诺德公司",
+   "listed": "NOVO NORDISK",
+   "country": "DK",
+   "home": "https://www.novonordisk.com"
+  },
+  {
+   "name": "Fairfax Financial",
+   "zh": "加拿大枫信金融控股公司",
+   "listed": "FAIRFAX FINANCIAL HOLDINGS",
+   "country": "CA",
+   "wikidata": "Q1393210",
+   "home": "https://www.fairfax.ca/",
+   "ceo": {
+    "name": "Prem Watsa",
+    "wikidata": "Q7240183",
+    "checked": "2027-01-01"
+   },
+   "feed": "https://www.fairfax.ca/feed/"
+  },
+  {
+   "name": "Enbridge",
+   "zh": "Enbridge公司",
+   "listed": "ENBRIDGE",
+   "country": "CA",
+   "wikidata": "Q1339966",
+   "home": "https://www.enbridge.com/",
+   "x": "Enbridge",
+   "ceo": {
+    "name": "Gregory L. Ebel",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q107084783"
+   }
+  },
+  {
+   "name": "Nike, Inc.",
+   "zh": "耐克公司",
+   "listed": "NIKE",
+   "country": "US",
+   "wikidata": "Q483915",
+   "home": "https://www.nike.com/",
+   "x": "Nike",
+   "ceo": {
+    "name": "Elliott Hill",
+    "wikidata": "Q130612644",
+    "checked": "2027-01-01"
+   },
+   "page": "https://news.nike.com/"
+  },
+  {
+   "name": "Luxshare",
+   "zh": "立讯精密工业股份有限公司",
+   "listed": "LUXSHARE PRECISION INDUSTRY",
+   "country": "CN",
+   "wikidata": "Q16926220",
+   "home": "http://www.luxshare-ict.com",
+   "page": "https://www.luxshare-ict.com/news/events.html"
+  },
+  {
+   "name": "Compass Group",
+   "zh": "康帕斯集团",
+   "listed": "COMPASS GROUP",
+   "country": "GB",
+   "wikidata": "Q782697",
+   "home": "https://www.compass-group.com/",
+   "x": "compassgroupuk",
+   "ceo": {
+    "name": "Dominic Blakemore",
+    "wikidata": "Q42370948",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "MassMutual",
+   "zh": "万通互惠理财公司",
+   "listed": "MASSACHUSETTS MUTUAL LIFE INSURANCE",
+   "country": "US",
+   "wikidata": "Q4385833",
+   "home": "https://www.massmutual.com/",
+   "x": "massmutual"
+  },
+  {
+   "name": "Susun Construction Group",
+   "zh": "苏商建设集团有限公司",
+   "listed": "SUSUN CONSTRUCTION GROUP",
+   "country": "CN"
+  },
+  {
+   "name": "GE Aerospace",
+   "zh": "GE航空航天公司",
+   "listed": "GE AEROSPACE",
+   "country": "US",
+   "wikidata": "Q1485061",
+   "home": "https://www.geaerospace.com/",
+   "x": "geaviation",
+   "ceo": {
+    "name": "H. Lawrence Culp Jr.",
+    "wikidata": "Q56868014",
+    "checked": "2027-01-01",
+    "x": "larryculpjr"
+   },
+   "feed": "https://www.geaerospace.com/rss.xml"
+  },
+  {
+   "name": "John Deere",
+   "zh": "迪尔公司",
+   "listed": "DEERE",
+   "country": "US",
+   "wikidata": "Q496302",
+   "home": "https://www.deere.com/",
+   "x": "johndeere",
+   "ceo": {
+    "name": "John May",
+    "wikidata": "Q114359175",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Plains GP Holdings",
+   "zh": "Plains GP Holdings公司",
+   "listed": "PLAINS GP HOLDINGS",
+   "country": "US",
+   "home": "https://www.plains.com",
+   "page": "https://www.plains.com/newsroom/"
+  },
+  {
+   "name": "Orange Group",
+   "zh": "Orange公司",
+   "listed": "ORANGE",
+   "country": "FR",
+   "wikidata": "Q1431486",
+   "home": "https://www.orange.com/",
+   "x": "orange",
+   "ceo": {
+    "name": "Christel Heydemann",
+    "wikidata": "Q33112117",
+    "checked": "2027-01-01",
+    "x": "cheydema"
+   },
+   "page": "https://www.orange.com/en/our-news"
+  },
+  {
+   "name": "INGKA Holding",
+   "zh": "英格卡集团",
+   "listed": "INGKA GROUP",
+   "country": "NL",
+   "wikidata": "Q47508300",
+   "home": "https://www.ingka.com/",
+   "page": "https://www.ingka.com/newsroom/podcast-screw-it/"
+  },
+  {
+   "name": "Inditex",
+   "zh": "Inditex公司",
+   "listed": "INDITEX",
+   "country": "ES",
+   "wikidata": "Q44504",
+   "home": "https://www.inditex.com/",
+   "x": "inditexgroup",
+   "ceo": {
+    "name": "Óscar García Maceiras",
+    "wikidata": "Q142192193",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.inditex.com/itxcomweb/pk/en/press/news"
+  },
+  {
+   "name": "Molina Healthcare",
+   "zh": "Molina Healthcare公司",
+   "listed": "MOLINA HEALTHCARE",
+   "country": "US",
+   "wikidata": "Q6896175",
+   "home": "http://molinahealthcare.com/",
+   "x": "molinahealth",
+   "ceo": {
+    "name": "Joseph Zubretsky",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Schneider Electric",
+   "zh": "施耐德电气",
+   "listed": "SCHNEIDER ELECTRIC",
+   "country": "FR",
+   "wikidata": "Q49053",
+   "home": "https://www.se.com",
+   "x": "SchneiderElec",
+   "ceo": {
+    "name": "Olivier Blum",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Shanghai Pudong Development Bank",
+   "zh": "上海浦东发展银行股份有限公司",
+   "listed": "SHANGHAI PUDONG DEVELOPMENT BANK",
+   "country": "CN",
+   "wikidata": "Q1479076",
+   "home": "http://www.spdb.com.cn",
+   "ceo": {
+    "name": "Zhu Yuchen",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Sainsbury's",
+   "zh": "森宝利公司",
+   "listed": "J. SAINSBURY",
+   "country": "GB",
+   "wikidata": "Q152096",
+   "home": "https://www.sainsburys.co.uk/",
+   "x": "sainsburys",
+   "ceo": {
+    "name": "Simon Roberts",
+    "wikidata": "Q83410804",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Netflix, Inc.",
+   "zh": "Netflix公司",
+   "listed": "NETFLIX",
+   "country": "US",
+   "wikidata": "Q116452644",
+   "home": "https://ir.netflix.net/",
+   "ceo": {
+    "name": "Ted Sarandos",
+    "wikidata": "Q19661212",
+    "checked": "2027-01-01"
+   },
+   "page": "https://about.netflix.com/en/newsroom"
+  },
+  {
+   "name": "Commonwealth Bank",
+   "zh": "澳洲联邦银行",
+   "listed": "COMMONWEALTH BANK OF AUSTRALIA",
+   "country": "AU",
+   "wikidata": "Q285328",
+   "home": "https://www.commbank.com.au/",
+   "x": "CommBank",
+   "ceo": {
+    "name": "Matt Comyn",
+    "wikidata": "Q47544149",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.commbank.com.au/newsroom.html?ei=CB-footer_newsroom"
+  },
+  {
+   "name": "UniCredit",
+   "zh": "联合信贷集团",
+   "listed": "UNICREDIT GROUP",
+   "country": "IT",
+   "wikidata": "Q45568",
+   "home": "https://www.unicreditgroup.eu",
+   "x": "UniCredit_PR",
+   "ceo": {
+    "name": "Andrea Orcel",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q56824747"
+   }
+  },
+  {
+   "name": "Woolworths Group",
+   "zh": "伍尔沃斯集团",
+   "listed": "WOOLWORTHS GROUP",
+   "country": "AU",
+   "wikidata": "Q607272",
+   "home": "https://www.woolworthsgroup.com.au/",
+   "ceo": {
+    "name": "Amanda Bardwell",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q28771408"
+   },
+   "page": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/recent-media-releases.html"
+  },
+  {
+   "name": "Lufthansa",
+   "zh": "汉莎集团",
+   "listed": "LUFTHANSA GROUP",
+   "country": "DE",
+   "wikidata": "Q9325",
+   "home": "https://lufthansa.com",
+   "x": "Lufthansa_DE",
+   "ceo": {
+    "name": "Jens Ritter",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q1045681"
+   }
+  },
+  {
+   "name": "Thermo Fisher Scientific",
+   "zh": "赛默飞世尔科技公司",
+   "listed": "THERMO FISHER SCIENTIFIC",
+   "country": "US",
+   "wikidata": "Q643674",
+   "home": "https://www.thermofisher.com/",
+   "x": "thermofisher",
+   "ceo": {
+    "name": "Marc N. Casper",
+    "wikidata": "Q114837355",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.thermofisher.com/au/en/home/life-science/cell-culture/mammalian-cell-culture/cell-culture-media.html?icid=fl-bid-media"
+  },
+  {
+   "name": "Canadian Imperial Bank of Commerce",
+   "zh": "加拿大帝国商业银行",
+   "listed": "CANADIAN IMPERIAL BANK OF COMMERCE",
+   "country": "CA",
+   "wikidata": "Q666694",
+   "home": "https://www.cibc.com/",
+   "x": "cibc",
+   "ceo": {
+    "name": "Harry Culham",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.cibc.com/en/about-cibc/media-centre.html"
+  },
+  {
+   "name": "Abbott Laboratories",
+   "zh": "雅培公司",
+   "listed": "ABBOTT LABORATORIES",
+   "country": "US",
+   "wikidata": "Q306764",
+   "home": "https://abbott.com",
+   "x": "AbbottNews",
+   "ceo": {
+    "name": "Robert Ford",
+    "wikidata": "Q95569597",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Qualcomm",
+   "zh": "高通",
+   "listed": "QUALCOMM",
+   "country": "US",
+   "wikidata": "Q544847",
+   "home": "https://www.qualcomm.com/",
+   "x": "Qualcomm",
+   "ceo": {
+    "name": "Cristiano Amon",
+    "wikidata": "Q110471964",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Swiss Re",
+   "zh": "瑞士再保险股份有限公司",
+   "listed": "SWISS RE",
+   "country": "CH",
+   "wikidata": "Q605565",
+   "home": "https://www.swissre.com/",
+   "x": "SwissRe",
+   "ceo": {
+    "name": "Andreas Berger",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q115793373"
+   },
+   "page": "https://www.swissre.com/media/events.html"
+  },
+  {
+   "name": "China General Technology",
+   "zh": "中国通用技术(集团)控股有限责任公司",
+   "listed": "CHINA GENERAL TECHNOLOGY",
+   "country": "CN",
+   "home": "https://www.gt.cn"
+  },
+  {
+   "name": "ANZ",
+   "zh": "澳新银行集团",
+   "listed": "ANZ GROUP HOLDINGS",
+   "country": "AU",
+   "wikidata": "Q714641",
+   "home": "https://www.anz.com.au/",
+   "x": "ANZ_AU",
+   "ceo": {
+    "name": "Nuno Matos",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.anz.com.au/newsroom/home/"
+  },
+  {
+   "name": "FEMSA",
+   "zh": "Fomento Económico Mexicano公司",
+   "listed": "FOMENTO ECONÓMICO MEXICANO",
+   "country": "MX",
+   "wikidata": "Q1435628",
+   "home": "http://femsa.com/",
+   "ceo": {
+    "name": "Eduardo Padilla Silva",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q47067612"
+   },
+   "feed": "https://www.femsa.com/es/feed/"
+  },
+  {
+   "name": "ZF Friedrichshafen",
+   "zh": "采埃孚",
+   "listed": "ZF FRIEDRICHSHAFEN",
+   "country": "DE",
+   "wikidata": "Q136119",
+   "home": "http://www.zf.com/",
+   "x": "zf_konzern",
+   "ceo": {
+    "name": "Mathias Miedreich",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://press.zf.com/press/en/start/homepage.html"
+  },
+  {
+   "name": "Northwestern Mutual",
+   "zh": "西北互助人寿保险公司",
+   "listed": "NORTHWESTERN MUTUAL",
+   "country": "US",
+   "wikidata": "Q1630166",
+   "home": "https://www.northwesternmutual.com/",
+   "x": "NMFinancial",
+   "ceo": {
+    "name": "Tim Gerend",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://news.northwesternmutual.com/"
+  },
+  {
+   "name": "China Huadian",
+   "zh": "中国华电集团有限公司",
+   "listed": "CHINA HUADIAN",
+   "country": "CN",
+   "home": "https://www.chd.com.cn"
+  },
+  {
+   "name": "Russian Railways",
+   "zh": "俄罗斯铁路公司",
+   "listed": "RUSSIAN RAILWAYS",
+   "country": "RU",
+   "wikidata": "Q660770",
+   "home": "https://www.rzd.ru/",
+   "x": "rzd_official",
+   "ceo": {
+    "name": "Oleg Belozyorov",
+    "wikidata": "Q4082480",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Siemens Energy",
+   "zh": "西门子能源",
+   "listed": "SIEMENS ENERGY",
+   "country": "DE",
+   "wikidata": "Q89189545",
+   "home": "https://www.siemens-energy.com/",
+   "x": "Siemens_Energy",
+   "ceo": {
+    "name": "Christian Bruch",
+    "wikidata": "Q99695886",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Mercadona",
+   "zh": "Mercadona公司",
+   "listed": "MERCADONA",
+   "country": "ES",
+   "wikidata": "Q377705",
+   "home": "https://www.mercadona.com",
+   "x": "mercadona",
+   "ceo": {
+    "name": "Juan Roig",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "GSK plc",
+   "zh": "葛兰素史克集团",
+   "listed": "GSK",
+   "country": "GB",
+   "wikidata": "Q212322",
+   "home": "https://www.gsk.com/",
+   "x": "GSK",
+   "ceo": {
+    "name": "Luke Miels",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q27058352"
+   },
+   "page": "https://www.gsk.com/en-gb/media/"
+  },
+  {
+   "name": "Hyundai Mobis",
+   "zh": "现代摩比斯公司",
+   "listed": "HYUNDAI MOBIS",
+   "country": "KR",
+   "wikidata": "Q497534",
+   "home": "http://en.mobis.co.kr",
+   "ceo": {
+    "name": "Kyu Suk Lee",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "SF Express",
+   "zh": "顺丰控股股份有限公司",
+   "listed": "S.F. HOLDING",
+   "country": "CN",
+   "wikidata": "Q7390019",
+   "home": "https://www.sf-express.com"
+  },
+  {
+   "name": "U.S. Bancorp",
+   "zh": "美国合众银行",
+   "listed": "U.S. BANCORP",
+   "country": "US",
+   "wikidata": "Q739084",
+   "home": "https://www.usbank.com/about-us-bank.html",
+   "ceo": {
+    "name": "Gunjan Kedia",
+    "wikidata": "Q117249105",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.usbank.com/about-us-bank/company-blog/article-library.html?action=search&type=news"
+  },
+  {
+   "name": "Dollar General",
+   "zh": "Dollar General公司",
+   "listed": "DOLLAR GENERAL",
+   "country": "US",
+   "wikidata": "Q145168",
+   "home": "https://www.dollargeneral.com/",
+   "x": "DollarGeneral",
+   "ceo": {
+    "name": "Todd Vasos",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Coop Group",
+   "zh": "Coop集团",
+   "listed": "COOP GROUP",
+   "country": "CH",
+   "home": "https://www.coop.ch"
+  },
+  {
+   "name": "Telefónica",
+   "zh": "西班牙电话公司",
+   "listed": "TELEFÓNICA",
+   "country": "ES",
+   "home": "https://www.telefonica.com"
+  },
+  {
+   "name": "Sinomach",
+   "zh": "中国机械工业集团有限公司",
+   "listed": "SINOMACH",
+   "country": "CN",
+   "home": "https://www.sinomach.com.cn",
+   "page": "https://www.sinomach.com.cn/xwzx/"
+  },
+  {
+   "name": "Haier Smart Home",
+   "zh": "海尔智家股份有限公司",
+   "listed": "HAIER SMART HOME",
+   "country": "CN",
+   "wikidata": "Q17028574",
+   "home": "http://www.haier.net"
+  },
+  {
+   "name": "Magna International",
+   "zh": "麦格纳国际",
+   "listed": "MAGNA INTERNATIONAL",
+   "country": "CA",
+   "wikidata": "Q697311",
+   "home": "https://www.magna.com/",
+   "x": "magnaint",
+   "ceo": {
+    "name": "Swamy Kotagiri",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.magna.com/newsroom/news"
+  },
+  {
+   "name": "Tokyo Electric Power Company",
+   "zh": "东京电力公司",
+   "listed": "TOKYO ELECTRIC POWER",
+   "country": "JP",
+   "wikidata": "Q333894",
+   "home": "https://www.tepco.co.jp/",
+   "x": "OfficialTEPCO",
+   "ceo": {
+    "name": "Tomoaki Kobayakawa",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Northrop Grumman",
+   "zh": "美国诺斯洛普格拉曼公司",
+   "listed": "NORTHROP GRUMMAN",
+   "country": "US",
+   "wikidata": "Q329953",
+   "home": "https://www.northropgrumman.com/",
+   "x": "NorthropGrumman",
+   "ceo": {
+    "name": "Kathy J. Warden",
+    "wikidata": "Q60445729",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Magnit",
+   "zh": "Magnit公司",
+   "listed": "MAGNIT",
+   "country": "RU",
+   "wikidata": "Q940518",
+   "home": "https://magnit.ru/",
+   "x": "MagnitIR",
+   "ceo": {
+    "name": "Jan Dunning",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Chery",
+   "zh": "奇瑞汽车股份有限公司",
+   "listed": "CHERY AUTOMOBILE",
+   "country": "CN",
+   "wikidata": "Q591001",
+   "home": "https://www.cheryinternational.com/",
+   "x": "CheryAutoCo",
+   "ceo": {
+    "name": "Yin Tongyue",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q50937052"
+   }
+  },
+  {
+   "name": "Suzuki",
+   "zh": "铃木汽车",
+   "listed": "SUZUKI MOTOR",
+   "country": "JP",
+   "wikidata": "Q181642",
+   "home": "https://www.globalsuzuki.com/",
+   "x": "suzukicojp",
+   "ceo": {
+    "name": "Toshihiro Suzuki",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Best Buy",
+   "zh": "百思买",
+   "listed": "BEST BUY",
+   "country": "US",
+   "wikidata": "Q533415",
+   "home": "https://www.bestbuy.com/",
+   "x": "BestBuy",
+   "ceo": {
+    "name": "Jason Bonfig",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q16193174"
+   }
+  },
+  {
+   "name": "Salesforce",
+   "zh": "赛富时",
+   "listed": "SALESFORCE",
+   "country": "US",
+   "wikidata": "Q941127",
+   "home": "https://www.salesforce.com",
+   "x": "salesforce",
+   "ceo": {
+    "name": "Marc Benioff",
+    "wikidata": "Q1521908",
+    "checked": "2027-01-01",
+    "x": "Benioff"
+   },
+   "feed": "https://www.salesforce.com/news/feed/"
+  },
+  {
+   "name": "SAP",
+   "zh": "SAP公司",
+   "listed": "SAP",
+   "country": "DE",
+   "wikidata": "Q552581",
+   "home": "https://www.sap.com/",
+   "x": "SAP",
+   "ceo": {
+    "name": "Christian Klein",
+    "wikidata": "Q70623824",
+    "checked": "2027-01-01"
+   },
+   "feed": "https://news.sap.com/feed/"
+  },
+  {
+   "name": "KB Financial Group",
+   "zh": "KB金融集团",
+   "listed": "KB FINANCIAL GROUP",
+   "country": "KR",
+   "home": "https://www.kbfg.com"
+  },
+  {
+   "name": "Guangzhou Industrial Investment Holdings",
+   "zh": "广州工业投资控股集团有限公司",
+   "listed": "GUANGZHOU INDUSTRIAL INVESTMENT HOLDINGS",
+   "country": "CN"
+  },
+  {
+   "name": "Jinneng Holding Group",
+   "zh": "晋能控股集团有限公司",
+   "listed": "JINNENG HOLDING GROUP",
+   "country": "CN",
+   "wikidata": "Q5227704",
+   "home": "https://www.jnkgjtnews.com/"
+  },
+  {
+   "name": "Shandong Hi-Speed Group",
+   "zh": "山东高速集团有限公司",
+   "listed": "SHANDONG HI-SPEED GROUP",
+   "country": "CN",
+   "home": "https://www.sdhsg.com",
+   "page": "https://www.sdhsg.com/article/category/xwzx"
+  },
+  {
+   "name": "China National Building Material Group",
+   "zh": "中国建材集团有限公司",
+   "listed": "CHINA NATIONAL BUILDING MATERIAL GROUP",
+   "country": "CN",
+   "home": "https://www.cnbm.com.cn"
+  },
+  {
+   "name": "Shaanxi Yanchang Petroleum (Group)",
+   "zh": "陕西延长石油（集团）有限责任公司",
+   "listed": "SHAANXI YANCHANG PETROLEUM (GROUP)",
+   "country": "CN",
+   "home": "https://www.sxycpc.com"
+  },
+  {
+   "name": "BNY",
+   "zh": "纽约梅隆银行",
+   "listed": "BANK OF NEW YORK (BNY)",
+   "country": "US",
+   "wikidata": "Q589288",
+   "home": "https://www.bnymellon.com/",
+   "x": "bnymellon",
+   "ceo": {
+    "name": "Robin Vince",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q18386868",
+    "wikidata": "Q115736014"
+   }
+  },
+  {
+   "name": "Honeywell",
+   "zh": "霍尼韦尔国际公司",
+   "listed": "HONEYWELL INTERNATIONAL",
+   "country": "US",
+   "wikidata": "Q898208",
+   "home": "https://www.honeywell.com/",
+   "x": "honeywell",
+   "ceo": {
+    "name": "Vimal Kapur",
+    "wikidata": "Q115735611",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.honeywell.com/us/en/press"
+  },
+  {
+   "name": "Philip Morris International",
+   "zh": "菲利普－莫里斯国际公司",
+   "listed": "PHILIP MORRIS INTERNATIONAL",
+   "country": "US",
+   "wikidata": "Q1852556",
+   "home": "https://www.pmi.com/",
+   "x": "InsidePMI",
+   "ceo": {
+    "name": "Jacek Olczak",
+    "wikidata": "Q106755529",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Standard Chartered",
+   "zh": "渣打银行",
+   "listed": "STANDARD CHARTERED",
+   "country": "GB",
+   "wikidata": "Q548278",
+   "home": "https://www.sc.com",
+   "x": "stanchart",
+   "ceo": {
+    "name": "Bill Winters",
+    "wikidata": "Q19663112",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.sc.com/en/media/"
+  },
+  {
+   "name": "Jerónimo Martins",
+   "zh": "Jerónimo Martins公司",
+   "listed": "JERÓNIMO MARTINS",
+   "country": "PT",
+   "wikidata": "Q1688026",
+   "home": "http://www.jeronimomartins.pt/?lang=en",
+   "ceo": {
+    "name": "Pedro Soares dos Santos",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q61944212"
+   }
+  },
+  {
+   "name": "Tata Motors Passenger Vehicles",
+   "zh": "塔塔汽车乘用车公司",
+   "listed": "TATA MOTORS PASSENGER VEHICLES",
+   "country": "IN",
+   "wikidata": "Q7687819",
+   "home": "https://tata.cars",
+   "ceo": {
+    "name": "Shailesh Chandra",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "CBRE Group",
+   "zh": "世邦魏理仕集团",
+   "listed": "CBRE GROUP",
+   "country": "US",
+   "wikidata": "Q1023013",
+   "home": "https://www.cbre.com",
+   "x": "cbreamericas",
+   "ceo": {
+    "name": "Robert E. Sulentic",
+    "wikidata": "Q32162735",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "KDDI",
+   "zh": "日本KDDI电信公司",
+   "listed": "KDDI",
+   "country": "JP",
+   "wikidata": "Q971946",
+   "home": "https://www.kddi.com/",
+   "x": "kddipr",
+   "feed": "https://spark-journal.kddi.com/rss.xml"
+  },
+  {
+   "name": "DZ Bank",
+   "zh": "德国中央合作银行",
+   "listed": "DZ BANK",
+   "country": "DE",
+   "wikidata": "Q524424",
+   "home": "https://www.dzbank.com",
+   "ceo": {
+    "name": "Cornelius Riese",
+    "wikidata": "Q33011992",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Visa Inc.",
+   "zh": "Visa公司",
+   "listed": "VISA",
+   "country": "US",
+   "wikidata": "Q328840",
+   "home": "https://corporate.visa.com/",
+   "x": "Visa",
+   "ceo": {
+    "name": "Ryan McInerney",
+    "wikidata": "Q114837486",
+    "checked": "2027-01-01"
+   },
+   "page": "https://corporate.visa.com/en/sites/visa-perspectives.html"
+  },
+  {
+   "name": "Dow Inc.",
+   "zh": "陶氏公司",
+   "listed": "DOW",
+   "country": "US",
+   "wikidata": "Q62739842",
+   "home": "https://www.dow.com"
+  },
+  {
+   "name": "NatWest Group",
+   "zh": "国民威斯敏斯特银行集团",
+   "listed": "NATWEST GROUP",
+   "country": "GB",
+   "wikidata": "Q13218598",
+   "home": "https://www.natwestgroup.com/",
+   "ceo": {
+    "name": "Paul Thwaite",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q63325233"
+   },
+   "page": "https://www.natwestgroup.com/news-and-insights/news-room.html"
+  },
+  {
+   "name": "Guangdong Guangxin Holdings Group",
+   "zh": "广东省广新控股集团有限公司",
+   "listed": "GUANGDONG GUANGXIN HOLDINGS GROUP",
+   "country": "CN",
+   "home": "https://www.gdghg.com",
+   "page": "https://www.gdghg.com/xwzx/"
+  },
+  {
+   "name": "St. James's Place plc",
+   "zh": "St. James's Place公司",
+   "listed": "ST. JAMES'S PLACE",
+   "country": "GB",
+   "wikidata": "Q7588412",
+   "home": "http://www1.sjp.co.uk",
+   "x": "sjpwealth",
+   "ceo": {
+    "name": "Mark FitzPatrick",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q82353741"
+   },
+   "page": "https://www.sjp.co.uk/news/"
+  },
+  {
+   "name": "Sumitomo Life",
+   "zh": "住友生命保险公司",
+   "listed": "SUMITOMO LIFE INSURANCE",
+   "country": "JP",
+   "wikidata": "Q1110126",
+   "home": "http://www.sumitomolife.co.jp/",
+   "ceo": {
+    "name": "Yukinori Takada",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://vitality.sumitomolife.co.jp/news/"
+  },
+  {
+   "name": "AIA Group",
+   "zh": "友邦保险控股有限公司",
+   "listed": "AIA GROUP",
+   "country": "CN",
+   "wikidata": "Q1152465",
+   "home": "http://www.aia.com/",
+   "x": "aiagroup_press",
+   "ceo": {
+    "name": "Lee Yuan Siong",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.aia.com/en/media-centre/press-releases"
+  },
+  {
+   "name": "CRRC",
+   "zh": "中国中车集团有限公司",
+   "listed": "CRRC GROUP",
+   "country": "CN",
+   "wikidata": "Q19840026",
+   "home": "https://www.crrcgc.cc/en",
+   "x": "CRRC_global",
+   "page": "https://www.crrcgc.cc/en/22729/esg_news/crrc_news/index.html"
+  },
+  {
+   "name": "Shanghai Pharmaceuticals",
+   "zh": "上海医药集团股份有限公司",
+   "listed": "SHANGHAI PHARMACEUTICALS HOLDING",
+   "country": "CN",
+   "wikidata": "Q104876809",
+   "home": "http://www.pharm-sh.com.cn"
+  },
+  {
+   "name": "US Foods",
+   "zh": "US Foods Holding公司",
+   "listed": "US FOODS HOLDING",
+   "country": "US",
+   "wikidata": "Q1668265",
+   "home": "https://www.usfoods.com/",
+   "x": "USFoods",
+   "ceo": {
+    "name": "Dave Flitman",
+    "wikidata": "Q108446108",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "BAIC Group",
+   "zh": "北京汽车集团有限公司",
+   "listed": "BEIJING AUTOMOTIVE GROUP",
+   "country": "CN",
+   "wikidata": "Q814712",
+   "home": "http://www.baicgroup.com.cn/"
+  },
+  {
+   "name": "New China Life Insurance",
+   "zh": "新华人寿保险股份有限公司",
+   "listed": "NEW CHINA LIFE INSURANCE",
+   "country": "CN",
+   "wikidata": "Q11084240",
+   "home": "https://www.newchinalife.com/"
+  },
+  {
+   "name": "Hangzhou Iron and Steel Group",
+   "zh": "杭州钢铁集团有限公司",
+   "listed": "HANGZHOU IRON AND STEEL GROUP",
+   "country": "CN"
+  },
+  {
+   "name": "Mitsubishi Electric",
+   "zh": "三菱电机股份有限公司",
+   "listed": "MITSUBISHI ELECTRIC",
+   "country": "JP",
+   "wikidata": "Q53257",
+   "home": "https://www.mitsubishielectric.com/",
+   "x": "mitsubishihvac",
+   "page": "https://www.mitsubishielectric.com/en/pr/"
+  },
+  {
+   "name": "EnBW",
+   "zh": "巴登-符腾堡州能源公司",
+   "listed": "ENERGIE BADEN-WÜRTTEMBERG",
+   "country": "DE",
+   "wikidata": "Q644304",
+   "home": "https://www.enbw.com",
+   "x": "enbw",
+   "ceo": {
+    "name": "Georg Stamatelopoulos",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "La Poste",
+   "zh": "法国邮政",
+   "listed": "LA POSTE",
+   "country": "FR",
+   "wikidata": "Q373724",
+   "home": "https://legroupe.laposte.fr/",
+   "x": "GroupeLaPoste",
+   "ceo": {
+    "name": "Marie-Ange Debon",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Hangzhou Industrial Investment Group",
+   "zh": "杭州市实业投资集团有限公司",
+   "listed": "HANGZHOU INDUSTRIAL INVESTMENT GROUP",
+   "country": "CN"
+  },
+  {
+   "name": "National Australia Bank",
+   "zh": "澳大利亚国民银行",
+   "listed": "NATIONAL AUSTRALIA BANK",
+   "country": "AU",
+   "wikidata": "Q1430985",
+   "home": "https://www.nab.com.au/",
+   "x": "NAB",
+   "ceo": {
+    "name": "Andrew Irvine",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Shenzhen Investment",
+   "zh": "深圳市投资控股有限公司",
+   "listed": "SHENZHEN INVESTMENT HOLDINGS",
+   "country": "CN",
+   "wikidata": "Q7494376",
+   "home": "http://www.shenzheninvestment.com/"
+  },
+  {
+   "name": "Mondelez International",
+   "zh": "亿滋国际",
+   "listed": "MONDELEZ INTERNATIONAL",
+   "country": "US",
+   "wikidata": "Q12857502",
+   "home": "https://www.mondelezinternational.com/",
+   "x": "mdlz",
+   "ceo": {
+    "name": "Dirk Van de Put",
+    "wikidata": "Q2474757",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.mondelezinternational.com/news/index.html"
+  },
+  {
+   "name": "Mapfre",
+   "zh": "曼福集团",
+   "listed": "MAPFRE GROUP",
+   "country": "ES",
+   "wikidata": "Q544532",
+   "home": "https://www.mapfre.com/",
+   "x": "MAPFRE_ES",
+   "ceo": {
+    "name": "Antonio Huertas Mejías",
+    "wikidata": "Q23021278",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.mapfre.com/en/newsroom/"
+  },
+  {
+   "name": "Vale S.A.",
+   "zh": "巴西淡水河谷公司",
+   "listed": "VALE",
+   "country": "BR",
+   "wikidata": "Q583268",
+   "home": "http://www.vale.com",
+   "x": "valeglobal",
+   "ceo": {
+    "name": "Gustavo Pimenta",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://vale.com/vale-now"
+  },
+  {
+   "name": "Cassa Depositi e Prestiti",
+   "zh": "CDP集团",
+   "listed": "CDP GROUP",
+   "country": "IT",
+   "wikidata": "Q1048204",
+   "home": "https://www.cdp.it/",
+   "x": "gruppocdp",
+   "ceo": {
+    "name": "Dario Scannapieco",
+    "wikidata": "Q52824679",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Lithia Motors",
+   "zh": "Lithia Motors公司",
+   "listed": "LITHIA MOTORS",
+   "country": "US",
+   "wikidata": "Q6647881",
+   "home": "http://www.lithia.com",
+   "x": "lithiamotors",
+   "ceo": {
+    "name": "Bryan DeBoer",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "GE Vernova",
+   "zh": "GE Vernova公司",
+   "listed": "GE VERNOVA",
+   "country": "US",
+   "wikidata": "Q118957699",
+   "home": "https://www.gevernova.com",
+   "x": "gevernova",
+   "ceo": {
+    "name": "Scott Strazik",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q115671471"
+   },
+   "feed": "https://www.gevernova.com/rss.xml"
+  },
+  {
+   "name": "Shandong Gold Group",
+   "zh": "山东黄金集团有限公司",
+   "listed": "SHANDONG GOLD GROUP",
+   "country": "CN",
+   "home": "https://www.sd-gold.com",
+   "page": "https://www.sd-gold.com/column/81/"
+  },
+  {
+   "name": "QNB Group",
+   "zh": "卡塔尔国民银行",
+   "listed": "QNB GROUP",
+   "country": "QA",
+   "wikidata": "Q1136759",
+   "home": "https://qnb.com",
+   "x": "QNBGroup"
+  },
+  {
+   "name": "Guangzhou Municipal Construction Group",
+   "zh": "广州市建筑集团有限公司",
+   "listed": "GUANGZHOU MUNICIPAL CONSTRUCTION GROUP",
+   "country": "CN",
+   "home": "https://www.gzmcg.com"
+  },
+  {
+   "name": "WT Microelectronics",
+   "zh": "文晔科技公司",
+   "listed": "WT MICROELECTRONICS",
+   "country": "CN",
+   "home": "https://www.wtmec.com"
+  },
+  {
+   "name": "Standard Life",
+   "zh": "英国标准人寿保险公司",
+   "listed": "STANDARD LIFE",
+   "country": "GB",
+   "wikidata": "Q471958",
+   "home": "https://www.standardlife.co.uk/",
+   "x": "SLA_plc",
+   "ceo": {
+    "name": "Stephen Bird",
+    "wikidata": "Q105647796",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Hailiang Group",
+   "zh": "海亮集团有限公司",
+   "listed": "HAILIANG GROUP",
+   "country": "CN",
+   "home": "https://www.hailiang.com",
+   "page": "https://www.hailiang.com/index.php/dj/news"
+  },
+  {
+   "name": "International Airlines Group",
+   "zh": "国际航空集团",
+   "listed": "INTERNATIONAL AIRLINES GROUP",
+   "country": "GB",
+   "wikidata": "Q8774",
+   "home": "https://www.iairgroup.com",
+   "ceo": {
+    "name": "Luis Gallego",
+    "wikidata": "Q15147789",
+    "checked": "2027-01-01"
+   },
+   "page": "https://www.iairgroup.com/media-centre/press-releases/"
+  },
+  {
+   "name": "CRH plc",
+   "zh": "CRH公司",
+   "listed": "CRH",
+   "country": "IE",
+   "wikidata": "Q1053299",
+   "home": "http://www.crh.com",
+   "ceo": {
+    "name": "Jim Mintern",
+    "wikidata": "Q136718288",
+    "checked": "2027-01-01"
+   },
+   "feed": "https://www.crh.com/feed/"
+  },
+  {
+   "name": "Tongling Nonferrous Metals",
+   "zh": "铜陵有色金属集团控股有限公司",
+   "listed": "TONGLING NONFERROUS METALS GROUP",
+   "country": "CN",
+   "wikidata": "Q7821114",
+   "home": "http://www.tnmg.com.cn/"
+  },
+  {
+   "name": "DSV",
+   "zh": "DSV公司",
+   "listed": "DSV",
+   "country": "DK",
+   "wikidata": "Q1155771",
+   "home": "https://www.dsv.com/",
+   "x": "DSV_global",
+   "ceo": {
+    "name": "Jens H. Lund",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Micron Technology",
+   "zh": "美光科技公司",
+   "listed": "MICRON TECHNOLOGY",
+   "country": "US",
+   "wikidata": "Q1197548",
+   "home": "https://www.micron.com/",
+   "x": "microntech",
+   "ceo": {
+    "name": "Sanjay Mehrotra",
+    "wikidata": "Q20714493",
+    "checked": "2027-01-01"
+   },
+   "page": "https://investors.micron.com/news/default.aspx"
+  },
+  {
+   "name": "Deutsche Bahn",
+   "zh": "德国联邦铁路公司",
+   "listed": "DEUTSCHE BAHN",
+   "country": "DE",
+   "wikidata": "Q9322",
+   "home": "https://www.deutschebahn.com/",
+   "x": "db_bahn",
+   "ceo": {
+    "name": "Evelyn Palla",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q58603743"
+   }
+  },
+  {
+   "name": "Westpac",
+   "zh": "西太平洋银行",
+   "listed": "WESTPAC BANKING",
+   "country": "AU",
+   "wikidata": "Q2031726",
+   "home": "https://www.westpac.com.au/",
+   "x": "westpac",
+   "ceo": {
+    "name": "Anthony Miller",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q108647632"
+   }
+  },
+  {
+   "name": "BAE Systems",
+   "zh": "BAE系统公司",
+   "listed": "BAE SYSTEMS",
+   "country": "GB",
+   "wikidata": "Q739416",
+   "home": "https://www.baesystems.com",
+   "x": "baesystemsplc",
+   "ceo": {
+    "name": "Charles Woodburn",
+    "wikidata": "Q32159211",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Warner Bros. Discovery",
+   "zh": "华纳兄弟探索公司",
+   "listed": "WARNER BROS. DISCOVERY",
+   "country": "US",
+   "wikidata": "Q107074885",
+   "home": "https://www.wbd.com/",
+   "x": "wbd",
+   "ceo": {
+    "name": "David Zaslav",
+    "wikidata": "Q4377226",
+    "checked": "2027-01-01"
+   },
+   "page": "https://press.wbd.com/au"
+  },
+  {
+   "name": "Mitsubishi Heavy Industries",
+   "zh": "日本三菱重工业股份有限公司",
+   "listed": "MITSUBISHI HEAVY INDUSTRIES",
+   "country": "JP",
+   "wikidata": "Q648280",
+   "home": "https://www.mhi.com",
+   "x": "MHI_Group",
+   "page": "https://www.mhi.com/news"
+  },
+  {
+   "name": "Air France–KLM",
+   "zh": "法国航空－荷兰皇家航空集团",
+   "listed": "AIR FRANCE-KLM GROUP",
+   "country": "FR",
+   "wikidata": "Q407237",
+   "home": "http://www.airfranceklm.com",
+   "ceo": {
+    "name": "Benjamin Smith",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q3372345"
+   }
+  },
+  {
+   "name": "Shudao Investment Group",
+   "zh": "蜀道投资集团有限责任公司",
+   "listed": "SHUDAO INVESTMENT GROUP",
+   "country": "CN",
+   "home": "https://www.shudaojt.com"
+  },
+  {
+   "name": "Starbucks",
+   "zh": "星巴克公司",
+   "listed": "STARBUCKS",
+   "country": "US",
+   "wikidata": "Q37158",
+   "home": "https://www.starbucks.com/",
+   "x": "Starbucks",
+   "ceo": {
+    "name": "Brian Niccol",
+    "wikidata": "Q117249140",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "China Minsheng Bank",
+   "zh": "中国民生银行股份有限公司",
+   "listed": "CHINA MINSHENG BANKING",
+   "country": "CN",
+   "wikidata": "Q911543",
+   "home": "https://www.cmbc.com.cn/"
+  },
+  {
+   "name": "Migros Group",
+   "zh": "Migros集团",
+   "listed": "MIGROS GROUP",
+   "country": "CH",
+   "home": "https://www.migros.ch"
+  },
+  {
+   "name": "Daiwa House",
+   "zh": "大和房建",
+   "listed": "DAIWA HOUSE INDUSTRY",
+   "country": "JP",
+   "wikidata": "Q913825",
+   "home": "https://www.daiwahouse.co.jp"
+  },
+  {
+   "name": "Shagang Group",
+   "zh": "江苏沙钢集团有限公司",
+   "listed": "JIANGSU SHAGANG GROUP",
+   "country": "CN",
+   "wikidata": "Q3138458",
+   "home": "http://www.sha-steel.com",
+   "ceo": {
+    "name": "Shen Bin",
+    "wikidata": "Q115868249",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "China Electronics",
+   "zh": "中国电子信息产业集团有限公司",
+   "listed": "CHINA ELECTRONICS",
+   "country": "CN",
+   "home": "https://www.cec.com.cn"
+  },
+  {
+   "name": "World Kinect",
+   "zh": "World Kinect公司",
+   "listed": "WORLD KINECT",
+   "country": "US",
+   "home": "https://www.world-kinect.com"
+  },
+  {
+   "name": "ASML",
+   "zh": "阿斯麦公司",
+   "listed": "ASML HOLDING",
+   "country": "NL",
+   "wikidata": "Q297879",
+   "home": "https://www.asml.com/",
+   "x": "ASMLcompany",
+   "ceo": {
+    "name": "Christophe Fouquet",
+    "wikidata": "Q138786664",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Amgen",
+   "zh": "安进",
+   "listed": "AMGEN",
+   "country": "US",
+   "wikidata": "Q470517",
+   "home": "http://www.amgen.com/",
+   "x": "amgengermany",
+   "ceo": {
+    "name": "Robert A. Bradway",
+    "wikidata": "Q17180532",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "ThyssenKrupp",
+   "zh": "蒂森克虏伯",
+   "listed": "THYSSENKRUPP",
+   "country": "DE",
+   "wikidata": "Q137910",
+   "home": "https://www.thyssenkrupp.com/",
+   "x": "thyssenkrupp",
+   "ceo": {
+    "name": "Miguel Ángel López Borrego",
+    "wikidata": "Q121834402",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "China Datang Corporation",
+   "zh": "中国大唐集团有限公司",
+   "listed": "CHINA DATANG",
+   "country": "CN",
+   "wikidata": "Q2963711",
+   "home": "http://www.china-cdt.com/"
+  },
+  {
+   "name": "CK Hutchison Holdings",
+   "zh": "长江和记实业有限公司",
+   "listed": "CK HUTCHISON HOLDINGS",
+   "country": "CN",
+   "wikidata": "Q19548352",
+   "home": "http://www.ckh.com.hk/",
+   "ceo": {
+    "name": "Victor Li Tzar-kuoi",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.ckh.com.hk/en/media/press_releases.php"
+  },
+  {
+   "name": "OMV",
+   "zh": "奥地利石油天然气集团",
+   "listed": "OMV GROUP",
+   "country": "AT",
+   "wikidata": "Q168238",
+   "home": "https://www.omv.com/",
+   "x": "omv",
+   "ceo": {
+    "name": "Emma Delaney",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q110626453",
+    "wikidata": "Q139093403"
+   }
+  },
+  {
+   "name": "Pegatron",
+   "zh": "和硕",
+   "listed": "PEGATRON",
+   "country": "CN",
+   "wikidata": "Q4046573",
+   "home": "https://www.pegatroncorp.com/"
+  },
+  {
+   "name": "SLB",
+   "zh": "斯伦贝谢公司",
+   "listed": "SLB",
+   "country": "US",
+   "wikidata": "Q1425316",
+   "home": "https://www.slb.com/",
+   "ceo": {
+    "name": "Olivier Le Peuch",
+    "wikidata": "Q65966830",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Safran",
+   "zh": "赛峰集团",
+   "listed": "SAFRAN",
+   "country": "FR",
+   "wikidata": "Q1886126",
+   "home": "https://www.safran-group.com",
+   "x": "SAFRAN"
+  },
+  {
+   "name": "SOMPO Holdings",
+   "zh": "损保控股有限公司",
+   "listed": "SOMPO HOLDINGS",
+   "country": "JP",
+   "wikidata": "Q5215858",
+   "home": "https://www.sompo-hd.com/",
+   "ceo": {
+    "name": "Mikio Okumura",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "wikidata": "Q115735805"
+   }
+  },
+  {
+   "name": "Hunan Iron & Steel Group",
+   "zh": "湖南钢铁集团有限公司",
+   "listed": "HUNAN IRON & STEEL GROUP",
+   "country": "CN"
+  },
+  {
+   "name": "Tongwei Group",
+   "zh": "通威集团有限公司",
+   "listed": "TONGWEI GROUP",
+   "country": "CN",
+   "home": "https://www.tongwei.com"
+  },
+  {
+   "name": "Cenovus Energy",
+   "zh": "Cenovus Energy公司",
+   "listed": "CENOVUS ENERGY",
+   "country": "CA",
+   "wikidata": "Q1053422",
+   "home": "https://www.cenovus.com/",
+   "x": "cenovus",
+   "ceo": {
+    "name": "Jon McKenzie",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "ABB",
+   "zh": "瑞士ABB集团",
+   "listed": "ABB",
+   "country": "CH",
+   "wikidata": "Q52825",
+   "home": "https://global.abb/",
+   "x": "ABBgroupnews",
+   "ceo": {
+    "name": "Morten Wierod",
+    "wikidata": "Q124641201",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Guangzhou Pharmaceutical Holdings",
+   "zh": "广州医药集团有限公司",
+   "listed": "GUANGZHOU PHARMACEUTICAL HOLDINGS",
+   "country": "CN",
+   "home": "https://www.gpc.com.cn"
+  },
+  {
+   "name": "CHS",
+   "zh": "CHS公司",
+   "listed": "CHS",
+   "country": "US",
+   "home": "https://www.chsinc.com",
+   "page": "https://www.chsinc.com/news-and-stories/news-releases/"
+  },
+  {
+   "name": "PLN",
+   "zh": "Perusahaan Listrik Negara公司",
+   "listed": "PERUSAHAAN LISTRIK NEGARA",
+   "country": "ID",
+   "home": "https://web.pln.co.id"
+  },
+  {
+   "name": "Comisión Federal de Electricidad",
+   "zh": "CFE公司",
+   "listed": "CFE",
+   "country": "MX",
+   "wikidata": "Q1114680",
+   "home": "https://www.cfe.mx",
+   "ceo": {
+    "name": "Manuel Bartlett Díaz",
+    "wikidata": "Q1863124",
+    "checked": "2027-01-01",
+    "x": "ManuelBartlett"
+   }
+  },
+  {
+   "name": "ICICI Bank",
+   "zh": "印度工业信贷投资银行",
+   "listed": "ICICI BANK",
+   "country": "IN",
+   "wikidata": "Q1653258",
+   "home": "https://www.icici.bank.in/",
+   "x": "icicibank",
+   "ceo": {
+    "name": "Sandeep Bakhshi",
+    "wikidata": "Q55819449",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Suncor Energy",
+   "zh": "森科能源公司",
+   "listed": "SUNCOR ENERGY",
+   "country": "CA",
+   "wikidata": "Q1516410",
+   "home": "http://www.suncor.com/",
+   "x": "suncor",
+   "ceo": {
+    "name": "Richard Kruger",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Landesbank Baden-Württemberg",
+   "zh": "德国巴登-符腾堡州银行",
+   "listed": "LANDESBANK BADEN-WÜRTTEMBERG",
+   "country": "DE",
+   "wikidata": "Q451814",
+   "home": "https://www.lbbw.de",
+   "x": "LBBW",
+   "ceo": {
+    "name": "Rainer Neske",
+    "wikidata": "Q1634451",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Emirates",
+   "zh": "阿联酋航空集团",
+   "listed": "EMIRATES GROUP",
+   "country": "AE",
+   "wikidata": "Q180432",
+   "home": "https://www.emirates.com/",
+   "x": "emirates",
+   "ceo": {
+    "name": "Ahmed bin Saeed Al Maktoum",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q7803316",
+    "wikidata": "Q153284"
+   }
+  },
+  {
+   "name": "Delong Steel Industry Group",
+   "zh": "德龙钢铁产业集团有限公司",
+   "listed": "DELONG STEEL INDUSTRY GROUP",
+   "country": "CN"
+  },
+  {
+   "name": "Power Corporation of Canada",
+   "zh": "加拿大鲍尔集团",
+   "listed": "POWER CORP. OF CANADA",
+   "country": "CA",
+   "wikidata": "Q908444",
+   "home": "https://www.powercorporation.com/en/"
+  },
+  {
+   "name": "Rabobank Group",
+   "zh": "荷兰合作银行集团",
+   "listed": "RABOBANK GROUP",
+   "country": "NL",
+   "home": "https://www.rabobank.com"
+  },
+  {
+   "name": "AMD",
+   "zh": "超威半导体公司",
+   "listed": "ADVANCED MICRO DEVICES",
+   "country": "US",
+   "wikidata": "Q128896",
+   "home": "https://www.amd.com/",
+   "x": "AMD",
+   "ceo": {
+    "name": "Lisa Su",
+    "wikidata": "Q18207172",
+    "checked": "2027-01-01",
+    "x": "LisaSu"
+   },
+   "feed": "https://ir.amd.com/news-events/press-releases/rss"
+  },
+  {
+   "name": "Coupang",
+   "zh": "Coupang公司",
+   "listed": "COUPANG",
+   "country": "US",
+   "home": "https://www.aboutcoupang.com",
+   "feed": "https://www.aboutcoupang.com/feed/"
+  },
+  {
+   "name": "New Hope Holding Group",
+   "zh": "新希望控股集团有限公司",
+   "listed": "NEW HOPE HOLDING GROUP",
+   "country": "CN",
+   "home": "https://www.newhopegroup.com"
+  },
+  {
+   "name": "Hewlett Packard Enterprise",
+   "zh": "慧与公司",
+   "listed": "HEWLETT PACKARD ENTERPRISE",
+   "country": "US",
+   "wikidata": "Q19923099",
+   "home": "https://www.hpe.com/",
+   "x": "HPE",
+   "ceo": {
+    "name": "Antonio Neri",
+    "wikidata": "Q51841506",
+    "checked": "2027-01-01",
+    "x": "AntonioNeri_HPE"
+   }
+  },
+  {
+   "name": "D. R. Horton",
+   "zh": "D.R. Horton公司",
+   "listed": "D.R. HORTON",
+   "country": "US",
+   "wikidata": "Q5203782",
+   "home": "http://www.drhorton.com",
+   "x": "drhorton",
+   "ceo": {
+    "name": "Paul J. Romanowski",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Jardine Matheson",
+   "zh": "怡和集团",
+   "listed": "JARDINE MATHESON",
+   "country": "CN",
+   "home": "https://www.jardines.com"
+  },
+  {
+   "name": "Beijing Jianlong Heavy Industry Group",
+   "zh": "北京建龙重工集团有限公司",
+   "listed": "BEIJING JIANLONG HEAVY INDUSTRY GROUP",
+   "country": "CN",
+   "home": "https://www.ejianlong.com"
+  },
+  {
+   "name": "Lennar",
+   "zh": "莱纳公司",
+   "listed": "LENNAR",
+   "country": "US",
+   "home": "https://www.lennar.com"
+  },
+  {
+   "name": "Gazprombank",
+   "zh": "俄罗斯天然气工业银行‌",
+   "listed": "GAZPROMBANK",
+   "country": "RU",
+   "wikidata": "Q1924338",
+   "home": "https://www.gazprombank.ru"
+  },
+  {
+   "name": "PNC Financial Services",
+   "zh": "美国PNC金融服务集团",
+   "listed": "PNC FINANCIAL SERVICES GROUP",
+   "country": "US",
+   "wikidata": "Q38928",
+   "home": "https://www.pnc.com/",
+   "x": "pncbank",
+   "ceo": {
+    "name": "William S. Demchak",
+    "wikidata": "Q21062806",
+    "checked": "2027-01-01"
+   }
+  },
+  {
+   "name": "Linde plc",
+   "zh": "林德集团",
+   "listed": "LINDE",
+   "country": "GB",
+   "wikidata": "Q682759",
+   "home": "http://www.linde.com/",
+   "ceo": {
+    "name": "Sanjiv Lamba",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   },
+   "page": "https://www.linde.com/news-and-media"
+  },
+  {
+   "name": "Aisin",
+   "zh": "爱信",
+   "listed": "AISIN",
+   "country": "JP",
+   "wikidata": "Q409907",
+   "home": "https://www.aisin.com/jp/",
+   "page": "https://www.aisin.com/jp/news/topics/"
+  },
+  {
+   "name": "Sumitomo Electric Industries",
+   "zh": "住友电工",
+   "listed": "SUMITOMO ELECTRIC INDUSTRIES",
+   "country": "JP",
+   "wikidata": "Q1814247",
+   "home": "https://sumitomoelectric.com",
+   "ceo": {
+    "name": "Osamu Inoue",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Angang Steel",
+   "zh": "鞍钢集团有限公司",
+   "listed": "ANSTEEL GROUP",
+   "country": "CN",
+   "wikidata": "Q2227422",
+   "home": "http://www.ansteel.com.cn"
+  },
+  {
+   "name": "Vibra Energia",
+   "zh": "Vibra Energia公司",
+   "listed": "VIBRA ENERGIA",
+   "country": "BR",
+   "wikidata": "Q4836468",
+   "home": "http://www.br.com.br",
+   "x": "postospetrobras",
+   "ceo": {
+    "name": "Wilson Júnior",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "British American Tobacco",
+   "zh": "英美烟草集团",
+   "listed": "BRITISH AMERICAN TOBACCO",
+   "country": "GB",
+   "wikidata": "Q856411",
+   "home": "https://bat.com",
+   "x": "batpress",
+   "ceo": {
+    "name": "Tadeu Marroco",
+    "checked": "2027-01-01",
+    "by": "Wikipedia",
+    "seen": "Q62746598"
+   }
+  },
+  {
+   "name": "Cummins",
+   "zh": "康明斯公司",
+   "listed": "CUMMINS",
+   "country": "US",
+   "wikidata": "Q173476",
+   "home": "https://www.cummins.com",
+   "x": "cummins",
+   "ceo": {
+    "name": "Jennifer Rumsey",
+    "wikidata": "Q113480218",
+    "checked": "2027-01-01"
+   },
+   "feed": "https://investor.cummins.com/rss/news-releases.xml"
+  },
+  {
+   "name": "Oneok",
+   "zh": "Oneok公司",
+   "listed": "ONEOK",
+   "country": "US",
+   "wikidata": "Q11074156",
+   "home": "http://www.oneok.com/",
+   "x": "oneok",
+   "ceo": {
+    "name": "Pierce Norton",
+    "checked": "2027-01-01",
+    "by": "Wikipedia"
+   }
+  },
+  {
+   "name": "Medtronic",
+   "zh": "美敦力公司",
+   "listed": "MEDTRONIC",
+   "country": "IE",
+   "wikidata": "Q642189",
+   "home": "https://www.medtronic.com/",
+   "x": "medtronic",
+   "ceo": {
+    "name": "Geoffrey S Martha",
+    "wikidata": "Q108259354",
+    "checked": "2027-01-01",
+    "x": "GeoffMartha"
+   }
+  },
+  {
+   "name": "Guangxi Investment Group",
+   "zh": "广西投资集团有限公司",
+   "listed": "GUANGXI INVESTMENT GROUP",
+   "country": "CN",
+   "home": "https://www.gig.cn"
+  },
+  {
+   "name": "Daikin Industries",
+   "zh": "大金集团",
+   "listed": "DAIKIN INDUSTRIES",
+   "country": "JP",
+   "home": "https://www.daikin.com"
+  },
+  {
+   "name": "LG Chem",
+   "zh": "LG化学公司",
+   "listed": "LG CHEM",
+   "country": "KR",
+   "wikidata": "Q486976",
+   "home": "http://www.lgchem.com/"
+  },
+  {
+   "name": "Paypal Holdings",
+   "zh": "贝宝公司",
+   "listed": "PAYPAL HOLDINGS",
+   "country": "US",
+   "home": "https://www.paypal-corp.com"
+  }
+ ]
+}

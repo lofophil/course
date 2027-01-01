@@ -177,7 +177,7 @@ def read_pages(day):
         d = read_json(f, {}) or {}
         lines = list(dict.fromkeys(x for l in str(d.get('text') or '').splitlines() if 12 <= len(x := l.strip()) <= 600 or 5 <= len(x) and re.search(r'[\u4e00-\u9fff]{5}', x)))
         lines = [l for l in lines if not JUNK.match(l)][:150]
-        who = dict(voice=d['what'].split('：')[1], who='politician' if d['what'].startswith('政要') else 'voice') if re.match('大V：|政要：', str(d.get('what'))) else {}
+        who = dict(voice=d['what'].split('：')[1], who={'政要': 'politician', '企业': 'business'}.get(d['what'][:2], 'voice')) if re.match('大V：|政要：|企业：', str(d.get('what'))) else {}
         if who:  # the page of one person: only their own words of the last two days
             account = f"{d.get('site')}:" + str(d.get('url')).rstrip('/').split('/')[-1].lstrip('@').lower()
             own, seen = voices.said(d, moment(d.get('time')) or datetime.now(timezone.utc))
@@ -241,7 +241,7 @@ def run(day, note=lambda t: None):
         famous = pool.submit(voices.public, end)
         papers, public, own = pool.submit(media, start, end + timedelta(minutes=30), options()['off']), pool.submit(social, cfg), pool.submit(signed_in, day)
         (items, feeds), (posts, places) = papers.result(), public.result()
-        note('读取各国政府、军队、央行和统计机构的官方发布')
+        note('读取各国政府、军队、央行和统计机构的官方发布，以及世界500强企业的新闻页')
         try:
             releases, bodies = official.read(start, end)  # after the media, so that the connection is not overloaded
         except Exception as e:
@@ -265,7 +265,7 @@ def run(day, note=lambda t: None):
     answered = {c: sum(f['ok'] for f in feeds if f['continent'] == c) for c in CONT}
     out = dict(start=start.isoformat(), end=end.isoformat(), items=len(items), outlets=sum(f['items'] > 0 for f in feeds), asked=len(feeds), answered=sum(f['ok'] for f in feeds), continents=per, continents_answered=answered,
                low=[c for c in CONT if answered[c] < cfg['min_outlets_per_continent']], social=places, omnideck=trouble,
-               official=dict(asked=len(bodies), answered=sum(b['ok'] for b in bodies), countries=len({b['country'] for b in bodies if b['ok']} - {'INT'}), items=len(releases), failed=[b for b in bodies if not b['ok']]),
+               official=dict(asked=len(bodies), answered=sum(b['ok'] for b in bodies), countries=len({b['country'] for b in bodies if b['ok'] and b['kind'] != 'company'} - {'INT'}), items=len(releases), companies=sum(b['ok'] for b in bodies if b['kind'] == 'company'), company_items=sum(r['kind'] == 'company' for r in releases), failed=[b for b in bodies if not b['ok']]),
                voices=dict(asked=len({p['name'] for p in people}), posts=len(said), read=sorted({p['name'] for p in people if p['ok']} | {p['voice'] for p in mine if p.get('voice')}), failed=[p for p in people if not p['ok']]), failed=[f for f in feeds if not f['ok']])
     put(day, 'collect.json', out)
-    return f'{out["outlets"]} 家媒体的 {len(items)} 条新闻，{len(posts) + len(mine)} 条社交媒体内容（{len({p["platform"] for p in mine})} 个登录的平台），{len(out["voices"]["read"])} 位新闻大V和政治人物，{out["official"]["countries"]} 个国家的 {len(releases)} 条官方发布' + (f'；{trouble}' if trouble else '') + (f'；{"、".join(out["low"])} 读到的媒体少于 10 家' if out['low'] else '')
+    return f'{out["outlets"]} 家媒体的 {len(items)} 条新闻，{len(posts) + len(mine)} 条社交媒体内容（{len({p["platform"] for p in mine})} 个登录的平台），{len(out["voices"]["read"])} 位新闻大V、政治人物和企业领导人，{out["official"]["countries"]} 个国家的 {len(releases) - out["official"]["company_items"]} 条官方发布，{out["official"]["companies"]} 家世界500强企业的 {out["official"]["company_items"]} 条发布' + (f'；{trouble}' if trouble else '') + (f'；{"、".join(out["low"])} 读到的媒体少于 10 家' if out['low'] else '')
