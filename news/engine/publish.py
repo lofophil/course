@@ -635,17 +635,25 @@ def clear(day):
     d, plan = folder(day), plan_of(day)
     if load(day)['status'] != 'PUBLISHED' or not plan or any(x != 'ONLINE' for x in plan['state'].values()):
         return False
-    size, old = 0, datetime.now().astimezone() - datetime.fromisoformat(max(plan.get('at') or '', plan['approved'])) > timedelta(hours=config()['limits']['film_hours'])
-    for name in (*(('video',) if old else ()), 'raw', 'work', 'voice', 'strips', 'review', 'items.json', 'vectors.npy', 'official.json', 'official.npy', 'social', 'social.json', 'search.json'):
+    old = datetime.now().astimezone() - datetime.fromisoformat(max(plan.get('at') or '', plan['approved'])) > timedelta(hours=config()['limits']['film_hours'])
+    size = sweep(day, *(('video',) if old else ()), 'items.json', 'vectors.npy', 'official.json', 'official.npy', 'social', 'social.json', 'search.json')
+    if size:
+        with edit(day) as r:
+            say(r, f'已全部发布，自动删除了{"成片、" if old else ""}下载的素材和临时文件，腾出 {size / 1e6:.0f} MB')
+    return True
+
+
+def sweep(day, *more):
+    """Deletes what was downloaded or made on the way (pictures, clips, voice pieces), and says how much it was. Anything else, such as
+    the films, only when named; what Phil brought in (import/) never."""
+    d, size = folder(day), 0
+    for name in ('raw', 'work', 'voice', 'strips', 'review', *more):
         p = d / name
         if p.is_symlink() or not p.exists():
             continue
         size += p.stat().st_size if p.is_file() else sum(x.stat().st_size for x in p.rglob('*') if x.is_file())
         p.unlink() if p.is_file() else shutil.rmtree(p, ignore_errors=True)
-    if size:
-        with edit(day) as r:
-            say(r, f'已全部发布，自动删除了{"成片、" if old else ""}下载的素材和临时文件，腾出 {size / 1e6:.0f} MB')
-    return True
+    return size
 
 
 def finish(day, wait=120, turns=15):
@@ -657,6 +665,20 @@ def finish(day, wait=120, turns=15):
     if load(day)['status'] not in ('APPROVED', 'PUBLISHED'):
         return load(day)['status']
     status = run(day)
+    for n in range(3):  # the website and the programs on GitHub belong to every publication: a broken connection is not the end of it
+        state = (plan_of(day) or {}).get('state') or {}
+        if {c for c, x in state.items() if x == 'FAILED'} == {'website'}:
+            PAUSE(wait)
+            status = run(day)
+        elif status == 'PUBLISHED' and options()['repo_sync'] and ROOT == HERE.parents[1] and (read_json(HOME / 'sync.json', {}) or {}).get('error'):
+            PAUSE(wait)
+            sync_repo()
+        else:
+            break
+    if status == 'PUBLISHED' and options()['repo_sync'] and ROOT == HERE.parents[1]:
+        s = read_json(HOME / 'sync.json', {}) or {}
+        with edit(day) as r:
+            say(r, '程序和当天的数据没有同步到 GitHub，明天再试：' + s['error'] if s.get('error') else '程序和当天的数据已同步到 GitHub')
     for n in range(turns):
         if status != 'PUBLISHED' or clear(day):
             break

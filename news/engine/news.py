@@ -736,8 +736,22 @@ def spawn(*args):
     return True
 
 
+def sealed():
+    """What is fixed, as it stands in the files now."""
+    import tasks
+    cfg = json.loads((HERE.parent / 'config/news.json').read_text(encoding='utf-8'))
+    return dict(fixed={k: cfg[k] for k in FIXED}, writing=hashlib.sha256('\n'.join((tasks.LANGUAGE, tasks.UNSAY.pattern, tasks.STIFF.pattern, tasks.AMERICAN.pattern, tasks.JUDGED)).encode()).hexdigest())
+
+
+def drift():
+    """Where the files differ from what Phil fixed."""
+    was, now_ = read_json(HERE.parent / 'config/principles.json', {}) or {}, sealed()
+    return [k for k in FIXED if (was.get('fixed') or {}).get(k) != now_['fixed'][k]] + (['writing'] if was.get('writing') != now_['writing'] else [])
+
+
 def tidy():
-    """Days that are out are cleared of everything large, every morning. Days that never went out, and trials, after some weeks."""
+    """Days that are out are cleared of everything large, every morning. Of days that did not go out and of trials the downloads go after
+    some days, when nobody works on them any more, and the films after some weeks."""
     import publish
     for d in sorted(DAYS.iterdir()) if DAYS.is_dir() else []:
         try:
@@ -746,6 +760,16 @@ def tidy():
                 publish.clear(d.name)
         except Exception:
             pass  # asked again on the next day
+    for d in sorted(DAYS.iterdir()) if DAYS.is_dir() else []:
+        try:
+            if DAY.fullmatch(d.name) and d.is_dir() and not d.is_symlink():
+                r = load(d.name)
+                idle = datetime.now().astimezone() - datetime.fromisoformat(r['updated']) > timedelta(hours=config()['limits']['trial_hours' if trial(d.name) and r['status'] == 'WAITING' else 'unsent_hours'])
+                if idle and r['status'] in ('WAITING', 'STOPPED', 'BLOCKED') and (size := publish.sweep(d.name)):
+                    with edit(d.name) as r:
+                        say(r, f'没有再使用，自动删除了下载的素材和临时文件，腾出 {size / 1e6:.0f} MB；成片和稿子还在')
+        except (OSError, ValueError, KeyError):
+            pass
     keep = (datetime.now() - timedelta(days=config()['limits']['keep_days'])).strftime('%Y-%m-%d')
     for d in DAYS.iterdir() if DAYS.is_dir() else []:
         if DAY.fullmatch(d.name) and d.name < keep and d.is_dir() and not d.is_symlink():
@@ -775,6 +799,9 @@ if __name__ == '__main__':
             tidy()
         except OSError:
             pass
+        if changed := drift():
+            with edit(day) as r:
+                say(r, '程序文件和 Phil 固定的原则不同：' + '、'.join(dict(voice='声音', telling='开头和顺序', commentary='评论', rules='规则', writing='写作规则')[x] for x in changed) + '。声音、开头、评论和规则仍按固定的执行')
         print(Runner(day).run())
         if trial(day):  # by hand, to look at: nothing goes out and nothing else is touched
             raise SystemExit
@@ -792,6 +819,9 @@ if __name__ == '__main__':
     elif cmd == 'sources':
         import upkeep
         print(upkeep.run(max(d.name for d in DAYS.iterdir() if DATE.fullmatch(d.name) and (d / 'day.json').is_file())))
+    elif cmd == 'seal':  # only after Phil asked for a change of the principles and approved the result
+        write_json(HERE.parent / 'config/principles.json', dict(note='Phil 固定的原则。程序以这里为准；只有 Phil 要求修改并确认后，才用 news.py seal 重新固定。', by='Phil', date=now()[:10], version=json.loads((HERE.parent / 'config/news.json').read_text(encoding='utf-8'))['version'], **sealed()))
+        print('fixed', drift())
     elif cmd == 'sync':
         import publish
         print(json.dumps(publish.sync_repo(), ensure_ascii=False))

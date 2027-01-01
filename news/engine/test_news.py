@@ -216,6 +216,43 @@ class Publishing(unittest.TestCase):
         self.assertTrue(news_ui.answer(dict(cmd='day', day=DAY, req=1))['films_gone'])
         self.assertTrue((d / 'import/own.mp4').is_file() and (d / 'analysis/e1.json').is_file() and (d / 'assets.json').is_file())
 
+    def test_downloads_of_a_trial_go_when_it_is_done(self):
+        T = DAY + '-t7'
+        d = core.folder(T)
+        shutil.rmtree(d, ignore_errors=True)
+        news.create(T)
+        for p in ('raw/a.src', 'voice/c.wav', 'video/full-zh.mp4', 'import/own.mp4', 'items.json'):
+            (d / p).parent.mkdir(exist_ok=True, parents=True)
+            (d / p).write_bytes(b'[]')
+        def idle(status, hours):
+            r = core.load(T)
+            core.put(T, 'day.json', dict(r, status=status, updated=(datetime.now().astimezone() - timedelta(hours=hours)).isoformat()))
+            news.tidy()
+            return not (d / 'raw').exists()
+        self.assertFalse(idle('WAITING', 2))  # Phil may still be watching
+        self.assertFalse(idle('RUNNING', 90))
+        self.assertFalse(idle('STOPPED', 20))  # it may go on
+        self.assertTrue(idle('WAITING', 13))
+        self.assertFalse((d / 'voice').exists())
+        self.assertTrue(all((d / p).is_file() for p in ('video/full-zh.mp4', 'import/own.mp4', 'items.json')))
+        self.assertIn('下载的素材', core.load(T)['history'][-1]['text'])
+        shutil.rmtree(d)
+
+    def test_website_is_tried_again_by_itself(self):
+        kept, tries = publish.to_site, []
+        def site(day, plan):
+            tries.append(1)
+            if len(tries) < 3:
+                raise ValueError('no connection')
+            return kept(day, plan)
+        publish.to_site = site
+        try:
+            self.go('youtube', 'website')
+            publish.finish(DAY, 0, 1)
+        finally:
+            publish.to_site = kept
+        self.assertEqual((core.load(DAY)['status'], len(tries), len(self.tube.videos), self.web.commits), ('PUBLISHED', 3, 4, 1))  # the videos are not uploaded twice
+
     def test_pages(self):
         self.go('youtube', 'website')
         en, zh = (self.web.files[f'{p}news/{DAY}/index.html'].decode() for p in ('', 'zh/'))
@@ -1014,6 +1051,16 @@ class Voice(unittest.TestCase):
         p = [film.after(shots, k) for k in range(5)]
         self.assertEqual(p, [v['between_stories'], v['between_shots'], v['between_stories'], v['between_stories'], v['end']])
         self.assertLess(max(p[:-1]) + film.LEAD + 0.06, 0.6)
+
+    def test_principles_are_fixed(self):
+        """Phil, 2027-01-01: the principles as they are now are fixed. Whoever changes them without him fails here and nothing is synced."""
+        self.assertEqual(news.drift(), [])
+        kept, core.json.loads = core.json.loads, lambda t, **kw: (lambda x: dict(x, voice={}, rules=[], telling={}) if isinstance(x, dict) and 'limits' in x and 'voice' in x else x)(kept(t, **kw))
+        try:
+            self.assertEqual(news.drift(), ['voice', 'telling', 'rules'])
+            self.assertEqual((core.config()['voice']['start'], bool(core.config()['rules']), bool(core.config()['telling'])), (2.0, True, True))  # what is fixed still counts
+        finally:
+            core.json.loads = kept
 
     def test_picture_first_then_the_voice(self):
         """Phil could not hear "大家好": players and headphones need a moment to wake up."""

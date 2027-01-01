@@ -18,8 +18,14 @@ DAY = re.compile(DATE.pattern + r'(?:-t\d{1,2})?')  # 2027-01-01, or 2027-01-01-
 NO_WINDOW = 0x08000000
 
 
+FIXED = ('voice', 'telling', 'commentary', 'rules')
+
+
 def config():
-    return json.loads((HERE.parent / 'config/news.json').read_text(encoding='utf-8'))
+    """The settings. What Phil approved and fixed (config/principles.json) counts, whatever news.json says: no update, role or
+    slip changes the voices, the opening, the commentary or the rules. Only `news.py seal`, after Phil asked for a change, does."""
+    cfg = json.loads((HERE.parent / 'config/news.json').read_text(encoding='utf-8'))
+    return {**cfg, **{k: v for k, v in read_json(HERE.parent / 'config/principles.json', {}).get('fixed', {}).items() if k in FIXED}}
 
 
 def key_of(kind, x):
