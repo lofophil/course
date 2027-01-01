@@ -183,7 +183,7 @@ def read_pages(day):
             own, seen = voices.said(d, moment(d.get('time')) or datetime.now(timezone.utc))
             posts += [dict(platform=names.get(d.get('site'), d.get('site')), text=t, heat=0, url=d.get('url'), time=at.isoformat(), **who) for t, at in own]
             report.append(dict(platform=names.get(d.get('site'), d.get('site')), items=len(own), ok=bool(seen), why='' if seen else '没有读到本人的帖子', signed=True, what=d.get('what'), key=whose.get(account), gone=not seen and bool(upkeep.GONE.search(str(d.get('text')))),
-                               **(dict(account=account, read=day, last=seen and seen.date().isoformat()) if account.split(':', 1)[1] in str(d.get('text')).lower() else {})))
+                               **(dict(account=account, read=date_of(day), last=seen and seen.date().isoformat()) if account.split(':', 1)[1] in str(d.get('text')).lower() else {})))
             continue
         posts += [dict(platform=names.get(d.get('site'), d.get('site')), text=l[:400], heat=0, url=d.get('url')) for l in lines]
         gate = 'captcha' in str(d.get('url')).lower()  # only Phil answers such a question
@@ -222,7 +222,7 @@ def again(day, found):
         words = {w for w in re.findall(r'\w{4,}', r['title'].lower())} or {r['title'].lower()}
         if sum(w in page for w in words) < 0.6 * len(words):
             return None
-        return dict(id=hashlib.sha1(r['url'].encode()).hexdigest()[:12], title=plain(r['title'], 300), text='', url=r['url'], time=when.isoformat(), outlet=plain(r['outlet'], 80), country=r['country'], continent=src[r['country']]['continent'], lang=r['lang'], kind='search', world=False)
+        return dict(id=hashlib.sha1(r['url'].encode()).hexdigest()[:12], title=plain(r['title'], 300), text='', url=r['url'], time=when.isoformat(), outlet=plain(r['outlet'], 80), country=r['country'], continent=src[r['country']]['continent'], lang=r['lang'], kind='search', world=False, event=r['event'])
     with ThreadPoolExecutor(10) as pool:
         rows = list(pool.map(one, found))
     new = list({x['url']: x for x in rows if x}.values())
@@ -255,7 +255,7 @@ def run(day, note=lambda t: None):
     mine, pages = read_pages(day)
     voices.remember(pages)
     places = places + pages
-    upkeep.record(day, feeds, bodies, people, pages)  # what answered today; the repair comes after the films
+    upkeep.record(date_of(day), feeds, bodies, people, pages)  # what answered today; the repair comes after the films
     if len(items) < 200:
         raise ValueError(f'只读到 {len(items)} 条新闻，请检查网络后重试')
     put(day, 'items.json', items)

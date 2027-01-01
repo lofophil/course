@@ -228,7 +228,20 @@ class Publishing(unittest.TestCase):
         self.assertEqual(publish.run('2027-01-06'), 'PUBLISHED')
         self.assertIn(f'news/{DAY}/index.html', self.web.files)
         self.assertEqual(self.web.gone, [])
-        self.assertEqual(self.web.files['news/index.html'].decode().count('class="card"'), 2)
+        for p in ('', 'zh/'):  # the directory: newest day first, the earlier ones below it, a menu with all sections
+            t = self.web.files[f'{p}news/index.html'].decode()
+            self.assertEqual(re.findall(r'<time datetime="([^"]+)"', t), ['2027-01-06', DAY])
+            data = json.loads(re.search(r'id="news-data">(.*?)</script>', t)[1])
+            self.assertEqual([(d['date'], d['url']) for d in data], [(x, f'{x}/index.html') for x in ('2027-01-06', DAY)])
+            self.assertEqual(re.findall(r'data-section="(\w+)">', t)[1:], ['home', 'analysis', 'tools', 'courses', 'news', 'about'])
+            self.assertIn(f'href="2027-01-06/index.html#e1"', t)
+        make_day('2026-12-30')  # this one went to YouTube only: it is listed, with its film and without a page
+        publish.approve('2026-12-30', ['youtube'])
+        publish.run('2026-12-30')
+        t = publish.index('en', publish.published())[1].decode()
+        self.assertEqual(re.findall(r'<time datetime="([^"]+)"', t), ['2027-01-06', DAY, '2026-12-30'])
+        self.assertNotIn('2026-12-30/index.html', t)
+        self.assertIn('December 2026', t)
 
     def test_lost_answer_is_looked_up_not_sent_again(self):
         self.tube.lose = 1
@@ -520,6 +533,26 @@ class Making(unittest.TestCase):
             self.assertEqual([r for r in official.read(end, end)[0] if 'N1' in r['url']], [])
         text = official.digest([dict(id='a', title='T', body='B', country='INT', kind='defence', time='1')], {})
         self.assertIn('- a [International · B] T', text)
+
+    def test_trial_by_hand(self):
+        import voices
+        with mock.patch.object(news, 'spawn', lambda *a: None):
+            d = news_ui.handle(dict(cmd='tryOut'))['day'] if hasattr(news_ui, 'handle') else news_ui.try_out({})['day']
+        self.assertRegex(d, r'^\d{4}-\d\d-\d\d-t1$')
+        with core.edit(d) as r:
+            self.assertFalse(r.get('auto') or r.get('publish_at'))
+            r['status'] = 'WAITING'
+            for x in r['steps'].values():
+                x['status'] = 'done'
+        self.assertEqual(publish.decide(d), 'WAITING')
+        self.assertNotIn(d, publish.due())
+        with self.assertRaisesRegex(ValueError, '不能发布'):
+            publish.approve(d, ['youtube'])
+        self.assertEqual(voices.turn(d, 'x', 'voice', 5), voices.turn(d[:10], 'x', 'voice', 5))
+        self.assertIn(f'新闻日期：{d[:10]}（', tasks.head(core.config()['roles'][0], core.config(), None, d))
+        self.assertEqual(news.next_trial()[-3:], '-t2')
+        for x in (d, d[:-1] + '2'):
+            shutil.rmtree(core.folder(x))
 
     def test_sources_renew_themselves(self):
         import upkeep, voices, official
@@ -856,7 +889,35 @@ class Rest(unittest.TestCase):
         finally:
             collect.fetch = kept
         x = core.get(DAY, 'items.json')[-1]
-        self.assertEqual((x['url'], x['country'], x['continent']), ('https://b.example/2', 'FR', 'EU'))
+        self.assertEqual((x['url'], x['country'], x['continent'], x['event']), ('https://b.example/2', 'FR', 'EU', 'flood'))
+
+    def test_what_few_media_tell_reaches_the_editor(self):
+        d = '2027-01-06'
+        core.folder(d).mkdir(parents=True)
+        end = '2027-01-06T00:00:00+00:00'
+        rows = [dict(id=f'i{n}', title=f'Story {n // 4}', text='', url=f'https://m{n}.example/', time='2027-01-05T20:00:00+00:00', outlet=f'm{n}', country='FR', continent='EU', lang='en', kind='general', world=False) for n in range(4 * core.config()['events'][0])]
+        rows.append(dict(rows[0], id='x', title='Epidemic', url='https://x.example/', outlet='x', country='KE', continent='AF', kind='search', event='epidemic'))
+        core.put(d, 'items.json', rows), core.put(d, 'collect.json', dict(start='2027-01-05T00:00:00+00:00', end=end)), core.put(d, 'social.json', []), core.put(d, 'official.json', [])
+
+        def vectors(texts):
+            v = np.zeros((len(texts), 64), dtype='float32')
+            for n, t in enumerate(texts):
+                v[n, 63 if t.startswith('Epidemic') else int(t.split('.')[0].split()[1])] = 1
+            return v
+        with mock.patch.object(analyse, 'vectors', vectors):
+            analyse.cluster(d)
+        c = [x for x in core.get(d, 'candidates.json') if x.get('added')]
+        self.assertEqual([(x['added'], x['outlets'], x['items']) for x in c], [('epidemic', 1, ['x'])])
+        tasks.brief(d)
+        self.assertIn('【检索员补充：epidemic】', (core.folder(d) / 'candidates.md').read_text('utf-8'))
+        ev = [dict(id=f'e{n + 1}', candidates=[f'c{n + 1:02d}']) for n in range(core.config()['events'][0])]
+        names = {x['id'] for x in core.get(d, 'candidates.json')}
+        core.put(d, 'events.json', dict(events=ev, left_out=[]))
+        said = lambda: any('检索员补充' in p for p in tasks.select_problems(d, core.config()))
+        self.assertTrue(said() or c[0]['id'] in {x for e in ev for x in e['candidates']})
+        core.put(d, 'events.json', dict(events=ev, left_out=[dict(candidate=c[0]['id'], why='small')]))
+        self.assertFalse(said())
+        shutil.rmtree(core.folder(d))
 
     def test_trend(self):
         end = datetime(2027, 1, 5, tzinfo=timezone.utc)
@@ -925,6 +986,10 @@ class Voice(unittest.TestCase):
             self.assertEqual((len(rows), re.sub(r'\s', '', ''.join(rows))), (len(plain), re.sub(r'\s', '', ''.join(plain))))
             self.assertLessEqual(max(map(f.getlength, rows)), 1400)
             self.assertGreater(f.getlength(rows[-1]), 300)
+        import network
+        for name in ('美国开始卡古巴石油', '美军空袭哈瓦那船厂', '美国给扩产车企降税'):  # no single character on a line of its own
+            f, rows, _ = network.words_of(dict(kind='event', name=dict(zh=name)), 'zh', 235, 27)
+            self.assertEqual((''.join(rows), min(map(len, rows)) > 2), (name, True))
         import material
         self.assertEqual([material.maker(x) for x in ('This file comes from the website of the President of the Russian Federation and ', '[null Courtesy]', 'http://www.president.gov.ua/', 'Anonymous Unknown author', 'The Presidential Press and Information Office .', 'J. Cook for US National Park Service')],
                          ['kremlin.ru', 'Wikimedia Commons', 'president.gov.ua', 'Unknown author', 'The Presidential Press and Information Office', 'J. Cook for US National Park Service'])

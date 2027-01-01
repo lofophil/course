@@ -19,7 +19,7 @@ def both(x, most=None):
 def head(role, cfg, r, day):
     return '\n\n'.join([f'# 你的角色\n你是「{role["name"]}」（{role["id"]}），每日新闻流程 AI News 中的一名智能体。使命：{role["mission"]}',
                         '# 规则\n' + '\n'.join('- ' + x for x in cfg['rules']),
-                        f'# 任务\n- 新闻日期：{day}（统计到 {str(get(day, "collect.json", {}).get("end"))[:16]} UTC 为止的 {cfg["window_hours"]} 小时）\n- 当前工作目录就是当天的文件夹，所有路径相对此目录\n- 文件一律 UTF-8 JSON。字符串里的英文双引号要转义，中文引用用“”'] +
+                        f'# 任务\n- 新闻日期：{date_of(day)}（统计到 {str(get(day, "collect.json", {}).get("end"))[:16]} UTC 为止的 {cfg["window_hours"]} 小时）\n- 当前工作目录就是当天的文件夹，所有路径相对此目录\n- 文件一律 UTF-8 JSON。字符串里的英文双引号要转义，中文引用用“”'] +
                        ([f'# Phil 对本角色的长期要求\n{n}'] if (n := settings().get('role_notes', {}).get(role['id'])) else []))
 
 
@@ -227,7 +227,7 @@ def brief(day):
     """The candidates as a short text; the full record stays in candidates.json."""
     out, names = [], sources()['countries']
     for c in get(day, 'candidates.json'):
-        out.append(f'## {c["id"]} · {c["outlets"]} 家媒体，{c["countries"]} 国，洲 {"/".join(c["continents"])}，{c["reports"]} 条，走势 {(c.get("trend") or {}).get("state", "steady")}（近 6 小时 {(c.get("trend") or {}).get("last6", 0)} 条，前 6 小时 {(c.get("trend") or {}).get("before6", 0)} 条），社交 {"、".join(c["social"]) or "无"}，相近 {"、".join(c["close"]) or "无"}')
+        out.append(f'## {c["id"]} · {c["outlets"]} 家媒体，{c["countries"]} 国，洲 {"/".join(c["continents"])}，{c["reports"]} 条，走势 {(c.get("trend") or {}).get("state", "steady")}（近 6 小时 {(c.get("trend") or {}).get("last6", 0)} 条，前 6 小时 {(c.get("trend") or {}).get("before6", 0)} 条），社交 {"、".join(c["social"]) or "无"}，相近 {"、".join(c["close"]) or "无"}' + (f'。【检索员补充：{c["added"]}】' if c.get('added') else ''))
         out += [f'- [{names[s["country"]]["en"]} · {s["outlet"]}] {s["title"]} — {s["text"][:130]}' for s in c['samples'][:7]]
         out += [f'- （官方发布）[{names[s["country"]]["en"] if s["country"] in names else "International"} · {s["body"]}] {s["title"]}' for s in c.get('official') or []]
     rows = {x['id']: x for x in get(day, 'official.json', [])}
@@ -238,12 +238,13 @@ def brief(day):
 
 def select(day, cfg, notes):
     low, high = cfg['events']
-    old = [f'- {d}：' + '；'.join(e['title']['zh'] for e in ev['events']) for d in sorted((p.name for p in DAYS.iterdir() if p.is_dir() and p.name < day), reverse=True)[:3] if (ev := get(d, 'events.json'))]
+    old = [f'- {d}：' + '；'.join(e['title']['zh'] for e in ev['events']) for d in sorted((p.name for p in DAYS.iterdir() if p.is_dir() and DATE.fullmatch(p.name) and p.name < date_of(day)), reverse=True)[:3] if (ev := get(d, 'events.json'))]
     return f'''# 本步骤：选大事
 读 clusters.json 和 candidates.md。clusters.json 是网络分析员整理好的事件（stories）和它们的热度走势，candidates.md 是每个候选的报道样本，按报道范围排序。选出 {low}–{high} 件影响世界的大事，写到 events.json。
 - 看影响，不看热度：影响多少国家和人口、持续多久、能不能逆转。体育、娱乐、名人和节日内容不选，除非影响到政治、经济或公共安全。
 - 每件大事的 candidates 照抄对应 story 的 candidates；你认为分得不对可以调整。mixed 中的候选一般不选。
 - 候选下面的“官方发布”是政府、军队、央行或国际组织自己发的。正式的决定和数据比传闻更重要；但它是一方的说法，不增加报道它的媒体数。
+- 标有【检索员补充】的候选报道少，是因为媒体没有注意到，不代表不重要。逐个判断影响：选它，或者在 left_out 写明为什么不选。疫情、核安全、饥荒和大规模伤亡要特别留意。
 - 走势是参考：正在升温的事优先看有没有新进展，已经回落的事看影响是否还在扩大。
 - 尽量覆盖不同的洲和领域，但不为了平衡而选小事。
 - place 是事发地最准确的经纬度，地图会推近到这里。countries 写直接有关国家的两位代码，事发国在前。
@@ -263,6 +264,9 @@ def select_problems(day, cfg):
     if not isinstance(ev, list) or not cfg['events'][0] <= len(ev) <= cfg['events'][1]:
         return [f'events.json 要有 {cfg["events"][0]}–{cfg["events"][1]} 件大事']
     used, codes = [], sources()['countries']
+    told_ = {c for e in ev for c in e.get('candidates') or []} | {x.get('candidate') for x in d.get('left_out') or [] if isinstance(x, dict) and str(x.get('why') or '').strip()}
+    if quiet := [f'{c["id"]}（{c["added"]}）' for c in get(day, 'candidates.json') if c.get('added') and c['id'] not in told_]:
+        out.append('检索员补充的候选没有交代，选它或在 left_out 写明原因：' + '、'.join(quiet))
     for n, e in enumerate(ev, 1):
         w = f'第 {n} 件'
         if e.get('id') != f'e{n}':
@@ -349,7 +353,7 @@ def analyse_problems(day, cfg, e):
     if not 2 <= len(p) <= 4:
         out.append('forecasts 要有 2–4 条')
     for n, x in enumerate(p, 1):
-        if not both(x) or not all(both(x.get(k)) for k in ('basis', 'signals', 'against')) or x.get('field') not in FIELDS or x.get('leaning') not in LEAN or not DAY.fullmatch(str(x.get('until'))) or x['until'] <= day:
+        if not both(x) or not all(both(x.get(k)) for k in ('basis', 'signals', 'against')) or x.get('field') not in FIELDS or x.get('leaning') not in LEAN or not DATE.fullmatch(str(x.get('until'))) or x['until'] <= day:
             out.append(f'forecasts 第 {n} 条不完整，或到期日不在今天之后，或 leaning 不是 strong、moderate、slight')
     said = [t for x in [*p, *(x.get(k) or {} for x in p for k in ('basis', 'signals', 'against')), *((a.get('view') or {}).get(k) or {} for k in ('claim', 'answer', 'outlook')), *((a.get('view') or {}).get('reasoning') or [])] if isinstance(x, dict) for t in (x.get('en'), x.get('zh')) if t]
     if bad := sorted({m[0] for t in said for m in GUESS.finditer(str(t))}):

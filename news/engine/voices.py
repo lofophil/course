@@ -64,7 +64,7 @@ def public(end):
 
 def quiet(day):
     """The accounts that were found abandoned (no own post for a month): left out for two months, so that others get their turn."""
-    d, out = date.fromisoformat(day), set()
+    d, out = date.fromisoformat(date_of(day)), set()
     for k, x in (read_json(HOME / 'voices-seen.json', {}) or {}).items():
         read = date.fromisoformat(x['read'])
         if (d - read).days < 60 and (not x['last'] or (read - date.fromisoformat(x['last'])).days > 30):
@@ -83,7 +83,7 @@ def turn(day, site, group, many):
     rows = [p for p in people() if p.get(site) and p['group'] == group and f'{site}:{p[site]}'.lower() not in still]
     if not rows or not many:
         return []
-    n = date.fromisoformat(day).toordinal() * many % len(rows)
+    n = date.fromisoformat(date_of(day)).toordinal() * many % len(rows)
     return [(rows + rows)[n + i] for i in range(min(many, len(rows)))]
 
 

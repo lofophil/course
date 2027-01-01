@@ -131,7 +131,7 @@ def strip(src, seconds, target):
 
 def satellite(day, e):
     """Yesterday's true-colour image of the place, from NASA's daily archive (free to use with credit)."""
-    lat, lon, d = e['place']['lat'], e['place']['lon'], (datetime.fromisoformat(day) - timedelta(days=1)).strftime('%Y-%m-%d')
+    lat, lon, d = e['place']['lat'], e['place']['lon'], (datetime.fromisoformat(date_of(day)) - timedelta(days=1)).strftime('%Y-%m-%d')
     h, w = 4.5, 8
     r = requests.get('https://wvs.earthdata.nasa.gov/api/v1/snapshot', params=dict(REQUEST='GetSnapshot', TIME=d, BBOX=f'{max(lat - h, -89)},{lon - w},{min(lat + h, 89)},{lon + w}', CRS='EPSG:4326', LAYERS='VIIRS_NOAA20_CorrectedReflectance_TrueColor,Coastlines_15m', FORMAT='image/jpeg', WIDTH=1920, HEIGHT=1080), headers=AGENT, timeout=90)
     r.raise_for_status()
@@ -218,7 +218,7 @@ def hunt(day, events, ready, note=lambda t: None, stop=lambda: False, minutes=15
     late = lambda: time_.time() - begin > minutes * 60
     for d in ('raw', 'thumbs', 'strips', 'assets'):
         (root / d).mkdir(exist_ok=True)
-    limit = (datetime.fromisoformat(day) - timedelta(days=FRESH)).strftime('%Y-%m-%d')
+    limit = (datetime.fromisoformat(date_of(day)) - timedelta(days=FRESH)).strftime('%Y-%m-%d')
     known, asks = get(day, 'search.json', {}), (('video', True), ('video', False), ('image', False))
     key = lambda e, kind, new: f'{kind}{"+" if new else ""}|' + '|'.join(e['footage'][:10])
     mine = [dict(a, fresh=bool(a.get('taken') and a['taken'] >= limit)) for a in imported(day)]

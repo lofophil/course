@@ -123,7 +123,7 @@ def holds(day):
 def decide(day):
     """At the end of a run: with automatic publishing, a day that passed everything is approved for its hour. Anything else waits for Phil."""
     r, plan = load(day), options()['schedule']
-    if r['status'] != 'WAITING' or not r.get('auto') or not plan['on'] or plan['mode'] != 'auto':
+    if trial(day) or r['status'] != 'WAITING' or not r.get('auto') or not plan['on'] or plan['mode'] != 'auto':
         return r['status']
     if why := holds(day):
         with edit(day) as r:
@@ -139,7 +139,7 @@ def decide(day):
 def due():
     """Started by Windows at the publishing hour, in case the process that waited for it is gone."""
     out = {}
-    for d in sorted(x.name for x in DAYS.iterdir() if DAY.fullmatch(x.name))[-3:] if DAYS.is_dir() else []:
+    for d in sorted(x.name for x in DAYS.iterdir() if DATE.fullmatch(x.name))[-3:] if DAYS.is_dir() else []:
         try:
             status = load(d)['status']
             if status == 'WAITING':
@@ -169,6 +169,7 @@ def started(plan):
 
 def approve(day, channels, by='Phil', at=None):
     """Freezes what Phil has watched, or what passed every check: exactly these files go out, at once or at the hour `at`."""
+    need(not trial(day), '手动测试的内容不能发布')
     with edit(day) as r:
         need(r['status'] == 'WAITING' and all(x['status'] == 'done' for x in r['steps'].values()), '这一天还没有做好，或已经批准')
         bad, opt = problems(day), options()
@@ -309,13 +310,15 @@ def look(day):
 # ---------------------------------------------------------------- pages on OzAtlas
 
 W = dict(
-    en=dict(news='World News, Analysed', intro='The events of each day that matter most to the world: what happened, why, and where it is heading.', full='Full analysis', short='News in under 3 minutes', other='Watch in Chinese', view='Commentary: our view', proof='Evidence', past='What happened before', steps='How the evidence leads to what comes next', alike='The same', differs='Different this time', counter='The strongest objection', answer='Our answer', outlook='Where this leads', what='What happened', press='How the world reported it',
+    en=dict(news='World News, Analysed', hero='World news, <span class="grad-text">analysed.</span>', read='Read the analysis', film='Full video', brief='Short', earlier='Earlier days', intro='The events of each day that matter most to the world: what happened, why, and where it is heading.', full='Full analysis', short='News in under 3 minutes', other='Watch in Chinese', view='Commentary: our view', proof='Evidence', past='What happened before', steps='How the evidence leads to what comes next', alike='The same', differs='Different this time', counter='The strongest objection', answer='Our answer', outlook='Where this leads', what='What happened', press='How the world reported it',
             why='Why it happened', effects='What it changes', next='Where it is heading', path='What led to what', together='What belongs together', until='by', basis='Based on', signals='Watch for', against='Would change our view', sources='Sources', disputes='What is disputed', outlets='outlets', countries='countries', trend='Reports per hour, last 24 hours', where='Outlets by continent',
             links='Who is connected', days='All days', footage='Footage and maps', rising='Coverage rising', falling='Coverage falling', steady='Coverage steady', single='one source', disputed='disputed', actors='The most connected actors today, by reports that name them together with these events.', method='Method', background='Background',
             how='Reports come from the public feeds of more than 400 news outlets on six continents. Reports of the same event are grouped by the meaning of their text. An event counts by outlets, countries and continents, not by clicks.'),
-    zh=dict(news='每日世界大事', intro='每天影响世界的大事：发生了什么，为什么发生，事情会往哪走。', full='完整分析', short='3 分钟看新闻', other='观看英文版', view='评论：我们的观点', proof='证据', past='过往的新闻和事实', steps='由证据推出走向', alike='相同', differs='这次不同', counter='最有力的反对意见', answer='我们的回应', outlook='据此判断', what='发生了什么', press='各国媒体怎样报道', why='为什么发生', effects='改变了什么', next='事情会往哪走', path='来龙去脉', together='哪些事连在一起', until='截至', basis='依据', signals='观察',
+    zh=dict(news='每日世界大事', hero='每日<span class="grad-text">世界大事</span>', read='看图文分析', film='完整视频', brief='短视频', earlier='往日新闻', intro='每天影响世界的大事：发生了什么，为什么发生，事情会往哪走。', full='完整分析', short='3 分钟看新闻', other='观看英文版', view='评论：我们的观点', proof='证据', past='过往的新闻和事实', steps='由证据推出走向', alike='相同', differs='这次不同', counter='最有力的反对意见', answer='我们的回应', outlook='据此判断', what='发生了什么', press='各国媒体怎样报道', why='为什么发生', effects='改变了什么', next='事情会往哪走', path='来龙去脉', together='哪些事连在一起', until='截至', basis='依据', signals='观察',
             against='什么会推翻它', sources='来源', disputes='有争议的地方', outlets='家媒体', countries='个国家', trend='过去 24 小时每小时报道量', where='各洲媒体数', links='谁和谁有关', days='所有日期', footage='影像和地图', rising='热度上升', falling='热度回落', steady='热度平稳', single='单一来源', disputed='有争议',
             actors='今天与这些大事联系最多的角色，按共同出现的报道数计算。', method='方法', background='背景', how='报道来自六大洲 400 多家新闻媒体的公开订阅源。程序按文字含义把同一事件的报道归在一起，用媒体数、国家数和洲数衡量影响，不看点击量。'))
+WEEK = ('Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday')
+MONTHS = ('January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December')
 CONTINENT = dict(EU=('Europe', '欧洲'), AF=('Africa', '非洲'), AS=('Asia', '亚洲'), OC=('Oceania', '大洋洲'), NA=('North America', '北美洲'), SA=('South America', '南美洲'))
 CSS = '''/* AI News pages. Written by a program, see github.com/lofophil/course/tree/main/news */
 .nw-map{position:relative;border:1px solid rgba(148,163,184,.18);border-radius:14px;overflow:hidden;background:#0a1220}
@@ -342,6 +345,30 @@ CSS = '''/* AI News pages. Written by a program, see github.com/lofophil/course/
 .nw-view .nw-claim{font-size:1.2rem;line-height:1.5}
 .nw-tag{font-size:.75rem;border:1px solid currentColor;border-radius:4px;padding:0 5px;opacity:.7;white-space:nowrap}
 .nw-pic{display:block;width:100%;height:auto;border-radius:12px;border:1px solid rgba(148,163,184,.18)}
+/* the directory */
+.nw-newest{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px clamp(24px,2.6vw,48px);align-items:start;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:clamp(16px,2vw,32px)}
+.nw-newest .actions{margin-top:18px}
+.nw-newest h2{font-size:clamp(21px,1.8vw,29px);line-height:1.3;margin:8px 0 14px;text-wrap:balance}
+.nw-newest h2 a,.nw-row h3 a{color:var(--text)}
+.nw-newest h2 span{display:inline-block}
+.nw-stories{list-style:none}
+.nw-stories li{border-top:1px solid var(--border)}
+.nw-stories li>a,.nw-stories li:not(:has(a)){color:var(--text);font-size:15px;line-height:1.45}
+.nw-stories li>a,.nw-stories li:not(:has(a)){display:grid;grid-template-columns:30px 1fr;padding:8px 0}
+.nw-stories b{font-family:var(--mono);font-weight:500;color:var(--cyan)}
+.nw-stories a:hover span{text-decoration:underline}.nw-stories a:hover{text-decoration:none}
+.nw-month{border-top:1px solid var(--border-strong)}
+.nw-month summary{cursor:pointer;padding:16px 0;font-size:19px;font-weight:600}
+.nw-month summary span{font-family:var(--mono);font-size:12.5px;font-weight:400;color:var(--muted);margin-left:10px}
+.nw-month ul{list-style:none;padding-bottom:20px}
+.nw-row{display:grid;grid-template-columns:76px minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid var(--border)}
+.nw-row time{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-align:center}
+.nw-row time b{display:block;font-size:32px;line-height:1.1;font-weight:600;color:var(--text)}
+.nw-row h3{font-size:18.5px;line-height:1.4}
+.nw-row p{color:var(--muted);font-size:14.5px;margin:4px 0 8px;max-width:110ch}
+.nw-links{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14.5px}
+@media(max-width:960px){.nw-newest{grid-template-columns:1fr}}
+@media(max-width:600px){.nw-row{grid-template-columns:50px minmax(0,1fr);gap:14px}.nw-row time b{font-size:26px}}
 @media(max-width:820px){.nw-two{grid-template-columns:1fr}.nw-f{grid-template-columns:1fr;gap:4px}}
 '''
 
@@ -432,7 +459,8 @@ def frame_page(lang, here, other, title, desc, body):
     """The page frame of the website, with this section in the menu."""
     raw = gitsync._page(lang, here, other, title, desc, body, 'news').decode()
     up = '../' * here.count('/')
-    link = f'        <a href="{up}{config()["publishing"]["site_paths"][lang]}index.html" data-section="news">{"News" if lang == "en" else "新闻"}</a>\n'
+    pre = 'zh/' if lang == 'zh' else ''
+    link = ''.join(f'        <a href="{up}{pre}{h}index.html" data-section="{k}">{t}</a>\n' for k, h, t in (('courses', 'course/', 'Courses' if lang == 'en' else '课程'), ('news', 'news/', 'News' if lang == 'en' else '新闻')) if not re.search(f'<a [^>]*data-section="{k}"', raw))
     return re.sub(r'( *<a href="[^"]*" data-section="about">)', lambda m: link + m[1], raw, count=1).encode()
 
 
@@ -440,11 +468,67 @@ def published():
     return read_json(HOME / 'published.json', {}) or {}
 
 
+def listed(days):
+    """Every published day, newest first: those with a page here, and those that went to YouTube only."""
+    out = []
+    here = [p.name for p in DAYS.glob('*') if DATE.fullmatch(p.name)]  # never a trial run
+    for d in sorted({*days, *here}, reverse=True):
+        plan, ev, film = plan_of(d) or {}, (get(d, 'events.json') or {}).get('events') or [], get(d, 'film.json') or {}
+        if d not in days and not ((plan.get('state') or {}).get('youtube') == 'ONLINE' and ev and film.get('posts')):
+            continue
+        x = days.get(d) or dict(title={l: film['posts']['full'][l]['title'] for l in ('en', 'zh')}, events={l: [e['title'][l] for e in ev] for l in ('en', 'zh')})
+        ids = [e['id'] for e in ev] if len(ev) == len(x['events']['en']) else []
+        out.append(dict(x, day=d, page=d in days, ids=ids, films={k: v['post'] for k, v in (plan.get('films') or {}).items() if v.get('post')}))
+    return out
+
+
+def weekday(day, lang):
+    n = datetime.strptime(day, '%Y-%m-%d').weekday()
+    return '周' + '一二三四五六日'[n] if lang == 'zh' else WEEK[n][:3]
+
+
+def spoken_date(day, lang, year=True):
+    t = datetime.strptime(day, '%Y-%m-%d')
+    if lang == 'zh':
+        return f'{t.year}年' * year + f'{t.month}月{t.day}日 星期{"一二三四五六日"[t.weekday()]}'
+    return f'{WEEK[t.weekday()]} {t.day} {MONTHS[t.month - 1]}' + f' {t.year}' * year
+
+
 def index(lang, days):
+    """The News section: the newest day with its film and stories, then all earlier days by month."""
     e_, w, base = html.escape, W[lang], config()['publishing']['site_paths']
-    cards = ''.join(f'<a class="card" href="{d}/index.html"><div class="tags"><span class="tag">{d}</span></div><h3>{e_(x["title"][lang])}</h3><p>{e_("；".join(x["events"][lang]) if lang == "zh" else "; ".join(x["events"][lang]))}</p></a>' for d, x in sorted(days.items(), reverse=True))
-    return base[lang] + 'index.html', frame_page(lang, base[lang], base['zh' if lang == 'en' else 'en'], w['news'], w['intro'], f'''    <section class="page-head"><div class="container"><div class="eyebrow">// NEWS</div><h1>{w["news"]}</h1><p>{w["intro"]}</p></div></section>
-    <section class="section" style="padding-top:20px"><div class="container"><div class="grid">{cards}</div></div></section>''')
+    rows, up = listed(days), '../' * base[lang].count('/')
+    head = lambda x: re.split(r'\s*[|｜]\s*', x['title'][lang])[0]
+    clauses = lambda t: ''.join(f'<span>{e_(c)}</span>' for c in re.findall(r'[^，]+，?', t)) if lang == 'zh' else e_(t)  # a line ends at a comma, not inside a word
+    film = lambda x, kind: x['films'].get(f'{kind}-{lang}')
+    watch = lambda x, kind: f'https://www.youtube.com/{"shorts/" if kind == "short" else "watch?v="}{film(x, kind)}'
+    goal = lambda x: f'{x["day"]}/index.html' if x['page'] else watch(x, 'full') if film(x, 'full') else ''
+    link = lambda url, inner, more='': f'<a href="{e_(url)}"{more}{"" if url.startswith("20") else ' target="_blank" rel="noopener"'}>{inner}</a>' if url else inner
+    def stories(x):
+        line = lambda n, t: link(f'{x["day"]}/index.html#{x["ids"][n]}' if x['page'] and x['ids'] else '', f'<b>{n + 1}</b><span>{e_(t)}</span>')
+        return '<ol class="nw-stories">' + ''.join(f'<li>{line(n, t)}</li>' for n, t in enumerate(x['events'][lang])) + '</ol>'
+    def newest(x):
+        video = f'<div class="nw-video"><iframe src="https://www.youtube-nocookie.com/embed/{e_(film(x, "full"))}" title="{e_(head(x))}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>' if film(x, 'full') else ''
+        buttons = (link(goal(x), w['read'] + ' →', ' class="btn btn-primary btn-sm"') if x['page'] else '') + (link(watch(x, 'short'), w['short'], ' class="btn btn-ghost btn-sm"') if film(x, 'short') else '')
+        return f'''    <section class="section section-top"><div class="container"><article class="nw-newest"><div>{video}<div class="actions">{buttons}</div></div>
+    <div><div class="eyebrow"><time datetime="{x["day"]}">{spoken_date(x["day"], lang)}</time></div><h2>{link(goal(x), clauses(head(x)))}</h2>{stories(x)}</div></article></div></section>'''
+    def row(x):
+        links = ''.join([link(goal(x), w['read']) if x['page'] else '', link(watch(x, 'full'), w['film']) if film(x, 'full') else '', link(watch(x, 'short'), w['brief']) if film(x, 'short') else ''])
+        return f'<li class="nw-row"><time datetime="{x["day"]}"><b>{int(x["day"][8:])}</b>{weekday(x["day"], lang)}</time><div><h3>{link(goal(x), e_(head(x)))}</h3><p>{e_(("；" if lang == "zh" else "; ").join(x["events"][lang][1:5]))}</p><div class="nw-links">{links}</div></div></li>'
+    months = []
+    for x in rows[1:]:
+        if not months or months[-1][0] != x['day'][:7]:
+            months.append((x['day'][:7], []))
+        months[-1][1].append(x)
+    named = lambda m: f'{m[:4]}年{int(m[5:])}月' if lang == 'zh' else f'{MONTHS[int(m[5:]) - 1]} {m[:4]}'
+    older = ''.join(f'<details class="nw-month"{" open" if n < 2 else ""}><summary>{named(m)}<span>{len(v)}</span></summary><ul>{"".join(map(row, v))}</ul></details>' for n, (m, v) in enumerate(months))
+    data = [dict(date=x['day'], title=head(x), events=x['events'][lang][:8], url=goal(x), video=film(x, 'full')) for x in rows[:3]]
+    body = f'''    <link rel="stylesheet" href="{up}{base["en"]}news.css?v={hashlib.sha256(CSS.encode()).hexdigest()[:8]}">
+    <section class="hero hero-sub"><div class="container"><div class="eyebrow">// NEWS</div><h1>{w["hero"]}</h1><p class="lead">{w["intro"]}</p></div></section>
+{newest(rows[0]) if rows else ""}
+    ''' + (f'<section class="section" style="padding-top:28px"><div class="container"><div class="section-head"><h2>{w["earlier"]}</h2></div>{older}</div></section>' if older else '') + '''
+    <script type="application/json" id="news-data">''' + json.dumps(data, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
+    return base[lang] + 'index.html', frame_page(lang, base[lang], base['zh' if lang == 'en' else 'en'], w['news'], w['intro'], body)
 
 
 WORDS = re.compile(r'(?<=[a-z])sk-(?=[a-z]+-[a-z-]*[a-z](?![A-Za-z0-9_]))')  # "ri|sk-uncertain-..." in the address of an article

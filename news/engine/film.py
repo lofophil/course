@@ -325,7 +325,7 @@ def shot(day, kind, lang, s, row, work, assets, events, metrics, label):
         if c := credits_of(x, assets, lang):
             texts.append((draw.credit(size, c, old_of(x, assets, lang)), at / 25, (at + m) / 25))
         at += m
-    texts.insert(0, (draw.title(size, s['head'][lang], tag, day, label), 0, n / 25))
+    texts.insert(0, (draw.title(size, s['head'][lang], tag, date_of(day), label), 0, n / 25))
     t = LEAD
     for text, d in zip(s[lang], row['said']):
         texts.append((draw.subtitle(size, text), max(t - 0.1, 0), t + d + GAP - 0.1))

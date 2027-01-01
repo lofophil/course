@@ -66,10 +66,21 @@ def cluster(day, note=lambda t: None):
     np.save(folder(day) / 'vectors.npy', vi)
     np.save(folder(day) / 'official.npy', vo)
     found, end = [], utc(get(day, 'collect.json')['end'])
-    for c in groups(vi):
+    parts, missed = [list(c) for c in groups(vi)], {}
+    for i, x in enumerate(items):
+        if x.get('event'):
+            missed.setdefault(x['event'], []).append(i)
+    added = {}   # what the search editor (N8) found because few media tell it: it always reaches the chief editor, however few they are
+    for event, own in missed.items():
+        home = max(range(len(parts)), key=lambda n: len(set(parts[n]) & set(own)), default=None)
+        if home is None or len(set(parts[home]) & set(own)) * 2 < len(own):
+            parts.append(own)
+            home = len(parts) - 1
+        added.setdefault(home, event)
+    for n, c in enumerate(parts):
         rows = [items[i] for i in c]
         outlets = {(r['country'], r['outlet']) for r in rows}
-        if len(outlets) < 3:
+        if len(outlets) < 3 and n not in added:
             continue
         mid = vi[c].mean(0)
         mid /= np.linalg.norm(mid)
@@ -79,9 +90,10 @@ def cluster(day, note=lambda t: None):
         speed = late / max(len(rows) / 4, 1)
         apps = {posts[k]['platform'] for k in near}
         score = math.log2(1 + len(outlets)) * 2 + math.log2(1 + len(countries)) * 2 + len(conts) + min(speed, 3) * 0.5 + len(apps) * 0.6
-        found.append(dict(rows=c, score=round(score, 2), outlets=len(outlets), countries=len(countries), continents=sorted(conts), social=sorted(apps), speed=round(speed, 2), trend=trend([utc(r['time']) for r in rows], end), mid=mid))
+        found.append(dict(rows=c, score=round(score, 2), outlets=len(outlets), countries=len(countries), continents=sorted(conts), social=sorted(apps), speed=round(speed, 2), trend=trend([utc(r['time']) for r in rows], end), mid=mid, added=added.get(n)))
     found.sort(key=lambda x: (-x['score'], x['rows'][0]))
     top, out = found[:cfg['candidates']], []
+    top += [f for f in found[cfg['candidates']:] if f['added']]
     for n, f in enumerate(top):
         rows, picked, seen = [items[i] for i in f['rows']], [], Counter()
         for r in sorted(rows, key=lambda r: (not r['world'], r['lang'] not in ('en', 'zh'))):
@@ -91,6 +103,7 @@ def cluster(day, note=lambda t: None):
                 seen['all'] += 1
         out.append(dict({k: f[k] for k in ('score', 'outlets', 'countries', 'continents', 'social', 'speed', 'trend')}, id=f'c{n + 1:02d}', reports=len(rows), items=[r['id'] for r in rows],
                         samples=[{k: r[k] for k in ('title', 'text', 'outlet', 'country', 'lang', 'time', 'url')} for r in picked],
+                        **(dict(added=f['added']) if f['added'] else {}),
                         official=[{k: papers[i][k] for k in ('body', 'country', 'title', 'url')} for i in nearest(vo, f['mid'][None], 3)],
                         close=[f'c{m + 1:02d}' for m, g in enumerate(top) if m != n and float(f['mid'] @ g['mid']) >= 0.62]))
     if len(out) < cfg['events'][0]:

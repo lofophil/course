@@ -7,7 +7,7 @@ from collections import Counter
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 from core import *
-from draw import font, wrap, area
+from draw import font, even, area
 
 SCALE = [(0x84, 0x68, 0xFF), (0x4A, 0x90, 0xFF), (0x22, 0xCF, 0xE6), (0x66, 0xF0, 0xA2), (0xFF, 0xE7, 0x5E)]
 DARK, NOTIME, GUIDE, NEXT = (0x0A, 0x14, 0x24), (0x8F, 0xA3, 0xC0), (0x5F, 0xA8, 0xFF), (0xFF, 0x8A, 0x3D)
@@ -105,11 +105,11 @@ def count(nodes, links):
 
 def words_of(n, lang, wide, size):
     f = font(size, n['kind'] in ('event', 'next'))
-    rows = wrap(n['name'][lang], f, wide)
+    rows = even(n['name'][lang], f, wide)
     while len(rows) > 3 and size > 20:
         size -= 1
         f = font(size, n['kind'] in ('event', 'next'))
-        rows = wrap(n['name'][lang], f, wide)
+        rows = even(n['name'][lang], f, wide)
     return f, rows[:3], round(size * 1.24)
 
 

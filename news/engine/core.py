@@ -13,7 +13,8 @@ DAYS, DATA, VOICES = HOME / 'days', HERE.parent / 'data', HERE.parent / 'voices'
 MEDIA_ENV = Path(r'C:\ProgramData\miniconda3\envs\podcast-video')
 MEDIA_PY, FFMPEG, FFPROBE = MEDIA_ENV / 'python.exe', MEDIA_ENV / 'Library/bin/ffmpeg.exe', MEDIA_ENV / 'Library/bin/ffprobe.exe'
 CONT = ('EU', 'AF', 'AS', 'OC', 'NA', 'SA')
-DAY = re.compile(r'\d{4}-\d{2}-\d{2}')
+DATE = re.compile(r'\d{4}-\d{2}-\d{2}')
+DAY = re.compile(DATE.pattern + r'(?:-t\d{1,2})?')  # 2027-01-01, or 2027-01-01-t1: a trial run made by hand on that date, which is never published
 NO_WINDOW = 0x08000000
 
 
@@ -60,6 +61,14 @@ def folder(day):
     if not DAY.fullmatch(str(day or '')):
         raise ValueError('日期无效')
     return DAYS / day
+
+
+def date_of(day):
+    return day[:10]
+
+
+def trial(day):
+    return len(day) > 10
 
 
 def load(day):

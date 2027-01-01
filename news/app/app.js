@@ -66,6 +66,7 @@ async function load(quiet) {
   last = now; render();
   document.body.dataset.ready = 'yes';
 }
+const named = d => d.length > 10 ? `${d.slice(0, 10)} 手动测试 ${d.split('-t')[1]}` : d;
 function go(p, id) {
   if (p === 'home' || p === 'day' && D && (id || dayId) === D.today) p = 'today';
   page = p;
@@ -81,7 +82,7 @@ function render() {
   const mark = {today: now && ['WAITING', 'REVIEW'].includes(now.status) ? '等你' : now && now.status === 'RUNNING' ? `${now.done}/${now.total}` : '', past: left || ''};
   $('#side').innerHTML = `<div class="brand">AI News<span>每日世界大事</span></div>` + MENU.map(([g, ks]) => `<div class="group">${g}</div>` + ks.map(k => `<button class="${page === k || page === 'day' && k === 'past' ? 'on' : ''}" data-go="${k}">${PAGES[k]}${mark[k] ? `<span class="${k === 'today' && now.status === 'RUNNING' ? 'prog' : 'count'}">${mark[k]}</span>` : ''}</button>`).join('')).join('') + `<div class="foot">${D.auto ? `每天 ${esc(D.auto)} 开始制作<br>${D.options.schedule.mode === 'auto' ? `${esc(D.options.schedule.publish)} 自动发布` : '发布前等你批准'}` : '没有开启每天定时'}</div>`;
   const c = $('#content'), y = c.scrollTop;
-  $('#bar').innerHTML = `<div class="title">${page === 'day' ? `<a data-go="past">往期</a> › ${esc(dayId)}` : page === 'today' ? `今天 · ${esc(D.today)}` : PAGES[page]}</div>`;
+  $('#bar').innerHTML = `<div class="title">${page === 'day' ? `<a data-go="past">往期</a> › ${esc(named(dayId))}` : page === 'today' ? `今天 · ${esc(D.today)}` : PAGES[page]}</div>`;
   c.innerHTML = {today: day, day, past, schedule, roles, settings}[page]();
   c.scrollTop = y;
   c.classList.remove('x');
@@ -96,7 +97,7 @@ function media() {
 }
 function past() {
   const rows = D.days.filter(x => x.day !== D.today);
-  return `<div class="card list" style="padding:0">${rows.map(x => `<div class="item" data-go="day" data-day="${esc(x.day)}"><b>${esc(x.day)}</b><div>${esc(x.title || x.events.slice(0, 3).join('；') || x.now || '')}${x.held && x.status === 'WAITING' ? `<div class="small" style="color:var(--warn)">没有自动发布：${esc(x.held)}</div>` : ''}${x.error && x.status !== 'PUBLISHED' ? `<div class="small" style="color:var(--bad)">${esc(x.error)}</div>` : ''}</div><span class="st ${x.status}">${STATUS[x.status]}</span></div>`).join('') || '<p class="empty">还没有往期</p>'}</div>`;
+  return `<div class="row" style="margin-bottom:12px"><button data-act="tryOut">开始一次手动测试</button><span class="small muted">从检索到视频走完全部步骤，做好后只供你查看，不会发布。</span></div><div class="card list" style="padding:0">${rows.map(x => `<div class="item" data-go="day" data-day="${esc(x.day)}"><b>${esc(named(x.day))}</b><div>${esc(x.title || x.events.slice(0, 3).join('；') || x.now || '')}${x.held && x.status === 'WAITING' ? `<div class="small" style="color:var(--warn)">没有自动发布：${esc(x.held)}</div>` : ''}${x.error && x.status !== 'PUBLISHED' ? `<div class="small" style="color:var(--bad)">${esc(x.error)}</div>` : ''}</div><span class="st ${x.status}">${STATUS[x.status]}</span></div>`).join('') || '<p class="empty">还没有往期</p>'}</div>`;
 }
 
 const both = (rows, k = 'zh') => `<ul>${rows.map(x => `<li>${esc(x[k])}${x.status && x.status !== 'confirmed' ? ` <span class="tag">${x.status === 'single' ? '单一来源' : '有争议'}</span>` : ''}${(x.sources || []).map((u, n) => ` <a data-url="${esc(u)}">[${n + 1}]</a>`).join('')}</li>`).join('')}</ul>`;
@@ -172,7 +173,7 @@ function day() {
     ${v ? `<h2>视频</h2><div class="card"><div class="films">${v.filter(x => x[0] === 'full').map(x => x[1]).join('')}</div><div class="shorts" style="margin-top:16px">${v.filter(x => x[0] === 'short').map(x => x[1]).join('')}</div>
       <p class="small muted">配音：${['zh', 'en'].map(l => `${l === 'zh' ? '中文' : '英文'}用${(X.voice || {})[l] === 'mine' ? '你的声音' : '通用声音'}`).join('，')}</p>${X.unsure.length ? `<details><summary class="small">有 ${X.unsure.length} 句配音，机器听到的和原文不同，请留意（多半是人名、地名）</summary>${X.unsure.map(u => `<div class="issue">原文：${esc(u.text)}<br>听到：${esc(u.heard)}</div>`).join('')}</details>` : ''}</div>` : ''}
     ${X.open_issues.length && done ? `<h2>核查员留下的意见</h2><div class="card">${X.open_issues.map(i => `<div class="issue ${esc(i.severity)}">${esc(i.detail)}</div>`).join('')}</div>` : ''}
-    ${done ? `<h2>你的决定</h2><div class="card gate"><h3>批准并发布</h3>${X.held ? `<p style="color:var(--warn)">没有自动发布：${esc(X.held)}</p>` : ''}<p class="small">公开之后不能在这里撤回。</p><div class="picks2">${Object.entries(X.channel_names).map(([k, t]) => `<label title="${esc(X.cannot[k] || '')}"><input type="checkbox" name="ch" value="${k}" ${X.cannot[k] ? 'disabled' : D.options.channels.includes(k) ? 'checked' : ''}>${esc(t)}${X.cannot[k] ? ` <span class="muted small">${esc(X.cannot[k])}</span>` : ''}</label>`).join('')}</div>
+    ${done && X.day.length > 10 ? '<h2>手动测试</h2><div class="card"><p>这是测试，不会发布。需要修改的地方可以在下面写明。</p></div>' : done ? `<h2>你的决定</h2><div class="card gate"><h3>批准并发布</h3>${X.held ? `<p style="color:var(--warn)">没有自动发布：${esc(X.held)}</p>` : ''}<p class="small">公开之后不能在这里撤回。</p><div class="picks2">${Object.entries(X.channel_names).map(([k, t]) => `<label title="${esc(X.cannot[k] || '')}"><input type="checkbox" name="ch" value="${k}" ${X.cannot[k] ? 'disabled' : D.options.channels.includes(k) ? 'checked' : ''}>${esc(t)}${X.cannot[k] ? ` <span class="muted small">${esc(X.cannot[k])}</span>` : ''}</label>`).join('')}</div>
       <div class="row" style="margin-top:8px">${X.publish_at && new Date(X.publish_at) > new Date() ? `<button class="primary" data-act="approve" data-timed="1">批准，${when(X.publish_at)} 发布</button><button data-act="approve">批准，立即发布</button>` : '<button class="primary" data-act="approve">批准，立即发布</button>'}</div></div>` : ''}
     ${p ? `<h2>发布</h2><div class="card">${p.at && new Date(p.at) > new Date() && X.status === 'APPROVED' ? `<div class="row spread"><p>${p.by === 'auto' ? '全部检查通过，' : ''}${when(p.at)} 自动公开。</p><button data-act="recall">撤回</button></div>` : ''}${Object.entries(p.state).map(([k, s]) => `<div class="need"><div><b>${esc(X.channel_names[k])}</b>${p.errors[k] ? `<div class="small" style="color:var(--bad)">${esc(p.errors[k])}</div>` : ''}${k === 'youtube' ? Object.entries(p.films).filter(([, f]) => f.url).map(([n, f]) => `<div><a data-url="${esc(f.url)}">${FILMS[n]}</a></div>`).join('') : k === 'website' && p.website ? `<div><a data-url="${esc(p.website.url_zh)}">中文页面</a>　<a data-url="${esc(p.website.url)}">英文页面</a></div>` : ''}</div><span class="st ${s === 'FAILED' ? 'failed' : s === 'ONLINE' ? 'done' : 'running'}">${PUB[s]}</span></div>`).join('')}
       <div class="row" style="margin-top:8px">${Object.values(p.state).includes('FAILED') ? '<button class="primary" data-act="retry">重试没有成功的渠道</button>' : ''}${Object.values(p.state).includes('SUBMITTED') ? '<button data-act="look">查看各平台结果</button>' : ''}${p.doing ? `<span class="muted">${esc(p.doing)}</span>` : ''}</div></div>` : ''}
@@ -303,6 +304,7 @@ document.addEventListener('click', async e => {
   else if (a === 'textLang') { textLang = t.dataset.lang; render(); }
   else if (a === 'rolesDefault') act({cmd: 'rolesDefault'}, t);
   else if (a === 'sync') act({cmd: 'sync'}, t);
+  else if (a === 'tryOut') { const r = await act({cmd: 'tryOut'}, t); if (r) go('day', r.day); }
   else if (a === 'sources') act({cmd: 'sources'}, t);
   else if (a === 'accounts') { t.disabled = true; t.textContent = '请稍等…'; try { conns = await request({cmd: 'accounts'}); } catch (x) { /* shown */ } render(); }
   else if (a === 'note') act({cmd: 'role', role: t.dataset.role, note: $(`textarea[data-note="${t.dataset.role}"]`).value}, t);

@@ -130,6 +130,13 @@ def running(d):
     return news.alive(r)
 
 
+def try_out(q):
+    need(not [d.name for d in DAYS.iterdir() if DAY.fullmatch(d.name) and (d / 'day.json').is_file() and running(d.name)] if DAYS.is_dir() else True, '还有一天正在制作，做完后再测试')
+    d = news.next_trial()
+    news.spawn('run', d)
+    return dict(message='手动测试已开始，做好后不会发布', day=d)
+
+
 def start(q):
     d = news.create(q.get('day') or None)
     need(not running(d), '正在制作')
@@ -422,7 +429,7 @@ def show(q):
     return {}
 
 
-CALLS = dict(state=state, day=day, start=start, pause=pause, redo=redo, approve=approve, retry=retry, look=look, footage=footage, drop=drop, setup=setup, save=save, accounts=accounts, role=role, script=script, sample=sample, schedule=schedule, topics=topics, again=again, recall=recall, readNow=read_now, rolesDefault=roles_default, sync=sync, sources=sources_, show=show)
+CALLS = dict(state=state, day=day, start=start, tryOut=try_out, pause=pause, redo=redo, approve=approve, retry=retry, look=look, footage=footage, drop=drop, setup=setup, save=save, accounts=accounts, role=role, script=script, sample=sample, schedule=schedule, topics=topics, again=again, recall=recall, readNow=read_now, rolesDefault=roles_default, sync=sync, sources=sources_, show=show)
 
 
 def answer(q):

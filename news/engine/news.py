@@ -57,8 +57,13 @@ def create(day=None):
         if not p.is_file():
             plan = options()['schedule']
             write_json(p, dict(day=day, status='QUEUED', created=now(), updated=now(), version=config()['version'], steps={x: dict(status='pending') for x in ORDER}, made={}, lines={}, feedback={}, rounds={}, open_issues=[], usage=dict(calls=0, claude=0, codex=0, seconds=0), limited={}, history=[], runner={},
-                               **(dict(auto=plan['mode'] == 'auto', publish_at=due_at(day, plan)) if plan['on'] else {})))
+                               **(dict(auto=plan['mode'] == 'auto', publish_at=due_at(day, plan)) if plan['on'] and not trial(day) else {})))
     return day
+
+
+def next_trial():
+    date = datetime.now().strftime('%Y-%m-%d')
+    return create(f'{date}-t{max([0, *(int(d.name.split("-t")[1]) for d in DAYS.glob(date + "-t*") if DAY.fullmatch(d.name))]) + 1}')
 
 
 def reset(r, start, note=None, who='Phil', event=None):
@@ -761,6 +766,8 @@ if __name__ == '__main__':
         except OSError:
             pass
         print(Runner(day).run())
+        if trial(day):  # by hand, to look at: nothing goes out and nothing else is touched
+            raise SystemExit
         if options()['repo_sync']:
             publish.sync_repo()  # the programs go to GitHub every day, also when nothing is published
         print(publish.decide(day))
@@ -774,7 +781,7 @@ if __name__ == '__main__':
         print(publish.finish(day))
     elif cmd == 'sources':
         import upkeep
-        print(upkeep.run(max(d.name for d in DAYS.iterdir() if (d / 'day.json').is_file())))
+        print(upkeep.run(max(d.name for d in DAYS.iterdir() if DATE.fullmatch(d.name) and (d / 'day.json').is_file())))
     elif cmd == 'sync':
         import publish
         print(json.dumps(publish.sync_repo(), ensure_ascii=False))
