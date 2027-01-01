@@ -1,0 +1,19 @@
+{
+  "run": "E-20270102-001120",
+  "version": 1,
+  "files": {
+    "courses/welcome-to-plrs/code/figures/ep01/screenshots.py": "98503862557023392406943afde72ba57bb81522",
+    "courses/welcome-to-plrs/code/scenes/ep01.py": "db9ae52eaeaa5203c4f67c7dff50acb35be472f2",
+    "courses/welcome-to-plrs/code/stage.py": "40a297a0d21b36eb77fcc90cb0ed5a89d3870f91",
+    "courses/welcome-to-plrs/code/theme.py": "60ec60a7aae0385af3fe963828df2284a64f6447",
+    "courses/welcome-to-plrs/exercises/ep01.answers.json": "bdb32ae39684d5d86ab54860c05c27a0175706d5",
+    "courses/welcome-to-plrs/exercises/ep01.questions.json": "14e565c431acdd3c4af146e0752fc9f2bf0fd7a6",
+    "courses/welcome-to-plrs/handout.pdf": "8b10bda5872de9118dae8c2faf331c0edbad35aa",
+    "courses/welcome-to-plrs/README.md": "d95d691183898fe495c02744c8bc4566251aa41a",
+    "courses/welcome-to-plrs/scripts/ep01.json": "1f1e2f2a9bade2278b326d27290b0be5170c2897",
+    "courses/welcome-to-plrs/shots/ep01.json": "2cef590de9383eb186b5e751195b0691e19c0d0f",
+    "courses/welcome-to-plrs/shots/look.json": "3d0f527d1627bff5aa3c3974016f9859262ac983",
+    "courses/welcome-to-plrs/sources.json": "a42da0463b0a269c8a959a3da98c685aa383521d",
+    "courses/welcome-to-plrs/subtitles/ep01.srt": "d3b0e27ef93c96e1741b7c5c686bbbffabcc124a"
+  }
+}

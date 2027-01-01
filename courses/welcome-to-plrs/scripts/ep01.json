@@ -1,0 +1,51 @@
+{"id":"ep01","title":"Welcome to PL&RS — Five Things We Make with AI, and How We Check Them","lexicon":{"PL&RS":"P L and R S","OzAtlas":"Oz Atlas","GitHub":"Git Hub","AI-generated":"A I generated","AI":"A I"},"chapters":[
+{"title":"Don't Believe It Yet","shots":[
+ {"id":"s01","kind":"talk","who":"ethan","set":"hall","say":["Why should I believe any of this?","One person, using AI for research, software and daily news?"],"show":"Ethan 第一次走进观测大厅，中近景，站在画面左侧，看着右侧画外的 Claire。眉毛微抬，半信半疑，一开口就是问题。"},
+ {"id":"s02","kind":"talk","who":"claire","set":"hall","say":["Don't believe it yet.","Look at how it's checked."],"show":"Claire 中景，站在画面右侧，看着左侧画外的 Ethan。不辩解，平静微笑。"},
+ {"id":"s03","kind":"talk","who":"ethan","set":"hall","say":["Okay, so what would I be checking?"],"show":"Ethan 近景，头略偏，怀疑变成好奇。"},
+ {"id":"s04","kind":"talk","who":"claire","set":"hall","say":["This is PL&RS, and we have five fields.","Research, software, news, courses, and micro videos, which are coming next."],"show":"Claire 中景，一只手向身后的大厅轻轻张开再放下，语气像向朋友介绍。不用手指数数。"},
+ {"id":"s05","kind":"talk","who":"ethan","set":"hall","say":["All right, where do I start?"],"show":"Ethan 中近景，肩膀放松，第一次露出一点笑意。"},
+ {"id":"s06","kind":"talk","who":"claire","set":"hall","say":["Start on YouTube.","The full videos are on our channel, PL&RS."],"show":"Claire 中近景，这一句转头看镜头，亲切、清楚。s01–s06 连续，可直接截成竖屏短视频。"}
+]},
+{"title":"Who We Are","shots":[
+ {"id":"s07","kind":"board","who":"claire","say":["There are two names to remember.","PL&RS is the YouTube channel.","OzAtlas is the website.",{"pause":1}],"show":"深蓝黑底，左右两个框。第 1 句：标题 Two names 出现，两个空框淡入。第 2 句：左框写 PL&RS，下面是 YouTube channel 和地址。第 3 句：右框写 OzAtlas，下面是 Website 和地址；停顿时两框都完整可见。不画平台标志。","text":["Two names","PL&RS","YouTube channel","youtube.com/@Phil_RS","OzAtlas","Website","ozatlas.github.io"]},
+ {"id":"s08","kind":"talk","who":"ethan","set":"hall","say":["And you built all of this yourself?"],"show":"Ethan 中近景，看着右侧画外的 Claire，有点佩服地问。"},
+ {"id":"s09","kind":"talk","who":"claire","set":"hall","say":["No, you and I are both AI-generated."],"show":"Claire 近景，看着左侧画外的 Ethan，坦率，说完微微一笑。"},
+ {"id":"s10","kind":"talk","who":"claire","set":"hall","say":["Philip, a remote sensing researcher in Sydney, built the channel and the website.","He studies the land with satellite images."],"show":"Claire 中景，站在画面右侧，看着左侧画外的 Ethan，平静地介绍。画面里不出现 Philip 的形象。"}
+]},
+{"title":"The Five Fields","shots":[
+ {"id":"s11","kind":"talk","who":"ethan","set":"lab","say":["Let's start with Research.","Has AI finished a paper for you?"],"show":"换到数据实验室。Ethan 站在白色长桌左侧，看着右侧画外的 Claire，直接追问。"},
+ {"id":"s12","kind":"talk","who":"claire","set":"lab","say":["No, not yet.","No paper from our AI process has passed final acceptance."],"show":"Claire 中近景，站在长桌右侧，直说没做到的事，不尴尬也不辩解。"},
+ {"id":"s13","kind":"board","who":"claire","say":["The process takes a question to a paper draft you can check.","The steps are public, with templates you can copy."],"show":"左上角是科研图标和 Research（科研蓝，全片固定）。第 1 句：左框 Question，箭头连到右框 Paper draft you can check；右框下方用虚线标签写 No paper accepted yet。第 2 句：下方出现两个小框 Steps 和 Templates，标注 Public on GitHub。","text":["Research","Question","Paper draft you can check","No paper accepted yet","Steps","Templates","Public on GitHub"]},
+ {"id":"s14","kind":"talk","who":"ethan","set":"lab","say":["But I saw journal articles on your website."],"show":"Ethan 近景，像抓住了一个漏洞，眉毛一抬。"},
+ {"id":"s15","kind":"talk","who":"claire","set":"lab","say":["Those are Philip's own published research, not written by AI."],"show":"Claire 中景，轻轻摇头后回答，语气肯定。"},
+ {"id":"s16","kind":"talk","who":"ethan","set":"lab","say":["Okay, and Software?","What can I actually get?"],"show":"Ethan 中景，一只手放在空桌面上，问得很实际。"},
+ {"id":"s17","kind":"board","who":"claire","say":["We take an idea to a tested Windows tool.","The tools are free to download, under Tools on our website."],"show":"左上角是软件图标和 Software（橙色，固定）。第 1 句：Idea → Tested Windows tool，两框一箭头。第 2 句：下方出现 Free to download，再出现 OzAtlas → Tools，Tools 一词加亮。不写工具数量，也不写全部工具都由现在的流程做成。","text":["Software","Idea","Tested Windows tool","Free to download","OzAtlas → Tools"]},
+ {"id":"s18","kind":"talk","who":"ethan","set":"lab","say":["And News: can AI tell me what happens next?"],"show":"Ethan 中近景，身体稍向前，半开玩笑。"},
+ {"id":"s19","kind":"talk","who":"claire","set":"lab","say":["Only what may happen, and that's not a promise.","Opinion is marked as opinion, too."],"show":"Claire 近景，先笑一下，再认真说明界限。"},
+ {"id":"s20","kind":"board","who":"claire","say":["Each day, we cover major world events: what happened, why, and where it may lead.","It's in English and Chinese."],"show":"左上角是新闻图标和 News（绿色，固定）。第 1 句：三个框随台词从左到右依次出现：What happened、Why、Where it may lead；第三框用虚线边，表示只是可能。第 2 句：下方出现 English 和 Chinese 两个标签。不出现任何具体新闻。","text":["News","What happened","Why","Where it may lead","English","Chinese"]},
+ {"id":"s21","kind":"talk","who":"ethan","set":"lab","say":["What if I want to learn how to do this?"],"show":"Ethan 中景，双手自然放下，这次是真心想知道。"},
+ {"id":"s22","kind":"board","who":"claire","say":["Take our Courses: English video lessons with handouts and exercises.","Micro videos are coming next.","For now, our shorts come from courses and news."],"show":"左右两栏。第 1 句：左栏出现课程图标和 Courses（黄色，固定），下面依次是 Video lessons、Handouts、Exercises。第 2 句：右栏出现微视频图标和 Micro videos（粉色，固定），虚线标签 Coming next。第 3 句：右栏下方出现 Short videos now，由 Courses 和 News 两个小图标各引一条箭头指向它。","text":["Courses","Video lessons","Handouts","Exercises","Micro videos","Coming next","Short videos now"]},
+ {"id":"s23","kind":"talk","who":"ethan","set":"lab","say":["So, four to see now, and one still to come."],"show":"Ethan 中近景，点一下头，把五个领域理清了。不用手指数数。"}
+]},
+{"title":"How We Check It","shots":[
+ {"id":"s24","kind":"talk","who":"ethan","set":"lab","say":["But who is checking the AI in all this?"],"show":"Ethan 近景，笑容收起，回到最初的怀疑。"},
+ {"id":"s25","kind":"talk","who":"claire","set":"lab","say":["Never the one that made the work.","The cook doesn't grade the dish."],"show":"Claire 中景，站在长桌右侧，第二句放轻松，像打比方。画面里不出现食物。"},
+ {"id":"s26","kind":"board","who":"claire","say":["We start with a question, then write a plan.","For research, software and courses, a person approves it.","AI makes the work, then programs and a separate AI check it.","A person accepts the result before we publish.","News is different: it can be published automatically if every check passes.","If not, it waits for a person."],"show":"从左到右的流程图，沿用样片画法：空心框是步骤，实心白色人形标记是人的决定。第 1 句：Question → Plan。第 2 句：Plan 后面的箭头上出现人形标记 Person approves，旁注 Research · Software · Courses。第 3 句：出现 Make，再出现 Check，下面列 Programs 和 Separate AI。第 4 句：Check 后面的箭头上出现第二个人形标记 Person accepts，再出现 Publish。第 5 句：一条新闻绿色的线从 Check 下方绕过第二个人形标记直达 Publish，带新闻图标，标注 News: automatic if every check passes。第 6 句：绿线上分出一个小支线，写 Problem found，连到人形标记 Waits for a person。","text":["How we check it","Question","Plan","Make","Check","Publish","Person approves","Person accepts","Research · Software · Courses","Programs","Separate AI","News: automatic if every check passes","Problem found","Waits for a person"]},
+ {"id":"s27","kind":"talk","who":"ethan","set":"lab","say":["So if it's checked, there are no mistakes?"],"show":"Ethan 中近景，以为自己懂了，顺口下结论。"},
+ {"id":"s28","kind":"talk","who":"claire","set":"lab","say":["No, checks catch many mistakes, but not all.","And with no evidence, we write: not verified."],"show":"Claire 近景，认真纠正；说到 not verified 时放慢。"},
+ {"id":"s29","kind":"talk","who":"ethan","set":"lab","say":["You'd admit that on your own website?"],"show":"Ethan 中景，不太相信，带一点挑战。"}
+]},
+{"title":"A Tour of the Website","shots":[
+ {"id":"s30","kind":"talk","who":"claire","set":"hall","say":["Come and see for yourself.","This is our website, OzAtlas."],"show":"回到观测大厅，Claire 中景，站在画面右侧，看着左侧画外的 Ethan，一只手向身后的大厅轻轻张开，再放下。"},
+ {"id":"s31","kind":"board","who":"claire","say":["Research has Philip's papers, and an AI project in progress.","Tools has the free downloads.","This caption tool's note says live speech is not confirmed on real equipment.",{"pause":1.2}],"show":"网站真实截图，顶部一直显示网址。第 1 句：site_research.png 顶部菜单放大，科研蓝目标框圈住 Research，再切到项目卡片上半部分（原图约 72,1118–616,1435，不露出步骤数字）。第 2 句：site_tools.png 顶部菜单，橙色框圈住 Tools，再圈一个 Download 按钮。第 3 句：放大 Subtitle Display 卡片的说明（约 1235,1410–1715,1520），目标框圈住从 Live speech 到 real equipment 的原文；停顿时保持不动，让观众读完。不露出工具数量、个人主页按钮。角注写来源。","text":["ozatlas.github.io","Research","Tools","Subtitle Display","Source: OzAtlas, own website"]},
+ {"id":"s32","kind":"talk","who":"ethan","set":"hall","say":["Huh, you really wrote it down."],"show":"Ethan 近景，看着右侧画外，意外，然后笑了。这是他态度转变的一刻。"},
+ {"id":"s33","kind":"board","who":"claire","say":["Courses has the lessons, handouts and exercises.","News has a list for each day.","Code and templates are on our GitHub page."],"show":"第 1 句：site_courses.png 顶部菜单，黄色框圈住 Courses，再放大 Video courses with notes and exercises 这一行；不露出课程数量和真人剧照。第 2 句：先在菜单上用绿色框圈住 News，再切到 site_news_list.png：日期 Friday 1 January 2027 和编号 1–10 清楚，日期下的大标题和十条标题全部虚化到读不出，目标框圈住日期。第 3 句：截图淡出，中间大字显示 GitHub 地址，下面写 Code and templates。","text":["ozatlas.github.io","Courses","News","Code and templates","github.com/lofophil","Source: OzAtlas, own website"]}
+]},
+{"title":"Where to Start","shots":[
+ {"id":"s34","kind":"talk","who":"claire","set":"deck","say":["So, do you believe it now?"],"show":"夜晚观景台，Claire 中近景，站在画面右侧，看着左侧画外的 Ethan，轻松地问。脸部明亮。"},
+ {"id":"s35","kind":"talk","who":"ethan","set":"deck","say":["Better than that: I know what to check."],"show":"Ethan 中近景，站在画面左侧，看着右侧画外的 Claire，笃定地笑。呼应开场的问题。"},
+ {"id":"s36","kind":"talk","who":"ethan","set":"deck","say":["I'm starting with Courses.","Which field would you see first?","Tell us in the comments."],"show":"Ethan 近景，转向镜头，直接对观众说话，开朗地邀请。"},
+ {"id":"s37","kind":"board","who":"claire","say":["Full videos are on YouTube, at PL&RS.","Short videos are on these five platforms.","Software and handouts are on OzAtlas.",{"pause":2}],"show":"最后一屏。开头 0.8 秒内三张入口卡片全部出现，之后一直停留到结束（完整可见不少于 6 秒）。第 1、2、3 句依次加亮第一、二、三张卡片的边框；停顿时三张同样清楚。平台只写文字，不画标志，不写用户名。","text":["Full videos","YouTube: PL&RS","youtube.com/@Phil_RS","Short videos","YouTube Shorts · TikTok","Instagram · Facebook · X","Software, handouts","OzAtlas","ozatlas.github.io"]}
+]}
+]}

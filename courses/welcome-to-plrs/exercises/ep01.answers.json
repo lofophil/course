@@ -1,0 +1,5 @@
+{"answers":[
+ {"id":"Q1","answer":"C","why":"The field is called Software, but on the website its menu item is Tools. That is where the free Windows tools can be downloaded. Research, Courses and News hold other kinds of work.","shot":"s17"},
+ {"id":"Q2","answer":"B","why":"Full videos are on the YouTube channel PL&RS. TikTok and Instagram carry the short videos, and GitHub holds code and templates.","shot":"s37"},
+ {"id":"Q3","answer":"D","why":"For research, software and courses, a person makes two decisions: approving the plan and accepting the result. News is different: it can be published automatically if every check passes, and it waits for a person if not. So A is wrong about news. B is wrong because the AI that made the work never checks it. C is wrong because a person, not a program, approves the plan.","shot":"s26"}
+]}

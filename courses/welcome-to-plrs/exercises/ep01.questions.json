@@ -1,0 +1,5 @@
+{"questions":[
+ {"id":"Q1","objective":"O1","type":"choice","question":"You want to download free software. Which section of OzAtlas do you open?","options":["A Research","B Courses","C Tools","D News"]},
+ {"id":"Q2","objective":"O1","type":"choice","question":"You saw a short clip and now want to watch the full video. Where do you go?","options":["A TikTok","B The YouTube channel PL&RS","C Instagram","D GitHub"]},
+ {"id":"Q3","objective":"O2","type":"choice","question":"Which statement about checks and decisions is correct?","options":["A For courses, a person approves the plan and accepts the result. For news, a person must approve every story.","B For courses, the AI that made the lesson also checks it. For news, a separate AI does the check.","C For courses, a program approves the plan and a person accepts the result. News can be published automatically if every check passes.","D For courses, a person approves the plan and accepts the result. News can be published automatically if every check passes."]}
+]}

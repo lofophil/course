@@ -1,0 +1,24 @@
+{
+  "style": "Realistic live-action film look with a 50mm lens, shallow depth of field and natural skin texture. Clean cool-blue palette with a few small warm accents, soft bright key light on the faces, gentle contrast, near-future but believable.",
+  "people": {
+    "claire": {
+      "look": "A white woman of 27 with a soft oval face, high cheekbones, fair skin with a few light freckles, bright grey-green eyes and a warm, attentive expression. She has light brown, slightly wavy shoulder-length hair tied loosely in a low ponytail with two loose strands beside her face, natural make-up and a slim, upright build.",
+      "wear": "A plain slate-blue zip-up research jacket with a short stand-up collar, worn open over a cream crew-neck top, with dark navy straight trousers and plain white trainers; no jewellery, no badges, no logos."
+    },
+    "ethan": {
+      "look": "An East Asian man of 26 with a clean-shaven, softly angular face, straight dark eyebrows, lively dark brown eyes and an open, expressive smile. He has short black hair, slightly tousled on top and neat at the sides, and a lean, well-proportioned build, a little taller than average.",
+      "wear": "A plain charcoal-grey button-front research jacket with a flat fold-down collar, worn open over a black crew-neck T-shirt, with dark grey trousers and plain black trainers; no glasses, no badges, no logos."
+    }
+  },
+  "sets": {
+    "hall": {
+      "prompt": "The main hall of a near-future Earth observation station, late afternoon. A tall curved wall display spans the back wall and shows only smooth blue cloud and ocean shapes, with no text and no charts. A softly glowing globe of the Earth, about two metres wide, floats above a low round white plinth at the back right. The pale grey floor in front is wide and empty. Bright soft daylight comes from high windows on the left, and a thin warm light strip runs along the foot of the right wall."
+    },
+    "lab": {
+      "prompt": "A bright data laboratory with glass partitions inside the same near-future Earth observation station, daytime. One long plain white table stands across the middle of the room, with a clear surface and no chairs. Behind it, a clear glass partition runs across the room, and on the far wall one wide display shows only soft blue and teal bands, with no text and no charts. Even white light comes from ceiling panels, soft daylight comes from the left, and one small warm lamp glows on a shelf at the back right."
+    },
+    "deck": {
+      "prompt": "The open rooftop observation deck of the same station at night. A pale timber floor, a waist-high clear glass railing across the back, and one plain long bench on the left. Beyond the railing, distant city lights are soft and out of focus under a deep blue starry sky. Warm lamps under the bench and a bright soft light from the upper left make the standing area clearly lit. No screens, no signs."
+    }
+  }
+}
