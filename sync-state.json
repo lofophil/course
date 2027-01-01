@@ -1,8 +1,8 @@
 {
  "note": "自动同步记录，请勿修改",
  "files": {
-  "workflow/README.md": "13ad547a82eb7615dbe50be9664d728a07bf476f",
-  "workflow/设计方案.md": "160200f5ffb715165adfd6b37c40355734399c0f",
+  "workflow/README.md": "1d0082bab4a5722b6ae75d817ae5e284ec676452",
+  "workflow/设计方案.md": "1276046d4c00afa3363f867e69485e27a9d9412c",
   "workflow/config/course.json": "742df429d0c077779ef25223540cc66286e91179",
   "workflow/config/studio.json": "cfed64123243fb1880c5dd9728b7e51565db1acd",
   "workflow/engine/course.py": "fd9198983f143232b134ac8d8561a2bb00c5414d",
