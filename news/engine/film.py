@@ -9,6 +9,7 @@ import draw, narrator, network
 
 KINDS, LANGS = ('full', 'short'), ('en', 'zh')
 LEAD, RATE = 0.04, 24000
+HUSH = 0.0003  # about -70 dB: nobody hears it, but it wakes headphones and sound cards that sleep while there is no signal
 EXTRA = 0.1  # a picture changes a moment before its sentence
 
 
@@ -27,6 +28,12 @@ def after(shots, k):
     """The pause behind a shot, in seconds: a breath inside a story, a little more before the next one. Never a hole."""
     v = config()['voice']
     return v['end'] if k == len(shots) - 1 else v['between_stories'] if shots[k]['event'] != shots[k + 1]['event'] else v['between_shots']
+
+
+def before(k):
+    """The time in front of the voice. A film begins with a moment of picture alone: players and headphones need it to wake up, and without it
+    the first words ("大家好", "Hello") are in the subtitle but not heard."""
+    return config()['voice']['start'] if k == 0 else LEAD
 
 
 def spoken(text, lang):
@@ -73,14 +80,15 @@ def speak(day, note=lambda t: None, stop=lambda: False, only=None):
         for lang in LANGS:
             longest = v['short_seconds'][1] if kind == 'short' else v['full_minutes'][1] * 60
             pace, files = 1, [table[kind, lang, s['id']] for s in film[kind]]
-            long = sum(seconds(f) + LEAD + after(film[kind], k) for k, f in enumerate(files))
+            long = sum(seconds(f) + before(k) + after(film[kind], k) for k, f in enumerate(files))
             if longest < long <= longest * 1.09:  # a little too long: read a little faster instead of writing everything again
                 pace = min(round(long / longest + 0.02, 2), 1.1)
             rows, at = [], 0
             for k, (s, f) in enumerate(zip(film[kind], files)):
                 g = quick(f, pace) if pace > 1 else f
-                n = int(np.ceil((LEAD + seconds(g) + after(film[kind], k)) * 25))
-                rows.append(dict(id=s['id'], event=s['event'], part=s['part'], file=g.name, marks=[[round(LEAD + m['a'] / pace, 3), round(LEAD + m['b'] / pace, 3)] for m in marks[f]], frames=n, start=round(at / 25, 2)))
+                lead = before(k)
+                n = int(np.ceil((lead + seconds(g) + after(film[kind], k)) * 25))
+                rows.append(dict(id=s['id'], event=s['event'], part=s['part'], file=g.name, marks=[[round(lead + m['a'] / pace, 3), round(lead + m['b'] / pace, 3)] for m in marks[f]], lead=lead, frames=n, start=round(at / 25, 2)))
                 at += n
             timing[f'{kind}-{lang}'] = rows
             total[f'{kind}-{lang}'] = round(at / 25, 1)
@@ -390,8 +398,10 @@ def make(day, note=lambda t: None):
         listing.write_text(''.join(f"file '{p.as_posix()}'\n" for key, p in made if key == kl), encoding='utf-8')
         sound = np.zeros(int(sum(r['frames'] for r in rows) / 25 * RATE) + 1, 'int16')
         lines, at = [], 0
+        hush = np.random.default_rng(1).normal(0, HUSH * 32767, int(rows[0].get('lead', LEAD) * RATE))
+        sound[:len(hush)] = hush.astype('int16')
         for r, s in zip(rows, film[k]):
-            a, i = (narrator.read(root / 'voice' / r['file']) * 32767).astype('int16'), int((at / 25 + LEAD) * RATE)
+            a, i = (narrator.read(root / 'voice' / r['file']) * 32767).astype('int16'), int((at / 25 + r.get('lead', LEAD)) * RATE)
             sound[i:i + len(a)] = a[:len(sound) - i]
             lines += [(at / 25 + x, at / 25 + y, text) for (x, y), text in zip(r['marks'], s[l])]
             at += r['frames']
@@ -412,6 +422,41 @@ def make(day, note=lambda t: None):
 
 def clock(x):
     return f'{int(x // 60)}:{int(x % 60):02d}'
+
+
+OPENS = dict(zh='da jia hao', en='hello')
+
+
+def unheard(day, timing):
+    """A machine listens to the finished films from the first second to the last. {film: what stands in the subtitles but is not heard}
+    A sentence that was not understood is cut out and heard once more by itself, because in a long film the machine sometimes skips one."""
+    film, root, known, out = get(day, 'film.json'), folder(day), {u['text'] for u in timing.get('unsure') or []}, {}
+    box = root / 'listen'
+    shutil.rmtree(box, ignore_errors=True)
+    box.mkdir(exist_ok=True)
+
+    def listened(jobs, lang):
+        """jobs: [(film, from, to, file)]; the sound of the finished film, cut there, and what is heard in it"""
+        with ThreadPoolExecutor(8) as pool:
+            list(pool.map(lambda j: ffmpeg('-ss', f'{max(j[1], 0):.2f}', '-t', f'{j[2] - max(j[1], 0):.2f}', '-i', root / f'video/{j[0]}.mp4', '-vn', '-ac', '1', '-ar', '16000', '-c:a', 'pcm_s16le', j[3]), jobs))
+        return narrator.hear([str(j[3]) for j in jobs], lang, box)
+    missing = lambda text, part, opens, lang: narrator.alike(spoken(text, lang), part, lang) < 0.6 and text not in known or opens and OPENS[lang] not in narrator.sounds(part, lang)
+    for lang in LANGS:
+        names = [n for n in timing['shots'] if n.endswith(lang)]
+        out.update({n: [] for n in names})
+        shots = [(n, m, s, row, box / f'{n}-{m}.wav') for n in names for m, (s, row) in enumerate(zip(film[n.split('-')[0]], timing['shots'][n]))]
+        heard, doubt = listened([(n, row['start'], row['start'] + row['frames'] / 25, p) for n, m, s, row, p in shots], lang), []
+        for name, m, s, row, p in shots:
+            for k, (text, (a, b)) in enumerate(zip(s[lang], row['marks'])):
+                part = ('' if lang == 'zh' else ' ').join(w.strip() for x, y, w in heard[str(p)]['words'] if a - 0.3 <= (x + y) / 2 <= b + 0.3)
+                if missing(text, part, m == k == 0, lang):
+                    doubt.append((name, text, row['start'] + a, row['start'] + b, m == k == 0, box / f'again-{len(doubt)}-{lang}.wav'))
+        again = listened([(n, a - 0.3, b + 0.3, p) for n, _, a, b, _, p in doubt], lang)
+        for name, text, a, b, opens, p in doubt:
+            if missing(text, part := again[str(p)]['text'], opens, lang):
+                out[name].append(f'{clock(a)} 字幕是“{text}”，声音里听到的是“{part}”')
+    shutil.rmtree(box, ignore_errors=True)
+    return out
 
 
 def check(day, note=lambda t: None):
@@ -438,7 +483,9 @@ def check(day, note=lambda t: None):
             bad.append(f'响度 {loud} LUFS')
         if 'black_start' in log:
             bad.append('有黑屏：' + '、'.join(re.findall(r'black_start:([\d.]+)', log)[:4]) + ' 秒')
-        if holes := [float(x) for x in re.findall(r'silence_start: ([\d.]+)', log) if float(x) < long - 2]:  # Phil: it has to flow like someone talking
+        if (first := float((re.findall(r'silence_end: ([\d.]+)', log) or ['0'])[0])) < timing['shots'][name][0].get('lead', 0) - 0.2:
+            bad.append(f'开头只有 {first:.1f} 秒就开始说话，前面的字可能听不到')
+        if holes := [float(x) for x in re.findall(r'silence_start: ([\d.]+)', log) if 0.5 < float(x) < long - 2]:  # Phil: it has to flow like someone talking; the moment before the first word is meant
             bad.append('声音有明显的间隔：' + '、'.join(clock(x) for x in holes[:6]))
         sheet = root / f'video/{name}-sheet.jpg'
         n = 24 if name.startswith('full') else 12
@@ -447,11 +494,16 @@ def check(day, note=lambda t: None):
     with ThreadPoolExecutor(4) as pool:
         for name, r in pool.map(one, timing['seconds']):
             result[name] = r
-            problems += [f'{name}：{b}' for b in r['problems']]
+    if narrator.listening():
+        note('从头听一遍成片，逐句和字幕对照')
+        for name, bad in unheard(day, timing).items():
+            result[name]['problems'] += bad
+    for name, r in result.items():
+        problems += [f'{name}：{b}' for b in r['problems']]
     put(day, 'check.json', result)
     if problems:
         raise ValueError('视频检查没有通过：' + '；'.join(problems))
-    return '4 个视频都能完整播放，尺寸、长度、响度、黑屏和静音检查通过'
+    return '4 个视频都能完整播放，尺寸、长度、响度、黑屏和静音检查通过' + ('；从头听过一遍，字幕上的话都说出来了' if narrator.listening() else '')
 
 
 def screen(day, note=lambda t: None):

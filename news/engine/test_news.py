@@ -850,6 +850,15 @@ class Rest(unittest.TestCase):
         self.assertTrue(wrong('news', '', type='chart', chart='sources', event='e2'))
         self.assertIn('来龙去脉图', wrong('view', '', type='map', event='e2'))
 
+    def test_nobody_says_that_they_may_be_wrong(self):
+        for t in ('要是哪国军队过了边境不走，那就是我看错了。', '要是全送去了，就是我看错了。', '要是不比去年11月少，我就看错了。', '不过，这回我也可能看错。', '这回我们也可能看错。', '要是之后一个礼拜都没导弹，我就得重新想想了。', '如果不是这样，就是我判断错了。',
+                  "If either army crosses and stays, I'm wrong.", 'If he’s sent Congress the lot by then, I’m wrong.', 'If not, I was wrong.', 'I could be wrong, though.', "I've got it wrong.", 'I got it wrong.', "I'll think again.", "I'll have another think.", 'That would prove me wrong.'):
+            self.assertTrue(tasks.UNSAY.search(t), t)
+            self.assertIn('可能看错', '；'.join(tasks.tone([('x', dict(zh=[t], en=[t]))], lambda s: False)), t)
+        for t in ('赖清德说，特朗普讲芯片，讲得不对。', '台湾领导人赖清德说，这话讲错了。', '1971年，有个大国改了主意，一夜就谈成了。', '你会急着劝国内松口吗？', '我觉得武器更要紧。', '我更关心下一款车在哪儿造。', 'Lai Ching-te, said Donald Trump was wrong about Taiwan’s computer chips.',
+                  'Would you ask your government to think again?', "I think that matters more.", 'I’d watch where car makers build their next model.'):
+            self.assertFalse(tasks.UNSAY.search(t), t)
+
     def test_network_rules_and_picture(self):
         a, cfg = analysis(1), core.config()
         self.assertEqual(tasks.network_problems(DAY, cfg, event(1)), [])
@@ -1005,6 +1014,46 @@ class Voice(unittest.TestCase):
         p = [film.after(shots, k) for k in range(5)]
         self.assertEqual(p, [v['between_stories'], v['between_shots'], v['between_stories'], v['between_stories'], v['end']])
         self.assertLess(max(p[:-1]) + film.LEAD + 0.06, 0.6)
+
+    def test_picture_first_then_the_voice(self):
+        """Phil could not hear "大家好": players and headphones need a moment to wake up."""
+        import film
+        self.assertGreaterEqual(core.config()['voice']['start'], 1.5)
+        self.assertEqual([film.before(k) for k in range(3)], [core.config()['voice']['start'], film.LEAD, film.LEAD])
+
+    def test_what_is_in_the_subtitle_must_be_heard(self):
+        import film
+        D = '2031-05-05'
+        shots = dict(full=[dict(id='open', zh=['大家好，欢迎来到这里。', '今天是星期一。'], en=['Hello, and welcome.', 'Today is Monday.'])], short=[dict(id='open', zh=['大家好，这里是新闻。'], en=['Hello, this is the news.'])])
+        core.put(D, 'film.json', shots)
+        rows = {f'{k}-{l}': [dict(start=0, frames=160, marks=[[2, 4], [4.2, 6]][:len(shots[k][0][l])])] for k in shots for l in ('en', 'zh')}
+        say = dict(zh=dict(full=[[2, 2.6, '大家好'], [2.7, 4, '欢迎来到这里'], [4.3, 5.8, '今天是星期一']], short=[[2, 2.6, '大家好'], [2.7, 4, '这里是新闻']]), en=dict(full=[[2, 2.5, 'Hello'], [2.6, 4, 'and welcome'], [4.3, 5.8, 'Today is Monday']], short=[[2, 2.5, 'Hello'], [2.6, 4, 'this is the news']]))
+        def run():
+            def hear(files, lang, work):
+                out = {}
+                for f in files:
+                    whole = say[lang]['full' if 'full' in (next((c[3] for c in cuts if c[0] == Path(f).name), Path(f).name)) else 'short']
+                    cut = next((c for c in cuts if c[0] == Path(f).name), None)
+                    w = [x for x in whole if not cut or cut[1] <= (x[0] + x[1]) / 2 <= cut[1] + cut[2]]
+                    out[f] = dict(text=' '.join(x[2] for x in w), words=w)
+                return out
+            cuts = []
+            def ffmpeg(*a, **kw):
+                if 'again' in Path(a[-1]).name:
+                    cuts.append((Path(a[-1]).name, float(a[1]), float(a[3]), Path(a[5]).name))
+            kept = film.ffmpeg, film.narrator.hear
+            film.ffmpeg, film.narrator.hear = ffmpeg, hear
+            try:
+                return film.unheard(D, dict(shots=rows, unsure=[]))
+            finally:
+                film.ffmpeg, film.narrator.hear = kept
+        self.assertEqual(run(), {k: [] for k in rows})
+        say['zh']['short'].pop(0)  # the greeting is missing, the rest is there
+        say['en']['full'].pop()  # a whole sentence is missing
+        bad = run()
+        self.assertEqual([len(bad[k]) for k in ('full-en', 'short-en', 'full-zh', 'short-zh')], [1, 0, 0, 1])
+        self.assertIn('大家好', bad['short-zh'][0])
+        self.assertIn('Today is Monday', bad['full-en'][0])
 
     def test_every_sentence_is_found_in_the_passage(self):
         a = tone((2, 1), (0.25, 0), (1.5, 1), (0.25, 0), (1, 1))

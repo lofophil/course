@@ -40,11 +40,12 @@ Phil 的要求：语气学哈佛、耶鲁这类大学毕业典礼上的演讲分
 - 对着人说话，可以用“我”“你”“我们”（I, you, we）。
 - 把每件新闻讲成一个小故事：发生了什么，为什么值得停下来想一想。前一句引出后一句，不是几条并列的消息。
 - 结尾用一句大白话收住。不写要想一想才明白的警句、对仗和比喻。
-- 可以问听众一个问题，再和他一起回答；拿不准的地方就直接承认拿不准。每次换一种说法，不要反复用同一句口头禅，也不要句句转折。“我觉得”（I think）在一件新闻里最多用一次，其余直接说判断，用“多半”“很可能”（probably, likely）表示把握。
+- 可以问听众一个问题，再和他一起回答；把握不大就说“多半”“也有可能”。每次换一种说法，不要反复用同一句口头禅，也不要句句转折。“我觉得”（I think）在一件新闻里最多用一次，其余直接说判断，用“多半”“很可能”（probably, likely）表示把握。
 - 耳朵只听一遍：换了人就重新说是谁，不用听不出指谁的“他”；月份和数量不连在一起，说“8月有13起”，不说“8月13起”。
 - 数字只留最能说明问题的一两个，并说清它意味着什么。技术性的限定只要不影响结论就不说。
 - 专有名词第一次出现时顺口解释一下是谁、是什么。拗口的外国人名，能用职务就用职务，例如“伊朗外长”。
 - 引语用自己的话转述，最多留一句原话。
+- 不说自己可能看错。“要是没有……，就是我看错了”“我也可能判断错”“那我就得重新想想”“if that doesn't happen, I'm wrong”“I could be wrong”“I'll think again”这类话一句都不要，中文英文、口播和文字卡都一样。说完判断，接着说下面看哪件事就行，例如“接下来就看哪国军队过了边境不走。”“Watch whether either army crosses and stays.”
 - 真诚不等于煽情：不说教，不喊口号，不祝福，不说“未来属于你们”这类套话。涉及伤亡时语气平实。报道部分只讲事实和各方说法，感想放在评论里。'''
 
 MANDARIN = '''# 中文怎么写：中国人平时说的普通话
@@ -96,15 +97,19 @@ def number(cfg, k, kind):
 
 # The stories are written at the same time by different writers, and a listener hears them one after another. So each has its own way in.
 WAYS = ('直接说出你的看法，再说为什么', '问听众一个他自己也会问的问题，然后马上回答', '从这件事里最小的一个细节说起，再引到看法', '先说大家最容易怎么想，再说你为什么不这么看', '说出两件放在一起很奇怪的事，再解释',
-        '从一个当事人的处境说起：换作是他，会怎么选', '先说这件事里真正要紧的是哪一样东西', '从一次往事说起，再回到今天', '先承认哪一点你拿不准，再说哪一点你比较有把握', '先说接下来哪一天、哪一件事最关键，再倒回来讲道理')
-DOUBTS = ('替反对的人把话说完整，再回答', '用一个听众会提出的疑问带出来', '说“要证明我错了，只要……”', '说出对你的看法最不利的那个事实，再回答', '说“换一个人来讲，他会这样说”',
-          '先承认反对的人哪里说得对', '说“也许是我想多了”，再说明为什么还是这样看', '拿一次结果相反的往事来提醒自己', '说“这里有一个漏洞”，再补上', '说“公平地讲”，把另一面摆出来')
+        '从一个当事人的处境说起：换作是他，会怎么选', '先说这件事里真正要紧的是哪一样东西', '从一次往事说起，再回到今天', '先说哪一点还没有定下来，再说哪一点已经很清楚', '先说接下来哪一天、哪一件事最关键，再倒回来讲道理')
+DOUBTS = ('替反对的人把话说完整，再回答', '用一个听众会提出的疑问带出来', '说出对方手里最硬的一条理由，再回答', '说出对你的看法最不利的那个事实，再回答', '说“换一个人来讲，他会这样说”',
+          '先承认反对的人哪里说得对', '说出听众心里多半会冒出来的那句“可是”，再回答', '拿一次结果相反的往事来提醒自己', '说“这里有一个漏洞”，再补上', '说“公平地讲”，把另一面摆出来')
 STOCK = re.compile(r'我一直在想|我常常?在想|我反复在想|最有力的(?:反对|反驳|理由)|\bI (?:just |still )?keep (?:asking|coming back|thinking|wondering|returning)|\bbest (?:argument|case|point) against\b', re.I)
+
+# Phil, 2027-01-01: no sentence in which the commentator says that they may turn out to be wrong. Only about oneself: "Trump got it wrong" is news.
+UNSAY = re.compile(r'(?:我|我们|咱们|咱)(?:这回|这次|也|可能|也许|多半|就|是|真|的?判断|又|都|得|会|可){0,5}(?:看错|判断错|想错|说错|猜错|料错|弄错|错了|看走眼|想多了|说不准)|就是我[^，。！？]{0,4}错|证明我[^，。！？]{0,3}错|我[^，。！？]{0,6}(?:重新|再|得)(?:好好)?想(?:一)?想|我[^，。！？]{0,4}改(?:变)?(?:主意|看法)'
+                   r"|\bI(?:['’](?:m|ve|d|ll)| am| was| will| would| might| may| could| can)?(?: have| be| well| also| just| probably)*(?: got| get)?(?: it| this| that)?(?: all)? (?:wrong|mistaken)\b|\bprove[sd]? me wrong|\bI(?:['’]ll| will|['’]d| would| might| may)?(?: have to| need to)? (?:think again|have another think|rethink|change my mind)", re.I)
 
 
 def style():
     """Changes when the rules for the language change: then every script is written again."""
-    return hashlib.sha1((LANGUAGE + json.dumps(config()['telling'], ensure_ascii=False, sort_keys=True) + repr((WAYS, DOUBTS, STOCK.pattern))).encode()).hexdigest()[:12]
+    return hashlib.sha1((LANGUAGE + json.dumps(config()['telling'], ensure_ascii=False, sort_keys=True) + repr((WAYS, DOUBTS, STOCK.pattern, UNSAY.pattern))).encode()).hexdigest()[:12]
 
 
 JUDGED = '''- 对走势只作判断，不作预测：这是评论员根据往事和证据看出的方向，不是计算机算出来的结果。不出现概率、百分比的可能性，不说“我们预测、预计概率、forecast、we predict”。说法像“我觉得，更像是……”“照这个路子走下去，很可能……”“I think this is heading toward…”“my read is…”。把握大小用语气表达（很可能、多半、也有可能），并说清为什么。'''
@@ -123,6 +128,8 @@ def tone(shots, judged):
             out.append(f'{w}：“{"、".join(bad)}”是书面语，换成平时说的话')
         if bad := sorted({m[0] for t in [*(s.get('en') or []), *(x.get('en') for v in s.get('visuals') or [] if v.get('type') == 'card' for x in [v.get('title') or {}, *(v.get('lines') or [])]), (s.get('head') or {}).get('en')] for m in AMERICAN.finditer(str(t or ''))}):
             out.append(f'{w}：英文按澳大利亚的写法和说法，不用“{"、".join(bad)}”')
+        if bad := sorted({m[0] for t in text for m in UNSAY.finditer(str(t))}):
+            out.append(f'{w}：“{"、".join(bad)}”是说自己可能看错，Phil 不要这种话。删掉，只说判断，或说接下来看哪件事')
         if judged(s) and (bad := sorted({m[0] for t in text for m in GUESS.finditer(str(t))})):
             out.append(f'{w}：不要出现预测的数据或说法（{"、".join(bad)}），改成对走势的判断')
         if any('value' in x for v in s.get('visuals') or [] if v.get('type') == 'card' for x in v.get('lines') or []):
@@ -611,7 +618,7 @@ def script(day, cfg, e, notes):
 - news：出了什么事，1–2 个镜头，第一个画面用地图。**第一句是固定的开头**：中文必须以“{a["zh"]}”开始，英文必须以“{a["en"]}”开始，接着在同一句里说清这件新闻具体是什么，例如“{a["zh"]}是古巴：美国的情报部门，没有找到总统说的那些导弹。”“{a["en"]} takes us to Cuba, where …”。程序会检查
 - causes：为什么会这样，1–2 个镜头
 - view：评论，2–3 个镜头，约占一半。先亮明看法（用“我觉得”“在我看来”、“I think”“My read is”，让人听得出这是评论）；再讲一两件过往的事：什么时候、当时怎样、后来怎样、跟这次哪里不同；用证据之间的道理把它们连起来；最后说出最有力的反对意见，并回应。不能只摆观点和数字
-- outlook：照这个道理，事情更可能往哪走，为什么，接下来盯住哪一件事就知道对不对，1 个镜头
+- outlook：照这个道理，事情更可能往哪走，为什么，接下来看哪一件事，1 个镜头。不说“要是……就是我看错了”
 - 今天的几件新闻由不同的人同时写，听的人一件接一件地听。为了不重样，你这一件这样开口：评论用“{WAYS[k % 10]}”的方式开始；反对意见用“{DOUBTS[k % 10]}”的方式带出来。这是讲法，不是要照念的句子。不用“我一直在想”“最有力的反对意见”“I keep coming back to”“the best argument against me”这几句套话，程序会退回。
 ''' + JUDGED + f'''
 - 不说有多少家媒体、多少条报道，也不放这类图表。
@@ -863,7 +870,7 @@ def frame(day, cfg, notes):
 各件大事的稿子由编导同时在写，你不用等。依据 events.json、analysis/（已核查）和 metrics.json 的 network，写 frame.json：
 - open：频道介绍、日期和“今天分享 {n} 件新闻”由程序按固定的话写在最前面，说完就直接开始第一件新闻，中间不加任何话。你只写 head：今天这一期的标题
 - links：这几件事怎样连在一起，谁夹在中间，依据 metrics.json 的 network，说出观众自己不容易看到的那层关系。不念影响力的数字。英文 35–70 个单词，中文 65–140 个字。画面必须有 {{"type":"chart","chart":"clusters"}}：连在一起的事放在同一块，一块一块出现，台词按 network.groups 的顺序讲
-- close：接下来最该盯住什么，说明这些看法是我们自己的判断，事情也可能不这么走。最后一句谢谢听众，并说明天再见。英文 30–65 个单词，中文 50–120 个字。画面用 card
+- close：接下来最该盯住什么，你怎么看。不说自己可能看错。最后一句谢谢听众，并说明天再见。英文 30–65 个单词，中文 50–120 个字。画面用 card
 - 每个镜头 en 和 zh 是句数相同的数组，1–4 句，英文每句不超过 24 个单词，中文每句不超过 40 个字。card：{{"type":"card","title":{{"en":"","zh":""}},"lines":[{{"en":"不超过 60 字符","zh":"不超过 26 字"}}]}}，最多 4 行
 ''' + JUDGED + f'''
 - posts：full 和 short 各有 en、zh 的标题和简介

@@ -1,11 +1,11 @@
 {
  "schema": "ai-news/1",
  "name": "AI News",
- "version": "2.2.0",
+ "version": "2.2.1",
  "file": "10_AI_News/config/news.json",
  "every_day": {"since": "2027-01-01", "rule": "每天同时检索六大洲的新闻媒体、Phil 在 OmniDeck 里登录的全部社交媒体、各平台的新闻大V和各国主要政治人物，以及世界各国的新闻办公室、政府发布、军事报告、经济报告和社会报告，再用这些内容选大事、做新闻。官方发布是一方的说法，大V的话是线索和观点，政治人物的话是当事一方的说法，都要核对。", "continents": ["EU", "AF", "AS", "OC", "NA", "SA"], "social_media": "omnideck"},
  "voices_a_day": {"x": {"politician": 5, "voice": 5, "events": 6}, "truthsocial": {"politician": 1}},
- "voice": {"rule": "中文用一个普通话母语的男声，英文用一个英语母语的深沉男声，各自固定，每天不变。两个声音都由电脑合成，不是任何真人的录音。不能用英语声音念中文，也不能用中文声音念英文。样板文件缺失或被改动就停下，不改用其他声音。每个镜头整段念完，停顿不超过下面的秒数，声音要像人在讲话一样连贯。", "since": "2027-01-01", "zh": {"name": "普通话男声（固定）", "file": "narrator/narrator-zh.wav", "sha256": "848c76d2c2c1e1083f208207dd7c09b0e730288adcbb5118ae3a2c5a523dbeb8", "text": "每天晚上，我都会把这一天的新闻重新看一遍。有些事发生在很远的地方，可是仔细想想，它和我们的生活其实离得很近。所以今天，我想慢慢讲给你听：到底发生了什么，为什么会这样，接下来我们又该留意什么。"}, "en": {"name": "英语深沉男声（固定）", "file": "narrator/narrator-en.wav", "sha256": "07577fcf90dfcf88f4ace393f30e088a9e94f15335f635bb80058188387fe2b6", "text": "When I look back at a week like this one, I keep coming to the same simple question. Who decides, and who has to live with it? Let me walk you through what happened, step by step, and then I'll tell you honestly what I make of it."}, "pause": 0.28, "between_shots": 0.2, "between_stories": 0.45, "end": 0.9},
+ "voice": {"rule": "中文用一个普通话母语的男声，英文用一个英语母语的深沉男声，各自固定，每天不变。两个声音都由电脑合成，不是任何真人的录音。不能用英语声音念中文，也不能用中文声音念英文。样板文件缺失或被改动就停下，不改用其他声音。每个镜头整段念完，停顿不超过下面的秒数，声音要像人在讲话一样连贯。", "since": "2027-01-01", "zh": {"name": "普通话男声（固定）", "file": "narrator/narrator-zh.wav", "sha256": "848c76d2c2c1e1083f208207dd7c09b0e730288adcbb5118ae3a2c5a523dbeb8", "text": "每天晚上，我都会把这一天的新闻重新看一遍。有些事发生在很远的地方，可是仔细想想，它和我们的生活其实离得很近。所以今天，我想慢慢讲给你听：到底发生了什么，为什么会这样，接下来我们又该留意什么。"}, "en": {"name": "英语深沉男声（固定）", "file": "narrator/narrator-en.wav", "sha256": "07577fcf90dfcf88f4ace393f30e088a9e94f15335f635bb80058188387fe2b6", "text": "When I look back at a week like this one, I keep coming to the same simple question. Who decides, and who has to live with it? Let me walk you through what happened, step by step, and then I'll tell you honestly what I make of it."}, "pause": 0.28, "start": 2.0, "between_shots": 0.2, "between_stories": 0.45, "end": 0.9},
  "telling": {
   "rule": "语气像在哈佛、耶鲁这类大学的毕业典礼上作分享。每个视频先介绍频道，再说日期，再说今天分享几件新闻，说完就直接开始第一件，中间不加别的话；每件新闻的第一句先说这是第几件，再说具体内容。下面的话由程序写入或检查，AI 不能改。", "since": "2027-01-01",
   "opening": {
@@ -56,6 +56,8 @@
   "程序算出的数字（报道量、国家数、影响力）只供判断轻重，不写进稿子和标题。",
   "声音是固定的：中文由普通话母语的男声念，英文由英语母语的男声念，不能混用，也不能换。",
   "文稿不能从英文或中文直接翻译。来自外文的新闻，先弄懂，再用要写的语言重新组织。中文和英文都用最简单的口语：中文像中国人平时说的普通话，英文像澳大利亚人平时说的英语。",
+  "稿子里不说自己可能看错。“要是没有……，就是我看错了”“我也可能判断错”“I could be wrong”这类话，中文英文都不要。",
+  "字幕上的每句话，声音里都要完整说出来。视频开头先留 2 秒画面再开口。",
   "只写本步骤要求的文件，不修改其他文件。"
  ],
  "gtrends": ["US", "GB", "DE", "FR", "IN", "JP", "AU", "NZ", "ZA", "NG", "KE", "EG", "BR", "AR", "MX"],

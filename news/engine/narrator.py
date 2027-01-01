@@ -95,19 +95,19 @@ def hear(files, lang, work):
     """{file: dict(text, words=[[from, to, word], ...])}"""
     if not files:
         return {}
-    try:
-        gpu = free_mb() > 3000
-    except Exception:
-        gpu = False
-    size = len(files) if gpu else max(8, -(-len(files) // 6))
-    groups = [files[k:k + size] for k in range(0, len(files), size)]
+    gpu = free_mb() > 5000
+    many = 1 if gpu else min(6, -(-len(files) // 8))  # several at once are not faster on the graphics card
+    groups = [files[k::many] for k in range(many)]
 
     def one(n):
         job, out = Path(work) / f'hear-{lang}-{n}.json', Path(work) / f'heard-{lang}-{n}.json'
-        write_json(job, dict(model=str(HEAR), lang=lang, files=groups[n], out=str(out), cuda=str(CLONE / 'env/Lib/site-packages/torch/lib') if gpu else None))
-        r = subprocess.run([str(MEDIA_PY), '-I', '-B', '-X', 'utf8', str(HERE / 'hear.py'), str(job)], capture_output=True, timeout=3000, creationflags=NO_WINDOW)
-        if r.returncode:
-            raise RuntimeError('语音识别没有完成：' + r.stderr.decode('utf-8', 'replace')[-300:])
+        for card in ([True, False] if gpu else [False]):  # the graphics libraries sometimes end without a word; then the processor does it
+            write_json(job, dict(model=str(HEAR), lang=lang, files=groups[n], out=str(out), cuda=str(CLONE / 'env/Lib/site-packages/torch/lib') if card else None))
+            r = subprocess.run([str(MEDIA_PY), '-I', '-B', '-X', 'utf8', str(HERE / 'hear.py'), str(job)], capture_output=True, timeout=3000, creationflags=NO_WINDOW)
+            if not r.returncode:
+                break
+        else:
+            raise RuntimeError(f'语音识别没有完成（{r.returncode}）：' + r.stderr.decode('utf-8', 'replace')[-300:])
         found = read_json(out)
         job.unlink()
         out.unlink()
