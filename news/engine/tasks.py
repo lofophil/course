@@ -1,5 +1,5 @@
 """What the AI roles are asked, and the checks of what they hand in. Files are relative to the folder of the day."""
-import re, hashlib
+import re, copy, hashlib
 from collections import Counter
 from core import *
 
@@ -33,21 +33,47 @@ def told(notes):
 
 # ---------------------------------------------------------------- how it is said
 
-SPOKEN = '''# 语言：像在毕业典礼上分享
-Phil 的要求：语气学哈佛、耶鲁这类大学毕业典礼上的演讲分享。一个人站在台上，真诚、从容，对着台下的人讲他看到了什么、想明白了什么。不是播报新闻，也不是随口闲聊。只学这种语气和讲法，不引用、不改写任何一篇真实的演讲，不模仿某位演讲者。
-- 对着人说话。用“我”“你”“我们”（I, you, we），让听的人觉得你在跟他一个人讲。
-- 把每件新闻讲成一个小故事：发生了什么，为什么值得停下来想一想，最后留下一句让人记得住的话。
-- 一个意思推着下一个意思走。上一句结束的地方，就是下一句开始的地方。多用“可是、所以、也正因为这样、后来我们知道”（but, so, and that is why）把话连起来。每个镜头是一口气讲完的一段话，不是几条并列的消息。
-- 有节奏：短句和长句交替。最要紧的地方可以用一次对照或排比，例如“炸掉一座船厂，只要一个晚上；重建信任，要很多年。”一件新闻最多用一次。
-- 让人听见你在想：可以问听众一个问题，再和他一起回答；拿不准的地方就直接承认拿不准。每次换一种说法，不要反复用同一句口头禅，也不要句句用“可”转折。
+SPOKEN = '''# 语言：像在毕业典礼上分享，用最简单的话
+Phil 的要求：语气学哈佛、耶鲁这类大学毕业典礼上的演讲分享。一个人站在台上，真诚、从容，对着台下的人讲他看到了什么、想明白了什么。不是播报新闻。只学这种语气和讲法，不引用、不改写任何一篇真实的演讲，不模仿某位演讲者。
+- **用最简单的口语。** 有平常的词就不用书面的词，有短的说法就不用长的。没看过新闻的人，听一遍就要听懂。
+- **不翻译。** 很多新闻来自外文，中文稿和英文稿之间也有对应的内容，但两份稿子都不能从另一种语言直接翻过来。先弄懂这件事，把原文放到一边，再用这种语言从头讲一遍：句子怎么断、先说什么后说什么、用什么词，都按这种语言自己的习惯。两份稿子事实和意思一致就行，说法可以完全不同。
+- 对着人说话，可以用“我”“你”“我们”（I, you, we）。
+- 把每件新闻讲成一个小故事：发生了什么，为什么值得停下来想一想。前一句引出后一句，不是几条并列的消息。
+- 结尾用一句大白话收住。不写要想一想才明白的警句、对仗和比喻。
+- 可以问听众一个问题，再和他一起回答；拿不准的地方就直接承认拿不准。每次换一种说法，不要反复用同一句口头禅，也不要句句转折。“我觉得”（I think）在一件新闻里最多用一次，其余直接说判断，用“多半”“很可能”（probably, likely）表示把握。
 - 耳朵只听一遍：换了人就重新说是谁，不用听不出指谁的“他”；月份和数量不连在一起，说“8月有13起”，不说“8月13起”。
-- 用具体的人、地方和画面，少用抽象的大词。中文不用“据悉、旨在、予以、鉴于、截至、该国、此举、均、亦、表示将”这类公文词，不把一长串定语堆在名词前面。英文用 it’s、don’t、that’s 这类缩略，不用新闻电报体。
-- 中文一句一般 14–32 个字，英文一般 10–22 个单词，一口气念得完。
 - 数字只留最能说明问题的一两个，并说清它意味着什么。技术性的限定只要不影响结论就不说。
 - 专有名词第一次出现时顺口解释一下是谁、是什么。拗口的外国人名，能用职务就用职务，例如“伊朗外长”。
 - 引语用自己的话转述，最多留一句原话。
-- 中文和英文各写各的，意思一致就行，不要逐字翻译。
 - 真诚不等于煽情：不说教，不喊口号，不祝福，不说“未来属于你们”这类套话。涉及伤亡时语气平实。报道部分只讲事实和各方说法，感想放在评论里。'''
+
+MANDARIN = '''# 中文怎么写：中国人平时说的普通话
+- 按中国人讲事情的顺序：先说什么时候、在哪儿，再说谁干了什么，最后说结果。先说原因，再说结果。
+- 一句话只说一件事，一般 10–28 个字。长句拆成几个短的小句，用逗号接着说。主语要清楚，换了人就说出来。
+- 多用动词，少用抽象名词当主语。不说“压力在松动”，说“美国没那么逼它了”；不说“打击很可能又来”，说“过不了多久，多半还会再炸”。
+- 不带外文腔：少用“被”，不用“对……进行……”“作为……”“当……的时候”“……之一”“其”“基于”“在……的情况下”“使得”；名词前面不堆两个以上的“的”；不把“据某某说”硬插在句子中间。
+- 不用公文词和新闻腔：“据悉、旨在、予以、鉴于、截至、此举、均、亦、表示将”。也不用文言、网络流行语、方言和港台说法。
+- 书面词换成平常话，意思不能变：“缴械”说“把武器交出来”，“反制”说“也加税还回去”，“违约”说“说话不算数、先动了手”，“当家”“看守”这类说法要让人一听就知道是“临时代管”。
+- 连接用“其实、问题是、结果、所以、不过、后来、你想想、说白了”，不要每句都用“可”开头。“吧、呢、了”该用就用，不要堆。
+- 读法对照（左边像翻译过来的，右边像中国人说的）：
+  “炸弹换来一时安静，规矩才守得住。” → “炸一轮，能消停一阵子。想一直太平，还得坐下来把规矩谈好。”
+  “怀疑一个理由，只用了两天；让压力停下来，恐怕要久得多。” → “这个理由站不站得住，两天就有人问了。可要让美国松手，还早着呢。”
+  “停下的只是下令就能停的那部分。” → “能停的，都是一道命令就能停的。前线上，枪一直没停。”
+  “有人坐上去，大国反而更拖得起。” → “反正有人先顶着，几个大国就更不着急了。”
+- 写完一句问自己：跟朋友吃饭聊起这件事，我会这么说吗？不会，就重说。'''
+
+AUSSIE = '''# 英文怎么写：澳大利亚人平时说的英语
+- Write the way an Australian talks to people they know: relaxed, direct, friendly, a bit understated. Short, plain words. One idea to a sentence, mostly 8–18 words. Contractions all the way through (it's, don't, they've, that's).
+- Say who did what, in that order. No stacked nouns (“refined copper import tariff hike”), no headline English (“Lai rebuts Trump”), no think-tank words (“leverage, escalation, broker a deal, signal, posture”). Say “push back”, “it gets worse”, “get them to agree”.
+- No aphorisms or mirrored lines. Not “Bombs buy quiet; only rules keep it.” Say “Bombing might keep things quiet for a while. If you want it to last, someone has to agree on the rules.”
+- Nothing that sounds translated. If a line follows the order of a Chinese or other foreign sentence, start it again from what happened.
+- Australian spelling and words: defence, labour, centre, favour, organise, realise, program, aluminium, petrol, car maker, per cent (not percent). Never gotten, gasoline, fall for autumn, or “Monday” without “on”.
+- Dates the Australian way: “the 15th of April”, “on Sunday”, “back in July last year”. Distances in kilometres or in plain words (“just off the coast of Florida”), not miles. Money in US dollars is “US dollars” the first time.
+- Explain American things briefly, the way you would to someone in Brisbane: “Congress”, “the Secretary of State, who runs foreign policy”.
+- Everyday turns are welcome when they fit: “a fair bit”, “have a look at”, “to be fair”, “that's the thing”, “no one's in a hurry”, “it's a big ask”. No cartoon Australian: no “G'day”, “mate”, “crikey”, “fair dinkum”, “strewth”.
+- After each line ask: would someone say this over a cuppa or at a barbecue? If not, say it again.'''
+
+LANGUAGE = '\n\n'.join((SPOKEN, MANDARIN, AUSSIE))
 
 ORDER = dict(zh='一二三四五六七八九十', en=('first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth'))
 COUNT = dict(zh=ORDER['zh'], en=('one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'))
@@ -78,12 +104,13 @@ STOCK = re.compile(r'我一直在想|我常常?在想|我反复在想|最有力�
 
 def style():
     """Changes when the rules for the language change: then every script is written again."""
-    return hashlib.sha1((SPOKEN + json.dumps(config()['telling'], ensure_ascii=False, sort_keys=True) + repr((WAYS, DOUBTS, STOCK.pattern))).encode()).hexdigest()[:12]
+    return hashlib.sha1((LANGUAGE + json.dumps(config()['telling'], ensure_ascii=False, sort_keys=True) + repr((WAYS, DOUBTS, STOCK.pattern))).encode()).hexdigest()[:12]
 
 
 JUDGED = '''- 对走势只作判断，不作预测：这是评论员根据往事和证据看出的方向，不是计算机算出来的结果。不出现概率、百分比的可能性，不说“我们预测、预计概率、forecast、we predict”。说法像“我觉得，更像是……”“照这个路子走下去，很可能……”“I think this is heading toward…”“my read is…”。把握大小用语气表达（很可能、多半、也有可能），并说清为什么。'''
 
-STIFF = re.compile(r'据悉|旨在|予以|鉴于|截至目前|值得注意的是|综上所述|与此同时|该国|该机构|此举|有鉴于此|不容忽视')
+AMERICAN = re.compile(r"\b(?:gotten|gasoline|colors?|defense|centers?|favors?|neighbors?|honor|labor|percent|aluminum|programme|(?:organ|real|recogn|critic|apolog|priorit)iz(?:e|es|ed|ing)|miles|G'day|mate|crikey|fair dinkum)\b")  # lower case only, so that names such as the Labor Party stay
+STIFF = re.compile(r'使得|对此表示|被认为是|在[^，。]{2,12}的情况下|进行(?:了)?(?:打击|谈判|讨论|调查|攻击|投票|反制)|换言之|据悉|旨在|予以|鉴于|截至目前|值得注意的是|综上所述|与此同时|该国|该机构|此举|有鉴于此|不容忽视')
 GUESS = re.compile(r'概率|几率|我们(?:的)?预[测计]|本频道预[测计]|[一二三四五六七八九]成(?:的)?(?:可能|把握)|百分之[^，。]{1,6}(?:的)?(?:可能|把握)|\d+\s*%\s*(?:的)?(?:可能|把握|机会)|\bprobabilit|\bour forecast|\b(?:we|I) (?:forecast|predict)|\bpercent (?:chance|likely|likelihood)|\d+\s*%\s*(?:chance|likely|likelihood)|\bodds of\b', re.I)
 
 
@@ -94,6 +121,8 @@ def tone(shots, judged):
         text = [*(s.get('zh') or []), *(s.get('en') or []), *((s.get('head') or {}).values())] + [t for v in s.get('visuals') or [] if v.get('type') == 'card' for x in [v.get('title') or {}, *(v.get('lines') or [])] for t in (x.get('zh'), x.get('en')) if t]
         if bad := sorted({m[0] for t in s.get('zh') or [] for m in STIFF.finditer(t)}):
             out.append(f'{w}：“{"、".join(bad)}”是书面语，换成平时说的话')
+        if bad := sorted({m[0] for t in [*(s.get('en') or []), *(x.get('en') for v in s.get('visuals') or [] if v.get('type') == 'card' for x in [v.get('title') or {}, *(v.get('lines') or [])]), (s.get('head') or {}).get('en')] for m in AMERICAN.finditer(str(t or ''))}):
+            out.append(f'{w}：英文按澳大利亚的写法和说法，不用“{"、".join(bad)}”')
         if judged(s) and (bad := sorted({m[0] for t in text for m in GUESS.finditer(str(t))})):
             out.append(f'{w}：不要出现预测的数据或说法（{"、".join(bad)}），改成对走势的判断')
         if any('value' in x for v in s.get('visuals') or [] if v.get('type') == 'card' for x in v.get('lines') or []):
@@ -470,7 +499,7 @@ PROOF = '''- 每句话都能在 analysis/ 中找到依据，数字和日期一�
 - 争议内容写出了各方说法。报道部分语气中立；评论部分要让观众听得出这是本频道的观点，不要求它中立。
 - 稿子是讲给人听的，故意写得口语、省去了次要的限定。这不是错误。只有会让观众得出错误结论的省略才算 major。提修改意见时给出顺口的改法，不要让句子变长、变得像公文。
 - 有没有读起来不通顺、不像人说话的句子。有就写明是哪一句，算 minor；整段都像念公文是 major。
-- 中英文内容一致。
+- 中英文的事实和意思一致。两份稿子是各自重新讲的，说法、顺序和详略不同不算问题，不要求逐句对应。
 - 频道介绍、日期、件数，以及每件新闻第一句开头的“今天分享的第几件新闻”（Our first story …），是 Phil 的固定要求，不提意见。演讲式的“我”“你”和发问也是要求的语气，不算不中立；但报道部分的事实仍要准确。
 '''
 
@@ -573,7 +602,9 @@ def script(day, cfg, e, notes):
     return f'''# 本步骤：写一件大事的稿子 —— {i} {e["title"]["zh"]}（今天第 {k + 1} 件，共 {n} 件）
 依据 analysis/{i}.json（已核查）、networks/{i}.json（来龙去脉图）和 picks/{i}.json（影像编辑挑好的真实画面），写 parts/{i}.json。同一份稿子用于英文和中文视频：画面相同，配音和文字各用各的语言。其他大事、片头和片尾由别人写，不要寒暄。
 
-''' + SPOKEN + f'''
+中文和英文各讲各的，不要先写一种再翻成另一种。之后会有中文语言编辑和澳洲英语编辑各自再顺一遍，但你交出去的稿子就要是自然的口语。
+
+''' + LANGUAGE + f'''
 
 # 结构
 **full**：完整版，英文合计 {f[0]}–{f[1]} 个单词，中文合计 {f[2]}–{f[3]} 个字，程序会检查。字数有限，宁可少说一件事，也要把留下的说清楚。依次是：
@@ -658,6 +689,9 @@ def script_problems(day, cfg, e, f=None):
     for l, mark in (('zh', r'我|你|咱'), ('en', r"\b(?:I|you|we|us|our|your|my)\b")):
         if not any(re.search(mark, re.sub(r'^Our', '', x), re.I if l == 'en' else 0) for s in f['full'] for x in s.get(l) or []):
             out.append(f'full 的 {l} 没有一句是对着听众说的（我、你、我们），听起来像播报')
+    for l, x in (('zh', '我觉得'), ('en', 'I think')):
+        if (c := sum(t.count(x) for s in f['full'] for t in s.get(l) or [])) > 1:
+            out.append(f'full 里“{x}”用了 {c} 次，最多 1 次，其余直接说判断')
     for kind in ('full', 'short'):
         for m, s in enumerate(f[kind], 1):
             if bad := sorted({x[0] for t in [*(s.get('zh') or []), *(s.get('en') or []), *(s.get('head') or {}).values()] for x in STOCK.finditer(str(t))}):
@@ -673,21 +707,63 @@ def script_problems(day, cfg, e, f=None):
     return out[:20]
 
 
-# ---------------------------------------------------------------- N11
+# ---------------------------------------------------------------- N13 Mandarin, N14 Australian English
 
-def polish(day, cfg, k, name, notes=()):
-    return f'''# 本步骤：把稿子改成能顺口念出来的话 —— {name}
-{name} 会由固定的男声配音，每个镜头一口气念完。你是第一个听众：把每一段在心里念出来，中文和英文分别从头念到尾。拗口的、像公文的、像在念新闻的、句和句接不上的，都改到像一个人在台上真诚地分享。直接在 {name} 上改。
+EDITORS = dict(zh=('中文', MANDARIN), en=('英文', AUSSIE))
 
-''' + SPOKEN + '''
 
-# 只改语言
-- 可以改 en、zh 和 head 的文字，可以把一句的意思挪到相邻的一句。每个镜头的句数、id、event、part 和 visuals 都不动，card 上的文字也可以改顺。
-- 事实、数字、日期、人名、谁说的，一个都不能变，也不能加新的内容。原文说“很可能”，不能改成肯定。
-- 总长度和原来相差不超过一成。
-- 中文里连着几个外国名字、英文里连着几个数字，耳朵跟不上，想办法分开或换成“他”“那边”。
-- 已经顺口的句子保持原样，不要为了改而改。每件新闻第一句开头的“第几件新闻”（Our first story …）是 Phil 的固定要求，一个字都不改。
-''' + JUDGED + told(notes)
+def shots_in(f, k):
+    """The shots of a story, or of the frame (k: all)."""
+    return [dict(f[x], id=x, part=x) for x in ('open', 'links', 'close')] if k == 'all' else [s for kind in ('full', 'short') for s in f.get(kind) or []]
+
+
+def lines(f, k, lang):
+    """One language of a script and nothing of the other, so that its editor cannot translate."""
+    cards = lambda s: [v for v in s.get('visuals') or [] if v.get('type') == 'card']
+    return dict(shots=[dict(id=s['id'], part=s['part'], head=s['head'][lang], say=list(s.get(lang) or []), cards=[dict(title=(v.get('title') or {}).get(lang) or '', lines=[x.get(lang) or '' for x in v.get('lines') or []]) for v in cards(s)],
+                            pictures='、'.join(dict(map='地图', clip='视频', image='照片', chart='来龙去脉图', card='文字卡').get(v.get('type'), '') for v in s.get('visuals') or [])) for s in shots_in(f, k)])
+
+
+def relined(f, k, lang, new):
+    """The script with this language put in."""
+    f, rows = copy.deepcopy(f), {s['id']: s for s in new['shots']}
+    for i, s in [(x, f[x]) for x in ('open', 'links', 'close')] if k == 'all' else [(s['id'], s) for kind in ('full', 'short') for s in f[kind]]:
+        s['head'][lang] = rows[i]['head']
+        if s.get(lang):
+            s[lang] = list(rows[i]['say'])
+        for v, c in zip([v for v in s.get('visuals') or [] if v.get('type') == 'card'], rows[i]['cards']):
+            v['title'][lang] = c['title']
+            for x, t in zip(v['lines'], c['lines']):
+                x[lang] = t
+    return f
+
+
+def language(day, cfg, k, lang, e=None, notes=()):
+    name, guide = EDITORS[lang]
+    path, much = f'langs/{k}-{lang}.json', ''
+    if e:
+        n, at = place(day, e)
+        a, b, c, d = share(n, at)['full']
+        a2, b2, c2, d2 = share(n, at)['short']
+        first = [number(cfg, at, kind)[lang] for kind in ('full', 'short')]
+        much = (f'- 长度：full（id 含 f）合计 {c}–{d} 个字，short（id 含 s）合计 {c2}–{d2} 个字。' if lang == 'zh' else f'- 长度：full（id 含 f）合计 {a}–{b} 个单词，short（id 含 s）合计 {a2}–{b2} 个单词。') + f'\n- full 的第一句必须以“{first[0]}”开始，short 的第一句必须以“{first[1]}”开始，这是 Phil 的固定要求，一个字都不改。后面接得上、说得顺就行。\n'
+        much += '- “I reckon” 整件新闻最多用一次。\n' if lang == 'en' and at % 3 == 0 else '- 不用 “I reckon”，别的新闻会用。\n' if lang == 'en' else ''
+    return f'''# 本步骤：{name}语言校正 —— {path}
+{path} 里只有这一段稿子的{name}：say 是口播（字幕同文），head 是屏幕标题，cards 是文字卡上的字，pictures 是画面种类。编导已经定好讲哪些事实、配什么画面。你负责让它听起来像一个{"中国人在用普通话" if lang == "zh" else "澳大利亚人在用平时的英语"}讲给大家听。
+
+做法：
+1. 先从头读一遍，弄懂这件事。不清楚的地方看 {"analysis/" + k + ".json" if e else "events.json"}。
+2. 把原来的句子放到一边，一个镜头一个镜头地用{name}重新讲。不要看另一种语言的稿子，也不要在原句上换几个词了事。原来就很自然的句子可以留下。
+3. 写完从头到尾在心里念两遍。第一遍听顺不顺，第二遍听哪里还像翻译、像书面语、像新闻播报，改掉。
+直接改 {path}，格式不变。
+
+''' + SPOKEN + '\n\n' + guide + f'''
+
+# 不能动的
+- 镜头、每个镜头 say 的句数、cards 的张数和行数都不变，因为画面是按句子对的。一“句”里可以有两三个短小的句子；意思可以在同一个镜头的几句之间挪动。来龙去脉图那个镜头，仍按原来的先后讲。
+- 事实、数字、日期、人名、谁说的，都不能变，不加新内容，不加新数字。“很可能”不能改成肯定，“据某某说”不能变成事实；一方的说法要听得出是谁说的。
+- 每句中文不超过 40 个字，英文不超过 24 个单词。head 中文不超过 18 字、英文不超过 48 字符；文字卡每行中文不超过 26 字、英文不超过 60 字符。
+''' + much + JUDGED + told(notes)
 
 
 def figures(x):
@@ -699,24 +775,21 @@ def _texts(x, lang):
     return [t for s in x for t in [*(s.get(lang) or []), (s.get('head') or {}).get(lang) or '', *((l.get(lang) or '') for v in s.get('visuals') or [] if v.get('type') == 'card' for l in [v.get('title') or {}, *(v.get('lines') or [])])]]
 
 
-def polish_problems(day, cfg, k, name, before, check):
-    """The language may change, the film may not."""
-    new, out = get(day, name), []
-    if not isinstance(new, dict):
-        return [f'{name} 的格式无法读取']
-    def bones(d):
-        shots = [s for kind in ('full', 'short') for s in d.get(kind) or []] if k != 'all' else [d[x] for x in ('open', 'links', 'close')]
-        return shots, [(s.get('id'), s.get('event'), s.get('part'), len(s.get('en') or []), len(s.get('zh') or []), [{a: b for a, b in v.items() if a not in ('title', 'lines')} for v in s.get('visuals') or []]) for s in shots]
-    (a, was), (b, now_) = bones(before), bones(new)
-    if was != now_:
-        out.append('镜头、句数或画面被改动了，只能改文字')
-    elif k == 'all' and before.get('posts') != new.get('posts'):
-        out.append('posts 不能改')
-    else:
-        for lang in ('en', 'zh'):
-            if more := sorted(set(figures(b)[lang]) - set(figures(a)[lang])):
-                out.append(f'{lang} 多出了原来没有的数字：{"、".join(more)}')
-    return out + check()
+def language_problems(day, k, lang, draft, check):
+    """The words may change, the film may not. check: what the whole script has to keep to, with this language put in."""
+    new, was = get(day, f'langs/{k}-{lang}.json'), lines(draft, k, lang)
+    bones = lambda d: [(s['id'], len(s['say']), [len(c['lines']) for c in s['cards']]) for s in d['shots']]
+    try:
+        if bones(new) != bones(was):
+            return ['镜头、句数或文字卡的行数被改动了，只能改文字']
+        words = [t for s in new['shots'] for t in [s['head'], *s['say'], *(x for c in s['cards'] for x in [c['title'], *c['lines']])]]
+        if not all(isinstance(t, str) for t in words):
+            return ['每一句都要是文字']
+        f = relined(draft, k, lang, new)
+    except (TypeError, KeyError, AttributeError):
+        return [f'langs/{k}-{lang}.json 的格式变了，保持原来的 shots、id、head、say 和 cards']
+    more = sorted(set(figures(shots_in(f, k))[lang]) - set(figures(shots_in(draft, k))[lang]))
+    return ([f'多出了原来没有的数字：{"、".join(more)}'] if more else []) + check(f)
 
 
 def respell(day, unsure):
@@ -788,34 +861,32 @@ def frame(day, cfg, notes):
     n = len(get(day, 'events.json')['events'])
     return f'''# 本步骤：写开头、联系、结尾和发布文字
 各件大事的稿子由编导同时在写，你不用等。依据 events.json、analysis/（已核查）和 metrics.json 的 network，写 frame.json：
-- open：频道介绍、日期和“今天分享 {n} 件新闻”由程序按固定的话写在最前面，你不用写。你只写紧接着的一句：看完这 {n} 件事，你心里留下的那个问题或那句感想，把听众带进今天的内容。en 和 zh 各 1 句，英文 12–28 个单词，中文 20–45 个字。不重复日期和件数，不用写 visuals（画面是今天的新闻目录）
+- open：频道介绍、日期和“今天分享 {n} 件新闻”由程序按固定的话写在最前面，说完就直接开始第一件新闻，中间不加任何话。你只写 head：今天这一期的标题
 - links：这几件事怎样连在一起，谁夹在中间，依据 metrics.json 的 network，说出观众自己不容易看到的那层关系。不念影响力的数字。英文 35–70 个单词，中文 65–140 个字。画面必须有 {{"type":"chart","chart":"clusters"}}：连在一起的事放在同一块，一块一块出现，台词按 network.groups 的顺序讲
 - close：接下来最该盯住什么，说明这些看法是我们自己的判断，事情也可能不这么走。最后一句谢谢听众，并说明天再见。英文 30–65 个单词，中文 50–120 个字。画面用 card
 - 每个镜头 en 和 zh 是句数相同的数组，1–4 句，英文每句不超过 24 个单词，中文每句不超过 40 个字。card：{{"type":"card","title":{{"en":"","zh":""}},"lines":[{{"en":"不超过 60 字符","zh":"不超过 26 字"}}]}}，最多 4 行
 ''' + JUDGED + f'''
 - posts：full 和 short 各有 en、zh 的标题和简介
 ''' + POSTS.format(channel=cfg["publishing"]["youtube_channel"]) + f'''格式：
-{{"open":{{"head":{{"en":"不超过 48 字符","zh":"不超过 18 字"}},"en":["…"],"zh":["…"]}},"links":{{…}},"close":{{…}},
+{{"open":{{"head":{{"en":"不超过 48 字符","zh":"不超过 18 字"}}}},"links":{{…}},"close":{{…}},
 "posts":{{"full":{{"en":{{"title":"","text":"","tags":[]}},"zh":{{…}}}},"short":{{"en":{{"title":"","text":"","tags":[]}},"zh":{{…}}}}}}}}
 
-''' + SPOKEN + told(notes)
+''' + LANGUAGE + told(notes)
 
 
-def frame_problems(day, cfg):
-    f, out, ev = get(day, 'frame.json'), [], [e['id'] for e in get(day, 'events.json')['events']]
+def frame_problems(day, cfg, f=None):
+    f, out, ev = f or get(day, 'frame.json'), [], [e['id'] for e in get(day, 'events.json')['events']]
     if not isinstance(f, dict) or not all(isinstance(f.get(k), dict) for k in ('open', 'links', 'close')):
         return ['frame.json 要有 open、links、close 和 posts']
-    for k, (words, chars) in dict(open=(32, 52), links=(80, 155), close=(75, 135)).items():
+    if not both(f['open'].get('head')) or f['open'].get('zh') or f['open'].get('en'):
+        out.append('open 只写 head（en 和 zh）；频道介绍、日期和件数由程序写，后面不加话')
+    for k, (words, chars) in dict(links=(80, 155), close=(75, 135)).items():
         s = f[k]
         out += shot_problems(s, k)
         a, b = lengths([s])
         if a > words or b > chars:
             out.append(f'{k} 太长：英文 {a} 个单词，中文 {b} 字')
         v = s.get('visuals') or []
-        if k == 'open':
-            if len(s.get('zh') or []) != 1:
-                out.append('open 只写一句，频道介绍、日期和件数由程序写')
-            continue
         if not 1 <= len(v) <= 3 or not all(card_ok(x) or x.get('type') == 'map' and x.get('event') in ev or x.get('type') == 'chart' and x.get('chart') == 'clusters' for x in v):
             out.append(f'{k}：画面只能用 map、clusters 图或 card，1–3 个')
     if not any(x.get('chart') == 'clusters' for x in f['links'].get('visuals') or []):
@@ -842,6 +913,7 @@ def posts(day, cfg, notes=()):
 视频的稿子已经全部定稿（film.json），frame.json 里的 posts 是稿子写完以前拟的。对照定稿改好四份发布文字，写到 posts.json：
 {"full":{"en":{"title":"","text":"","tags":[]},"zh":{…}},"short":{"en":{…},"zh":{…}}}
 - 标题和简介只写视频里真的讲了的内容，事实和定稿一致；没有问题的保持原样。
+- 中文标题和简介像中国人平时说的话，英文像澳大利亚人平时说的话，用最简单的词，互相不是翻译。英文用澳大利亚拼写。
 - 标题让人一看就知道是什么事，值得点开，但不夸大，不把看法写成事实。
 ''' + POSTS.format(channel=cfg['publishing']['youtube_channel']) + told(notes)
 
@@ -853,7 +925,7 @@ def assemble(day):
     n, cfg = len(parts), config()
     a, b = greeting(day, cfg, n, 'full'), greeting(day, cfg, n, 'short')
     list_ = [dict(type='agenda', title=dict(en=f'Today: {COUNT["en"][n - 1]} stories', zh=f'今天分享{COUNT["zh"][n - 1]}件新闻'), lines=[p['full'][0]['head'] for p in parts])]
-    first = dict(own('open'), visuals=list_, **{l: [*a[l], *f['open'][l]] for l in a})
+    first = dict(own('open'), visuals=list_, **a)
     brief = dict(first, id='hello', **b)
     put(day, 'film.json', dict(full=[first, *(s for p in parts for s in p['full']), own('links'), own('close')], short=[brief, *(s for p in parts for s in p['short'])], posts=f['posts']))
 
@@ -868,7 +940,7 @@ def screen(day, cfg):
 - 有没有黑屏、空白、明显变形、夹带宣传口号或别家台标大字的画面
 - 地图地点、网络图的节点和连线是否和台词一致，图上的字是否看得清
 - check.json 是程序量出的长度、响度和黑屏结果，发现异常就去看对应的画面
-- 听起来像不像一个人在毕业典礼上真诚地分享（开场的频道介绍、日期、件数和每件新闻的“第几件”是固定要求，不提意见）：把 full-zh.txt 和 full-en.txt 从头念一遍，不通顺的句子写成 minor，整段像念公文写成 major
+- 听起来像不像一个人在毕业典礼上真诚地分享（开场的频道介绍、日期、件数和每件新闻的“第几件”是固定要求，不提意见）：把 full-zh.txt 和 full-en.txt 从头念一遍，不通顺的句子写成 minor；中文有翻译腔、不像中国人平时说的话，或英文不像澳大利亚人平时说的话，也写出来并给出改法，整段像念公文写成 major
 截图是缩小的，文字小属于正常；只有确实出错才提。
 issues 的 event 写大事编号，片头、联系和片尾写 all；where 写视频名、秒数和镜头编号。
 ''' + PICTURES + '\n' + VERDICT.format(path='verdicts/screen.json')

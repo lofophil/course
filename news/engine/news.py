@@ -20,9 +20,9 @@ import agent_cli as cli
 import collect, analyse, tasks, network
 
 STEPS = [('collect', '检索', 'N8'), ('cluster', '聚类和趋势', 'N9'), ('select', '选大事', 'N1'), ('topics', '审核选题', 'Phil'),
-         ('analyse', '分析和评论', 'N2'), ('verify', '核查分析', 'N3'), ('network', '来龙去脉图', 'N9'), ('material', '找真实素材', 'N10'), ('pick', '挑选画面', 'N4'), ('script', '分段脚本', 'N5'), ('polish', '改成演讲分享的语气', 'N11'), ('proof', '核查脚本', 'N3'), ('frame', '开头、联系和结尾', 'N6'),
+         ('analyse', '分析和评论', 'N2'), ('verify', '核查分析', 'N3'), ('network', '来龙去脉图', 'N9'), ('material', '找真实素材', 'N10'), ('pick', '挑选画面', 'N4'), ('script', '分段脚本', 'N5'), ('chinese', '中文语言校正', 'N13'), ('english', '英文语言校正（澳洲英语）', 'N14'), ('proof', '核查脚本', 'N3'), ('frame', '开头、联系和结尾', 'N6'),
          ('voice', '配音', 'N11'), ('film', '剪辑合成', 'N12'), ('check', '检查视频', 'N7'), ('posts', '标题和简介定稿', 'N6'), ('screen', '审片', 'N7')]
-LINES = ('analyse', 'verify', 'network', 'material', 'pick', 'script', 'polish', 'proof', 'frame')  # side by side, event by event
+LINES = ('analyse', 'verify', 'network', 'material', 'pick', 'script', 'chinese', 'english', 'proof', 'frame')  # side by side, event by event
 ORDER, TITLE = [x[0] for x in STEPS], {x[0]: x[1] for x in STEPS}
 STALE = 90
 
@@ -129,7 +129,7 @@ class Runner:
                 x.update(status='running', doing=f'完成 {done}/{len(names)}')
 
     def keys(self, step):
-        return ['all'] if step == 'frame' else self.ids + (['all'] if step in ('polish', 'proof') else [])
+        return ['all'] if step == 'frame' else self.ids + (['all'] if step in ('chinese', 'english', 'proof') else [])
 
     def stop(self):
         return bool(load(self.day).get('pause'))
@@ -418,19 +418,29 @@ class Runner:
             return p
         self.piece('network', k, digest(self.read(f'analysis/{k}.json'), notes), work, lambda: (folder(self.day) / f'networks/{k}-zh.png').is_file() and not tasks.network_problems(self.day, self.cfg, e))
 
-    def polished(self, k, name, by, check):
-        """The draft of the writer, turned into spoken language by N11. The draft is kept; when nothing better comes, it is used as it is."""
-        notes = self.notes('polish', k)
+    def polished(self, k, name, by, check, e=None):
+        """The draft of the writer, told again in each language by its own editor, who sees nothing of the other one. The draft is kept; when nothing
+        better comes for a language, its words are used as they are."""
         draft = self.read(f'drafts/{"frame" if k == "all" else k}.json')
 
-        def work():
-            put(self.day, name, draft)
-            p = self.helped('polish', 'N11', tasks.polish(self.day, self.cfg, k, name, notes), lambda: tasks.polish_problems(self.day, self.cfg, k, name, draft, check), f'polish-{k}', name)
-            if not p:
-                put(self.day, name, draft)
-            return p
-        p = self.piece('polish', k, digest(draft, notes), work, lambda: not check())
-        return '+'.join(x for x in (str(by).split('+')[0], str(p or '').split('+')[0]) if x)
+        def one(step, rid, lang):
+            notes, path, was = self.notes(step, k), f'langs/{k}-{lang}.json', tasks.lines(draft, k, lang)
+
+            def work():
+                put(self.day, path, was)
+                p = self.helped(step, rid, tasks.language(self.day, self.cfg, k, lang, e, notes), lambda: tasks.language_problems(self.day, k, lang, draft, check), f'{step}-{k}', path)
+                if not p:
+                    put(self.day, path, was)
+                return p
+            return self.piece(step, k, digest(was, notes, tasks.style()), work, lambda: self.read(path) is not None and not tasks.language_problems(self.day, k, lang, draft, lambda f: []))
+        with ThreadPoolExecutor(2) as pool:
+            jobs = [pool.submit(one, *x) for x in (('chinese', 'N13', 'zh'), ('english', 'N14', 'en'))]
+        who = [j.result() for j in jobs]
+        new = draft
+        for lang in ('zh', 'en'):
+            new = tasks.relined(new, k, lang, self.read(f'langs/{k}-{lang}.json'))
+        put(self.day, name, new)
+        return '+'.join(dict.fromkeys(x for p in (by, *who) for x in str(p or '').split('+') if x))
 
     def drafted(self, k, name, p):
         put(self.day, f'drafts/{k}.json', self.read(name))
@@ -445,7 +455,7 @@ class Runner:
             self.networked(e)
             notes = self.notes('script', k)
             by = self.piece('script', k, digest(self.read(f'analysis/{k}.json'), self.read(f'networks/{k}.json'), self.read(f'picks/{k}.json'), notes, tasks.place(self.day, e), tasks.style()), lambda: self.drafted(k, name, self.make('script', 'N5', tasks.script(self.day, self.cfg, e, notes), lambda: tasks.script_problems(self.day, self.cfg, e), f'script-{k}', name)), lambda: self.read(f'drafts/{k}.json') is not None and not tasks.script_problems(self.day, self.cfg, e))
-            return self.polished(k, name, by, lambda: tasks.script_problems(self.day, self.cfg, e))
+            return self.polished(k, name, by, lambda f: tasks.script_problems(self.day, self.cfg, e, f), e)
         self.reviewed(write, lambda by: self.piece('proof', k, digest(self.read(name), self.read(f'networks/{k}.json')), lambda: self.judge('proof', 'script', k, f'script-{k}', tasks.proof(self.day, self.cfg, e), str(by).split('+'))))
         self.speakable.put(k)
 
@@ -456,7 +466,7 @@ class Runner:
         def write():
             notes = self.notes('frame')
             by = self.piece('frame', 'all', digest([self.read(f'analysis/{k}.json') for k in self.ids], notes, tasks.style()), lambda: self.drafted('frame', 'frame.json', self.make('frame', 'N6', tasks.frame(self.day, self.cfg, notes), lambda: tasks.frame_problems(self.day, self.cfg), 'frame', 'frame.json')), lambda: self.read('drafts/frame.json') is not None and not tasks.frame_problems(self.day, self.cfg))
-            return self.polished('all', 'frame.json', by, lambda: tasks.frame_problems(self.day, self.cfg))
+            return self.polished('all', 'frame.json', by, lambda f: tasks.frame_problems(self.day, self.cfg, f))
         self.reviewed(write, lambda by: self.piece('proof', 'all', digest(self.read('frame.json')), lambda: self.judge('proof', 'frame', 'all', 'script-frame', tasks.proof_frame(self.day, self.cfg), str(by).split('+'))))
 
     def worded(self, events):

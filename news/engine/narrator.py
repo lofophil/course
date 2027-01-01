@@ -119,7 +119,7 @@ def hear(files, lang, work):
 def sounds(text, lang):
     """How a text sounds, so that numbers written differently and words of the same sound are equal."""
     if lang == 'en':
-        return re.sub(r'[^a-z]', '', re.sub(r'percent|dollars', '', text.lower()))
+        return re.sub(r'[^a-z]', '', re.sub(r'per ?cent|dollars', '', text.lower()))
     if str(VOICES / 'lib') not in sys.path:
         sys.path.insert(0, str(VOICES / 'lib'))
     import cn2an

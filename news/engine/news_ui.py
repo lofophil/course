@@ -121,7 +121,7 @@ def manuscript(d, events, r):
     if frame.get('open') and (r['steps'].get('frame') or {}).get('status') == 'done':
         import tasks
         said = tasks.greeting(d, config(), len(events), 'full')  # the program puts it in front
-        out['all'] = dict(full=[show(dict(frame[k], part=k, **({l: [*said[l], *frame[k][l]] for l in said} if k == 'open' and len(frame[k]['zh']) == 1 else {}))) for k in ('open', 'links', 'close') if frame.get(k)], short=[])
+        out['all'] = dict(full=[show(dict(frame[k], part=k, **({l: [*said[l], *(frame[k].get(l) or [])] for l in said} if k == 'open' and len(frame[k].get('zh') or []) < 2 else {}))) for k in ('open', 'links', 'close') if frame.get(k)], short=[])
     elif film and 'frame' not in r['steps']:
         out['all'] = dict(full=[show(s) for s in film.get('full', []) if not s.get('event')], short=[])
     return out

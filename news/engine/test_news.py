@@ -697,11 +697,11 @@ class Making(unittest.TestCase):
 
     def test_a_day_of_version_1_0(self):
         with core.edit(DAY) as r:
-            for k in ('topics', 'pick', 'frame', 'screen', 'network', 'polish', 'posts'):
+            for k in ('topics', 'pick', 'frame', 'screen', 'network', 'chinese', 'english', 'posts'):
                 r['steps'].pop(k)
             r['status'] = 'WAITING'
         self.assertEqual(self.runner([])[0].run(), 'WAITING')
-        self.assertEqual(news_ui.answer(dict(cmd='day', day=DAY, req=1))['order'], [k for k in news.ORDER if k not in ('topics', 'pick', 'frame', 'screen', 'network', 'polish', 'posts')])
+        self.assertEqual(news_ui.answer(dict(cmd='day', day=DAY, req=1))['order'], [k for k in news.ORDER if k not in ('topics', 'pick', 'frame', 'screen', 'network', 'chinese', 'english', 'posts')])
         with core.edit(DAY) as r:
             news.reset(r, 'voice')
         s = core.load(DAY)['steps']
@@ -770,8 +770,15 @@ class Lines(unittest.TestCase):
             core.put(DAY, f'networks/{i}.json', dict(net_of(int(i[1:])), again=len(self.calls)))
         elif step == 'material':
             core.put(DAY, 'footage-2.json' if i else 'footage.json', {f'e{n}': ['Havana', 'Cuba', 'tanker', 'port', 'embassy', 'press briefing'] for n in range(1, 6)})
-        elif step == 'polish' and i == 'e5':
-            core.put(DAY, 'parts/e5.json', dict(full=[], short=[]))  # a role that fails: the draft is used
+        elif step in ('chinese', 'english'):
+            lang = dict(chinese='zh', english='en')[step]
+            new = core.get(DAY, f'langs/{i}-{lang}.json')
+            if (step, i) == ('chinese', 'e5'):
+                new = dict(shots=[])  # a role that fails: the words of the draft are used
+            else:
+                self.assertFalse({'zh', 'en'} & set(new['shots'][0]))  # one language only
+                new['shots'][-1]['say'][-1] = new['shots'][-1]['say'][-1].replace('字', '话').replace('word', 'yarn')
+            core.put(DAY, f'langs/{i}-{lang}.json', new)
         elif step == 'film':
             core.put(DAY, 'edit.json', dict(shots=[dict(id=s['id'], order=[2, 1], starts=[1, 2]) for _, s in tasks.edited(core.get(DAY, 'film.json'))]))
         elif step == 'posts':
@@ -779,7 +786,7 @@ class Lines(unittest.TestCase):
         elif step == 'frame':
             shot = lambda **v: dict(head=two('H', '标'), en=['One.'], zh=['一。'], visuals=[v])
             post = lambda: dict(title='Title', text='Text', tags=[])
-            core.put(DAY, 'frame.json', dict(open=dict(head=two('H', '标'), en=['One.'], zh=['一。']), links=shot(type='chart', chart='clusters'), close=shot(type='card', title=two('a', '一'), lines=[two('b', '二')]), posts={k: two(post(), post()) for k in ('full', 'short')}))
+            core.put(DAY, 'frame.json', dict(open=dict(head=two('H', '标')), links=shot(type='chart', chart='clusters'), close=shot(type='card', title=two('a', '一'), lines=[two('b', '二')]), posts={k: two(post(), post()) for k in ('full', 'short')}))
         return dict(usage={}, seconds=1)
 
     def go(self):
@@ -791,11 +798,13 @@ class Lines(unittest.TestCase):
         out, r = self.go()
         self.assertEqual((out, r['error']), ('WAITING', None))
         self.assertGreaterEqual(self.most, 5)
-        self.assertEqual(len(self.calls), 5 * 7 + 2 + 3 + 2 + 3)  # five lines (one polish asked three times), frame, pictures, film
+        self.assertEqual(len(self.calls), 5 * 8 + 2 + 4 + 2 + 3)  # five lines (one editor asked three times), frame, pictures, film
         self.assertTrue(all(x['status'] == 'done' for x in r['steps'].values()))
         t = news_ui.answer(dict(cmd='day', day=DAY, req=1))['texts']
         self.assertEqual((sorted(t), [s['part'] for s in t['e1']['full']]), (['all', 'e1', 'e2', 'e3', 'e4', 'e5'], ['news', 'causes', 'view', 'outlook']))
-        self.assertEqual(core.get(DAY, 'parts/e5.json'), core.get(DAY, 'drafts/e5.json'))
+        new, was = core.get(DAY, 'parts/e5.json')['short'][-1], core.get(DAY, 'drafts/e5.json')['short'][-1]
+        self.assertEqual((new['zh'], 'yarn' in new['en'][-1], 'yarn' in was['en'][-1]), (was['zh'], True, False))
+        self.assertIn('话', core.get(DAY, 'parts/e1.json')['short'][-1]['zh'][-1])
         import film as f
         film = core.get(DAY, 'film.json')
         self.assertEqual((film['posts']['full']['en']['title'], [v['type'] for v in f.edited(DAY, film)['full'][3]['visuals']]), ('Better title', [v['type'] for v in film['full'][3]['visuals']][::-1]))
@@ -804,8 +813,8 @@ class Lines(unittest.TestCase):
         with core.edit(DAY) as x:  # Phil wants another script for one event
             news.reset(x, 'script', '短一点', event='e2')
         out, r = self.go()
-        # the shots came out as before, so the cut stays
-        self.assertEqual((out, self.calls), ('WAITING', ['script-e2', 'polish-e2', 'script-e2', 'posts', 'screen']))
+        # the words and shots came out as before, so the work of the language editors and the cut stay
+        self.assertEqual((out, self.calls), ('WAITING', ['script-e2', 'script-e2', 'posts', 'screen']))
 
     def test_a_fault_stops_only_its_own_line(self):
         self.broken = {'analyse-e3'}
@@ -813,7 +822,7 @@ class Lines(unittest.TestCase):
         self.assertEqual((out, r['lines']['e1']['proof']['status'], r['lines']['e3']['analyse']['status']), ('BLOCKED', 'done', 'failed'))
         self.broken = set()
         out, r = self.go()
-        self.assertEqual((out, sorted(self.calls)), ('WAITING', ['analyse-e3', 'analysis-e3', 'film', 'frame', 'network-e3', 'polish-all', 'polish-e3', 'posts', 'screen', 'script-e3', 'script-e3', 'script-frame']))
+        self.assertEqual((out, sorted(self.calls)), ('WAITING', ['analyse-e3', 'analysis-e3', 'chinese-all', 'chinese-e3', 'english-all', 'english-e3', 'film', 'frame', 'network-e3', 'posts', 'screen', 'script-e3', 'script-e3', 'script-frame']))
 
     def test_the_screening_editor_sends_one_event_back(self):
         self.refuse = {'screen': 'e4', 'review-analysis-e1': 'e1'}
@@ -866,15 +875,54 @@ class Rest(unittest.TestCase):
 
     def test_the_language_may_change_but_not_the_film(self):
         f = script_of('e2', 1)
-        check = lambda g: (core.put(DAY, 'parts/e2.json', g), tasks.polish_problems(DAY, core.config(), 'e2', 'parts/e2.json', f, lambda: []))[1]
-        g = copy.deepcopy(f)
-        g['full'][0]['zh'][0] = '换个说法'
-        self.assertEqual(check(g), [])
-        g['full'][0]['zh'][0] = '死了 12 人'
-        self.assertIn('12', check(g)[0])
-        g = copy.deepcopy(f)
-        g['full'][0]['visuals'].pop()
-        self.assertIn('画面被改动', check(g)[0])
+        def check(change, lang='zh'):
+            new = tasks.lines(f, 'e2', lang)
+            change(new['shots'][0])
+            core.put(DAY, f'langs/e2-{lang}.json', new)
+            return tasks.language_problems(DAY, 'e2', lang, f, lambda g: [])
+        self.assertEqual(check(lambda s: s['say'].__setitem__(0, '换个说法')), [])
+        self.assertIn('12', check(lambda s: s['say'].__setitem__(0, '死了 12 人'))[0])
+        self.assertIn('句数', check(lambda s: s['say'].pop())[0])
+        self.assertEqual(check(lambda s: s.update(head='New head'), 'en'), [])
+        g = tasks.relined(f, 'e2', 'en', core.get(DAY, 'langs/e2-en.json'))
+        self.assertEqual((g['full'][0]['head'], g['full'][0]['zh'], f['full'][0]['head']['en']), (dict(f['full'][0]['head'], en='New head'), f['full'][0]['zh'], 'Head'))
+
+    def test_two_editors_and_plain_language(self):
+        """Phil: nothing translated, the simplest spoken words, Chinese as Chinese people say it, English as Australians say it."""
+        cfg = core.config()
+        roles = {r['id']: r['name'] for r in cfg['roles']}
+        self.assertEqual([(k, w) for k, _, w in news.STEPS if w in ('N13', 'N14')], [('chinese', 'N13'), ('english', 'N14')])
+        self.assertEqual((roles['N13'], roles['N14']), ('中文语言编辑', '澳洲英语编辑'))
+        zh, en = (tasks.language(DAY, cfg, 'e2', l, event(2)) for l in ('zh', 'en'))
+        self.assertTrue(tasks.MANDARIN in zh and tasks.AUSSIE not in zh and tasks.AUSSIE in en and tasks.MANDARIN not in en)
+        for text in (tasks.script(DAY, cfg, event(2), []), tasks.frame(DAY, cfg, [])):
+            self.assertTrue(tasks.MANDARIN in text and tasks.AUSSIE in text and '不翻译' in text)
+        said = lambda l, t: '；'.join(tasks.tone([('x', dict(head=two('H', '标'), en=[t] if l == 'en' else [], zh=[t] if l == 'zh' else []))], lambda s: False))
+        for t in ('He said the defense budget', 'up seven percent', 'It had gotten worse', 'Well, mate'):
+            self.assertIn('澳大利亚', said('en', t))
+        for t in ('the defence budget', 'the Labor Party', 'seven per cent', 'the Pentagon, or Department of Defense'):
+            self.assertEqual(said('en', t), '')
+        self.assertIn('书面语', said('zh', '美军对船厂进行了打击'))
+        f = script_of('e2', 1)
+        for s in f['full']:
+            s['zh'][2] = '我觉得' + s['zh'][2][3:]
+        core.put(DAY, 'picks/e2.json', dict(id='e2', picks=[dict(asset='e2a01', **{'from': 0, 'to': 0}, shows='x', use='both')])), core.put(DAY, 'assets/e2.json', [dict(id='e2a01', kind='image', seconds=0)])
+        self.assertIn('最多 1 次', '；'.join(tasks.script_problems(DAY, cfg, event(2), f)))
+
+    def test_nothing_between_the_date_and_the_first_story(self):
+        cfg, card = core.config(), dict(type='card', title=two('a', '一'), lines=[two('b', '二')])
+        shot = lambda v: dict(head=two('H', '标'), en=['One.'], zh=['一。'], visuals=[v])
+        post = lambda: {l: dict(title='Title', text='Text', tags=[]) for l in ('en', 'zh')}
+        f = dict(open=dict(head=two('H', '标')), links=shot(dict(type='chart', chart='clusters')), close=shot(card), posts=dict(full=post(), short=post()))
+        self.assertEqual(tasks.frame_problems(DAY, cfg, f), [])
+        self.assertIn('后面不加话', '；'.join(tasks.frame_problems(DAY, cfg, dict(f, open=dict(f['open'], en=['x'], zh=['有个问题我一直放不下'])))))
+        core.put(DAY, 'frame.json', f)
+        for n in range(1, 6):
+            core.put(DAY, f'parts/e{n}.json', script_of(f'e{n}', n - 1))
+        tasks.assemble(DAY)
+        film, g = core.get(DAY, 'film.json'), tasks.greeting(DAY, cfg, 5, 'full')
+        self.assertEqual([film['full'][0][l] for l in ('en', 'zh')], [g['en'], g['zh']])
+        self.assertTrue(film['full'][1]['zh'][0].startswith('今天分享的第一件新闻'))
 
     def test_pictures_follow_the_sentences(self):
         import film
@@ -983,14 +1031,14 @@ class Voice(unittest.TestCase):
         g = tasks.greeting('2027-01-02', cfg, 9, 'full')
         self.assertIn('PL&RS', g['zh'][0] + g['en'][0])
         self.assertIn('2027年1月2日，星期六', g['zh'][1])
-        self.assertIn('Saturday, January 2nd, 2027', g['en'][1])
+        self.assertIn('Saturday, the 2nd of January, 2027', g['en'][1])
         self.assertTrue('九件新闻' in g['zh'][2] and 'nine stories' in g['en'][2])
         for kind in ('full', 'short'):
             for n in range(cfg['events'][0], cfg['events'][1] + 1):
                 x = tasks.greeting('2027-01-11-t1', cfg, n, kind)
                 self.assertTrue(all(len(x['zh']) == len(x['en']) < 4 for _ in x))
                 self.assertIn('1月11日', ''.join(x['zh']))
-                self.assertIn('January 11th', ' '.join(x['en']))
+                self.assertIn('the 11th of January', ' '.join(x['en']))
             self.assertIn('第十件新闻', tasks.number(cfg, 9, kind)['zh'])
 
     def test_a_story_without_its_number_is_refused(self):
@@ -1020,7 +1068,7 @@ class Voice(unittest.TestCase):
 
     def test_new_rules_for_the_language_mean_new_scripts(self):
         was = tasks.style()
-        with mock.patch.object(tasks, 'SPOKEN', tasks.SPOKEN + '.'):
+        with mock.patch.object(tasks, 'LANGUAGE', tasks.LANGUAGE + '.'):
             self.assertNotEqual(was, tasks.style())
 
     def test_the_opening_shows_every_story(self):
