@@ -326,7 +326,11 @@ def picture(size, kind, net, lang, upto=None):
         if not (seen(a) and seen(b)):
             continue
         others = [full[i] for i in full if i not in (a['id'], b['id'])] + ([] if columns else [((q[0] + q[2]) / 2 - 90, q[1], (q[0] + q[2]) / 2 + 90, q[1] + 42) for q, _, _ in areas])
-        q = min((curve(mid[a['id']], mid[b['id']], columns, others, off) + (abs(off),) for off in ((0, 60, -60, 120, -120, 190, -190, 260, -260, 340, -340) if columns else (0, -60, -120, -30, -90, 40, -180))), key=lambda c: c[1] * 6 + c[2] / 110)[0]
+        high, low = y0 + 48 + 54, y1 + 20  # below the dates, above the subtitles
+        ways_ = (curve(mid[a['id']], mid[b['id']], columns, others, off) + (abs(off),) for off in ((0, 60, -60, 120, -120, 190, -190, 260, -260, 340, -340) if columns else (0, -60, -120, -30, -90, 40, -180)))
+        q = min(ways_, key=lambda c: c[1] * 6 + c[2] / 110 + (((c[0][:, 1] < high) | (c[0][:, 1] > low)).any() * 14 if columns else 0))[0]
+        if columns:
+            q[:, 1] = q[:, 1].clip(high, low)
         inside = lambda p, i: math.hypot(p[0] - mid[i][0], p[1] - mid[i][1]) < r[i] + 5 or (p[1] > mid[i][1] + r[i] and full[i][0] < p[0] < full[i][2] and p[1] < full[i][3])
         s = next((k for k in range(len(q)) if not inside(q[k], a['id'])), 0)
         e = next((k for k in range(len(q) - 1, 0, -1) if not inside(q[k], b['id'])), len(q) - 1)

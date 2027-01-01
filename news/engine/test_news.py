@@ -980,6 +980,20 @@ class Voice(unittest.TestCase):
         class F:
             getlength = staticmethod(len)
         self.assertEqual(draw.wrap('上涨3.7%。', F, 6), ['上涨', '3.7%。'])
+        for text, whole in (('习近平口气放软，赖清德反驳特朗普', '特朗普'), ('他说导弹很快就能打到美国本土去', '美国'), ('苏丹说无人机来自埃塞俄比亚境内', '埃塞俄比亚'), ('哈马斯必须在4月15日前交出武器', '哈马斯')):
+            for wide in range(6, 16):  # a line ends between words, wherever the edge is
+                rows = draw.wrap(text, F, wide)
+                self.assertEqual(''.join(rows), text)
+                self.assertTrue(any(whole in r for r in rows), rows)
+                self.assertLessEqual(max(map(len, rows)), wide + 1)
+        self.assertEqual(draw.plain('UN’s “first”'), 'UN\'s "first"')
+        self.assertEqual(draw.plain('他说“可以”'), '他说“可以”')
+        for wide in range(4, 14):  # an opening mark goes with its word, a date stays in one piece
+            self.assertFalse([r for r in draw.wrap('他说“放手行动”，但不一定入侵', F, wide) if r.endswith('“')])
+            self.assertTrue(wide < 6 or any('4月15日' in r for r in draw.wrap('以方宣布4月15日期限', F, wide)))
+        f = draw.font(27, True)
+        for text in ('Council recommends Waldheim', 'All seven candidates still in', 'Interim chief likely still in on 1 March'):
+            self.assertEqual(' '.join(draw.even(text, f, 235)), text)
         f = draw.font(44, True)
         for text in ('特朗普在信中称空袭“有限、克制、有计划”，但没有说明美军的戒备会持续多久。', 'The Foreign Minister said its forces are “loaded and locked” to confront any new aggression now.'):
             rows, plain = draw.even(text, f, 1400), draw.wrap(text, f, 1400)

@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from core import *
 
 BG, SEA, LAND, EDGE, HOT, BLUE, INK, DIM, AMBER, GREEN = '#0b1626', '#0e2036', '#23405f', '#0b1626', '#ff5a4f', '#38b6ff', '#ffffff', '#9fb3c8', '#ffb84d', '#4cd29a'
-W = dict(file=('File footage', '资料画面'), photo=('File photo', '资料照片'), taken=('Filmed', '拍摄于'))
+W = dict(file=('File footage', '资料画面'), photo=('File photo', '资料照片'), taken=('Filmed', '拍摄于'), sent=('uploaded {}', '{} 上传'), unknown=('date unknown', '拍摄时间不详'))
 t = lambda k, lang: W[k][lang == 'zh']
 
 
@@ -15,17 +15,71 @@ def font(size, bold=False):
     return ImageFont.truetype('C:/Windows/Fonts/' + ('msyhbd.ttc' if bold else 'msyh.ttc'), size)
 
 
-def wrap(text, f, width):
-    """Lines that fit. Chinese may break anywhere except before punctuation, other text at spaces."""
-    if not re.search(r'[\u2e80-\u9fff]', text):  # the font draws curly quotes as wide as a Chinese character
-        text = text.translate({0x201c: '"', 0x201d: '"', 0x2018: "'", 0x2019: "'"})
-    parts, lines, line = re.findall(r'[\u2e80-\u9fff\uff00-\uffef][，。！？；：、”）》」]*|[^\s\u2e80-\u9fff\uff00-\uffef]+[，。！？；：、”）》」]*\s*|\s+', text), [], ''
+def plain(text):
+    """The font draws curly quotes as wide as a Chinese character: in other texts they become straight."""
+    return text if re.search(r'[\u2e80-\u9fff]', text) else text.translate({0x201c: '"', 0x201d: '"', 0x2018: "'", 0x2019: "'"})
+
+
+NAMES = ('特朗普', '哈马斯', '泽连斯基', '霍尔木兹', '霍尔木兹海峡', '内塔尼亚胡', '快速支援部队', '加沙', '红海', '胡塞', '真主党', '换俘', '军售', '无人机', '精炼铜', '人工智能')
+
+
+@functools.lru_cache(None)
+def lexicon():
+    """{word: weight} from the word list of jieba, which the film environment brings along. Without it a line may break anywhere, as before."""
+    p = MEDIA_ENV / 'Lib/site-packages/jieba/dict.txt'
+    if not p.is_file():
+        return {}
+    known = {w: int(n) for w, n in (r.split(' ')[:2] for r in p.read_text(encoding='utf-8').splitlines() if r) if 1 < len(w) < 8}
+    total = sum(known.values())
+    names = [c['zh'] for c in sources()['countries'].values()] + list(NAMES)
+    return {**{w: math.log(n + 1) - math.log(total) for w, n in known.items()}, **{w: -7 for w in names if 1 < len(w) < 8}}
+
+
+@functools.lru_cache(4096)
+def words(text):
+    """A run of Chinese characters in words."""
+    known = lexicon()
+    if not known:
+        return list(text)
+    best = [(0, 0)] + [None] * len(text)
+    for n in range(1, len(text) + 1):
+        best[n] = max((best[k][0] + known.get(text[k:n], -13 if n - k == 1 else -99), k) for k in range(max(n - 7, 0), n))
+    out, n = [], len(text)
+    while n:
+        k = best[n][1]
+        out.insert(0, text[k:n])
+        n = k
+    return out
+
+
+DATED = re.compile(r'\d[\d.,]*(?:年\d+月\d+[日号]|年\d+月|月\d+[日号]|[年月日号万亿吨个名天岁])')
+
+
+def wrap(text, f, width, cut=True):
+    """Lines that fit. Chinese breaks between words and never before punctuation, other text at spaces."""
+    text, lines, line, parts = plain(text), [], '', []
+    for run in re.findall(DATED.pattern + r'|(?:(?!' + DATED.pattern + r')[^\u2e80-\u9fff])+|[\u2e80-\u9fff]+', text):
+        if DATED.fullmatch(run):  # a number stays with its unit, a date in one piece
+            parts.append(run)
+            continue
+        if re.match(r'[\u3040-\u9fff]', run):
+            parts += words(run)
+            continue
+        m = re.match(r'[，。！？；：、”’）》」%％]+', run)
+        if m and parts:
+            parts[-1] += m[0]
+            run = run[m.end():]
+        parts += re.findall(r'[\u2e80-\u303f\uff00-\uffef][，。！？；：、”）》」]*|[^\s\u2e80-\u303f\uff00-\uffef]+[，。！？；：、”）》」]*\s*|\s+', run)
+    for k in range(len(parts) - 1, 0, -1):  # an opening mark belongs to what follows
+        if re.fullmatch(r'[“‘（《「]+', parts[k - 1]):
+            parts[k - 1:k + 1] = [parts[k - 1] + parts[k]]
     for p in parts:
-        if line and f.getlength((line + p).rstrip()) > width:
-            lines.append(line.rstrip())
-            line = p.lstrip()
-        else:
-            line += p
+        for p in ([p] if not cut or f.getlength(p.rstrip()) <= width else list(p)):  # a word longer than the line
+            if line and f.getlength((line + p).rstrip()) > width:
+                lines.append(line.rstrip())
+                line = p.lstrip()
+            else:
+                line += p
     return lines + ([line.rstrip()] if line.strip() else [])
 
 
@@ -35,7 +89,8 @@ def even(text, f, width):
     low, high = width // max(len(rows), 1), width
     while len(rows) > 1 and high - low > 8:
         mid = (low + high) // 2
-        low, high = (low, mid) if len(wrap(text, f, mid)) == len(rows) and max(map(f.getlength, wrap(text, f, mid))) <= mid else (mid, high)
+        tried = wrap(text, f, mid, False)  # a word is never cut to make the lines equal
+        low, high = (low, mid) if len(tried) == len(rows) and max(map(f.getlength, tried)) <= mid else (mid, high)
     return wrap(text, f, high)
 
 
@@ -165,6 +220,8 @@ def fit(d, xy, text, width, size, fill=INK, bold=False, lines=2, gap=1.35, low=2
         if len(rows) <= lines or size <= low:
             break
         size -= 2
+    if len(rows) > 1 and f.getlength(rows[-1]) < width * .2:  # no single word on the last line
+        rows = even(text, f, width)
     for r in rows[:lines + 1]:
         d.text(xy, r, font=f, fill=fill)
         xy = (xy[0], xy[1] + int(size * gap))
@@ -227,7 +284,7 @@ def title(size, head, tag, date, label=None):
             d.rounded_rectangle([x, 38, x + wide, 86], 8, fill=HOT)
             d.text((x + 16, 40), tag, font=f, fill=INK)
             x += wide + 24
-        d.text((x, 30), head, font=font(46, True), fill=INK)
+        d.text((x, 30), plain(head), font=font(46, True), fill=INK)
         d.text((size[0] - 60, 34), f'AI News · {date}', font=font(28), fill=DIM, anchor='ra')
         if label:
             d.text((size[0] - 60, 74), label, font=font(24), fill=DIM, anchor='ra')

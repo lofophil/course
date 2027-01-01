@@ -288,7 +288,7 @@ def old_of(x, assets, lang):
         return None
     if a['fresh']:  # of these weeks, but not always of today: the day is shown
         return f'{draw.t("taken", lang)} {a["taken"]}'
-    return draw.t('file' if a['kind'] == 'video' else 'photo', lang) + (f' · {a["taken"][:7]}' if a.get('taken') else '')
+    return draw.t('file' if a['kind'] == 'video' else 'photo', lang) + ' · ' + (a['taken'][:7] if a.get('taken') else draw.t('sent', lang).format(a['uploaded'][:7]) if a.get('uploaded') else draw.t('unknown', lang))
 
 
 def spans(s, row):
