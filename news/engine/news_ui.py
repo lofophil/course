@@ -434,7 +434,7 @@ CALLS = dict(state=state, day=day, start=start, tryOut=try_out, pause=pause, red
 def answer(q):
     try:
         need(q.get('cmd') in CALLS, '未知操作')
-        return dict(CALLS[q['cmd']](q) or {}, req=q.get('req'))
+        return dict(CALLS[q['cmd']](q) or {}, req=q.get('req'), ok=True)   # ok: an "error" in it is the reason why a day stopped, not a failed call
     except Exception as e:
         return dict(req=q.get('req'), error=(str(e) if isinstance(e, ValueError) and str(e) else f'{type(e).__name__}: {e}')[:600])
 

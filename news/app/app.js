@@ -35,7 +35,7 @@ if (host) host.addEventListener('message', e => {
   const p = pending.get(r.req) || (r.error && [...pending.values()].pop());
   if (!p) return;
   pending.delete(r.req);
-  if (r.error) { toast(r.error, true); p.reject(new Error(r.error)); } else p.resolve(r);
+  if (r.error && !r.ok) { toast(r.error, true); p.reject(new Error(r.error)); } else p.resolve(r);
 });
 function toast(text, err) {
   const t = $('#toast'); t.textContent = text; t.className = 'show' + (err ? ' err' : '');

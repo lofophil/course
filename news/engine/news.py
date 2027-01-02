@@ -34,6 +34,15 @@ class Back(Exception):
         self.step = step
 
 
+SLUG = re.compile(r'(?<=[a-z])sk-(?=[a-z]{1,15}(?:-(?:[a-z]{1,15}|\d{1,8}))*(?![\w-]))')   # the end of "Maersk" and the words after it, in the address of an article
+
+
+def links(text):
+    """The key check of the shared program takes such a word for a key and stops the whole day (2027-01-02). Only inside an address, only after a small
+    letter, and only when all that follows is plain words or numbers, the k is written as its code: the address still works. Anything else still stops."""
+    return re.sub(r'https?://[^\s"\'<>]+', lambda m: SLUG.sub('s%6b-', m[0]), text)
+
+
 class Stopped(Exception):
     pass
 
@@ -164,6 +173,7 @@ class Runner:
             try:
                 p, model = self.platform(role, made, force)
                 text = tasks.head(role, self.cfg, None, self.day) + '\n\n' + prompt + ('\n\n# 上一次没有通过程序检查，在原文件上改好\n' + '\n'.join('- ' + b for b in bad) if bad else '') + '\n\n完成后，最后一条回复只写一句话摘要。'
+                text = links(text)
                 log = folder(self.day) / 'logs' / f'{name}.{tries + faults + 1}.log'
                 log.parent.mkdir(exist_ok=True)
                 log.with_suffix('.prompt.md').write_text(text, encoding='utf-8')

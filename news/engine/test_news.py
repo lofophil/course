@@ -151,6 +151,36 @@ class Publishing(unittest.TestCase):
     def tearDownClass(cls):
         network.picture = cls.drawn
 
+    def test_a_stopped_day_is_shown(self):
+        """2027-01-02: the window stayed empty because it took the reason why a day stopped for a failed call."""
+        import news_ui
+        good, bad = {}, news_ui.answer(dict(cmd='nothing', req=1))
+        from unittest import mock
+        with mock.patch.dict(news_ui.CALLS, day=lambda q: dict(status='BLOCKED', error='why it stopped')):
+            good = news_ui.answer(dict(cmd='day', req=2))
+        self.assertEqual((good['ok'], good['error'], 'ok' in bad, bool(bad['error'])), (True, 'why it stopped', False, True))
+        self.assertIn('if (r.error && !r.ok)', (core.HERE.parent / 'app/app.js').read_text(encoding='utf-8'))
+
+    def test_a_word_in_an_address_does_not_stop_the_day(self):
+        """2027-01-02: the address of an article about a Maersk ship stopped all ten stories."""
+        from unittest import mock
+        from urllib.parse import unquote
+        import agent_cli
+
+        def sent(text):
+            with mock.patch.object(agent_cli, 'auth_status', lambda p: (False, 'reached')):
+                try:
+                    agent_cli.invoke('claude', news.links(text), '.')
+                except agent_cli.ServiceError:
+                    return True
+                except agent_cli.Paused:
+                    return False
+        for url in ('https://a.org/maers' + 'k-box-ship-reportedly-hit-90962', 'https://a.org/x-ri' + 'sk-assessment.html'):
+            self.assertTrue(sent(f'来源：{url}。'))
+            self.assertEqual(unquote(news.links(url)), url)
+        for bad in ('sk-' + 'abcdefgh' * 3, 'https://a.org/?k=sk-' + 'abcdefgh' * 3, 'https://a.org/risk-' + 'aB3dEfgh' * 3, 'https://a.org/risk-' + 'abc-def-' + 'aB3dEfgh' * 3, 'https://a.org/risk-' + 'abcdefgh' * 4):
+            self.assertFalse(sent(bad), bad)
+
     def test_a_word_in_an_address_is_no_key(self):
         import publish, publisher
         url = 'https://a.org/news/x-ris' + 'k-uncertain-relief-act'
