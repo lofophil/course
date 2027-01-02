@@ -1,0 +1,2609 @@
+{
+ "full": [
+  {
+   "head": {
+    "en": "Trump says no action against Iran is imminent",
+    "zh": "特朗普说，美国没打算马上打伊朗"
+   },
+   "id": "open",
+   "event": null,
+   "part": "open",
+   "visuals": [
+    {
+     "type": "agenda",
+     "title": {
+      "en": "Today: ten stories",
+      "zh": "今天分享十件新闻"
+     },
+     "lines": [
+      {
+       "en": "Five ministers head to Tehran for talks",
+       "zh": "五国外长要去德黑兰会谈"
+      },
+      {
+       "en": "US spy chiefs on Cuba's drones",
+       "zh": "美国公布古巴无人机情报"
+      },
+      {
+       "en": "A shaky New Year truce in Ukraine",
+       "zh": "俄乌新年停火不太平"
+      },
+      {
+       "en": "Coalition says it cleared 26 Red Sea mines",
+       "zh": "联军说在红海清掉了26枚水雷"
+      },
+      {
+       "en": "Gaza officials say at least 20 died at New Year",
+       "zh": "元旦前后，加沙至少20人死亡"
+      },
+      {
+       "en": "Taiwan's leader says Trump's got it wrong",
+       "zh": "赖清德元旦回应特朗普"
+      },
+      {
+       "en": "US now pays about 5.2% to borrow for ten years",
+       "zh": "美国政府借十年，利息约5.2%"
+      },
+      {
+       "en": "US to tax Canadian cars at 35%",
+       "zh": "加拿大车进美国，要收35%的税"
+      },
+      {
+       "en": "EU bans Russian gas that comes by ship",
+       "zh": "欧盟不收俄罗斯船运来的天然气了"
+      },
+      {
+       "en": "Who can buy cigarettes in the UK?",
+       "zh": "英国买烟新规，2009年是分界线"
+      }
+     ]
+    }
+   ],
+   "en": [
+    "Hello, and welcome to PL&RS, where every day we share the stories that are changing our world.",
+    "Today is Saturday, the 2nd of January, 2027.",
+    "And today, I'd like to share ten stories with you."
+   ],
+   "zh": [
+    "大家好，欢迎来到 PL&RS 频道。每天，我们在这里和你分享正在改变世界的大事。",
+    "今天是2027年1月2日，星期六。",
+    "今天，我想和你分享十件新闻。"
+   ]
+  },
+  {
+   "id": "e1f1",
+   "event": "e1",
+   "part": "news",
+   "head": {
+    "en": "Five ministers head to Tehran for talks",
+    "zh": "五国外长要去德黑兰会谈"
+   },
+   "en": [
+    "Our first story today is Iran. Five foreign ministers from the region are heading to Tehran for talks.",
+    "Donald Trump says he's got nothing “imminent” planned against Iran, and wouldn't tell reporters if he did."
+   ],
+   "zh": [
+    "今天分享的第一件新闻，沙特、卡塔尔等五国外长要去伊朗首都会谈。",
+    "美国总统特朗普说，没打算马上打伊朗。真要打，他也不会提前说。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e1"
+    },
+    {
+     "type": "clip",
+     "asset": "e1a02",
+     "from": 63.0
+    }
+   ]
+  },
+  {
+   "id": "e1f2",
+   "event": "e1",
+   "part": "causes",
+   "head": {
+    "en": "Neither side wants to go first",
+    "zh": "两边都要对方先让一步"
+   },
+   "en": [
+    "The US is blocking Iran's ports. Ships keep getting hit in the Strait of Hormuz, the way out for Gulf oil.",
+    "Each side wants the other to go first."
+   ],
+   "zh": [
+    "美国军舰堵着伊朗的港口。中东运油走霍尔木兹海峡，那儿的船老挨打。",
+    "两边都说，你先让一步，我再让。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e1a08",
+     "from": 26.0
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "What each side wants first",
+      "zh": "两边都要对方先动"
+     },
+     "lines": [
+      {
+       "en": "Iran: end the blockade, and it'll open the strait",
+       "zh": "伊朗：美国先解除封锁，我们再开放海峡"
+      },
+      {
+       "en": "US: nuclear promises it can check, and it'll ease sanctions",
+       "zh": "美国：伊朗先给出能查的核保证，再松制裁"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e1f3",
+   "event": "e1",
+   "part": "view",
+   "head": {
+    "en": "View: these talks might just buy some time",
+    "zh": "观点：仗能往后拖，太平还早着呢"
+   },
+   "en": [
+    "I think these talks might put off more bombing, but they can't bring peace.",
+    "The visitors can't lift the blockade or open the strait."
+   ],
+   "zh": [
+    "我觉得，这次会谈能把仗往后拖，可真要太平，还早着呢。",
+    "堵港口的是美国，卡海峡的是伊朗，这五国哪头都做不了主。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e1a06",
+     "from": 35.0
+    }
+   ]
+  },
+  {
+   "id": "e1f4",
+   "event": "e1",
+   "part": "view",
+   "head": {
+    "en": "Trump waited twice, and it didn't last",
+    "zh": "去年劝住两回，都没管多久"
+   },
+   "en": [
+    "Last May, Gulf leaders asked Trump to wait. A month later, there was a deal.",
+    "It lasted three weeks. Tankers got hit, and the US bombed Iran for nearly two weeks.",
+    "In August, Trump waited again. Four weeks later, the US hit an Iranian island, then bombed for days.",
+    "It's harder now. In December, Iran said no to talks."
+   ],
+   "zh": [
+    "去年五月，海湾几国劝住了特朗普，一个月后美国和伊朗还签了协议。",
+    "结果才三个星期，油轮挨了打，美军那个月连着炸了快两个星期。",
+    "八月又劝住一回。四个星期后，美军打了伊朗一个岛，又大炸几天。",
+    "十二月，美国想谈，伊朗没答应。这回更难。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e1",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e1f5",
+   "event": "e1",
+   "part": "view",
+   "head": {
+    "en": "It worked in May. Why not now?",
+    "zh": "五月劝成了，这回为什么更难"
+   },
+   "en": [
+    "To be fair, waiting worked in May, and Iran needs a deal. It can hardly sell any oil.",
+    "But the June deal never settled who runs the strait. That's still not sorted."
+   ],
+   "zh": [
+    "有人会说，五月不是劝成了吗？伊朗的油几乎卖不动了，更该让步。",
+    "有道理。可海峡归谁管，六月的协议没说清，现在也没说清。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e1a02",
+     "from": 67.5
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Who runs the strait? June 2026",
+      "zh": "2026年6月，海峡归谁管？"
+     },
+     "lines": [
+      {
+       "en": "Iran: ships will have to pay a fee",
+       "zh": "伊朗：以后过海峡要收服务费"
+      },
+      {
+       "en": "US: ships go through free, for good",
+       "zh": "美国：过海峡永远免费"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e1f6",
+   "event": "e1",
+   "part": "outlook",
+   "head": {
+    "en": "Watch who goes first",
+    "zh": "接下来看谁先让步"
+   },
+   "en": [
+    "Ships keep getting hit, so after a quiet spell, more US strikes are likely. Probably days, not weeks, because Democrats are taking over Congress.",
+    "Watch whether the US eases the blockade, or Iran lets ships through."
+   ],
+   "zh": [
+    "多半先安静一阵。船还在挨打，美军很可能再炸。国会要归民主党了，多半只炸几天。",
+    "接下来就看谁先让步，是美国不堵港口，还是伊朗放船过去。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e1a08",
+     "from": 30.0
+    }
+   ]
+  },
+  {
+   "id": "e2f1",
+   "event": "e2",
+   "part": "news",
+   "head": {
+    "en": "US spy chiefs on Cuba's drones",
+    "zh": "美国公布古巴无人机情报"
+   },
+   "en": [
+    "Our second story today is Cuba. US spy chiefs have written to Congress, saying it's moving fast on drones.",
+    "Trump's also told prosecutors to use a 1954 anti-communist law on people tied to Cuba's government, if it applies."
+   ],
+   "zh": [
+    "今天分享的第二件新闻，美国情报部门写信告诉国会，古巴造无人机造得很快。",
+    "同一天，特朗普下令，只要合法，就用1954年的反共法追究跟古巴政府有牵连的人。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e2"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Two moves on 31 December",
+      "zh": "12月31日这天的两件事"
+     },
+     "lines": [
+      {
+       "en": "Letter: Cuba gets help from China, and possibly Russia",
+       "zh": "情报信：零件和培训主要靠中国，也可能靠俄罗斯"
+      },
+      {
+       "en": "NBC: Trump says China and Russia weren't involved",
+       "zh": "美国全国广播公司：特朗普否认中俄参与"
+      },
+      {
+       "en": "Memo: use the 1954 law where it applies. No one's named",
+       "zh": "特朗普下令：合法就优先用1954年的法律，没点名"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e2f2",
+   "event": "e2",
+   "part": "causes",
+   "head": {
+    "en": "Three days after the bombing",
+    "zh": "这封信，是空袭三天后写的"
+   },
+   "en": [
+    "Three days earlier, US jets bombed a site in Havana.",
+    "Trump called the drones there a direct threat. Cuba says they were just for defence."
+   ],
+   "zh": [
+    "写信前三天，美军炸了哈瓦那一个厂区。",
+    "特朗普说，那里的无人机直接威胁美国。古巴说，只是用来防守的。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e2a01",
+     "from": 34.3
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "What was at the site?",
+      "zh": "厂区里到底有什么"
+     },
+     "lines": [
+      {
+       "en": "Trump: drones that directly threatened the US",
+       "zh": "特朗普：无人机直接威胁美国"
+      },
+      {
+       "en": "Cuba at first: cutlery, appliances, metal doors",
+       "zh": "古巴一开始：做餐具、家电和铁门"
+      },
+      {
+       "en": "Cuba on 1 January: small drones, \"purely defensive\"",
+       "zh": "古巴1月1日：小型无人机，“纯粹是防御用的”"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e2f3",
+   "event": "e2",
+   "part": "view",
+   "head": {
+    "en": "Opinion: the letter doesn't settle it",
+    "zh": "评论：非炸不可？信里看不出来"
+   },
+   "en": [
+    "So did it have to be bombed right then?",
+    "I don't think the letter shows that. NBC and CBS say it doesn't point to an attack coming soon."
+   ],
+   "zh": [
+    "那是不是非炸不可呢？",
+    "我觉得，光看信看不出来。美国媒体说，信里没讲古巴马上要动手。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e2a01",
+     "from": 38.0
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "What the letter doesn't show",
+      "zh": "威胁到底有多大"
+     },
+     "lines": [
+      {
+       "en": "NBC, CBS: it doesn't point to an attack coming soon",
+       "zh": "两家美国媒体：信里没说古巴马上要动手"
+      },
+      {
+       "en": "Spy chiefs: what we can judge \"is limited\"",
+       "zh": "情报负责人：对这个项目的了解“有限”"
+      },
+      {
+       "en": "US officials: CIA says Cuban-made ones can't reach the US",
+       "zh": "美国官员：中情局判断古巴自己造的飞不到美国"
+      },
+      {
+       "en": "White House: they might be able to hit US soil",
+       "zh": "白宫：有可能打到美国本土"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e2f4",
+   "event": "e2",
+   "part": "view",
+   "head": {
+    "en": "Opinion: we've seen parts of this before",
+    "zh": "评论：以前有过类似的事"
+   },
+   "en": [
+    "Back in 1973, a judge ruled against that same law.",
+    "In 1998, the US bombed a medicine factory in Sudan. The evidence turned out weaker than they'd said.",
+    "In 2020, Congress tried to limit Trump on Iran. He vetoed it, and that was that.",
+    "This time Cuba admits making drones, but the letter still came after the bombs."
+   ],
+   "zh": [
+    "1973年，就有法官判这部反共法违宪。",
+    "1998年，美国炸了苏丹一家药厂，后来承认证据没那么硬。",
+    "2020年，国会想拦特朗普打伊朗，他一否决就没拦住。",
+    "这回古巴承认造了无人机，美国还是先炸，后拿证据。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e2",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e2f5",
+   "event": "e2",
+   "part": "view",
+   "head": {
+    "en": "Opinion: there was time to ask Congress",
+    "zh": "评论：本来有时间先问国会"
+   },
+   "en": [
+    "Now, Cuba first said the site made cutlery. So why wait to get hit?",
+    "Good question. But NBC reports Trump said the threat wasn't imminent.",
+    "So there was time to ask Congress."
+   ],
+   "zh": [
+    "有人会问，古巴一开始说是餐具厂，还要等它动手吗？",
+    "有道理。可美国全国广播公司报道，特朗普说过，威胁不是马上就来。",
+    "那就该先问国会，再决定炸不炸。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Trump on the threat, same week",
+      "zh": "同一个星期，特朗普怎么说"
+     },
+     "lines": [
+      {
+       "en": "On Monday: the drones were a direct threat",
+       "zh": "星期一：无人机是直接威胁"
+      },
+      {
+       "en": "Same week, per NBC: the threat was not imminent",
+       "zh": "同一周（据美国全国广播公司）：威胁不是马上就来"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e2f6",
+   "event": "e2",
+   "part": "outlook",
+   "head": {
+    "en": "Watch the vote on 5 January",
+    "zh": "接下来看1月5日的投票"
+   },
+   "en": [
+    "The House will very likely vote to rein Trump in, but Democrats can't beat a veto alone.",
+    "So Cuba probably stays under pressure.",
+    "On Tuesday, watch how many Republicans go against Trump."
+   ],
+   "zh": [
+    "众议院很可能投票限制特朗普动武。可他要是否决，民主党的票不够推翻。",
+    "所以美国多半还会逼古巴。",
+    "就看1月5号，有多少共和党人不帮特朗普。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "The numbers in Congress",
+      "zh": "新国会里的票数"
+     },
+     "lines": [
+      {
+       "en": "House: Democrats hold 260 of 435 seats",
+       "zh": "众议院：一共435席，民主党占260席"
+      },
+      {
+       "en": "Senate: Democrats hold 56 of 100 seats",
+       "zh": "参议院：一共100席，民主党占56席"
+      },
+      {
+       "en": "To beat a veto: two-thirds in both houses",
+       "zh": "要推翻否决：两院都得有三分之二赞成"
+      },
+      {
+       "en": "House vote planned for 5 January",
+       "zh": "众议院打算1月5日投票"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e3f1",
+   "event": "e3",
+   "part": "news",
+   "head": {
+    "en": "A shaky New Year truce in Ukraine",
+    "zh": "俄乌新年停火不太平"
+   },
+   "en": [
+    "Our third story today is the New Year truce in Ukraine. It never really went quiet.",
+    "Ukraine's army says Russian attacks killed six civilians.",
+    "Each side says the other's broken it thousands of times."
+   ],
+   "zh": [
+    "今天分享的第三件新闻，是俄乌新年停火：说好停两天，结果没消停。",
+    "乌克兰军方说，俄军打死了六个平民。",
+    "两边都说，对方违反了几千次。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e3"
+    },
+    {
+     "type": "clip",
+     "asset": "e3a06",
+     "from": 86.5
+    },
+    {
+     "type": "clip",
+     "asset": "e3a04",
+     "from": 206.5
+    }
+   ]
+  },
+  {
+   "id": "e3f2",
+   "event": "e3",
+   "part": "causes",
+   "head": {
+    "en": "Why the front line kept firing",
+    "zh": "前线为什么停不下来"
+   },
+   "en": [
+    "Big air raids only happen when someone at the top says so.",
+    "The US military says both sides held off.",
+    "The front's different. One drone crew fires, another fires back."
+   ],
+   "zh": [
+    "大空袭，得上面下命令才打。",
+    "所以说停就能停。美军说，这次两边都停了。",
+    "前线不一样，无人机小组离得近，你打我，我就还手。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e3a07",
+     "from": 125.5
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Who says what",
+      "zh": "各方怎么说"
+     },
+     "lines": [
+      {
+       "en": "US military: no long-range strikes by either side",
+       "zh": "美军：两边都没有远程打击"
+      },
+      {
+       "en": "Kyiv: Russia broke it 5,726 times, 4,681 by drone",
+       "zh": "乌方：俄军违反5726次，4681次是无人机"
+      },
+      {
+       "en": "Moscow: Ukraine broke it 4,007 times, 3,840 by drone",
+       "zh": "俄方：乌军违反4007次，3840次是无人机"
+      },
+      {
+       "en": "Nobody independent has checked either count",
+       "zh": "两边的数字，都没有第三方核实过"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e3f3",
+   "event": "e3",
+   "part": "view",
+   "head": {
+    "en": "Comment: the trouble with a finish time",
+    "zh": "评论：毛病出在结束时间"
+   },
+   "en": [
+    "This truce had a finish time: a minute past midnight in Moscow.",
+    "I think that's the trouble. You can hit hard beforehand, stock up, then start again."
+   ],
+   "zh": [
+    "这次几点结束，早就写好了：1月2日零点零一分。",
+    "我觉得毛病就在这儿：停火前猛打一轮，停下来攒导弹，到点接着打。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "The New Year truce",
+      "zh": "新年停火"
+     },
+     "lines": [
+      {
+       "en": "Starts: 12:01 am, 31 December",
+       "zh": "开始：12月31日0点01分"
+      },
+      {
+       "en": "Ends: 12:01 am, 2 January",
+       "zh": "结束：1月2日0点01分"
+      },
+      {
+       "en": "48 hours, Moscow time",
+       "zh": "一共48小时，莫斯科时间"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e3f4",
+   "event": "e3",
+   "part": "view",
+   "head": {
+    "en": "Comment: it's happened before",
+    "zh": "评论：前几次也是这样"
+   },
+   "en": [
+    "From the left: the night May's truce ran out, Ukraine counted over 200 Russian drones.",
+    "After the Christmas truce, it counted 73 by morning.",
+    "Hours before this one, it counted 55 Russian missiles. Ukraine sent drones into Russia too.",
+    "The US was watching at Christmas, and the drones still came back."
+   ],
+   "zh": [
+    "乌克兰说，去年5月停火刚到期，当晚就飞来两百多架无人机。",
+    "圣诞停火也一样，第二天早上又来了73架。",
+    "这次停火前，乌克兰说来了55枚导弹，它自己也派无人机炸了俄罗斯。",
+    "圣诞那次也有美军盯着，到点照样打。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e3",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e3f5",
+   "event": "e3",
+   "part": "view",
+   "head": {
+    "en": "Comment: is the finish time the problem?",
+    "zh": "评论：不写结束日期就行吗"
+   },
+   "en": [
+    "To be fair, a 2019 truce had no end date. Ukraine's President Zelenskyy said it lasted 17 days.",
+    "Sure, both sides have to want it.",
+    "But Moscow's said no to a permanent truce, and short ones leave room for another raid."
+   ],
+   "zh": [
+    "有人会说，2019年停火没写哪天结束，泽连斯基说，也只守了17天。",
+    "这话没错，得两边都真想停。",
+    "可俄罗斯不接受永久停火。只停两天，就给下一轮空袭留了时间。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e3a06",
+     "from": 87.5
+    },
+    {
+     "type": "clip",
+     "asset": "e3a04",
+     "from": 208.5
+    }
+   ]
+  },
+  {
+   "id": "e3f6",
+   "event": "e3",
+   "part": "outlook",
+   "head": {
+    "en": "Comment: what to watch next",
+    "zh": "评论：接下来看哪一天"
+   },
+   "en": [
+    "We'll probably see more short truces and prisoner swaps, with big raids in between.",
+    "The next truce ends late on the 7th of January. See if it stays quiet."
+   ],
+   "zh": [
+    "接下来，多半还是停几天、换战俘，中间再大炸一轮。",
+    "下次停火1月7日夜里到期，就看过了点还安不安静。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "What's coming up",
+      "zh": "接下来"
+     },
+     "lines": [
+      {
+       "en": "Third truce: 6 to 8 January",
+       "zh": "第三次停火：1月6日到8日"
+      },
+      {
+       "en": "It falls on Orthodox Christmas",
+       "zh": "正好是东正教圣诞节"
+      },
+      {
+       "en": "Latest prisoner swap: 700 from each side",
+       "zh": "最近一次换俘：每边700人"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e4f1",
+   "event": "e4",
+   "part": "news",
+   "head": {
+    "en": "Coalition says it cleared 26 Red Sea mines",
+    "zh": "联军说在红海清掉了26枚水雷"
+   },
+   "en": [
+    "Our fourth story today comes from the Red Sea. A Saudi-led coalition says it's cleared 26 mines.",
+    "It blames the Houthis, the armed group running Yemen's capital.",
+    "The Houthis deny it. No one's independently confirmed who laid them."
+   ],
+   "zh": [
+    "今天分享的第四件新闻，沙特牵头的联军说，在红海南边清掉26枚水雷。",
+    "联军说是控制也门首都的胡塞武装放的。",
+    "胡塞不承认，也没有第三方证实。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e4"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Who laid the mines?",
+      "zh": "水雷是谁放的？"
+     },
+     "lines": [
+      {
+       "en": "The coalition says the Houthis laid them",
+       "zh": "联军说是胡塞武装放的"
+      },
+      {
+       "en": "The Houthis say they didn't",
+       "zh": "胡塞武装说没放"
+      },
+      {
+       "en": "No one else has confirmed who laid them",
+       "zh": "还没有第三方证实是谁放的"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e4f2",
+   "event": "e4",
+   "part": "causes",
+   "head": {
+    "en": "Each side's attacking the other's ports",
+    "zh": "双方都在打对方的港口"
+   },
+   "en": [
+    "There was a truce. Now each side's attacking the other's ports.",
+    "On Tuesday, the Houthis warned ships to avoid seven Saudi ports."
+   ],
+   "zh": [
+    "双方停过火，去年7月又打起来，都打对方港口。",
+    "这周二，胡塞叫船别去沙特的七个港口。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e4a14"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "The Houthis' warning on 29 December",
+      "zh": "12月29日，胡塞发出警告"
+     },
+     "lines": [
+      {
+       "en": "They told seven Saudi ports on the Red Sea to evacuate",
+       "zh": "要求沙特撤空红海沿岸的七个港口"
+      },
+      {
+       "en": "That includes Jeddah, Yanbu and Jazan",
+       "zh": "包括吉达、延布和吉赞"
+      },
+      {
+       "en": "The Houthis say it's payback for attacks on Yemeni ports",
+       "zh": "胡塞说，这是为了报复沙特袭击也门港口"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e4f3",
+   "event": "e4",
+   "part": "view",
+   "head": {
+    "en": "Will ships still get through?",
+    "zh": "还有船敢走红海吗？"
+   },
+   "en": [
+    "Will mines close the Red Sea?",
+    "I doubt it."
+   ],
+   "zh": [
+    "那红海就没人敢走了？",
+    "我觉得不至于。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e4a15"
+    }
+   ]
+  },
+  {
+   "id": "e4f4",
+   "event": "e4",
+   "part": "view",
+   "head": {
+    "en": "Why ships kept sailing in the Red Sea",
+    "zh": "红海以前也有水雷，船照样走"
+   },
+   "en": [
+    "In 1984, mines damaged at least 17 ships there. Others kept sailing.",
+    "Last March, the Strait of Hormuz nearly emptied. Mines played a part, but Iran was firing at almost anyone.",
+    "The Houthis mainly target the Saudis. November was the Red Sea's busiest month since 2023."
+   ],
+   "zh": [
+    "1984年，红海的水雷炸坏至少17艘船，别的船照样走。",
+    "去年3月，霍尔木兹海峡几乎没船。那不光是怕水雷，伊朗差不多见船就打。",
+    "胡塞主要冲着沙特，去年11月过红海南口的大船，近三年最多。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e4",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e4f5",
+   "event": "e4",
+   "part": "view",
+   "head": {
+    "en": "The small ship that got hit in August",
+    "zh": "8月被打的那艘小货船"
+   },
+   "en": [
+    "In August, though, the Houthis hit a small ship. A security firm says it wasn't Saudi.",
+    "Six people died. Traffic still grew through to November."
+   ],
+   "zh": [
+    "不过8月，胡塞打了艘小货船，死了6人，有安全公司说不是沙特的船。",
+    "可后来三个月，大船越来越多。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "The cargo ship Tihamah on 11 August",
+      "zh": "8月11日，小货船Tihamah号被打"
+     },
+     "lines": [
+      {
+       "en": "Security firm Ambrey says it wasn't Saudi-owned or run",
+       "zh": "安全公司Ambrey说，这不是沙特的船"
+      },
+      {
+       "en": "The Houthis say it was carrying Saudi military gear",
+       "zh": "胡塞说，船上运的是沙特军用物资"
+      },
+      {
+       "en": "In August, 1,170 larger ships used the Red Sea strait",
+       "zh": "8月有1170艘大船过红海南口的曼德海峡"
+      },
+      {
+       "en": "In November, that rose to 1,380",
+       "zh": "11月有1380艘"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e4f6",
+   "event": "e4",
+   "part": "outlook",
+   "head": {
+    "en": "What might put other ships off?",
+    "zh": "接下来，红海会怎样？"
+   },
+   "en": [
+    "Most ships will probably keep sailing. More attacks on Saudi ports look likely.",
+    "If a big non-Saudi ship gets badly damaged, others might stay away."
+   ],
+   "zh": [
+    "船多半照样走，沙特港口很可能还会挨打。",
+    "要是跟沙特没关系的大船也被炸坏，别的船很可能就不敢走了。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e4a15"
+    }
+   ]
+  },
+  {
+   "id": "e5f1",
+   "event": "e5",
+   "part": "news",
+   "head": {
+    "en": "Gaza officials say at least 20 died at New Year",
+    "zh": "元旦前后，加沙至少20人死亡"
+   },
+   "en": [
+    "Our fifth story today comes from Gaza. Health officials say Israeli strikes and gunfire killed at least 20 people over New Year.",
+    "Two were children. Israel says it killed at least five militants."
+   ],
+   "zh": [
+    "今天分享的第五件新闻，来自加沙。当地卫生部门说，元旦前后，以军打死了至少20人。",
+    "死者里有两个孩子。以军说打死了至少五名武装人员。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e5"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "What we know so far",
+      "zh": "各方怎么说"
+     },
+     "lines": [
+      {
+       "en": "Gaza officials say at least 20 died. Some reports say 18",
+       "zh": "加沙卫生部门说至少20人死亡，也有媒体报道是18人"
+      },
+      {
+       "en": "Gaza medics say seven were from the same family",
+       "zh": "加沙医护人员说，死者里有七个是一家人"
+      },
+      {
+       "en": "Israel says the militants were planning attacks",
+       "zh": "以军说，这些武装人员当时在策划袭击"
+      },
+      {
+       "en": "Reuters couldn't confirm who the militants were",
+       "zh": "路透社说，没法核实以军点名的那些人是谁"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e5f2",
+   "event": "e5",
+   "part": "causes",
+   "head": {
+    "en": "Why can't Israel and Hamas agree?",
+    "zh": "先撤军，还是先交枪？"
+   },
+   "en": [
+    "There's been a ceasefire since 2025, but it's stuck.",
+    "Hamas, the armed group in Gaza, won't disarm until Israel leaves. Israel wants the weapons first."
+   ],
+   "zh": [
+    "前年10月，以色列和武装组织哈马斯说好停火。",
+    "可哈马斯要以军先撤，以色列要它先交枪。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e5a05",
+     "from": 103.0
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Who goes first?",
+      "zh": "双方各有什么条件？"
+     },
+     "lines": [
+      {
+       "en": "Israel says it won't leave until Hamas gives up every weapon",
+       "zh": "以色列说，哈马斯交出所有武器，以军才撤"
+      },
+      {
+       "en": "Hamas says Israel must leave and stop the strikes first",
+       "zh": "哈马斯说，以军得先撤，还得停止空袭"
+      },
+      {
+       "en": "Israel wants Hamas disarmed by the 15th of April",
+       "zh": "以色列把交枪期限定在4月15日"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e5f3",
+   "event": "e5",
+   "part": "view",
+   "head": {
+    "en": "Comment | Why the air strikes keep going",
+    "zh": "评论：说好停火，怎么还在炸？"
+   },
+   "en": [
+    "Israel still bombs Gaza most days.",
+    "I think Israel's sticking with air strikes because they're easy to keep up."
+   ],
+   "zh": [
+    "那以军怎么还几乎天天炸？",
+    "我觉得以色列想少派兵，靠空袭一直打下去。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Neither leader's calling for a halt",
+      "zh": "谁能叫停空袭？"
+     },
+     "lines": [
+      {
+       "en": "Jerusalem Post | Israel's PM won't pause targeted killings",
+       "zh": "据《耶路撒冷邮报》报道，以色列总理不肯暂停定点清除"
+      },
+      {
+       "en": "Trump says Israel's PM decides what to do about Hamas",
+       "zh": "特朗普说，怎么对付哈马斯，由以色列总理决定"
+      },
+      {
+       "en": "The UN says air strikes increased in late December",
+       "zh": "联合国说，12月下半月，空袭次数多了"
+      },
+      {
+       "en": "Gaza health ministry | 1,856 killed since the truce began",
+       "zh": "加沙卫生部门说，从停火到去年底，以军打死了1856人"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e5f4",
+   "event": "e5",
+   "part": "view",
+   "head": {
+    "en": "Comment | The bombing went on after Hamas agreed",
+    "zh": "评论：哈马斯点了头，空袭也没停"
+   },
+   "en": [
+    "Last February, Israel gave Hamas 60 days to disarm. Hamas refused.",
+    "In July, Hamas accepted another plan. Israel said no. It wouldn't leave until Hamas disarmed.",
+    "Israel kept bombing. Why would Hamas disarm?"
+   ],
+   "zh": [
+    "去年2月，以色列要哈马斯60天内交枪，哈马斯没答应。",
+    "7月，哈马斯同意了另一套方案。以色列没同意，坚持先交枪再撤军。",
+    "空袭不停，哈马斯哪肯交枪？"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e5",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e5f5",
+   "event": "e5",
+   "part": "view",
+   "head": {
+    "en": "Comment | Did pressure work in July?",
+    "zh": "评论：靠打能让哈马斯交枪吗？"
+   },
+   "en": [
+    "Some say pressure made Hamas agree in July. Fair enough.",
+    "But three years on, Hamas still has weapons."
+   ],
+   "zh": [
+    "有人问，不打，哈马斯7月会点头吗？",
+    "有道理。可打了三年多，枪还没交。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "What got Hamas to agree?",
+      "zh": "打，到底管不管用？"
+     },
+     "lines": [
+      {
+       "en": "Hamas agreed after losing ground and commanders",
+       "zh": "哈马斯丢了地盘，又有头目被打死，才点了头"
+      },
+      {
+       "en": "Israel's army says only military force can disarm Hamas",
+       "zh": "以军说，只有打，才能让哈马斯交枪"
+      },
+      {
+       "en": "A US study says Turkey and Qatar helped too",
+       "zh": "美国一项研究说，土耳其和卡塔尔也劝过哈马斯"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e5f6",
+   "event": "e5",
+   "part": "outlook",
+   "head": {
+    "en": "Comment | Will Hamas meet the April deadline?",
+    "zh": "评论：到了4月15日会怎样？"
+   },
+   "en": [
+    "Hamas probably won't disarm by Israel's deadline, the 15th of April.",
+    "Israel's reservists are exhausted, so heavier strikes look more likely than a full invasion.",
+    "Watch whether Israel will stop bombing in return for some Hamas weapons."
+   ],
+   "zh": [
+    "以色列给的期限是4月15日，哈马斯多半不会全交。",
+    "预备役太累了，比起全面进攻，以军更可能加大空袭。",
+    "就看以色列肯不肯先停手，换第一批枪。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Would Israel send in troops?",
+      "zh": "以军会大举进攻吗？"
+     },
+     "lines": [
+      {
+       "en": "Trump says he'd back Israel going in if Hamas won't disarm",
+       "zh": "特朗普说，哈马斯不交枪，他就支持以军打进去"
+      },
+      {
+       "en": "Israel's defence minister hasn't promised an invasion",
+       "zh": "以色列防长说，到了期限，以军也不一定马上打进去"
+      },
+      {
+       "en": "The 2025 Gaza City plan called for up to 130,000 reservists",
+       "zh": "2025年打加沙城，以军计划最多动用13万预备役士兵"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e6f1",
+   "event": "e6",
+   "part": "news",
+   "head": {
+    "en": "Taiwan's leader says Trump's got it wrong",
+    "zh": "赖清德元旦回应特朗普"
+   },
+   "en": [
+    "Our sixth story today: Taiwan's leader, Lai Ching-te, says Donald Trump's got it wrong.",
+    "Trump says its computer chips are Chinese. And China's Xi Jinping has just called for reunification.",
+    "“Taiwan is Taiwan, and China is China,” Lai said on New Year's Day."
+   ],
+   "zh": [
+    "今天分享的第六件新闻，是台湾领导人赖清德回应特朗普。",
+    "前几天特朗普说台湾芯片是中国造的，习近平也刚提过统一。",
+    "元旦那天赖清德说：“台湾就是台湾，中国就是中国。”"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e6"
+    },
+    {
+     "type": "image",
+     "asset": "e6a15"
+    }
+   ]
+  },
+  {
+   "id": "e6f2",
+   "event": "e6",
+   "part": "causes",
+   "head": {
+    "en": "A big arms order is waiting on Trump",
+    "zh": "一大笔军售，等特朗普点头"
+   },
+   "en": [
+    "Taiwan mostly buys American weapons, and a 14 billion US dollar order's waiting on Trump.",
+    "In May he called it “a very good negotiating chip”."
+   ],
+   "zh": [
+    "台湾想买140亿美元美国武器，还等特朗普点头。",
+    "去年5月，他说这是“很好的谈判筹码”。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e6a11"
+    },
+    {
+     "type": "image",
+     "asset": "e6a13"
+    }
+   ]
+  },
+  {
+   "id": "e6f3",
+   "event": "e6",
+   "part": "view",
+   "head": {
+    "en": "Opinion: the waiting hurts more",
+    "zh": "观点：武器老拖着，才伤台湾"
+   },
+   "en": [
+    "So Lai corrects Trump politely. He needs those weapons.",
+    "I think the waiting hurts Taiwan more than the words."
+   ],
+   "zh": [
+    "赖清德也难：话得纠正，人不能得罪。",
+    "我觉得，叫什么是小事，武器老拖才伤台湾。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e6a12"
+    }
+   ]
+  },
+  {
+   "id": "e6f4",
+   "event": "e6",
+   "part": "view",
+   "head": {
+    "en": "Opinion: why Trump would rather wait",
+    "zh": "观点：特朗普为什么不急"
+   },
+   "en": [
+    "In 2008 President Bush approved weapons, and China cut off military contact.",
+    "In 2019 Trump approved jets, but trade talks were already going badly.",
+    "Now he's just extended his trade truce with China, so he'd rather wait."
+   ],
+   "zh": [
+    "特朗普为什么不急？2008年小布什放行，中国就断了两军交流。",
+    "2019年特朗普放行过，那会儿中美贸易谈不拢，压着没用。",
+    "这回贸易休战刚延长，他想保住，就更愿意拖。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e6",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e6f5",
+   "event": "e6",
+   "part": "view",
+   "head": {
+    "en": "Opinion: a record sale, then nothing new",
+    "zh": "观点：批过最大一笔，后来没再送"
+   },
+   "en": [
+    "To be fair, he approved Taiwan's biggest arms sale ever in 2025.",
+    "But since that comment in May, he hasn't sent Congress another."
+   ],
+   "zh": [
+    "没错，2025年他批过史上最大一笔。",
+    "可说完“筹码”，他就没往国会送过新的。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "US arms sales to Taiwan",
+      "zh": "美国对台军售"
+     },
+     "lines": [
+      {
+       "en": "Dec 2025: US$11.1 billion, the biggest ever",
+       "zh": "2025年12月：111亿美元，历来最大"
+      },
+      {
+       "en": "May 2026: Trump says the next one “depends on China”",
+       "zh": "2026年5月：特朗普说下一批“要看中国”"
+      },
+      {
+       "en": "30 Dec 2026: he signs a law to speed up sales",
+       "zh": "2026年12月30日：签了新法律，加快军售"
+      },
+      {
+       "en": "31 Dec 2026: US$14 billion still not sent to Congress",
+       "zh": "12月31日：140亿美元那批，还没通知国会"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e6f6",
+   "event": "e6",
+   "part": "outlook",
+   "head": {
+    "en": "Likely to drag on past March",
+    "zh": "这批武器多半要拖过3月"
+   },
+   "en": [
+    "Taiwan will probably still be waiting after March.",
+    "Watch the 10th of July, when the truce ends."
+   ],
+   "zh": [
+    "所以，这批武器多半要拖过3月。",
+    "接下来就看7月10日，贸易休战到期。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e6a04",
+     "from": 22.0
+    },
+    {
+     "type": "image",
+     "asset": "e6a12"
+    }
+   ]
+  },
+  {
+   "id": "e7f1",
+   "event": "e7",
+   "part": "news",
+   "head": {
+    "en": "US now pays about 5.2% to borrow for ten years",
+    "zh": "美国政府借十年，利息约5.2%"
+   },
+   "en": [
+    "Our seventh story today: the US government now pays about 5.2 per cent to borrow for ten years.",
+    "It hasn't finished a year that high since 1999, and the US dollar's up a lot too."
+   ],
+   "zh": [
+    "今天分享的第七件新闻，是美国政府借钱更贵了，借十年，利息要5.2%左右。",
+    "1999年以后，年底从没这么高过。美元去年也大涨。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e7"
+    },
+    {
+     "type": "clip",
+     "asset": "e7a01",
+     "from": 250.0
+    }
+   ]
+  },
+  {
+   "id": "e7f2",
+   "event": "e7",
+   "part": "causes",
+   "head": {
+    "en": "Oil jumped, but rates were already up",
+    "zh": "油价刚涨，利息早就涨了"
+   },
+   "en": [
+    "On New Year's Eve, reports said President Trump might hit Iran again, and oil and rates jumped.",
+    "But most of the rise came earlier. America's central bank lifted rates twice to slow inflation."
+   ],
+   "zh": [
+    "去年最后一天，有报道说特朗普可能再打伊朗，油价和利息都涨了。",
+    "不过，利息大多是之前涨的。美国央行想压物价，去年加了两次息。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e7a02",
+     "from": 11.0
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "The US central bank in 2026",
+      "zh": "美国央行的2026年"
+     },
+     "lines": [
+      {
+       "en": "September: first rate rise of the year",
+       "zh": "9月：去年第一次加息"
+      },
+      {
+       "en": "9 December: second rise, to 4%–4.25%",
+       "zh": "12月9日：又加一次，加到4%至4.25%"
+      },
+      {
+       "en": "Prices in November: up 3.7% on a year earlier",
+       "zh": "11月物价：比一年前高3.7%"
+      },
+      {
+       "en": "What the bank wants: 2%",
+       "zh": "央行的目标：2%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e7f3",
+   "event": "e7",
+   "part": "view",
+   "head": {
+    "en": "Our view: watch the economy, not oil",
+    "zh": "评论：看经济，别只看油价"
+   },
+   "en": [
+    "So I'd watch the US economy, not oil."
+   ],
+   "zh": [
+    "所以我觉得，别光盯着油价，要看美国经济撑不撑得住。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e7a01",
+     "from": 257.0
+    }
+   ]
+  },
+  {
+   "id": "e7f4",
+   "event": "e7",
+   "part": "view",
+   "head": {
+    "en": "Our view: what happened in 2007 and 2024",
+    "zh": "评论：2007年和2024年的事"
+   },
+   "en": [
+    "In 2007, rates were about this high and oil was climbing. Then the economy went bad, and rates fell.",
+    "In 2024 the central bank cut rates, but the economy held up, and long-term rates rose.",
+    "Hang on, didn't oil push prices up?",
+    "It did. But oil got cheaper in November, and the bank still put rates up."
+   ],
+   "zh": [
+    "2007年，利息也这么高，油价还在涨。后来经济撑不住，利息降了。",
+    "2024年，央行都降息了，可经济撑得住，借十年的利息还是涨了。",
+    "你可能会问，物价不就是油价推上去的吗？",
+    "油价是推了一把。可11月油便宜了，12月央行照样加息。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e7",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e7f5",
+   "event": "e7",
+   "part": "outlook",
+   "head": {
+    "en": "What to watch: US jobs",
+    "zh": "接下来看美国的就业"
+   },
+   "en": [
+    "This time the economy's holding up. So rates probably stay high till mid-year, then ease as borrowers struggle.",
+    "Watch for the US jobs numbers on the 8th of January."
+   ],
+   "zh": [
+    "这回经济还撑得住，利息多半要高到年中，等借钱的人吃不消才会降。",
+    "接下来看就业，美国1月8日出新数字。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "The US economy now",
+      "zh": "美国经济现在怎么样"
+     },
+     "lines": [
+      {
+       "en": "Growth, July to September: 4.3% a year",
+       "zh": "7月到9月：折合一年增长4.3%"
+      },
+      {
+       "en": "Jobs in November: down 6,000",
+       "zh": "11月就业：少了6000人"
+      },
+      {
+       "en": "Unemployment in November: 4.0%",
+       "zh": "11月失业率：4.0%"
+      },
+      {
+       "en": "Next jobs report: 8 January",
+       "zh": "下一份就业报告：1月8日"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e8f1",
+   "event": "e8",
+   "part": "news",
+   "head": {
+    "en": "US to tax Canadian cars at 35%",
+    "zh": "加拿大车进美国，要收35%的税"
+   },
+   "en": [
+    "Our eighth story today: the US is putting up its import tax on Canadian cars, from 25 per cent to 35.",
+    "President Trump's signed it, but there's no start date yet.",
+    "Canada's Prime Minister says it's completely unjustified."
+   ],
+   "zh": [
+    "今天分享的第八件新闻，是加拿大的车卖到美国，进口税要从25%涨到35%。",
+    "特朗普签了字，哪天开始还没定。",
+    "加拿大总理卡尼说，这税加得毫无道理。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e8"
+    },
+    {
+     "type": "clip",
+     "asset": "e8a07",
+     "from": 7.5
+    },
+    {
+     "type": "clip",
+     "asset": "e8a01",
+     "from": 17.0
+    }
+   ]
+  },
+  {
+   "id": "e8f2",
+   "event": "e8",
+   "part": "causes",
+   "head": {
+    "en": "A higher tax, and a way to pay less",
+    "zh": "一边加税，一边给优惠"
+   },
+   "en": [
+    "The White House says it's because Canada taxes American cars too. But the US did it first.",
+    "There's a discount, though, if car makers start expanding there this year."
+   ],
+   "zh": [
+    "白宫的理由是，加拿大也收美国车的税。其实，是美国先收的。",
+    "同一天还有优惠：车企今年在美国动工扩厂，进口车能少交税。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e8a12"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "The other order Trump signed that day",
+      "zh": "同一天签的另一份公告"
+     },
+     "lines": [
+      {
+       "en": "Add US factory space, start building by the end of 2027",
+       "zh": "在美国扩建工厂，2027年底前动工"
+      },
+      {
+       "en": "Then bring in a matching number of cars at 10%",
+       "zh": "厂里能多造多少辆，就能按10%的税进口多少辆"
+      },
+      {
+       "en": "The US Commerce Department has to say yes to each plan",
+       "zh": "每个方案都要美国商务部批准"
+      },
+      {
+       "en": "It doesn't say how this works with Canada's 35%",
+       "zh": "加拿大车能不能用它代替35%，没说"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e8f3",
+   "event": "e8",
+   "part": "view",
+   "head": {
+    "en": "Opinion: it's about the next factory",
+    "zh": "观点：争的是下一座工厂"
+   },
+   "en": [
+    "Jeep's owner had promised Canada a model. Six months into the car tax, in 2025, it went to Illinois instead.",
+    "I think this is about where the next factory goes."
+   ],
+   "zh": [
+    "2025年美国收车税才半年，有款吉普说好在加拿大造，又改去美国了。",
+    "我觉得，美国这回图的，也是下一座工厂。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e8a13"
+    },
+    {
+     "type": "image",
+     "asset": "e8a09"
+    }
+   ]
+  },
+  {
+   "id": "e8f4",
+   "event": "e8",
+   "part": "view",
+   "head": {
+    "en": "Opinion: this tax will probably last longer",
+    "zh": "观点：这次多半没那么快取消"
+   },
+   "en": [
+    "Now, a 2018 tax on Canadian steel was gone within a year.",
+    "Back then, Congress was holding up a trade deal Trump wanted.",
+    "This time it's got nothing he wants, and not enough votes to stop him. So this one will probably last longer."
+   ],
+   "zh": [
+    "2018年美国也给加拿大的钢加过税，不到一年就取消了。",
+    "那时国会说，税不取消，就不批特朗普要的贸易协定。",
+    "这回国会没筹码，想拦，票也不够，车税多半没那么快取消。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e8",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e8f5",
+   "event": "e8",
+   "part": "outlook",
+   "head": {
+    "en": "A car maker will probably move first",
+    "zh": "多半是车企先走一步"
+   },
+   "en": [
+    "The discount has a deadline, so a car maker will probably pick the US before any deal.",
+    "Watch where the next model goes."
+   ],
+   "zh": [
+    "优惠只给今年动工的，车企等不起。多半两国还没谈成，就有车企去美国了。",
+    "接下来就看，下一款新车在哪边造。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e8a08",
+     "from": 20.0
+    },
+    {
+     "type": "image",
+     "asset": "e8a09"
+    }
+   ]
+  },
+  {
+   "id": "e9f1",
+   "event": "e9",
+   "part": "news",
+   "head": {
+    "en": "EU bans Russian gas that comes by ship",
+    "zh": "欧盟不收俄罗斯船运来的天然气了"
+   },
+   "en": [
+    "Our ninth story today: the EU has now banned all Russian gas that comes by ship."
+   ],
+   "zh": [
+    "今天分享的第九件新闻，俄罗斯用船运来的天然气，欧盟从元旦起不收了。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e9"
+    }
+   ]
+  },
+  {
+   "id": "e9f2",
+   "event": "e9",
+   "part": "causes",
+   "head": {
+    "en": "Why Europe stopped buying",
+    "zh": "欧洲为什么不买了"
+   },
+   "en": [
+    "Russia used to supply over 40 per cent of the EU's gas.",
+    "Then it invaded Ukraine, and the EU decided to stop buying."
+   ],
+   "zh": [
+    "以前，欧盟用的天然气，四成多来自俄罗斯。",
+    "后来俄罗斯打进乌克兰，欧盟就决定不买了。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e9a02",
+     "from": 252.5
+    },
+    {
+     "type": "image",
+     "asset": "e9a04"
+    }
+   ]
+  },
+  {
+   "id": "e9f3",
+   "event": "e9",
+   "part": "view",
+   "head": {
+    "en": "View: Russia is short of ships, not buyers",
+    "zh": "观点：缺的是船，不是买家"
+   },
+   "en": [
+    "Russia says it'll be fine.",
+    "I think it can find buyers, just not enough ships.",
+    "Its Arctic gas plant, Yamal, is about nine days from France. In winter, China's about 47."
+   ],
+   "zh": [
+    "俄罗斯说自己不吃亏，这还不好说。",
+    "我觉得，它不愁卖，愁的是船不够。",
+    "北极有个大厂叫亚马尔，开船到法国大约9天，冬天到中国要47天。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e9a06"
+    },
+    {
+     "type": "image",
+     "asset": "e9a05"
+    }
+   ]
+  },
+  {
+   "id": "e9f4",
+   "event": "e9",
+   "part": "view",
+   "head": {
+    "en": "Moving oil was easier than moving gas",
+    "zh": "石油很快卖掉，天然气卡住了"
+   },
+   "en": [
+    "Oil was easier. Europe banned Russian oil by sea in 2022, and India and China soon bought most of it.",
+    "But US sanctions scared buyers off Yamal's sister plant and kept ice-breaking ships away.",
+    "In 2024, that plant stopped."
+   ],
+   "zh": [
+    "2022年底，欧洲不买俄罗斯船运的石油，印度和中国很快买走一大半。",
+    "天然气就难了。亚马尔有个兄弟厂，美国一制裁，买家没了，破冰船也弄不来。",
+    "2024年，这个厂就停产了。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e9",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e9f5",
+   "event": "e9",
+   "part": "view",
+   "head": {
+    "en": "The sister plant is running again",
+    "zh": "不过，兄弟厂后来缓过来了"
+   },
+   "en": [
+    "To be fair, it's running again. Last year it shipped four times as much as the year before.",
+    "But that's only about a third of what Russia shipped to Europe."
+   ],
+   "zh": [
+    "不过这个厂后来缓过来了，去年运的气是前年的四倍。",
+    "可这也只有欧洲从俄罗斯买的三分之一左右。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "How much gas went out by ship",
+      "zh": "运了多少液化天然气"
+     },
+     "lines": [
+      {
+       "en": "Sister plant, 2025: about 1.2 million tonnes",
+       "zh": "2025年兄弟厂：约120万吨"
+      },
+      {
+       "en": "Sister plant, 2026: about 4.8 million tonnes",
+       "zh": "2026年兄弟厂：约480万吨"
+      },
+      {
+       "en": "Russia to Europe, 2026: about 14 to 15.5 million tonnes",
+       "zh": "2026年俄罗斯运到欧洲：约1410万到1553万吨"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e9f6",
+   "event": "e9",
+   "part": "outlook",
+   "head": {
+    "en": "Watch how many ships leave Yamal",
+    "zh": "接下来看亚马尔开出多少船"
+   },
+   "en": [
+    "Yamal isn't under those sanctions, but it's short of ships. It'll very likely send out less this year.",
+    "Watch how many leave port before April."
+   ],
+   "zh": [
+    "亚马尔没受这种制裁，可船不够，今年很可能运得更少。",
+    "接下来就看，3月底前能开出多少船。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e9a05"
+    }
+   ]
+  },
+  {
+   "id": "e10f1",
+   "event": "e10",
+   "part": "news",
+   "head": {
+    "en": "Who can buy cigarettes in the UK?",
+    "zh": "英国买烟新规，2009年是分界线"
+   },
+   "en": [
+    "Our tenth story today comes from the UK. If you were born in 2009 or later, shops can never sell you cigarettes.",
+    "That started on New Year's Day. Nothing changes for older smokers."
+   ],
+   "zh": [
+    "今天分享的第十件新闻，讲讲英国买烟的新规矩。",
+    "从元旦起，2009年及以后出生的人一辈子都不能买烟。之前出生的还能买。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e10"
+    },
+    {
+     "type": "image",
+     "asset": "e10a12"
+    }
+   ]
+  },
+  {
+   "id": "e10f2",
+   "event": "e10",
+   "part": "causes",
+   "head": {
+    "en": "Stopping young people from taking up smoking",
+    "zh": "为什么从第一支烟管起？"
+   },
+   "en": [
+    "Most smokers get hooked young.",
+    "Last April, Parliament passed this law to stop young people taking up smoking."
+   ],
+   "zh": [
+    "抽烟的人大多年轻时就上了瘾。",
+    "去年4月议会通过这部法律，想让年轻人别抽第一支烟。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e10a15"
+    },
+    {
+     "type": "clip",
+     "asset": "e10a03",
+     "from": 33.0
+    }
+   ]
+  },
+  {
+   "id": "e10f3",
+   "event": "e10",
+   "part": "view",
+   "head": {
+    "en": "Will the ban survive the next election?",
+    "zh": "观点：关键看下次大选谁赢"
+   },
+   "en": [
+    "Will it last? I reckon that depends who wins the next election, due by August 2029.",
+    "Reform UK's leader, Nigel Farage, has promised to scrap it."
+   ],
+   "zh": [
+    "禁令能留多久？我看关键是下次大选谁赢。最晚2029年8月得选。",
+    "英国有个改革党，领导人法拉奇说，他们上台就废除禁令。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e10a12"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Where the parties stand",
+      "zh": "英国各党怎么看这条禁令？"
+     },
+     "lines": [
+      {
+       "en": "The Labour government got the ban through Parliament",
+       "zh": "工党：现在执政，任内通过了禁令"
+      },
+      {
+       "en": "Reform UK says it'll scrap the ban if it wins",
+       "zh": "改革党：一上台就废除禁令"
+      },
+      {
+       "en": "The Conservative Party's leader has criticised the ban",
+       "zh": "保守党：党首批评过禁令"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e10f4",
+   "event": "e10",
+   "part": "view",
+   "head": {
+    "en": "What happened in England and New Zealand?",
+    "zh": "换了政府，禁令还能留多久？"
+   },
+   "en": [
+    "England banned smoking in pubs in 2007. The next government kept it.",
+    "New Zealand passed a similar law on cigarette sales. A new government scrapped it before it started.",
+    "The UK ban's already started. It's probably harder to scrap once people get used to it."
+   ],
+   "zh": [
+    "2007年，英格兰的酒吧不让抽烟了。后来换了政府也没改。",
+    "新西兰也定过这种买烟禁令，还没实行，新政府就废了。",
+    "英国已经实行了。大家习惯了，再废就难了。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e10",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e10f5",
+   "event": "e10",
+   "part": "view",
+   "head": {
+    "en": "What about the black market?",
+    "zh": "黑市上能买到烟，禁令还管用吗？"
+   },
+   "en": [
+    "Critics say the black market will make the ban pointless.",
+    "But illegal sales aren't new. Only politicians can scrap the law."
+   ],
+   "zh": [
+    "有人说，黑市上照样能买烟，禁令撑不了多久。",
+    "可黑市早就有了。废不废还得看谁执政。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "How many cigarettes are sold illegally?",
+      "zh": "英国人抽的烟里，有多少来自黑市？"
+     },
+     "lines": [
+      {
+       "en": "The UK tax office puts it at about 12% (2024/25)",
+       "zh": "英国税务部门：约12%（2024/25财年）"
+      },
+      {
+       "en": "The Adam Smith Institute, a think tank, puts it at 31%",
+       "zh": "智库亚当·斯密研究所：31%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e10f6",
+   "event": "e10",
+   "part": "outlook",
+   "head": {
+    "en": "What will the Conservatives do?",
+    "zh": "保守党会怎么选？"
+   },
+   "en": [
+    "The ban's very likely to last the year. Those against it aren't in power.",
+    "Will the Conservatives promise to scrap it too?"
+   ],
+   "zh": [
+    "改革党还没上台，禁令今年很可能保得住。",
+    "接下来就看另一个大党保守党，会不会也说要废。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e10a03",
+     "from": 34.0
+    }
+   ]
+  },
+  {
+   "head": {
+    "en": "How do these stories fit together?",
+    "zh": "这几件事有什么关系？"
+   },
+   "en": [
+    "Trump's part of the Cuba, Gaza and Iran stories. But he says it's up to Israel how to deal with Hamas.",
+    "Russia's still fighting in Ukraine, and the European Union's now banned Russian gas that comes by ship.",
+    "Taiwan comes back to Trump too. Britain's new tobacco law doesn't, but the tax on Canadian cars does.",
+    "Trouble near Iran drove up oil prices, which helped push up US borrowing costs. It also sent Saudi oil through the Red Sea."
+   ],
+   "zh": [
+    "古巴、加沙、伊朗，都跟特朗普有关。怎么对付哈马斯？特朗普说，以色列自己定。",
+    "俄罗斯还在跟乌克兰打仗。它用船运来的天然气，欧盟也不让进口了。",
+    "再看台湾、英国和加拿大这三件事。只有英国卖烟的新规定跟特朗普没关系。",
+    "伊朗那边一紧张，油价就涨了。美国借钱得多付点利息，沙特还得把油运到红海去装船。"
+   ],
+   "starts": [
+    1,
+    2,
+    4
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "chart": "clusters"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "A closer look at Gaza, Taiwan and Britain",
+      "zh": "加沙、台湾和英国这三件事"
+     },
+     "lines": [
+      {
+       "en": "Gaza health officials say at least 20 people died",
+       "zh": "加沙卫生部门说，至少有20人死亡"
+      },
+      {
+       "en": "Trump says it's up to Israel how it deals with Hamas",
+       "zh": "特朗普说，怎么对付哈马斯，以色列自己定"
+      },
+      {
+       "en": "Taiwan's leader Lai disputes Trump's claim about chips",
+       "zh": "谈到台湾的芯片，赖清德不同意特朗普的说法"
+      },
+      {
+       "en": "Britain's new tobacco law has no link to Trump",
+       "zh": "英国卖烟的新规定跟特朗普没关系"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "How trouble near Iran affects oil prices and shipping",
+      "zh": "油价涨了，沙特运油也得绕路"
+     },
+     "lines": [
+      {
+       "en": "Higher oil prices helped push up US borrowing costs",
+       "zh": "美国借钱得多付利息，部分原因是油价涨了"
+      },
+      {
+       "en": "Oil prices fell in November. US 10-year yields barely moved",
+       "zh": "11月油价跌了，美国十年期国债收益率几乎没变"
+      },
+      {
+       "en": "Saudi Arabia pipes oil to the Red Sea to bypass Hormuz",
+       "zh": "沙特用管道把油送到红海，绕开霍尔木兹海峡"
+      }
+     ]
+    }
+   ],
+   "id": "links",
+   "event": null,
+   "part": "links"
+  },
+  {
+   "head": {
+    "en": "Will the talks in Tehran lead to a deal?",
+    "zh": "接下来，先看德黑兰的会谈"
+   },
+   "en": [
+    "Iranian state TV says the talks in Tehran are set for Sunday. Last May, Iran's neighbours talked Trump out of an attack.",
+    "This time, Iran and the US are each waiting for the other to budge. I doubt they'll agree soon.",
+    "Oil will probably stay dear. For a clue about interest rates, I'd watch the US jobs figures on Friday.",
+    "Thanks for listening. I'll see you tomorrow."
+   ],
+   "zh": [
+    "伊朗国家电视台说，这个星期天，几个国家的外长要去德黑兰开会。",
+    "去年五月，邻国劝住了特朗普。这回美国和伊朗都等对方先让步，我觉得没那么快谈成。",
+    "油价多半还得高一阵子。利息会涨还是会降，我想先看看美国1月8号公布的就业数据。",
+    "谢谢你听到这儿。咱们明天见。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "What's coming up",
+      "zh": "接下来几天有哪些事？"
+     },
+     "lines": [
+      {
+       "en": "3 January – Talks in Tehran, according to Iranian state TV",
+       "zh": "伊朗国家电视台说，德黑兰会谈定在1月3日"
+      },
+      {
+       "en": "3 January – The Democrats take control of the US Congress",
+       "zh": "1月3日，民主党开始在美国国会占多数"
+      },
+      {
+       "en": "Late on 7 January – Ukraine's third truce is due to end",
+       "zh": "1月7日夜里，俄乌第三次停火到期"
+      },
+      {
+       "en": "8 January – The US jobs figures come out",
+       "zh": "1月8日，美国公布最新的就业数据"
+      }
+     ]
+    }
+   ],
+   "id": "close",
+   "event": null,
+   "part": "close"
+  }
+ ],
+ "short": [
+  {
+   "head": {
+    "en": "Trump says no action against Iran is imminent",
+    "zh": "特朗普说，美国没打算马上打伊朗"
+   },
+   "id": "hello",
+   "event": null,
+   "part": "open",
+   "visuals": [
+    {
+     "type": "agenda",
+     "title": {
+      "en": "Today: ten stories",
+      "zh": "今天分享十件新闻"
+     },
+     "lines": [
+      {
+       "en": "Five ministers head to Tehran for talks",
+       "zh": "五国外长要去德黑兰会谈"
+      },
+      {
+       "en": "US spy chiefs on Cuba's drones",
+       "zh": "美国公布古巴无人机情报"
+      },
+      {
+       "en": "A shaky New Year truce in Ukraine",
+       "zh": "俄乌新年停火不太平"
+      },
+      {
+       "en": "Coalition says it cleared 26 Red Sea mines",
+       "zh": "联军说在红海清掉了26枚水雷"
+      },
+      {
+       "en": "Gaza officials say at least 20 died at New Year",
+       "zh": "元旦前后，加沙至少20人死亡"
+      },
+      {
+       "en": "Taiwan's leader says Trump's got it wrong",
+       "zh": "赖清德元旦回应特朗普"
+      },
+      {
+       "en": "US now pays about 5.2% to borrow for ten years",
+       "zh": "美国政府借十年，利息约5.2%"
+      },
+      {
+       "en": "US to tax Canadian cars at 35%",
+       "zh": "加拿大车进美国，要收35%的税"
+      },
+      {
+       "en": "EU bans Russian gas that comes by ship",
+       "zh": "欧盟不收俄罗斯船运来的天然气了"
+      },
+      {
+       "en": "Who can buy cigarettes in the UK?",
+       "zh": "英国买烟新规，2009年是分界线"
+      }
+     ]
+    }
+   ],
+   "en": [
+    "Hello, this is PL&RS.",
+    "It's the 2nd of January, and I'd like to share ten stories with you."
+   ],
+   "zh": [
+    "大家好，这里是 PL&RS 频道。",
+    "今天是1月2日，我想和你分享十件新闻。"
+   ]
+  },
+  {
+   "id": "e1s1",
+   "event": "e1",
+   "part": "news",
+   "head": {
+    "en": "Five ministers head to Tehran for talks",
+    "zh": "五国外长要去德黑兰会谈"
+   },
+   "en": [
+    "Our first story is Iran. Five foreign ministers from the region are heading there for talks.",
+    "Donald Trump says he's got nothing “imminent” planned against Iran, and wouldn't tell reporters if he did."
+   ],
+   "zh": [
+    "第一件新闻，沙特、卡塔尔等五国外长，要去伊朗首都德黑兰会谈。",
+    "特朗普说，眼下没打算马上打伊朗。真要打，他也不会提前说。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e1"
+    },
+    {
+     "type": "clip",
+     "asset": "e1a02",
+     "from": 63.0
+    }
+   ]
+  },
+  {
+   "id": "e2s1",
+   "event": "e2",
+   "part": "news",
+   "head": {
+    "en": "US spy chiefs on Cuba's drones",
+    "zh": "美国公布古巴无人机情报"
+   },
+   "en": [
+    "Our second story is Cuba. US spy chiefs say it's moving fast on drones.",
+    "Days earlier, US jets bombed a site in Havana.",
+    "Trump wants prosecutors to use a 1954 anti-communist law, if it applies."
+   ],
+   "zh": [
+    "第二件新闻，美国情报部门说，古巴造无人机很快。",
+    "美军几天前炸了哈瓦那一个厂。",
+    "特朗普下令，合法就用1954年的反共法查人。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e2"
+    },
+    {
+     "type": "clip",
+     "asset": "e2a01",
+     "from": 36.0
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "The 1954 law",
+      "zh": "1954年的反共法"
+     },
+     "lines": [
+      {
+       "en": "Memo: use it over Cuba where the law allows",
+       "zh": "特朗普下令：法律允许的话，优先用在古巴这事上"
+      },
+      {
+       "en": "No one's named, and there's no deadline",
+       "zh": "没有点名，也没定期限"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e3s1",
+   "event": "e3",
+   "part": "news",
+   "head": {
+    "en": "A shaky New Year truce in Ukraine",
+    "zh": "俄乌新年停火不太平"
+   },
+   "en": [
+    "Our third story is the New Year truce between Russia and Ukraine. It's been pretty shaky.",
+    "Ukraine's army says Russian attacks killed six civilians.",
+    "Each side says the other's broken it thousands of times."
+   ],
+   "zh": [
+    "第三件新闻，俄罗斯和乌克兰说好新年停火两天，结果没消停。",
+    "乌克兰军方说，俄军打死了六个平民。",
+    "两边都说，对方违反了几千次。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e3"
+    },
+    {
+     "type": "clip",
+     "asset": "e3a06",
+     "from": 86.5
+    },
+    {
+     "type": "clip",
+     "asset": "e3a04",
+     "from": 206.5
+    }
+   ]
+  },
+  {
+   "id": "e4s1",
+   "event": "e4",
+   "part": "news",
+   "head": {
+    "en": "Coalition says it cleared 26 Red Sea mines",
+    "zh": "联军说在红海清掉了26枚水雷"
+   },
+   "en": [
+    "Our fourth story takes us to the southern Red Sea. A Saudi-led coalition says it's cleared 26 drifting mines.",
+    "The coalition blames Yemen's Houthis. They deny it. No one's independently confirmed who laid them."
+   ],
+   "zh": [
+    "第四件新闻，沙特牵头的联军说，在红海南边清掉26枚水雷。",
+    "联军说是也门胡塞武装放的，胡塞不承认。谁放的，还没有第三方证实。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e4"
+    },
+    {
+     "type": "image",
+     "asset": "e4a14"
+    }
+   ]
+  },
+  {
+   "id": "e5s1",
+   "event": "e5",
+   "part": "news",
+   "head": {
+    "en": "Gaza officials say at least 20 died at New Year",
+    "zh": "元旦前后，加沙至少20人死亡"
+   },
+   "en": [
+    "Our fifth story comes from Gaza. Health officials say Israeli strikes and gunfire killed at least 20 people over New Year.",
+    "Israel says it killed at least five militants.",
+    "There's been a ceasefire since October 2025."
+   ],
+   "zh": [
+    "第五件新闻，加沙卫生部门说，元旦前后，以军打死了至少20人。",
+    "以军说打死了至少五名武装人员。",
+    "可加沙前年就说好停火了。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e5"
+    },
+    {
+     "type": "clip",
+     "asset": "e5a05",
+     "from": 103.0
+    }
+   ]
+  },
+  {
+   "id": "e6s1",
+   "event": "e6",
+   "part": "news",
+   "head": {
+    "en": "Taiwan's leader says Trump's got it wrong",
+    "zh": "赖清德元旦回应特朗普"
+   },
+   "en": [
+    "Our sixth story is about Taiwan's computer chips. Donald Trump says they're made in China, and Taiwan's leader says that's wrong.",
+    "“Taiwan is Taiwan, and China is China,” Lai Ching-te said on New Year's Day."
+   ],
+   "zh": [
+    "第六件新闻，特朗普说台湾芯片是中国造的，台湾领导人不同意。",
+    "元旦那天赖清德说：“台湾就是台湾，中国就是中国。”"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e6a04",
+     "from": 22.0
+    },
+    {
+     "type": "map",
+     "event": "e6"
+    }
+   ]
+  },
+  {
+   "id": "e7s1",
+   "event": "e7",
+   "part": "news",
+   "head": {
+    "en": "US now pays about 5.2% to borrow for ten years",
+    "zh": "美国政府借十年，利息约5.2%"
+   },
+   "en": [
+    "Our seventh story: the US government pays about 5.2 per cent to borrow for ten years.",
+    "It hasn't finished a year that high since 1999, and the US dollar's had its best year since 2015."
+   ],
+   "zh": [
+    "第七件新闻，美国政府借钱更贵了，借十年，利息要5.2%左右。",
+    "1999年以后，年底从没这么高过。美元去年也大涨。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e7"
+    },
+    {
+     "type": "clip",
+     "asset": "e7a01",
+     "from": 252.0
+    }
+   ]
+  },
+  {
+   "id": "e8s1",
+   "event": "e8",
+   "part": "news",
+   "head": {
+    "en": "US to tax Canadian cars at 35%",
+    "zh": "加拿大车进美国，要收35%的税"
+   },
+   "en": [
+    "Our eighth story: the US is putting up its import tax on Canadian cars, from 25 per cent to 35.",
+    "There's no start date yet, and Canada's Prime Minister, Mark Carney, says it's completely unjustified."
+   ],
+   "zh": [
+    "第八件新闻，加拿大的车卖到美国，进口税要从25%涨到35%。",
+    "哪天开始收还没定。加拿大总理卡尼说，这税加得毫无道理。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e8a07",
+     "from": 7.5
+    },
+    {
+     "type": "clip",
+     "asset": "e8a01",
+     "from": 17.0
+    }
+   ]
+  },
+  {
+   "id": "e9s1",
+   "event": "e9",
+   "part": "news",
+   "head": {
+    "en": "EU bans Russian gas that comes by ship",
+    "zh": "欧盟不收俄罗斯船运来的天然气了"
+   },
+   "en": [
+    "Our ninth story: the EU has now banned all Russian gas that comes in by ship.",
+    "Last year, it took about 80 per cent of what Russia's main Arctic gas plant, Yamal, shipped out."
+   ],
+   "zh": [
+    "第九件新闻，从元旦起，俄罗斯用船运来的天然气，欧盟不收了。",
+    "俄罗斯在北极有个大厂叫亚马尔，去年大约八成的货，都运到了欧盟。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e9a04"
+    },
+    {
+     "type": "image",
+     "asset": "e9a05"
+    }
+   ]
+  },
+  {
+   "id": "e10s1",
+   "event": "e10",
+   "part": "news",
+   "head": {
+    "en": "Who can buy cigarettes in the UK?",
+    "zh": "英国买烟新规，2009年是分界线"
+   },
+   "en": [
+    "Our tenth story comes from the UK. If you were born in 2009 or later, shops can never sell you cigarettes.",
+    "That started on New Year's Day. Smoking's still legal. Anyone older can still buy cigarettes."
+   ],
+   "zh": [
+    "第十件新闻，英国从元旦起，2009年及以后出生的人，一辈子都不能买烟。",
+    "抽烟不犯法，只是不许卖给他们。之前出生的还能买。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e10a03",
+     "from": 33.0
+    },
+    {
+     "type": "image",
+     "asset": "e10a12"
+    }
+   ]
+  }
+ ],
+ "posts": {
+  "full": {
+   "en": {
+    "title": "Trump: nothing “imminent” planned on Iran, as five ministers head to Tehran | PL&RS",
+    "text": "Donald Trump says he's got nothing “imminent” planned against Iran, and five foreign ministers are heading to Tehran for talks. We also get to Cuba's drones, the shaky New Year truce in Ukraine, mines in the Red Sea, Gaza, Taiwan, US interest rates, the US tax on Canadian cars, Russian gas and Britain's new tobacco law. This is the full PL&RS episode, so it has commentary as well as news: after each story I tell you what I make of it, what's happened before, and what to watch next.",
+    "tags": [
+     "world news",
+     "Iran",
+     "Cuba",
+     "Ukraine",
+     "Gaza",
+     "Taiwan",
+     "news commentary",
+     "PL&RS"
+    ]
+   },
+   "zh": {
+    "title": "特朗普说没打算马上打伊朗，五国外长要去德黑兰会谈 | PL&RS",
+    "text": "特朗普说，没打算马上打伊朗，沙特、卡塔尔等五国外长要去德黑兰会谈。这一期还会讲古巴的无人机、不太平的俄乌新年停火、红海的水雷、加沙、台湾、美国政府借钱的利息、加拿大车进美国的税、俄罗斯的天然气，还有英国不让2009年起出生的人买烟。这是 PL&RS 的完整版，有新闻也有评论：每件事讲完，我会说说自己怎么看，以前出过什么类似的事，接下来该看什么。",
+    "tags": [
+     "国际新闻",
+     "伊朗",
+     "古巴",
+     "俄乌停火",
+     "加沙",
+     "台湾",
+     "新闻评论",
+     "PL&RS"
+    ]
+   }
+  },
+  "short": {
+   "en": {
+    "title": "Ten stories today: Iran talks, Cuba's drones, the Ukraine truce and more | PL&RS",
+    "text": "Five foreign ministers are heading to Tehran, and Trump says he's got nothing “imminent” planned against Iran. Plus Cuba's drones, the Ukraine truce, Gaza, Taiwan and Britain's new tobacco law. Ten quick stories from PL&RS. #News #Iran #Cuba",
+    "tags": [
+     "world news",
+     "Iran",
+     "Cuba",
+     "Ukraine",
+     "PL&RS"
+    ]
+   },
+   "zh": {
+    "title": "今天10件新闻：伊朗会谈、古巴无人机、俄乌停火 | PL&RS",
+    "text": "五国外长要去德黑兰会谈，特朗普说没打算马上打伊朗。还有古巴的无人机、俄乌停火、加沙、台湾，英国也不让2009年起出生的人买烟了。PL&RS 跟你快快讲完今天这10件事。#新闻 #伊朗 #古巴",
+    "tags": [
+     "国际新闻",
+     "伊朗",
+     "古巴",
+     "俄乌停火",
+     "PL&RS"
+    ]
+   }
+  }
+ }
+}

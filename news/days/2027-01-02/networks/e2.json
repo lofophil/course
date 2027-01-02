@@ -1,0 +1,266 @@
+{
+ "id": "e2",
+ "events": [
+  {
+   "id": "n1",
+   "when": "1954",
+   "title": {
+    "en": "Court bars Communist label",
+    "zh": "法院禁用共产党名义参选"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "id": "n2",
+   "when": "1973",
+   "title": {
+    "en": "Judge rules against 1954 law",
+    "zh": "法官判反共法违宪"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "id": "n3",
+   "when": "1998-08-20",
+   "title": {
+    "en": "US bombs Sudan medicine factory",
+    "zh": "美国炸苏丹制药厂"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n4",
+   "when": "2020-01",
+   "title": {
+    "en": "US strike kills Iran's Soleimani",
+    "zh": "美国炸死伊朗将军"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "id": "n5",
+   "when": "2020-05-07",
+   "title": {
+    "en": "Senate fails to overturn veto",
+    "zh": "参议院没能推翻否决"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "id": "n6",
+   "when": "2026-12-28",
+   "title": {
+    "en": "US bombs Havana port site",
+    "zh": "美军炸哈瓦那港厂区"
+   },
+   "rests_on": [
+    "F5"
+   ]
+  },
+  {
+   "id": "n7",
+   "when": "2026-12-31",
+   "title": {
+    "en": "Spy chiefs write to Congress",
+    "zh": "情报负责人写信给国会"
+   },
+   "rests_on": [
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "id": "n8",
+   "when": "2026-12-31",
+   "title": {
+    "en": "Trump signs memo on 1954 law",
+    "zh": "特朗普签反共法备忘录"
+   },
+   "rests_on": [
+    "F4"
+   ]
+  }
+ ],
+ "things": [
+  {
+   "id": "t1",
+   "kind": "topic",
+   "name": {
+    "en": "Evidence of a threat",
+    "zh": "威胁的证据"
+   }
+  },
+  {
+   "id": "t2",
+   "kind": "organization",
+   "name": {
+    "en": "US Congress",
+    "zh": "美国国会"
+   }
+  },
+  {
+   "id": "t3",
+   "kind": "topic",
+   "name": {
+    "en": "1954 anti-communist law",
+    "zh": "1954年反共法"
+   }
+  }
+ ],
+ "links": [
+  {
+   "from": "t3",
+   "to": "n1",
+   "label": {
+    "en": "used in court",
+    "zh": "用来判案"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "from": "t3",
+   "to": "n2",
+   "label": {
+    "en": "challenged",
+    "zh": "被告上法庭"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "from": "t3",
+   "to": "n8",
+   "label": {
+    "en": "brought back",
+    "zh": "又拿出来"
+   },
+   "rests_on": [
+    "F4"
+   ]
+  },
+  {
+   "from": "n3",
+   "to": "t1",
+   "label": {
+    "en": "came up thin",
+    "zh": "不够扎实"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n4",
+   "to": "t1",
+   "label": {
+    "en": "threat doubted",
+    "zh": "有人怀疑"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "n7",
+   "to": "t1",
+   "label": {
+    "en": "leaves gaps",
+    "zh": "还有缺口"
+   },
+   "rests_on": [
+    "F2",
+    "E1"
+   ]
+  },
+  {
+   "from": "n4",
+   "to": "n5",
+   "label": {
+    "en": "months later",
+    "zh": "四个月后"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n5",
+   "label": {
+    "en": "short of votes",
+    "zh": "票数不够"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "n6",
+   "to": "t2",
+   "label": {
+    "en": "vote planned",
+    "zh": "打算表决"
+   },
+   "rests_on": [
+    "F6"
+   ]
+  },
+  {
+   "from": "n6",
+   "to": "n7",
+   "label": {
+    "en": "3 days later",
+    "zh": "三天后"
+   },
+   "rests_on": [
+    "F1",
+    "F5"
+   ]
+  },
+  {
+   "from": "n7",
+   "to": "n8",
+   "label": {
+    "en": "same day",
+    "zh": "同一天"
+   },
+   "rests_on": [
+    "F1",
+    "F4",
+    "E3"
+   ]
+  }
+ ],
+ "next": {
+  "title": {
+   "en": "More pressure Congress likely can't stop",
+   "zh": "继续施压，国会多半管不住"
+  },
+  "from": [
+   "n5",
+   "n6",
+   "n8"
+  ],
+  "rests_on": [
+   "S2",
+   "S6"
+  ]
+ },
+ "reading": {
+  "en": "In 1998 and again now, the bombs came first and the evidence that came later looked thin, and in 2020 Congress tried to rein Trump in but his veto held, so this time the pressure on Cuba will most likely go on, and Congress probably can't stop it.",
+  "zh": "1998年和这次都是先炸、后拿证据，证据还都不够硬；2020年国会想管住特朗普，也没能推翻他的否决，所以这次对古巴多半还会继续施压，国会很可能拦不住。"
+ }
+}

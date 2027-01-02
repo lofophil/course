@@ -1,0 +1,280 @@
+{
+ "id": "e1",
+ "events": [
+  {
+   "id": "n1",
+   "when": "2026-05-18",
+   "title": {
+    "en": "Trump calls off an Iran attack",
+    "zh": "特朗普取消进攻伊朗"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n2",
+   "when": "2026-06-17",
+   "title": {
+    "en": "US and Iran sign a memorandum",
+    "zh": "美伊签下备忘录"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n3",
+   "when": "2026-07-07",
+   "title": {
+    "en": "US hits over 80 Iran targets",
+    "zh": "美军打伊朗80多处"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n4",
+   "when": "2026-08-02",
+   "title": {
+    "en": "Trump says he held off again",
+    "zh": "特朗普说又压下进攻"
+   },
+   "rests_on": [
+    "P2",
+    "E3"
+   ]
+  },
+  {
+   "id": "n5",
+   "when": "2026-08-30",
+   "title": {
+    "en": "US strikes Iran's Larak Island",
+    "zh": "美军打伊朗拉腊克岛"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "id": "n6",
+   "when": "2026-12",
+   "title": {
+    "en": "Iran rejects US offer of talks",
+    "zh": "伊朗拒绝美国谈判提议"
+   },
+   "rests_on": [
+    "F6",
+    "E2"
+   ]
+  },
+  {
+   "id": "n7",
+   "when": "2026-12-31",
+   "title": {
+    "en": "Trump says nothing is imminent",
+    "zh": "特朗普说没有马上要打"
+   },
+   "rests_on": [
+    "F1"
+   ]
+  },
+  {
+   "id": "n8",
+   "when": "2027-01-01",
+   "title": {
+    "en": "Iran says it'll host 5 ministers",
+    "zh": "伊朗宣布接待五国外长"
+   },
+   "rests_on": [
+    "F2"
+   ]
+  }
+ ],
+ "things": [
+  {
+   "id": "t1",
+   "kind": "place",
+   "name": {
+    "en": "Qatar and Saudi Arabia",
+    "zh": "卡塔尔和沙特"
+   }
+  },
+  {
+   "id": "t2",
+   "kind": "place",
+   "name": {
+    "en": "Strait of Hormuz",
+    "zh": "霍尔木兹海峡"
+   }
+  },
+  {
+   "id": "t3",
+   "kind": "topic",
+   "name": {
+    "en": "US blockade",
+    "zh": "美国的封锁"
+   }
+  }
+ ],
+ "links": [
+  {
+   "from": "t1",
+   "to": "n1",
+   "label": {
+    "en": "asked to wait",
+    "zh": "劝他等等"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n1",
+   "to": "n2",
+   "label": {
+    "en": "a month later",
+    "zh": "一个月后"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "t3",
+   "to": "n2",
+   "label": {
+    "en": "at stake",
+    "zh": "争的焦点"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n2",
+   "to": "n3",
+   "label": {
+    "en": "3 weeks later",
+    "zh": "三周后"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n3",
+   "label": {
+    "en": "tankers hit",
+    "zh": "油轮被打"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n4",
+   "label": {
+    "en": "asked again",
+    "zh": "又来劝"
+   },
+   "rests_on": [
+    "P2",
+    "E3"
+   ]
+  },
+  {
+   "from": "n4",
+   "to": "n5",
+   "label": {
+    "en": "4 weeks later",
+    "zh": "四周后"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n5",
+   "label": {
+    "en": "US cites mines",
+    "zh": "美称要布雷"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "t3",
+   "to": "n6",
+   "label": {
+    "en": "sticking point",
+    "zh": "卡在这里"
+   },
+   "rests_on": [
+    "F6",
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n7",
+   "label": {
+    "en": "ships get hit",
+    "zh": "船还挨打"
+   },
+   "rests_on": [
+    "F4"
+   ]
+  },
+  {
+   "from": "n7",
+   "to": "n8",
+   "label": {
+    "en": "next day",
+    "zh": "第二天"
+   },
+   "rests_on": [
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n8",
+   "label": {
+    "en": "due to attend",
+    "zh": "外长要来"
+   },
+   "rests_on": [
+    "F2"
+   ]
+  }
+ ],
+ "next": {
+  "title": {
+   "en": "Likely a lull, then limited strikes",
+   "zh": "很可能先安静，再来有限打击"
+  },
+  "from": [
+   "n5",
+   "n6",
+   "n8"
+  ],
+  "rests_on": [
+   "S2",
+   "S3",
+   "S4",
+   "S5"
+  ]
+ },
+ "reading": {
+  "en": "Twice in 2026 the neighbours got Trump to wait, and both times, trouble around the strait was followed by US strikes within two months. Now they're off to Tehran, but the blockade is still the sticking point, so this looks like a lull, not a deal.",
+  "zh": "2026年，邻国两次劝住了特朗普，可两次都没撑过两个月，海峡一出事，美军又动了手；现在他们要去德黑兰，封锁这个结还没解开，所以这次多半也只是先安静一阵。"
+ }
+}

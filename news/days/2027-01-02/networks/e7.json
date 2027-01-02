@@ -1,0 +1,234 @@
+{
+ "id": "e7",
+ "events": [
+  {
+   "id": "n1",
+   "when": "2007-06-12",
+   "title": {
+    "en": "10-year yield hits 5.26%",
+    "zh": "美债收益率升到5.26%"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "id": "n3",
+   "when": "2007-12",
+   "title": {
+    "en": "10-year yield down to 4.04%",
+    "zh": "美债收益率降到4.04%"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "id": "n4",
+   "when": "2024",
+   "title": {
+    "en": "Fed cuts rates by a full point",
+    "zh": "美联储一共降息1个百分点"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "id": "n5",
+   "when": "2024-12",
+   "title": {
+    "en": "10-year yield up to 4.58%",
+    "zh": "美债收益率升到4.58%"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "id": "n6",
+   "when": "2026-11",
+   "title": {
+    "en": "Brent crude drops nearly 19%",
+    "zh": "布伦特油价跌近两成"
+   },
+   "rests_on": [
+    "E2"
+   ]
+  },
+  {
+   "id": "n7",
+   "when": "2026-12-09",
+   "title": {
+    "en": "Fed raises rates again",
+    "zh": "美联储再次加息"
+   },
+   "rests_on": [
+    "F3"
+   ]
+  },
+  {
+   "id": "n8",
+   "when": "2026-12-31",
+   "title": {
+    "en": "10-year yield ends at 5.21%",
+    "zh": "美债收益率收在5.21%"
+   },
+   "rests_on": [
+    "F1"
+   ]
+  }
+ ],
+ "things": [
+  {
+   "id": "t1",
+   "kind": "topic",
+   "name": {
+    "en": "US economy",
+    "zh": "美国经济"
+   }
+  },
+  {
+   "id": "t2",
+   "kind": "topic",
+   "name": {
+    "en": "Oil price",
+    "zh": "油价"
+   }
+  }
+ ],
+ "links": [
+  {
+   "from": "n1",
+   "to": "n3",
+   "label": {
+    "en": "6 months later",
+    "zh": "半年后"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n3",
+   "label": {
+    "en": "cracks",
+    "zh": "撑不住了"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n3",
+   "label": {
+    "en": "oil up anyway",
+    "zh": "油价却在涨"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "n4",
+   "to": "n5",
+   "label": {
+    "en": "still went up",
+    "zh": "照样升"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n5",
+   "label": {
+    "en": "holds up",
+    "zh": "撑得住"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n6",
+   "label": {
+    "en": "falls",
+    "zh": "下跌"
+   },
+   "rests_on": [
+    "E2"
+   ]
+  },
+  {
+   "from": "n6",
+   "to": "n7",
+   "label": {
+    "en": "raised anyway",
+    "zh": "照样加息"
+   },
+   "rests_on": [
+    "E2",
+    "F3"
+   ]
+  },
+  {
+   "from": "n7",
+   "to": "n8",
+   "label": {
+    "en": "3 weeks later",
+    "zh": "三周后"
+   },
+   "rests_on": [
+    "F3",
+    "F1"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n8",
+   "label": {
+    "en": "still growing",
+    "zh": "还在增长"
+   },
+   "rests_on": [
+    "F6"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n8",
+   "label": {
+    "en": "up 7% that day",
+    "zh": "当天大涨"
+   },
+   "rests_on": [
+    "F5"
+   ]
+  }
+ ],
+ "next": {
+  "title": {
+   "en": "Stays high, then likely eases late 2027",
+   "zh": "先停在高处，下半年多半往下走"
+  },
+  "from": [
+   "n3",
+   "n5",
+   "n8"
+  ],
+  "rests_on": [
+   "S3",
+   "S4",
+   "S5"
+  ]
+ },
+ "reading": {
+  "en": "In 2007 oil was going up, but the economy cracked and the yield came down anyway. In 2024 the Fed was cutting, but the economy held up and the yield rose. So to see when rates turn this time, watch the economy more than the oil price.",
+  "zh": "你看，2007年油价在涨，可经济撑不住了，收益率照样降；2024年美联储都在降息，可经济撑得住，收益率反而升了。所以这次利率什么时候掉头，看经济比看油价更管用。"
+ }
+}

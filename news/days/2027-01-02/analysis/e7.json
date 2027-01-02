@@ -1,0 +1,454 @@
+{
+ "id": "e7",
+ "facts": [
+  {
+   "en": "On 31 December 2026 the US 10-year Treasury yield finished at 5.21% on the US Treasury's own figures, up from 5.06% the day before and 4.18% a year earlier. CNBC puts the close at 5.20% and says it's the first year-end above 5% since 2001. The 2-year yield, which follows the Federal Reserve most closely, rose even more over the year, from 3.47% to 4.98%. The 30-year ended at 5.59%.",
+   "zh": "2026年12月31日，按美国财政部自己的数据，10年期国债收益率收在5.21%，前一天是5.06%，一年前是4.18%。美国消费者新闻与商业频道给的收盘数是5.20%，并说这是2001年以来第一次在年底高于5%。跟美联储走得最紧的2年期涨得更多，一年里从3.47%升到4.98%。30年期收在5.59%。",
+   "sources": [
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202512",
+    "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+    "https://wallstreetcn.com/articles/3789356"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Take expected inflation out and the 10-year 'real' yield went from 1.93% at the end of 2025 to 3.01% at the end of 2026, according to US Treasury data. That's a rise of 1.08 points, slightly more than the 1.03-point rise in the ordinary 10-year yield.",
+   "zh": "把预期通胀扣掉，10年期的“实际收益率”从2025年底的1.93%升到2026年底的3.01%，这是美国财政部的数据。它涨了1.08个百分点，比普通10年期收益率涨的1.03个百分点还多一点。",
+   "sources": [
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value_month=202512",
+    "https://wallstreetcn.com/articles/3789356"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The Fed lifted rates by a quarter point on 9 December 2026, to a range of 4% to 4.25%, in a 12-0 vote. It was the second rise of the year after September. The minutes say almost all officials thought more rises would likely be appropriate if the economy goes as they expect.",
+   "zh": "2026年12月9日，美联储以12比0的投票结果加息0.25个百分点，利率到了4%至4.25%，这是继9月之后当年第二次加息。会议纪要说，如果经济照他们预计的走，几乎所有官员都觉得还应该再加。",
+   "sources": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+    "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id=139219725"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The US dollar index rose 9.32% in 2026 to about 107.5, its best year since 2015, according to Reuters. The euro fell 10.23% to about 1.05 US dollars, and the dollar climbed 4% against the yen to about 163.",
+   "zh": "据路透社报道，美元指数2026年涨了9.32%，到107.5左右，是2015年以来最好的一年。欧元跌了10.23%，1欧元大约换1.05美元；美元对日元涨了4%，1美元大约换163日元。",
+   "sources": [
+    "https://wtbx.com/2026/12/31/dollar-heads-for-best-year-since-2015/",
+    "https://wallstreetcn.com/articles/3789358",
+    "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Brent crude jumped about 7% to 90.33 US dollars a barrel on 31 December, after the New York Times reported that President Trump was seriously weighing major new strikes on Iran. Al Jazeera says Axios had a similar report, and that no final decision had been made.",
+   "zh": "12月31日，布伦特原油大涨约7%，到每桶90.33美元。起因是《纽约时报》报道，特朗普总统正在认真考虑对伊朗发动新一轮大规模打击。半岛电视台说，美国新闻网站阿克西奥斯也有类似报道，但特朗普还没有最后决定。",
+   "sources": [
+    "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+    "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The US jobs picture is mixed. The Bureau of Labor Statistics said on 4 December that the number of jobs fell by 6,000 in November, when economists had expected a rise of about 86,000, and it cut September's gain to just 3,000. But unemployment edged down to 4.0%, partly because fewer people were in the workforce, and the economy grew at a 4.3% yearly pace from July to September. The Fed's December minutes call the job market stable and say officials didn't read much into November's drop.",
+   "zh": "美国的就业情况好坏都有。美国劳工统计局12月4日公布，11月就业人数减少了6000人，经济学家原来以为会增加约8.6万人；9月的增加数也下调到只有3000人。但失业率降到了4.0%，部分原因是找工作和上班的人总数变少了；7月到9月，美国经济折合一年增长4.3%。美联储12月的会议纪要说就业市场稳定，官员们没有太看重11月的下降。",
+   "sources": [
+    "https://www.bls.gov/news.release/empsit.nr0.htm",
+    "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+    "https://www.bea.gov/data/gdp/gross-domestic-product",
+    "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "US consumer prices were 3.7% higher in November 2026 than a year before, the Bureau of Labor Statistics says. Energy was up 13.9%. Without food and energy, the rise was 2.9%.",
+   "zh": "美国劳工统计局说，2026年11月美国消费价格比一年前高3.7%，其中能源涨了13.9%。不算食品和能源，涨幅是2.9%。",
+   "sources": [
+    "https://www.bls.gov/opub/ted/2026/consumer-prices-up-3-7-percent-over-the-year-ended-november-2026.htm",
+    "https://keepingupwithinflation.com/post/cpi-november-2026/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The US government paid about 1.14 trillion US dollars in net interest on its debt in the year to 30 September 2026, up 11%, according to the Congressional Budget Office. The budget deficit was about 2 trillion.",
+   "zh": "美国国会预算办公室说，在截至2026年9月30日的财政年度里，美国政府光是国债净利息就付了约1.14万亿美元，比上一年多11%。财政赤字大约是2万亿美元。",
+   "sources": [
+    "https://www.cbo.gov/publication/61986",
+    "https://trendandticker.com/markets/capital-markets/us-budget-deficit-fiscal-2026-net-interest-cbo"
+   ],
+   "status": "confirmed"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "The record is described two ways. CNBC says it's the first year-end above 5% since 2001. Wallstreetcn and TheStreet say it's the highest year-end since 1999. Both fit the Treasury's figures: 5.12% at the end of 2000 and 5.07% at the end of 2001.",
+   "zh": "这个纪录有两种说法。美国消费者新闻与商业频道说，这是2001年以来第一次年底高于5%；华尔街见闻和美国财经网站TheStreet说，这是1999年以来最高的年底水平。两种说法都对得上财政部的数据：2000年底是5.12%，2001年底是5.07%。"
+  },
+  {
+   "en": "The size of the last-day jump depends on who's counting: 11 basis points at Wallstreetcn, 12 at TheStreet, more than 14 at CNBC, and 15 on the Treasury's daily figures. A basis point is one hundredth of a percentage point.",
+   "zh": "最后一天到底跳了多少，各家算法不同：华尔街见闻说11个基点，TheStreet说12个，美国消费者新闻与商业频道说超过14个，按财政部每天公布的数据算是15个。一个基点就是0.01个百分点。"
+  },
+  {
+   "en": "President Trump blames the Fed. On 28 December ABC News reported that he called it the country's 'biggest and most dangerous enemy' and said the US should have the lowest interest rate in the world. The Fed says inflation is still elevated and higher rates are needed to bring it back to 2%.",
+   "zh": "特朗普总统怪美联储。据美国广播公司12月28日报道，他说美联储是美国“最大、最危险的敌人”，还说美国的利率应该是全世界最低的。美联储的说法是，通胀仍然偏高，要加息才能把它压回2%。"
+  },
+  {
+   "en": "People disagree on how much heavy borrowing matters. CNBC lists the near-2-trillion-dollar deficit and AI companies' borrowing among the pressures. One way to measure it is the 'term premium', the extra pay people want for lending long. Fund manager IVO Capital says it rose about 40 basis points over 2026, touching 96 in October, before giving some of that back. But it also says most of the year's move came from what people expect the Fed to do. The Fed's December minutes mention falling term premiums too, but only for the weeks since its October meeting, not the whole year.",
+   "zh": "大量借债到底有多大影响，说法不一。美国消费者新闻与商业频道把近2万亿美元的赤字和人工智能公司借钱都算作压力。有个指标可以看，叫“期限溢价”，就是把钱借出去很久所要的补偿。基金公司IVO Capital说，它在2026年涨了约40个基点，10月还到过96个基点，后来才回落了一部分；不过这家公司也说，全年的上涨大部分来自大家对美联储的预期。美联储12月的会议纪要也提到期限溢价在下降，但说的只是10月会议以后的那几周，不是全年。"
+  },
+  {
+   "en": "Big banks don't agree on 2027. Goldman Sachs expects the 10-year yield to ease to 4.6% by the end of the year. Morgan Stanley, JPMorgan and Barclays expect it to stay around 5%, Wallstreetcn reports.",
+   "zh": "几家大银行对2027年的看法也不一样。据华尔街见闻报道，高盛认为到年底10年期收益率会回落到4.6%，摩根士丹利、摩根大通和巴克莱认为会停在5%左右。"
+  }
+ ],
+ "background": {
+  "en": "The 10-year Treasury yield is what the US government pays to borrow for ten years, and home loans and company loans around the world take their lead from it. At the start of 2026 traders expected the Fed to cut rates. Then the US and Israel went to war with Iran in late February, oil shot up, inflation came back, and the Fed raised rates in September and again in December. The 10-year yield peaked at 5.31% on 5 October, eased to 4.84% in mid-December, then jumped again on the last trading day.",
+  "zh": "10年期国债收益率，就是美国政府借十年钱要付的利息，各国的房贷和企业贷款都看着它定价。2026年初，交易员还以为美联储会降息。结果2月底美国和以色列对伊朗开战，油价猛涨，通胀回来了，美联储在9月和12月两次加息。10年期收益率10月5日最高到5.31%，12月中旬回落到4.84%，最后一个交易日又跳了上去。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "News that Trump was weighing new strikes on Iran pushed oil up about 7% in a day, and people sold bonds because dearer oil can feed inflation and keep the Fed raising rates.",
+    "zh": "特朗普考虑再打伊朗的消息，让油价一天涨了约7%。油一贵，通胀可能更难压，美联储也可能继续加息，所以有人赶紧卖债券。",
+    "sources": [
+     "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+     "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+    ]
+   },
+   {
+    "en": "A new 15% US tariff on refined copper, starting 1 January 2027, sent copper prices up sharply and added to worries about costs.",
+    "zh": "美国从2027年1月1日起对精炼铜加征15%的关税，铜价跟着大涨，大家更担心成本上升。",
+    "sources": [
+     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+     "https://pro.thestreet.com/stock-market-today/2026-12-31",
+     "https://wallstreetcn.com/articles/3789356"
+    ]
+   },
+   {
+    "en": "Few people trade on the last day before the New Year holiday, so the same amount of selling probably moved prices more than usual.",
+    "zh": "元旦前最后一天做交易的人很少，同样多的卖单，可能把价格推得比平时更远。",
+    "sources": [
+     "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+     "https://wallstreetcn.com/articles/3789356"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "The Fed turned from cutting rates in 2025 to raising them in 2026, because inflation stayed well above its 2% goal. That pulled up short-term yields, then long-term ones, and drew money into the dollar.",
+    "zh": "美联储2025年还在降息，2026年就转成了加息，因为通胀一直比2%的目标高出不少。短期收益率先被拉上去，长期的也跟着涨，钱也就流向了美元。",
+    "sources": [
+     "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+     "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+     "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/"
+    ]
+   },
+   {
+    "en": "The US government has to keep borrowing about 2 trillion dollars a year to cover its deficit, and higher rates then make the interest bill bigger.",
+    "zh": "美国政府每年要借约2万亿美元来补赤字，利率一高，利息账单又变得更大。",
+    "sources": [
+     "https://www.cbo.gov/publication/61986",
+     "https://trendandticker.com/markets/capital-markets/us-budget-deficit-fiscal-2026-net-interest-cbo"
+    ]
+   },
+   {
+    "en": "Big tech companies are borrowing heavily to build AI data centres, and they may be competing with the government for the same lenders. How much this matters is still argued over.",
+    "zh": "大型科技公司为了建人工智能数据中心大举借债，可能在跟政府抢同一批出钱的人。这件事影响有多大，还有争论。",
+    "sources": [
+     "https://fortune.com/2026/07/31/ai-debt-hypescalers-capex-capital-spending-hidden-borrowing-bond-issuance/",
+     "https://www.ivocapital.com/en/2026/11/30/toward-greater-competition-in-the-capital-markets/"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "economy",
+   "en": "US home loans already cost more. The average 30-year rate was 7.25% on 31 December, against 6.15% a year before, Freddie Mac says. On a 400,000-dollar loan that's about 290 dollars more every month.",
+   "zh": "美国人买房已经更贵了。房贷机构房地美说，12月31日30年期房贷平均利率是7.25%，一年前是6.15%。借40万美元的话，每个月要多还大约290美元。"
+  },
+  {
+   "field": "politics",
+   "en": "The fight between the White House and the Fed is likely to get louder. Trump wants lower rates, his own pick runs the Fed, and the December rise was still passed without a single vote against.",
+   "zh": "白宫和美联储的矛盾很可能越闹越大。特朗普要低利率，美联储主席也是他自己挑的人，可12月加息还是一票反对都没有就通过了。"
+  },
+  {
+   "field": "society",
+   "en": "Countries and companies that owe US dollars now need more of their own money to pay the same debt. Even Peru's currency, which held up better than many, lost about 4% against the dollar in 2026, its biggest fall in five years.",
+   "zh": "欠美元债的国家和公司，还同样一笔债，要掏更多自己的钱。秘鲁的货币算是比较稳的，2026年美元对它也涨了约4%，是五年来最多的一次。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "society",
+   "until": "2027-06-30",
+   "leaning": "moderate",
+   "en": "US home buyers very likely won't get much relief in the first half of 2027: Freddie Mac's average 30-year home loan rate stays at 6.5% or higher every week to the end of June.",
+   "zh": "2027年上半年，美国买房的人很可能等不到明显的松口气：到6月底，房地美每周公布的30年期房贷平均利率都不会低于6.5%。",
+   "basis": {
+    "en": "Home loans sit roughly two points above the 10-year yield, so 6.5% would need that yield to drop to about 4.5%. In mid-December shares fell and plenty of people moved into government bonds for safety, and even that only got it down to 4.84%. In 1994 and 2023, long rates turned down around or after the Fed's last rise, and this time the Fed is still talking about more.",
+    "zh": "房贷利率大约比10年期收益率高两个百分点，要降到6.5%，10年期就得跌到4.5%左右。12月中旬股市下跌，不少人转去买国债避险，它也只降到4.84%。1994年和2023年，长期利率都是在最后一次加息前后或者之后才掉头，而这次美联储还在说要继续加。",
+    "sources": [
+     "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    ]
+   },
+   "signals": {
+    "en": "Watch the Fed meeting in late January, the monthly jobs figures, and whether the 10-year yield drops under 4.8%.",
+    "zh": "看1月底的美联储会议、每个月的就业数据，还有10年期收益率会不会跌破4.8%。"
+   },
+   "against": {
+    "en": "A sudden jump in job losses or a bank scare would pull rates down much faster.",
+    "zh": "如果突然大批裁员，或者有银行出事，利率会降得快得多。"
+   },
+   "from": [
+    "S3"
+   ]
+  },
+  {
+   "field": "politics",
+   "until": "2027-05-31",
+   "leaning": "moderate",
+   "en": "The US government most likely hits its 41.1-trillion-dollar debt limit by the end of May and has to start using emergency accounting steps to keep paying its bills, before Congress agrees to lift the limit.",
+   "zh": "到5月底，美国政府多半会碰到41.1万亿美元的债务上限，在国会谈妥提高上限之前，就得先动用特别的会计办法来继续付账。",
+   "basis": {
+    "en": "Two think tanks, the Bipartisan Policy Center and the National Taxpayers Union, both put the date around February or March. Spending down spare cash could push it to late spring. Trump and a Congress run by the Democrats have to strike a deal, and neither side has much reason to give way early.",
+    "zh": "两家研究机构，两党政策中心和全国纳税人联盟，都估计在2月或3月前后碰线。政府要是先花手里的现金，可以拖到晚春。特朗普得跟民主党控制的国会谈条件，双方都没什么理由早早让步。"
+   },
+   "signals": {
+    "en": "Watch the Treasury's daily debt figure and any letter from the Treasury Secretary to Congress.",
+    "zh": "看财政部每天公布的债务数字，以及财政部长有没有给国会写信。"
+   },
+   "against": {
+    "en": "Congress passes a quick deal early in the year, or tax money comes in much stronger than expected.",
+    "zh": "国会年初就很快谈成，或者税收比预想的多很多。"
+   },
+   "from": [
+    "S2"
+   ]
+  },
+  {
+   "field": "economy",
+   "until": "2027-12-31",
+   "leaning": "slight",
+   "en": "The US 10-year yield may well go higher first, but it's more likely than not to end 2027 below the 5.21% it finished on in 2026.",
+   "zh": "美国10年期国债收益率前面也有可能再往上冲，但到2027年底，多半会低于2026年收尾时的5.21%。",
+   "basis": {
+    "en": "The past is split. Long-term rates came down in 1995, in 2007 and in late 2023. But the 10-year ended 2016 higher than it began, 2.45% against 2.27%, even though the Fed raised only once. It did the same in 2024, going from 3.88% to 4.58% while the Fed was cutting. So a Fed that stops isn't enough; the economy has to weaken too. Two things tip us towards lower. High rates are already hurting housing and the weakest companies. And 5.21% is a high starting line, with 0.15 points of it added on the last day alone. So we lean this way, but not strongly.",
+    "zh": "往事有正有反。1995年、2007年和2023年底，长期利率都降了下来。可2016年美联储只加了一次息，10年期年底还是比年初高，从2.27%到2.45%；2024年美联储都在降息了，它照样从3.88%升到4.58%。所以光是美联储停手还不够，经济也得变弱。让我们偏向“会降”的有两点：高利率已经伤到楼市和底子最差的公司；5.21%这个起点本来就高，其中0.15个百分点是最后一天才涨上去的。所以只是偏向这个判断，把握不算大。",
+    "sources": [
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=201512",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=201612",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202412"
+    ]
+   },
+   "signals": {
+    "en": "Watch whether US job numbers fall for three months in a row while unemployment goes up, and whether the Fed drops its talk of more rises. The next jobs report is due on 8 January.",
+    "zh": "看美国就业人数会不会连着三个月下降，同时失业率往上走；再看美联储是不是不再提继续加息。下一份就业报告1月8日公布。"
+   },
+   "against": {
+    "en": "A new oil shock from a wider war with Iran, or a US economy that keeps growing strongly through higher rates, as it did in 2024.",
+    "zh": "对伊朗的战事扩大，油价再来一次大冲击；或者像2024年那样，利率这么高，美国经济还是一直很强。"
+   },
+   "from": [
+    "S5"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "doubt",
+  "claim": {
+   "en": "Our view: the headlines blame fear of inflation, but what really took US borrowing costs to 5.2% is the price of fighting inflation. Money itself got dearer, so cheaper oil alone won't bring rates down. That takes a US economy that's clearly slowing, and a Fed that stops raising.",
+   "zh": "我们的观点：新闻都说是怕通胀，其实把美国借钱成本推到5.2%的，主要是压通胀要付的代价，是钱本身变贵了。所以光靠油价回落，利率降不下来，要等美国经济明显慢下来、美联储也停手才行。"
+  },
+  "evidence": [
+   {
+    "en": "Split the 10-year yield in two. In 2026 the part that covers expected inflation went from about 2.25 points to 2.20, so it actually shrank a little. The part left after inflation went from 1.93% to 3.01%. If people were mainly scared of inflation, the first part should have grown. It didn't.",
+    "zh": "把10年期收益率拆成两块看。2026年，补偿通胀的那一块从大约2.25个百分点变成2.20个，还少了一点。扣掉通胀以后剩下的那一块，从1.93%涨到3.01%。要是大家主要是怕通胀，涨的应该是第一块，可它没涨。",
+    "sources": [
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202512",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value_month=202512"
+    ]
+   },
+   {
+    "en": "Oil did push, but not on its own. Turkey's Anadolu Agency says Brent climbed from about 73 dollars at the end of June to about 118 at the end of October, and the 10-year yield also rose, from 4.44% on 30 June to 5.31% on 5 October. Yet 0.75 of that 0.87-point rise was in the part left after inflation. And when oil fell, yields didn't follow. Brent dropped about 42% from its 30 April peak to the end of June, and the 10-year went from 4.40% to 4.44%. In November Brent lost nearly 19%. The 10-year barely moved, 4.94% to 4.93%, and the 2-year rose from 4.56% to 4.74%.",
+    "zh": "油价确实推了一把，但不是光靠它。土耳其阿纳多卢通讯社说，布伦特原油从6月底的约73美元涨到10月底的约118美元，10年期收益率也跟着涨，从6月30日的4.44%升到10月5日的5.31%。可这0.87个百分点里，有0.75个是在扣掉通胀以后的那一块。而且油价跌的时候，收益率并没有跟着跌：从4月30日的最高点到6月底，油价跌了约42%，10年期却从4.40%变成4.44%；11月油价跌了近两成，10年期几乎没动，从4.94%到4.93%，2年期还从4.56%升到了4.74%。",
+    "sources": [
+     "https://www.aa.com.tr/en/energy/oil/recovery-in-oil-production-drives-prices-down-nearly-20-in-november/61323",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202604",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202606",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value_month=202606",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value_month=202610"
+    ]
+   },
+   {
+    "en": "The 2-year yield rose about 1.5 points in 2026, the 10-year about 1. Short-term rates lead when the central bank is doing the pushing. InvestingLive's year-end review says the same: the 2-year rose most because people changed their minds about the Fed.",
+    "zh": "2026年，2年期收益率涨了约1.5个百分点，10年期涨了约1个。短期的涨在前头，说明推手是央行。财经网站InvestingLive的年终回顾也是这么说的：2年期涨得最多，是因为大家对美联储的看法变了。",
+    "sources": [
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+     "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/"
+    ]
+   },
+   {
+    "en": "Dear money is already biting at the edges. The Fed's December minutes say mortgage activity has dropped sharply since early September, and they describe housing as weak. Wallstreetcn reports that the extra interest charged to the riskiest companies, those rated CCC, grew by about 4.5 points in 2026, while for solid companies it grew by only about 0.17. That's how high rates slow an economy, starting with whoever depends on loans the most. It isn't a broad slowdown yet.",
+    "zh": "钱变贵，已经先伤到了边上的人。美联储12月的会议纪要说，9月初以来房贷活动一直大幅下降，楼市也疲弱。华尔街见闻报道，评级最低一档、也就是CCC级的公司，借钱要多付的那部分利息，2026年扩大了约4.5个百分点，底子好的公司只扩大了约0.17个。高利率就是这样让经济慢下来的，先从最靠借钱过日子的人开始。不过，现在还没到全面放慢的地步。",
+    "sources": [
+     "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+     "https://wallstreetcn.com/articles/3789356"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "1994-02",
+    "en": "In February 1994 the Fed started raising rates from 3%, and got to 6% a year later. The 10-year yield averaged 5.75% in January 1994 and 7.96% in November. Then it turned, just before the last rise, and was back at 5.71% by December 1995. Mexico was hit by a currency crisis along the way.",
+    "zh": "1994年2月，美联储从3%开始加息，一年后加到6%。10年期收益率1994年1月平均是5.75%，11月到了7.96%。就在最后一次加息之前，它掉头了，到1995年12月回到5.71%。这中间，墨西哥爆发了货币危机。",
+    "alike": {
+     "en": "The Fed was raising rates, and it dragged long-term rates and the cost of dollars up for everyone else.",
+     "zh": "都是美联储在加息，把长期利率和各国用美元的成本一起拉高。"
+    },
+    "differs": {
+     "en": "The US government owes far more now, and there's an oil war on. Both could make the way down slower than in 1995.",
+     "zh": "现在美国政府欠的债多得多，又有影响石油的战事，这两样都可能让利率降得比1995年慢。"
+    },
+    "sources": [
+     "https://www.federalreserve.gov/monetarypolicy/openmarket_archive.htm",
+     "https://fred.stlouisfed.org/data/GS10.txt",
+     "https://en.wikipedia.org/wiki/1994_bond_market_crisis"
+    ]
+   },
+   {
+    "when": "2007-06-12",
+    "en": "The 10-year yield hit 5.26% on 12 June 2007. By the end of that year it was 4.04%, even though oil went from about 67 dollars a barrel in June to about 92 in December. The US recession started that same December.",
+    "zh": "2007年6月12日，10年期收益率到了5.26%。到年底只剩4.04%，而同一段时间，油价从6月的每桶约67美元涨到12月的约92美元。美国的经济衰退正是从那个12月开始的。",
+    "alike": {
+     "en": "Almost the same yield as now, and oil was getting dearer. What brought rates down was a weak economy, not cheap oil.",
+     "zh": "收益率和现在差不多，油价也在涨。把利率拉下来的是经济变差，不是油价便宜。"
+    },
+    "differs": {
+     "en": "In 2007 the banks were full of bad home loans. We haven't seen proof of that kind of hole today, so the drop may be slower and smaller.",
+     "zh": "2007年银行手里堆满了坏掉的房贷。今天还没看到有这种窟窿的证据，所以这次降得可能更慢、更少。"
+    },
+    "sources": [
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=200706",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=200712",
+     "https://fred.stlouisfed.org/data/MCOILWTICO.txt",
+     "https://www.federalreservehistory.org/essays/great-recession-of-200709"
+    ]
+   },
+   {
+    "when": "2022-12",
+    "en": "This one points the other way. After a year of fast rate rises, the 10-year yield ended 2022 at 3.88%. Instead of falling, it kept climbing to 4.98% on 19 October 2023, nearly three months after the Fed's last rise. Only then did it drop, back to 3.88% by the end of 2023. And it didn't stay down: in 2024 the Fed cut rates by a full point, but the economy held up, and the 10-year finished that year at 4.58%.",
+    "zh": "这个例子方向相反。2022年美联储连着猛加息，年底10年期收益率是3.88%。之后它没降，反而一路涨到2023年10月19日的4.98%，那时离最后一次加息已经快三个月了。后来才掉下来，2023年底又回到3.88%。可是也没一直低下去：2024年美联储一共降息1个百分点，但经济还撑得住，10年期到年底又升到4.58%。",
+    "alike": {
+     "en": "A Fed still raising rates at New Year, and a US economy that kept growing.",
+     "zh": "都是跨年时美联储还在加息，美国经济也还在增长。"
+    },
+    "differs": {
+     "en": "The after-inflation rate is about 3% now, against about 2.5% at the 2023 peak. Borrowers start this year under more strain.",
+     "zh": "现在扣掉通胀后的利率约3%，2023年最高的时候也就约2.5%。今年借钱的人，一开始压力就更大。"
+    },
+    "sources": [
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202212",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202310",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202312",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202412",
+     "https://privatebank.jpmorgan.com/apac/en/insights/markets-and-investing/tmt/why-have-10-year-us-treasury-yields-increased-since-the-fed-started-cutting-rates",
+     "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+    ]
+   },
+   {
+    "when": "2015-12",
+    "en": "The dollar index rose about 9.3% in 2015, the same as this year. That December, Fed officials pencilled in the equal of four rate rises for 2016. They made just one. San Francisco Fed researchers say growth forecasts were cut, and officials came to think the economy needed lower rates. But the 10-year yield didn't stay down. It went from 2.27% at the end of 2015 to 1.37% in July 2016, then back up to 2.45% by the end of that year. So this case shows the Fed's planned rises don't always happen. It doesn't show that yields then end up lower.",
+    "zh": "2015年美元指数也涨了约9.3%，跟今年一样。那年12月，美联储官员预计2016年要加息大约四次，结果只加了一次。旧金山联储的研究人员说，是因为增长预期调低了，官员也觉得经济需要更低的利率。可10年期收益率并没有一直低下去：2015年底是2.27%，2016年7月降到1.37%，年底又回到2.45%，比一年前还高。所以这个例子只能说明，美联储预告的加息不一定会做完，不能说明收益率最后就会降。",
+    "alike": {
+     "en": "A very strong dollar, and a Fed telling everyone at New Year that more rises were coming.",
+     "zh": "都是美元特别强，美联储在年底告诉大家，明年还要接着加息。"
+    },
+    "differs": {
+     "en": "Inflation was very low then. At 3.7% now, the Fed has much less room to back off early.",
+     "zh": "那时候通胀很低。现在是3.7%，美联储想早点收手，余地小得多。"
+    },
+    "sources": [
+     "https://wtbx.com/2026/12/31/dollar-heads-for-best-year-since-2015/",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=201512",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=201607",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=201612",
+     "https://www.frbsf.org/research-and-insights/publications/economic-letter/2016/11/has-fed-fallen-behind-curve-this-year/",
+     "https://money.cnn.com/2016/12/14/news/economy/federal-reserve-rate-hike-december/index.html"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "Because the whole rise in the 10-year yield came from the after-inflation part, and short-term rates rose the most, the main push came from the Fed, not from people losing faith that inflation can be beaten. Heavy borrowing did play a part: IVO Capital says the extra pay for lending long rose about 0.4 points before some of it came off. But that mostly touches long loans. It can't explain why the 2-year rose 1.5 points.",
+    "zh": "因为10年期收益率涨的部分，全在扣掉通胀以后的那一块，短期利率又涨得最多，所以主要推手是美联储，不是大家不相信通胀能压下去。借债太多也出了一份力：IVO Capital说，把钱借出去很久所要的补偿，一度涨了约0.4个百分点，后来回落了一部分。但这主要影响长期借款，解释不了2年期为什么涨了1.5个百分点。",
+    "rests_on": [
+     "F1",
+     "F2",
+     "E1",
+     "E3"
+    ]
+   },
+   {
+    "en": "Because the US government must borrow about 2 trillion dollars a year whatever the rate, it can't wait for cheaper money. So higher rates turn into a bigger interest bill, the debt grows faster, and the fight over the debt limit comes sooner.",
+    "zh": "因为美国政府不管利率多高，每年都得借约2万亿美元，它没法等利率便宜了再借。所以利率越高，利息账单越大，债务涨得越快，债务上限这场架也就来得越早。",
+    "rests_on": [
+     "F8",
+     "S1"
+    ]
+   },
+   {
+    "en": "Because inflation is still 3.7% and almost all Fed officials see more rises ahead, one month of cheaper oil won't make them stop. November showed it: oil lost nearly a fifth, the 10-year yield hardly moved, the 2-year went up, and the Fed raised rates on 9 December anyway. So rates, home loans included, very likely stay high through the first half of the year.",
+    "zh": "因为通胀还有3.7%，几乎所有美联储官员都觉得还要加息，所以油价便宜一个月，他们不会停手。11月就是例子：油价跌了近两成，10年期收益率几乎没降，2年期还涨了，美联储12月9日照样加息。所以今年上半年，包括房贷在内，利率很可能都会停在高处。",
+    "rests_on": [
+     "F3",
+     "F7",
+     "E2",
+     "S1"
+    ]
+   },
+   {
+    "en": "Because the government pays about 3% on top of inflation, and home buyers and risky companies pay more still, housing and the weakest firms are already hurting. But the middle of the economy is holding: growth ran at 4.3% and unemployment is 4.0%. Jobs did slip by 6,000 in November, but that's one month, with unemployment going down, so the Fed looked past it. If rates stay this high, our reading is the strain will probably spread, but slowly. In 2023 the economy kept growing too, and yields climbed for ten months before they fell.",
+    "zh": "因为美国政府借钱，除了通胀还要多付约3%，买房的人和底子差的公司付得更多，所以楼市和最弱的那批公司已经吃不消了。但经济的大头还撑得住：增长有4.3%，失业率是4.0%。11月就业是少了6000人，可这只是一个月，失业率还在降，所以美联储没太当回事。利率要是一直这么高，照我们推断，压力多半会慢慢扩散，不会很快。2023年也是经济一直在增长，收益率先涨了十个月才降。",
+    "rests_on": [
+     "F2",
+     "F6",
+     "E4",
+     "P3",
+     "S3"
+    ]
+   },
+   {
+    "en": "Yields did fall in 1995 once the Fed was done raising. But because they ended 2016 and 2024 higher, even with a Fed that barely raised or was already cutting, a Fed that stops isn't enough by itself. In 2007 yields fell while oil was climbing, because the economy was cracking. So jobs matter more than oil. November alone doesn't count as the turn. We'd call it one when jobs fall three months in a row, unemployment goes up, and the Fed drops its talk of more rises. So yields probably stay near 5% in the first half, then more likely than not ease late in the year as the strain spreads.",
+    "zh": "1995年美联储加完息，收益率确实降了。可是因为2016年美联储几乎没怎么加息，2024年还在降息，10年期收益率年底却都更高，所以光是美联储停手还不够。2007年油价在涨，收益率照样降，是因为经济撑不住了。所以就业比油价更要紧。只有11月这一个月，还不算转折。要等就业连着三个月减少，失业率往上走，美联储也不再提加息，我们才认为转折到了。这样推下来，上半年收益率多半停在5%附近，到下半年压力扩散开来，往下走的可能更大一些。",
+    "rests_on": [
+     "F6",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "S4"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "The best argument against us is simple: why is the Fed raising rates at all? Because of inflation. The war pushed up oil, oil pushed up prices, and the Fed had to act. Just look at the second half of 2026, when oil and yields shot up together. So inflation is the real cause, and if Iran calms down and oil falls for good, inflation drops, the Fed stops, and rates come down without the economy getting hurt.",
+   "zh": "最有力的反对意见很简单：美联储为什么要加息？还不是因为通胀。打仗推高油价，油价推高物价，美联储才不得不动手。看看2026年下半年，油价和收益率就是一起往上冲的。所以根子还是通胀。只要伊朗那边平静下来，油价真的降下去，通胀就会回落，美联储就会停手，利率不用伤到经济也能下来。"
+  },
+  "answer": {
+   "en": "Fair point: inflation started this, and dearer oil helped push yields up from July to early October. But oil went both ways in 2026. Brent hit about 126 dollars in April, sank to 73 by the end of June, climbed back to 118 by the end of October, then fell to about 96 by the end of November. That left it about a quarter below its peak, and the Fed raised rates again in December anyway. Officials now worry about price rises settling in beyond fuel, and prices without food and energy are still up 2.9%. Lasting peace would help, so we'd give that some weight, but it takes more than a cheaper barrel.",
+   "zh": "这话有道理，事情确实是通胀引起的，7月到10月初，油价上涨也帮着把收益率推高了。可是2026年油价有上有下：布伦特4月到过约126美元，6月底跌到73美元，10月底又涨回118美元，11月底再跌到约96美元，比最高的时候低了大约四分之一，美联储12月还是加了息。官员现在担心的，是油以外的东西也跟着涨，而且一直涨下去；不算食品和能源，物价还是涨了2.9%。真能长久停战当然有帮助，这一点要算进去，但光是油便宜了还不够。"
+  },
+  "outlook": {
+   "en": "Rates very likely stay high through the first half of 2027, and could go higher first. The turning point is US jobs. November's small drop isn't it, because unemployment fell too. Once jobs shrink for three months in a row, unemployment climbs and the Fed stops talking about more rises, the 10-year yield most likely heads down. We lean towards that happening late in the year, leaving it below 5.21% at the end of 2027.",
+   "zh": "2027年上半年，利率很可能一直停在高处，也有可能先再冲一下。转折点看美国的就业。11月少了那么一点还不算，因为失业率也在降。等就业连着三个月减少，失业率往上走，美联储也不再提加息，10年期收益率多半就会往下走。我们偏向认为这会发生在下半年，到2027年底，收益率会低于5.21%。"
+  },
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,423 @@
+{
+ "id": "e6",
+ "facts": [
+  {
+   "en": "On 1 January 2027, after his New Year address in Taipei, Taiwan's leader Lai Ching-te took questions from reporters. He said \"Taiwan is Taiwan, and China is China\", and that Donald Trump's description of Taiwan's chip industry was \"basically not factual\". The address itself didn't name Trump. It said goods made in Taiwan and goods made in China must never be mixed up.",
+   "zh": "2027年1月1日，台湾领导人赖清德在台北发表元旦讲话，之后回答记者提问。他说“台湾就是台湾，中国就是中国”，还说特朗普对台湾芯片业的说法“基本上，并非事实”。讲话稿里没有点特朗普的名，只说台湾制造和中国制造完全不同，千万不能混为一谈。",
+   "sources": [
+    "https://www.thecitizen.co.tz/tanzania/news/international/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-11266310",
+    "https://www.president.gov.tw/News/40564",
+    "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "On 27 December 2026 Trump posted that \"almost all Chips are made in China (Taiwan!)\". He was attacking a bill that limits sales of advanced AI chips to China. On 18 December he had also told reporters that chips made in Taiwan were made in China.",
+   "zh": "2026年12月27日，特朗普发帖说，几乎所有芯片都是“中国（台湾！）”造的。他当时是在批评一项限制向中国出售先进人工智能芯片的法案。12月18日，他也对记者说过，台湾造的芯片是中国造的。",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it",
+    "https://focustaiwan.tw/politics/202612310016",
+    "https://globaltaiwan.org/2026/12/taiwan-is-taiwan-2026-closes-with-uncertainty-over-us-taiwan-policy"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "A US arms package for Taiwan worth about US$14 billion still hadn't been formally sent to Congress as of 31 December 2026. It's waiting for Trump's approval. In May, after meeting Xi Jinping in Beijing, Trump called it \"a very good negotiating chip\".",
+   "zh": "美国有一批大约140亿美元的对台军售，到2026年12月31日还没有正式通知国会，要等特朗普点头。5月，特朗普在北京见过习近平以后，说这批军售是“很好的谈判筹码”。",
+   "sources": [
+    "https://focustaiwan.tw/politics/202612310016",
+    "https://www.foxnews.com/politics/trumps-taiwan-negotiating-chip-remark-sparks-alarm-over-how-far-hed-shift-us-china-policy",
+    "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "On 30 December 2026 Trump signed the PORCUPINE Act. For qualifying arms sales to Taiwan, it cuts the time for Congress to be notified from 30 days to 15. Senators from both parties have also been pushing for the US$14 billion package to be formally sent to Congress. Eight of them wrote in May. John Curtis and Michael Bennet wrote again on 7 December, and asked for a written answer by 21 December.",
+   "zh": "2026年12月30日，特朗普签署《豪猪法案》。符合条件的对台军售，国会的通知期从30天缩短到15天。两党参议员也一直在催，要求把这140亿美元军售正式通知国会：5月有八个人联名写信，12月7日柯蒂斯和贝内特又写了一封，要求12月21日前书面答复。",
+   "sources": [
+    "https://focustaiwan.tw/politics/202612310005",
+    "https://www.taipeitimes.com/News/front/archives/2026/12/10/2003869197",
+    "https://www.yahoo.com/news/politics/articles/bipartisan-senate-pair-pushes-taiwan-182503515.html",
+    "https://ianslive.in/us-senators-urge-trump-to-approve-taiwan-arms-deal-ahead-of-xi-summit--20260512070903",
+    "https://globaltaiwan.org/2026/12/taiwan-is-taiwan-2026-closes-with-uncertainty-over-us-taiwan-policy"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "In his New Year message on 31 December 2026, Chinese President Xi Jinping said he hoped more people in Taiwan would take part in peaceful cross-strait development and national reunification. He gave no timetable. A year earlier he had said reunification was \"unstoppable\", and several outlets call this year's tone softer.",
+   "zh": "2026年12月31日，中国国家主席习近平在新年贺词里说，希望更多台湾同胞参与到两岸和平发展和祖国统一大业中来。他没有提时间表。前一年他说的是祖国统一“不可阻挡”，所以好几家媒体说今年语气缓和了。",
+   "sources": [
+    "https://www.mfa.gov.cn/zyxw/202612/t20261231_12089511.shtml",
+    "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message",
+    "https://aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "On 23 December 2026 the US said it had agreed with China to extend their trade truce by six months, to 10 July 2027. China's commerce ministry confirmed it the next day.",
+   "zh": "2026年12月23日，美国宣布和中国把贸易休战再延长六个月，到2027年7月10日。中国商务部第二天确认了这件事。",
+   "sources": [
+    "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+    "https://www.china-briefing.com/news/us-china-relations-in-the-trump-2-0-implications/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "In his address Lai said 2027 is 30 years since Hong Kong's handover, and that Hong Kong shows peace can't rest only on a signed agreement or on promises from great powers. He called for stronger defences, and said both sides have a duty to keep the peace.",
+   "zh": "赖清德在讲话里说，今年是香港回归30周年，香港的经验说明，和平不能只靠一纸协定，也不能只指望强权的承诺。他主张继续加强防务，也说两岸都有责任维持和平现状。",
+   "sources": [
+    "https://www.president.gov.tw/News/40564",
+    "https://focustaiwan.tw/politics/202701010003",
+    "https://www.thecitizen.co.tz/tanzania/news/international/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-11266310"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "From 23 to 26 December 2026 China's transport ministry ran a \"special maritime law enforcement operation\" in waters east of Taiwan. It was the second, after one in June. Beijing says it was a necessary response to Japan and the Philippines, which agreed on 28 May to start talks on a sea boundary there. Xinhua says 205 passing ships were checked. Taiwan's coast guard says China has no sovereign rights in those waters, and calls it gray-zone harassment.",
+   "zh": "2026年12月23日到26日，中国交通运输部在台湾以东海域搞了一次“海上交通执法专项行动”。6月已经有过一次，这是第二次。中方说，这是针对日本和菲律宾的必要行动，因为日菲5月28日同意就那片海域开始划界谈判。新华社说，这次点验了205艘次过往船只。台湾海巡部门说，中国大陆在那片海域没有主权权利，这是灰色地带骚扰。",
+   "sources": [
+    "http://news.cyol.com/gb/news/articles/2026-12/27/content_4wPL2YCWl7.html",
+    "https://focustaiwan.tw/politics/202612280006",
+    "https://focustaiwan.tw/politics/202612240009",
+    "https://thedefensepost.com/2026/12/25/china-stages-second-maritime-law-enforcement-operation-east-of-taiwan/",
+    "https://amti.csis.org/as-tokyo-and-manila-talk-boundaries-beijing-breaks-them/"
+   ],
+   "status": "confirmed"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "What did Trump tell Xi over dinner in Florida on 15 December? China's foreign ministry says he told Xi the US didn't support the views and actions of Taiwan's leader. The US State Department calls that account inaccurate and says its Taiwan policy hasn't changed.",
+   "zh": "12月15日在佛罗里达的晚餐上，特朗普到底跟习近平说了什么？中国外交部说，特朗普表示美国不支持台湾地区领导人的主张和做法。美国国务院说这个说法不准确，还说对台政策没有变。"
+  },
+  {
+   "en": "Is the US$14 billion package moving? Taiwan's Cabinet spokeswoman said on 31 December that it will go ahead. But it hasn't been formally sent to Congress. The opposition Kuomintang caucus says it has been stuck for more than half a year and wants to know when it will be released.",
+   "zh": "140亿美元的军售到底走到哪一步了？台湾行政部门发言人12月31日说会照计划进行。可是美方还没有正式通知国会。在野的国民党立法机构党团说，这笔军售已经搁了半年多，要求说清楚什么时候放行。"
+  },
+  {
+   "en": "Why is it on hold? Trump said in May that it depends on China. US officials have also pointed to pressure on American weapons stocks.",
+   "zh": "军售为什么停着？特朗普5月说，要看中国。美国官员也提过另一个理由：美国自己的武器库存吃紧。"
+  },
+  {
+   "en": "What is Taiwan's status? Beijing says Taiwan is part of China and that this is China's internal affair. Lai says the Republic of China and the People's Republic of China are not subordinate to each other. Washington acknowledges Beijing's view but doesn't explicitly endorse it.",
+   "zh": "台湾的地位怎么说？北京说台湾是中国的一部分，这是中国的内政。赖清德说，中华民国和中华人民共和国互不隶属。美国的说法是“认知”北京的立场，但没有明确表示赞同。"
+  },
+  {
+   "en": "Was 2026 a quiet year around Taiwan? The South China Morning Post reports it was the first year since 2022 without an announced large-scale Chinese drill. Taipei says there was a large one in early November that Beijing didn't announce.",
+   "zh": "2026年台湾周边算不算平静？据《南华早报》报道，这是2022年以来第一个没有公开宣布大规模军演的年份。台北方面却说，11月初有过一次没有对外宣布的大规模演习。"
+  }
+ ],
+ "background": {
+  "en": "China claims Taiwan as its own and hasn't ruled out using force. The US has no formal ties with Taiwan, but it's the island's main arms supplier. TSMC, a Taiwanese company, makes most of the world's most advanced chips, so trouble in the strait would quickly reach phones, cars and AI. 2027 is also a sensitive year: the Chinese military turns 100 and the Communist Party holds its 21st congress.",
+  "zh": "中国大陆主张台湾是中国的一部分，没有放弃使用武力。美国和台湾没有正式外交关系，却是台湾最主要的武器来源。全世界最先进的芯片，大部分由台湾的台积电生产，所以台海一出事，手机、汽车和人工智能都会受影响。2027年也比较敏感：解放军建军一百年，中共还要开二十一大。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "Trump equated Taiwan with China twice in ten days, the second time after Taipei had objected. With a New Year address due, Lai could hardly stay silent.",
+    "zh": "十天里，特朗普两次把台湾说成中国，第二次还是在台北提出异议之后。正好赶上元旦讲话，赖清德很难不回应。",
+    "sources": [
+     "https://asiatimes.com/2026/12/has-trump-changed-us-policy-on-taiwan",
+     "https://focustaiwan.tw/politics/202612310016"
+    ]
+   },
+   {
+    "en": "The remark came out of a fight over chips. Congress passed a bill to keep advanced AI chips from China, and Trump said it did serious damage to relations with Beijing. He let it become law without signing it.",
+    "zh": "这句话是从芯片之争里冒出来的。国会通过法案，不让先进的人工智能芯片卖给中国。特朗普说，这会严重损害美中关系。他没有签字，但也没有拦着法案生效。",
+    "sources": [
+     "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it",
+     "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "Washington has long kept its wording on Taiwan vague on purpose. That only works if the president sticks to the script, so one loose line can unsettle Taipei and please Beijing.",
+    "zh": "美国在台湾问题上的说法，长期是故意留着模糊的。这一套要管用，总统就得照着说。总统随口一句话，就能让台北不安，让北京高兴。",
+    "sources": [
+     "https://asiatimes.com/2026/12/has-trump-changed-us-policy-on-taiwan",
+     "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message"
+    ]
+   },
+   {
+    "en": "Taiwan depends on one main supplier for its big weapons, and that supplier also wants a trade deal with Beijing. The two goals keep running into each other.",
+    "zh": "台湾的大件武器，主要靠美国一家供应。可美国同时又想和北京做成买卖。这两个目标一再撞到一起。",
+    "sources": [
+     "https://www.taipeitimes.com/News/editorials/archives/2026/09/21/2003864603",
+     "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "politics",
+   "en": "Lai is being squeezed at home. The Kuomintang caucus now judges US ties by two things: when the US$14 billion package is released, and whether Lai is allowed to stop over in the mainland United States.",
+   "zh": "赖清德在岛内的压力变大了。国民党立法机构党团现在拿两件事来衡量台美关系：140亿美元军售什么时候放行，赖清德能不能过境美国本土。"
+  },
+  {
+   "field": "security",
+   "en": "Money and planning are stuck too. Taiwan's legislature set aside up to NT$480 billion for a US package that hasn't been announced. It can only be spent after Washington sends formal offers and the legislature reviews them.",
+   "zh": "钱和计划也跟着卡住。台湾立法机构为一批美国还没公布的军售，留出了最多4800亿元新台币。要等美国把正式的发价书送来，再经过审查，这笔钱才能用。"
+  },
+  {
+   "field": "technology",
+   "en": "Taiwan's foreign ministry says remarks like Trump's hurt joint work to keep the chip supply chain in the hands of democracies. Lai pointed to TSMC's factories in the US as proof that Taiwan makes its own decisions.",
+   "zh": "台湾外事部门说，特朗普这样的说法，会伤害双方在芯片供应链上的合作。赖清德则拿台积电去美国建厂当例子，说明台湾的事是台湾自己决定的。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "politics",
+   "until": "2027-03-31",
+   "leaning": "moderate",
+   "en": "By the end of March, the full US$14 billion package most likely still won't have been formally sent to Congress.",
+   "zh": "到3月底，这140亿美元的军售，很可能还没有全部正式通知国会。",
+   "basis": {
+    "en": "Trump has said it depends on China, and the trade truce he wants to protect runs to 10 July. Earlier holds varied a lot: the 2019 one was over by August that year, while the one after 2011 ran for more than four years. In 2008 the sale came through only in part. Congress is pushing hard this time, and that's the main reason it could move sooner. But letters and the new law still can't make him send it.",
+    "zh": "特朗普自己说过，这事要看中国。他想保住的贸易休战，要到7月10日才到期。以前几次搁置，长短差很多：2019年那次，当年8月就放行了；2011年以后那次，拖了四年多；2008年那次，最后也只放行了一部分。这次国会催得很紧，要是提前放行，最可能就是因为这个。可是写信也好，新法律也好，都不能逼他送出去。"
+   },
+   "signals": {
+    "en": "Watch for sale notices from the Pentagon's Defense Security Cooperation Agency, for a White House answer to the senators' December letter, and for senators holding up other business to force the issue.",
+    "zh": "看美国国防安全合作局有没有贴出对台军售的通知，看白宫怎么答复参议员12月那封信，也看参议员会不会卡住别的事来逼白宫。"
+   },
+   "against": {
+    "en": "A sudden row with Beijing, such as a Chinese ban on rare earth exports, could push Trump to send the whole lot at once. So could Congress, if it blocks something he badly wants until the package moves.",
+    "zh": "如果美中突然翻脸，比如中国禁止稀土出口，特朗普就可能一口气全部放行。国会要是卡住他很想办成的事，逼他拿军售来换，也可能提前放行。"
+   },
+   "from": [
+    "S2",
+    "S5"
+   ]
+  },
+  {
+   "field": "security",
+   "until": "2027-06-30",
+   "leaning": "moderate",
+   "en": "By the end of June, China will quite likely announce at least one more \"special maritime law enforcement operation\" in the waters east of Taiwan.",
+   "zh": "到6月底，中国大陆多半会在台湾以东海域，至少再宣布一次“海上交通执法专项行动”。",
+   "basis": {
+    "en": "China did this in June and again in December 2026. Both times Beijing said it was answering the boundary talks between Japan and the Philippines. The June one came within days of the two countries announcing them. The Asia Maritime Transparency Initiative, a US research project, expects those talks to take years, so the reason Beijing gives isn't going away. Taiwan's coast guard calls the operations gray-zone harassment. We also think a patrol is less likely than a big drill to upset the trade truce. Two times isn't much of a record, so this is a lean, not a sure thing.",
+    "zh": "2026年6月和12月，中国大陆已经做过两次。两次中方都说，是针对日本和菲律宾的划界谈判。6月那次，就在日菲宣布要谈之后没几天。美国研究项目“亚洲海事透明倡议”认为，这种谈判多半要谈好几年，所以中方说的这个理由一时不会消失。台湾海巡部门说，这是灰色地带骚扰。我们还认为，派执法船不像大军演那样容易搅乱贸易休战。不过先例只有两次，所以只能说多半会。"
+   },
+   "signals": {
+    "en": "Watch the Japan-Philippines talks first: a formal round or a draft line could bring the ships back. Then watch for notices from China's transport ministry, and for whether checking ships turns into boarding them. Xinhua said 205 passing ships were checked in December. It didn't say any were boarded.",
+    "zh": "先看日菲谈判：要是正式开谈，或者拿出划界方案，执法船就可能再来。再看中国交通运输部的公告，看会不会从点验升级为登船检查。新华社说12月点验了205艘次过往船只，没有说登船。"
+   },
+   "against": {
+    "en": "If Japan and the Philippines shelve their talks, or the talks go quiet, Beijing loses the reason it gives. It could also pause to smooth the way for a new Trump-Xi meeting, rely on routine coast guard patrols with no special announcement, or go straight to a big military drill after an arms sale.",
+    "zh": "如果日菲谈判搁下了，或者一直没有动静，中方就少了公开的理由。北京想为新的中美元首会面铺路，也可能先停一停。它还可能只派海警日常巡航，不再专门宣布；要是军售突然放行，也可能直接改成大规模军演。"
+   },
+   "from": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "field": "economy",
+   "until": "2027-07-10",
+   "leaning": "slight",
+   "en": "The US-China trade truce will probably last until 10 July without either government formally scrapping it.",
+   "zh": "美中贸易休战多半能撑到7月10日，中途不会有哪一方正式宣布作废。",
+   "basis": {
+    "en": "Both sides have just renewed it, and the truce is a big part of why the arms sale is being held. But the new chip law took effect on 1 January and Beijing has warned it will hit back, so we only lean this way.",
+    "zh": "双方刚刚续了期，军售压着不放，很大程度上也是为了保住它。但是新的芯片法1月1日生效，北京说过要反制，所以把握不算大。"
+   },
+   "signals": {
+    "en": "Watch China's rules on rare earth exports and any new US tariff notice aimed at China.",
+    "zh": "看中国对稀土出口的规定有没有收紧，也看美国有没有专门针对中国的新关税。"
+   },
+   "against": {
+    "en": "A full Chinese ban on rare earth exports, or new US tariffs in answer to it, would break the truce early.",
+    "zh": "如果中国全面禁止稀土出口，或者美国加关税报复，休战就会提前破裂。"
+   },
+   "from": [
+    "S2"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "geopolitics",
+  "claim": {
+   "en": "What really hurts Taiwan isn't the name Trump calls it. It's that he has turned its weapons into a bargaining chip, and every month he holds them, Beijing gains without having to do anything loud.",
+   "zh": "真正伤到台湾的，不是特朗普怎么称呼它，而是他把卖给台湾的武器变成了谈判筹码。这批武器多压一个月，北京就多得一分好处，还用不着大动干戈。"
+  },
+  "evidence": [
+   {
+    "en": "In May Trump said of the US$14 billion package: \"I'm holding that in abeyance, and it depends on China.\" That's the president himself tying Taiwan's weapons to what Beijing does. Bonnie Glaser of the German Marshall Fund says no president had called these sales a bargaining chip before.",
+    "zh": "5月谈到这140亿美元军售时，特朗普说：我先压着，要看中国。这是总统亲口把台湾的武器和北京的表现绑在一起。德国马歇尔基金会的葛来仪说，以前没有哪位美国总统把对台军售叫作谈判筹码。",
+    "sources": [
+     "https://www.foxnews.com/politics/trumps-taiwan-negotiating-chip-remark-sparks-alarm-over-how-far-hed-shift-us-china-policy"
+    ]
+   },
+   {
+    "en": "China changed how it pushes. Counts based on Taiwan's defence ministry show Chinese military flights near the island fell to 2,713 in 2026, from 5,448 in 2025. Chinese government ships went the other way, from 286 to 940. The numbers don't tell us why. For its two big patrols east of Taiwan, Beijing blames the boundary talks between Japan and the Philippines. Taiwan's coast guard calls them gray-zone harassment. Whatever the reason, the pressure didn't go away. It got quieter, and we think that's easier to live with for a White House that wants a deal.",
+    "zh": "中国大陆施压的方式变了。按台湾防务部门的数据统计，2026年大陆军机在台湾周边出动2713架次，2025年是5448架次。大陆公务船却从286艘次涨到940艘次。光看数字，看不出原因。台湾以东那两次专项执法，中方说是针对日本和菲律宾的划界谈判，台湾海巡部门说是灰色地带骚扰。不管是什么原因，压力没有消失，只是动静小了。我们认为，白宫正想谈成买卖，这种压力它更容易装作没看见。",
+    "sources": [
+     "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+     "https://focustaiwan.tw/politics/202612280006",
+     "https://focustaiwan.tw/politics/202612240009"
+    ]
+   },
+   {
+    "en": "The hold costs Taiwan even if the sale goes through one day. Its legislature capped NT$480 billion for the next US package, but the money can't move until Washington sends formal offers. Rupert Hammond-Chambers, who has long tracked these sales, says each delay pushes Taiwan further back in the delivery queue.",
+    "zh": "就算哪天放行了，拖着也有代价。台湾立法机构给下一批美国军售留了最多4800亿元新台币，可美国的发价书不来，钱就动不了。长期关注对台军售的韩儒伯说，每拖一次，台湾在交货的队伍里就往后退一截。",
+    "sources": [
+     "https://www.taipeitimes.com/News/front/archives/2026/05/09/2003857017",
+     "https://www.taipeitimes.com/News/editorials/archives/2026/09/21/2003864603"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2008-10-03",
+    "en": "From late 2007 the Bush administration sat on Taiwan arms sales. Hammond-Chambers says it wanted China's help on North Korea. On 3 October 2008 it told Congress about six of the eight sales that were waiting, worth US$6.5 billion. China then suspended military exchanges, and talks only restarted in late February 2009.",
+    "zh": "2007年底起，小布什政府压着对台军售不送。韩儒伯说，是因为想让中国在朝鲜问题上帮忙。到2008年10月3日，白宫才通知国会，八项里放行六项，一共65亿美元。中国随后中断了两军交流，到2009年2月底才恢复对话。",
+    "alike": {
+     "en": "A president held the sale because he wanted something from Beijing, and Congress could only complain.",
+     "zh": "都是总统有求于北京，所以把军售压着，国会只能在旁边抱怨。"
+    },
+    "differs": {
+     "en": "Bush was about to leave office and had little left to lose with Beijing. Trump has about two years to go and a trade truce to look after, so he has more reason to wait.",
+     "zh": "小布什当时快卸任了，和北京翻脸也损失不大。特朗普还有大约两年任期，手里还有贸易休战要保，更有理由拖下去。"
+    },
+    "sources": [
+     "https://www.everycrsreport.com/reports/RL30957.html",
+     "https://cc.pacforum.org/2009/01/ties-solid-transition-challenges-lurk/",
+     "https://uschinatoday.org/features/2009/05/07/getting-back-to-normal-the-u-s-taiwan-arms-sale-seven-months-later/",
+     "https://www.taipeitimes.com/News/editorials/archives/2026/09/21/2003864603"
+    ]
+   },
+   {
+    "when": "2011-09-21",
+    "en": "In September 2011 the Obama administration approved an upgrade of Taiwan's old F-16 jets. Hammond-Chambers says that took heavy pressure from Congress. But there was still no decision on the 66 new jets Taiwan had wanted since 2006. After that, no new sale went to Congress until December 2015, when a US$1.83 billion package was approved. That was a year after Congress had passed a law clearing the way for it.",
+    "zh": "2011年9月，奥巴马政府同意给台湾的旧F-16战机升级。韩儒伯说，这是国会使劲催出来的。可台湾从2006年就想买的66架新战机，还是没有答复。之后一直到2015年12月，才又有一笔新的军售送到国会，金额是18.3亿美元。而国会早在一年前，就已经立法为这笔军售开了绿灯。",
+    "alike": {
+     "en": "The White House didn't have to say no. It just didn't send anything, and no law could make it.",
+     "zh": "白宫不用说“不卖”，只要不往国会送就行，也没有哪条法律能逼它送。"
+    },
+    "differs": {
+     "en": "This time Congress has just passed a law to speed up Taiwan sales, and Taiwan has already set money aside. That makes a four-year wait less likely, but it doesn't rule out a long one.",
+     "zh": "这次国会刚通过加快对台军售的法律，台湾也先把钱留好了。所以再拖四年不太可能，但是拖得久仍然有可能。"
+    },
+    "sources": [
+     "https://www.everycrsreport.com/reports/RL30957.html",
+     "https://www.newsweek.com/despite-opposition-china-obama-administration-sets-183-billion-arms-sale-405996",
+     "https://www.taipeitimes.com/News/editorials/archives/2026/09/21/2003864603"
+    ]
+   },
+   {
+    "when": "2019-08-20",
+    "en": "This one ended the other way. In mid-2019 an US$8 billion sale of 66 F-16s stalled inside Trump's own administration, and people suspected he was saving it for trade talks with China. By 20 August, with those talks going badly and both parties in Congress pushing, he let it go.",
+    "zh": "这次的结局正好相反。2019年年中，80亿美元、66架F-16的军售在特朗普自己的政府里卡住了，外界怀疑他想留着跟中国谈贸易。到了8月20日，贸易谈得不顺，国会两党又一起催，他就放行了。",
+    "alike": {
+     "en": "Same president, same suspicion that Taiwan's weapons were being saved for a trade deal.",
+     "zh": "同一位总统，也同样让人怀疑，台湾的武器被他留着换贸易协议。"
+    },
+    "differs": {
+     "en": "In 2019 trade talks were going badly, so holding the jets bought him nothing. Now the truce has just been renewed, so holding still pays.",
+     "zh": "2019年贸易谈得很僵，压着战机也换不来什么。现在休战刚刚续期，压着还有好处。"
+    },
+    "sources": [
+     "https://www.militarytimes.com/news/your-military/2019/08/20/taiwan-f-16-sale-officially-cleared-by-trump-administration/",
+     "https://www.aljazeera.com/news/2019/8/21/us-approves-8bn-sale-of-66-f-16-fighters-to-taiwan"
+    ]
+   },
+   {
+    "when": "2025-12-29",
+    "en": "On 17 December 2025 the US told Congress about US$11.1 billion in arms for Taiwan. Eleven days after the announcement, China began a big drill around the island called Justice Mission 2025, and practised blocking Taiwan's main ports.",
+    "zh": "2025年12月17日，美国把111亿美元的对台军售通知国会。宣布后第11天，中国大陆在台湾周边开始“正义使命—2025”大规模军演，演练封锁台湾的主要港口。",
+    "alike": {
+     "en": "It shows what Trump can expect if he sends the next package: an angry Beijing within days.",
+     "zh": "这说明，下一批军售要是送出去，特朗普会碰到什么：没几天，北京就会有强烈反应。"
+    },
+    "differs": {
+     "en": "Back then there was no string of summits to protect. Trump and Xi met four times in 2026.",
+     "zh": "那时候还没有一连串的元首会面要顾。2026年，特朗普和习近平见了四次。"
+    },
+    "sources": [
+     "https://www.cnbc.com/2025/12/30/china-encircles-taiwan-in-massive-military-display.html",
+     "https://www.forumarmstrade.org/ustaiwan.html",
+     "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "The new law cuts the wait in Congress from 30 days to 15. But that clock only starts once the White House sends the notice, and the notice hasn't come. So the law makes a fast road, and Trump still holds the gate.",
+    "zh": "新法律把国会的通知期从30天减到15天。可是要等白宫把通知送来，才开始算日子，而通知到现在还没来。所以，路是修快了，门还是特朗普一个人把着。",
+    "rests_on": [
+     "F3",
+     "F4",
+     "P2"
+    ]
+   },
+   {
+    "en": "Trump knows what sending it would cost. China cut military contacts in 2008 and held a huge drill in 2025. He has just renewed the trade truce to 10 July and says the sale depends on China. So his easiest choice is to keep promising a decision and not make one.",
+    "zh": "特朗普清楚，送出去要付什么代价：2008年中国断了两军交流，2025年搞了大军演。他刚把贸易休战延到7月10日，又说过军售要看中国。所以对他来说，最省事的就是一直说“会决定”，但一直不决定。",
+    "rests_on": [
+     "S1",
+     "F6",
+     "E1",
+     "P1",
+     "P4"
+    ]
+   },
+   {
+    "en": "While the weapons are on hold, a big drill would give Trump a reason to release them. So Beijing has good reason to keep things quiet. That fits what we've seen: a softer New Year message, fewer flights and more government ships. This is our reading. Beijing hasn't said the arms sale is why it sends patrol ships.",
+    "zh": "军售还压着，这时候搞大军演，等于给特朗普一个放行武器的理由。所以北京有理由把动静压小。我们看到的也对得上：新年贺词语气软了，军机少了，公务船多了。这是我们的判断，中方没有说过派执法船和军售有关。",
+    "rests_on": [
+     "S2",
+     "F5",
+     "E2",
+     "P4"
+    ]
+   },
+   {
+    "en": "The reason Beijing does give is the boundary talks between Japan and the Philippines. It sent ships in June, days after the talks were announced, and again in December. Talks like these usually take years, and if China stays away while others draw a line, its claim looks weaker. So each step forward in the talks gives it a reason to send the ships again, whatever happens to the arms sale. And a patrol costs it far less than a drill.",
+    "zh": "中方公开说的理由，是日本和菲律宾的划界谈判。6月，日菲宣布要谈，没几天执法船就去了，12月又去了一次。这种谈判往往要谈好几年。别人在那里划线，中国要是不露面，自己的主张就显得弱了。所以不管军售怎么样，日菲谈判每往前走一步，它就多一个再派船的理由，而且派船比军演的代价小得多。",
+    "rests_on": [
+     "F8",
+     "E2",
+     "S3"
+    ]
+   },
+   {
+    "en": "Congress is pushing for the arms sale. Senators from both parties wrote in May and again in December, and a new law speeds things up. But none of that can force the president to send the notice. After 2011, Congress pushed too. It got Taiwan an upgrade for its old jets but not the new ones, and even after it passed a law for the next sale, the White House took another year. We think pressure from Congress works fastest when the president also has little to lose with Beijing. In 2019 both parties were pushing while trade talks were going badly. In 2008 Bush was nearly out the door. This time Congress is pushing, but Trump still has a truce to protect. So the hold will most likely outlast the first few months of 2027.",
+    "zh": "国会正在催这笔军售：两党参议员5月写过信，12月又写了一次，新法律也把路修快了。可是这些都不能强制总统把通知送出去。2011年以后，国会也催过，结果只催来旧战机升级，没催来新战机；后来国会为下一笔军售立了法，白宫还是又等了一年。我们认为，总统和北京翻脸也没什么损失的时候，国会催起来才最管用。2019年两党在催，贸易也正好谈得不顺；2008年，小布什快卸任了。这一次，国会是在催，可特朗普手里还有贸易休战要保。所以这次多半会拖过2027年头几个月。",
+    "rests_on": [
+     "F3",
+     "F4",
+     "F6",
+     "P1",
+     "P2",
+     "P3",
+     "S2"
+    ]
+   },
+   {
+    "en": "That leaves Lai in a tight spot. He needs Trump's approval, so he corrects Trump's words but says ties are strong, and he only hopes the sale goes through quickly. Every month without it gives his opponents at home another question to ask. So Taiwan heads into 2027 with a clear slogan and less say over its own defence plans.",
+    "zh": "这样一来，赖清德就很被动。他要等特朗普点头，所以只能纠正特朗普的话，又得说台美关系很好，对军售也只能说希望快点通过。军售多拖一个月，岛内的对手就多一个质问他的理由。所以进入2027年，台湾的口号喊得很清楚，可自己的防务计划，自己能做主的反而少了。",
+    "rests_on": [
+     "S5",
+     "F1",
+     "F3",
+     "E3"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "Look at what Trump does, not what he says. In December 2025 his team approved US$11.1 billion for Taiwan, its biggest arms sale ever. He has just signed a law to make such sales faster. In late December the State Department spoke out against China's patrols east of Taiwan. A calmer relationship with Xi may be the best protection Taiwan can get, and US weapons stocks really are stretched.",
+   "zh": "别听特朗普怎么说，要看他怎么做。2025年12月，他的政府批了111亿美元对台军售，是历来最大的一笔。他刚签了让军售更快的法律。12月底，美国国务院还公开反对中国在台湾以东海域的执法行动。和习近平的关系稳一点，也许才是对台湾最好的保护，何况美国自己的武器库存确实紧张。"
+  },
+  "answer": {
+   "en": "All of that is true, and it's why we don't say the US has dropped Taiwan. But the record sale came before Trump called these weapons a bargaining chip. Since then he has sent Congress no new package. Short stocks could explain a slow delivery. They don't explain a president saying it depends on China.",
+   "zh": "这些都是事实，所以我们不说美国放弃了台湾。但是，那笔最大的军售，是在特朗普把武器叫作筹码之前批的。说过那句话以后，他没有再把新的一批送到国会。库存紧，可以解释交货慢，解释不了总统为什么说“要看中国”。"
+  },
+  "outlook": {
+   "en": "The hold will most likely run past March, and Beijing will keep its pressure quiet and steady, with patrol ships more than big shows. The turning point is 10 July, when the trade truce runs out. If talks go bad before then, the weapons will probably move. If the truce holds, they'll probably keep waiting, or come through in pieces.",
+   "zh": "军售很可能会拖过3月，北京也多半会继续不声不响地施压，多派执法船，少搞大场面。转折点在7月10日，贸易休战那天到期。要是在这之前谈崩了，武器多半就会放行。要是休战保住了，就多半接着等，或者拆开来一点一点放。"
+  },
+  "confidence": "medium"
+ }
+}

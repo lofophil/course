@@ -1,0 +1,434 @@
+{
+ "id": "e9",
+ "facts": [
+  {
+   "en": "On January 1, 2027, the EU's ban on importing Russian LNG was extended to long-term contracts. Short-term deals had already been banned since April 25, 2026. The rule is Regulation (EU) 2026/261.",
+   "zh": "2027年1月1日起，欧盟对俄罗斯液化天然气的进口禁令扩大到长期合同。短期合同从2026年4月25日起就已经不行了。依据是欧盟第2026/261号条例。",
+   "sources": [
+    "https://eur-lex.europa.eu/eli/reg/2026/261/oj/eng",
+    "https://tass.com/economy/2243501",
+    "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Russian gas can still come in by pipeline under long-term contracts until September 30, 2027. If a country is at risk of missing its gas storage target, its date moves to November 1, 2027.",
+   "zh": "按长期合同走管道的俄罗斯天然气，还能进到2027年9月30日。哪个成员国的储气目标可能完不成，它的期限就推到2027年11月1日。",
+   "sources": [
+    "https://eur-lex.europa.eu/eli/reg/2026/261/oj/eng",
+    "https://www.kommersant.ru/doc/9227677",
+    "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The EU was by far the biggest customer of Yamal LNG, Russia's main Arctic gas plant. It took about 80% of the plant's cargoes in 2026. The campaign group Urgewald estimates buyers paid about 10.3 billion euros from January to November.",
+   "zh": "亚马尔是俄罗斯在北极最主要的液化天然气厂，欧盟是它最大的买家，2026年大约八成的货都运到了欧盟。环保组织Urgewald估算，1到11月欧洲买家付了大约103亿欧元。",
+   "sources": [
+    "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/",
+    "https://cn.kpler.com/blog/stranded-or-re-routed-what-the-eu-ban-means-for-yamal-lng",
+    "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The ban has a gap. Under contracts signed before February 24, 2022, European companies can still ship Russian LNG to countries outside the EU until at least July 25, 2027.",
+   "zh": "禁令留了一个口子：2022年2月24日以前签的长期合同，欧洲公司还可以把俄罗斯液化天然气运到欧盟以外的国家，至少可以运到2027年7月25日。",
+   "sources": [
+    "https://www.cov.com/en/news-and-insights/insights/2026/07/eu-adopts-21st-package-of-russia-sanctions-extends-belarus-sanctions",
+    "https://interfax.com/newsroom/top-stories/120070/",
+    "https://tass.com/economy/2243501"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Data company Kpler estimates that the ships that served Yamal over the past year can move only about 11.3 million tonnes a year on the new, longer routes. The plant's long-term contracts add up to about 14.9 million tonnes.",
+   "zh": "数据公司Kpler估算，过去一年给亚马尔运货的那些船，改走更远的新航线以后，一年只能运大约1130万吨。可亚马尔的长期合同加起来有大约1490万吨。",
+   "sources": [
+    "https://cn.kpler.com/blog/stranded-or-re-routed-what-the-eu-ban-means-for-yamal-lng",
+    "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "Britain also tightened its rules on January 1, 2027. British firms can no longer provide shipping services, including insurance, for Russian LNG sold under older long-term contracts.",
+   "zh": "英国也在2027年1月1日收紧了规定：按老的长期合同卖的俄罗斯液化天然气，英国公司不能再提供海运服务，保险也算在内。",
+   "sources": [
+    "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/",
+    "https://www.euinsider.eu/news/eu-russian-lng-ban-takes-effect-yamal-last-tanker-2027",
+    "https://euromaidanpress.com/2026/12/30/eu-fully-bans-russian-liquefied-gas-from-1-january-moscows-flagship-arctic-plant-loses-market-that-took-about-80-of-its-cargo-this-year/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Europe starts the year short of stored gas. EU storage was about 54.7% full on December 29, 2026, against a five-year average of 73%. The Dutch benchmark price ended the year near 66 euros per megawatt-hour, more than double a year earlier.",
+   "zh": "欧洲开年时存的气不多。2026年12月29日，欧盟储气库大约只有54.7%满，过去五年的平均是73%。荷兰基准气价年底在每兆瓦时66欧元左右，比一年前翻了一倍还多。",
+   "sources": [
+    "https://www.euinsider.eu/news/eu-russian-lng-ban-takes-effect-yamal-last-tanker-2027",
+    "https://startupfortune.com/european-gas-ends-2026-up-132-with-storage-far-below-its-normal-level/",
+    "https://serbia-energy.eu/eu-closes-yamal-lngs-last-legal-route-as-ttf-opens-2027-at-nearly-e67-mwh/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Counts of 2026 deliveries differ. S&P Global data put EU imports of Russian LNG at 15.53 million tonnes, down 3% on 2025. Another count has Russian LNG exports to Europe at about 14.1 million tonnes, up 2.2%.",
+   "zh": "2026年到底运了多少，统计不一样。标普全球的数据是欧盟进口了1553万吨，比2025年少3%。另一份统计说，俄罗斯运到欧洲的大约是1410万吨，多了2.2%。",
+   "sources": [
+    "https://www.euinsider.eu/news/eu-russian-lng-ban-takes-effect-yamal-last-tanker-2027",
+    "https://serbia-energy.eu/eu-closes-yamal-lngs-last-legal-route-as-ttf-opens-2027-at-nearly-e67-mwh/"
+   ],
+   "status": "disputed"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "When pipeline gas stops: Russia's TASS and Kommersant say September 30. Irish broadcaster RTÉ says gas can flow until the end of 2027. The text of the EU regulation says September 30, or November 1 for a country at risk of missing its storage target.",
+   "zh": "管道气什么时候停，说法不一样：俄罗斯的塔斯社和《生意人报》说是9月30日，爱尔兰广播电视台说可以进到2027年底。欧盟条例原文写的是9月30日，储气目标可能完不成的国家是11月1日。"
+  },
+  {
+   "en": "Whether Russia gets hurt: Deputy Prime Minister Alexander Novak says \"We will not suffer from this\" and that arrangements to sell elsewhere are already made. Arild Moe of Norway's Fridtjof Nansen Institute says Yamal's full output cannot all be shipped, so production will have to be cut.",
+   "zh": "俄罗斯会不会吃亏，说法相反：副总理诺瓦克说俄罗斯不会因此受损，转卖到别处的事已经安排好了。挪威南森研究所的阿里尔德·莫说，亚马尔的产量不可能全运出去，只能减产。"
+  },
+  {
+   "en": "How much Europe relied on it in 2026: RTÉ says Russian LNG was about 12% of EU LNG imports. EU Perspectives says 15% for the first 11 months. TASS, working from Eurostat figures, says 15.9% by value for the first 10 months.",
+   "zh": "2026年欧洲有多依赖它，数字也不一样：爱尔兰广播电视台说，俄罗斯的货大约占欧盟液化天然气进口的12%；EU Perspectives网站说前11个月占15%；塔斯社用欧盟统计局的数据算，前10个月按金额占15.9%。"
+  }
+ ],
+ "background": {
+  "en": "Before 2022, Russia supplied more than 40% of the EU's gas, mostly by pipeline. After Russia invaded Ukraine, pipeline flows dropped sharply, but LNG kept arriving by ship and the EU kept paying for it. In January 2026 the EU passed a law to phase out both, step by step. Then the war with Iran and the trouble in the Strait of Hormuz cut Qatar's LNG, pushed prices up, and made the last year of Russian LNG very expensive for Europe.",
+  "zh": "2022年以前，欧盟四成多的天然气来自俄罗斯，大部分走管道。俄罗斯入侵乌克兰以后，管道气大幅减少，可液化天然气还在一船一船地运来，欧盟也一直在付钱。2026年1月，欧盟通过法律，决定一步一步把两种气都停掉。后来伊朗那边打仗，霍尔木兹海峡出了问题，卡塔尔的气运不出来，价格大涨，欧洲最后这一年买俄罗斯的气花了很多钱。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "The deadline written into the EU law arrived. Long-term LNG contracts signed before June 17, 2025 were allowed to run only to the end of 2026.",
+    "zh": "法律里写好的期限到了。2025年6月17日以前签的长期合同，只准执行到2026年底。",
+    "sources": [
+     "https://eur-lex.europa.eu/eli/reg/2026/261/oj/eng",
+     "https://euperspectives.eu/2027/01/eu-ends-russian-lng-imports/"
+    ]
+   },
+   {
+    "en": "The Commission refused to reopen the debate, even with storage low and prices high.",
+    "zh": "储气少、气价高，欧盟委员会还是不肯重新讨论这件事。",
+    "sources": [
+     "https://www.euinsider.eu/news/eu-russian-lng-ban-takes-effect-yamal-last-tanker-2027"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "The EU wants to cut the money Russia earns while it fights in Ukraine, and to stop gas being used as pressure. Energy Commissioner Dan Jørgensen says Russia \"weaponised its energy\".",
+    "zh": "欧盟想减少俄罗斯在打乌克兰期间赚到的钱，也不想再被人拿天然气施压。欧盟能源专员约恩森说，俄罗斯把能源当成了武器。",
+    "sources": [
+     "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/"
+    ]
+   },
+   {
+    "en": "Europe built more ways to bring gas in and found other sellers, above all the United States. That probably made the ban politically possible. It also created a new dependence: about 60% of EU LNG now comes from the US.",
+    "zh": "欧洲多建了接气的设施，也找到了别的卖家，最主要是美国。这可能是禁令能通过的重要原因。不过新的依赖也来了：现在欧盟大约六成的液化天然气来自美国。",
+    "sources": [
+     "https://www.euinsider.eu/news/eu-russian-lng-ban-takes-effect-yamal-last-tanker-2027",
+     "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "economy",
+   "en": "Yamal is already slowing down. Urgewald counted four cargoes loaded from December 21 to 27, down from six in the same week a year earlier. On December 29, only four of its 29 ships were carrying gas.",
+   "zh": "亚马尔已经慢下来了。据Urgewald统计，12月21日到27日只装了四船，去年同一周是六船。12月29日，29条船里只有四条装着气。"
+  },
+  {
+   "field": "economy",
+   "en": "Russia will very likely have to sell cheaper. Novatek, Yamal's main owner, is offering Chinese firms discounted deals, according to Bloomberg.",
+   "zh": "俄罗斯很可能得降价卖。据彭博社报道，亚马尔的大股东诺瓦泰克正在向中国公司推打折的合同。"
+  },
+  {
+   "field": "politics",
+   "en": "The fight inside the EU goes on. Hungary and Slovakia, which still buy Russian gas by pipeline, have asked the EU's top court to throw out the law.",
+   "zh": "欧盟内部还在吵。匈牙利和斯洛伐克还在用俄罗斯的管道气，它们已经向欧盟法院起诉，要求推翻这部法律。"
+  },
+  {
+   "field": "society",
+   "en": "European households won't see cheaper bills from this. Europe has to bid for LNG on the world market, so trouble in the Gulf quickly shows up in its prices.",
+   "zh": "欧洲老百姓的气费不会因此便宜。欧洲得去全世界抢液化天然气，海湾一出事，这边的价格很快就跟着涨。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "economy",
+   "until": "2027-12-31",
+   "leaning": "strong",
+   "en": "Yamal LNG will very likely export less gas in 2027 than it did in 2026.",
+   "zh": "2027年，亚马尔出口的液化天然气很可能比2026年少。",
+   "basis": {
+    "en": "The past cases are mixed. Gazprom never replaced its lost European sales. Arctic LNG 2 stopped in 2024, but it came back and had its best year in 2026. That took more than a year, though, and it still loads far less in winter. Oil recovered quickly, but oil could use ordinary tankers. What tips it is the size of the job. Yamal shipped about 18.4 million tonnes in 2026, and even Kpler's best case for 2027 is 17.9 million. Yamal isn't under US sanctions like its sister plant, so a cut is more likely than a full stop.",
+    "zh": "往事的结果不一样。俄气丢了欧洲市场，一直没补回来。北极LNG-2在2024年停过，后来又恢复了，2026年还是它最好的一年；不过这花了一年多，而且冬天装的船还是少得多。石油缓得快，可石油用普通油轮就能运。更要紧的是，要补的量太大：亚马尔2026年运出去大约1840万吨，Kpler给2027年算的最好情景也只有1790万吨。亚马尔没有像兄弟厂那样被美国制裁，所以多半是减产，不是停产。"
+   },
+   "signals": {
+    "en": "How many cargoes leave the port of Sabetta each month, and whether Novatek hires or buys more ships.",
+    "zh": "看萨别塔港每个月装走多少船，再看诺瓦泰克有没有租到、买到更多的船。"
+   },
+   "against": {
+    "en": "Novatek quickly finds dozens of extra ships with insurance from outside Britain and the EU, and keeps exports at last year's level.",
+    "zh": "诺瓦泰克很快找来几十条船，还在英国和欧盟以外买到保险，出口量保持在去年的水平。"
+   },
+   "from": [
+    "S6"
+   ]
+  },
+  {
+   "field": "technology",
+   "until": "2027-09-30",
+   "leaning": "moderate",
+   "en": "Yamal will probably ship clearly more gas from July to September than from January to March, and turn into mostly a summer exporter.",
+   "zh": "今年7到9月，亚马尔运出去的气多半会明显多于1到3月，变成一个主要靠夏天出货的厂。",
+   "basis": {
+    "en": "In winter a ship takes about 47 days to reach China. In summer, through the Arctic, it takes about 18. Kpler's main scenario has winter supply falling by roughly half. We have no past year to compare with, because Europe always took the winter gas before.",
+    "zh": "冬天开到中国大约要47天，夏天走北极航道大约18天。Kpler的主要情景是，冬天的供应差不多少一半。以前冬天的气都有欧洲接着，所以没有哪一年可以直接拿来比。"
+   },
+   "signals": {
+    "en": "Ship-to-ship transfers near Murmansk and off Morocco this winter, and the day the Arctic route opens.",
+    "zh": "看这个冬天在摩尔曼斯克附近和摩洛哥外海有多少船对船转运，再看北极航道哪天开通。"
+   },
+   "against": {
+    "en": "A transfer hub off Africa works smoothly and winter shipments hold up, or new US sanctions choke summer sales too.",
+    "zh": "非洲外海的转运顺利，冬天的出货没怎么掉；或者美国出新制裁，连夏天也卖不动。"
+   },
+   "from": [
+    "S4"
+   ]
+  },
+  {
+   "field": "security",
+   "until": "2027-03-31",
+   "leaning": "moderate",
+   "en": "The EU will probably get through to the end of March without suspending the LNG ban, even with so little gas in storage.",
+   "zh": "到3月底，就算储气这么少，欧盟多半也不会暂停这项禁令。",
+   "basis": {
+    "en": "The EU has faced this test once. It banned short-term deals on schedule in April 2026, in the middle of the Hormuz crisis. Russian LNG was only about 4% of its gas imports in October. But that is only one test, and it came in spring, not in the middle of winter.",
+    "zh": "欧盟碰到过一次这样的考验：2026年4月霍尔木兹危机正紧，它还是按时停了短期合同。10月份，俄罗斯液化天然气只占欧盟天然气进口的4%左右。不过这样的考验只有一次，而且那次是春天，不是大冬天。"
+   },
+   "signals": {
+    "en": "The supply reports member states owe Brussels by January 15, cold snaps, and whether any country declares a gas emergency.",
+    "zh": "看成员国1月15日前交给布鲁塞尔的供气报告，看有没有寒潮，再看有没有国家宣布天然气紧急状态。"
+   },
+   "against": {
+    "en": "A long cold spell comes together with a new fight in the Gulf, a country declares an emergency, and the Commission uses its four-week suspension power.",
+    "zh": "长时间的寒潮碰上海湾再打起来，有国家宣布紧急状态，欧盟委员会动用一次最多四周的暂停权。"
+   },
+   "from": [
+    "S5"
+   ]
+  },
+  {
+   "field": "politics",
+   "until": "2027-07-31",
+   "leaning": "moderate",
+   "en": "The EU will probably let the exemption for shipping Russian LNG to other countries run on past July 25, not shut it.",
+   "zh": "7月25日以后，欧盟多半会让“运到别国”的豁免继续下去，不会直接关掉。",
+   "basis": {
+    "en": "Greece pushed hard for this gap because its shipowners need it. Interfax reports it rolls over a year at a time unless the EU decides otherwise. TotalEnergies and Naturgy also want to use it. Leaving it alone is easier than picking that fight again.",
+    "zh": "这个口子是希腊极力争取来的，因为希腊船东靠它做生意。据国际文传电讯社报道，只要欧盟不另作决定，它就一年一年往下延。道达尔能源和西班牙的纳图吉也想用它。放着不动，比再吵一次容易。"
+   },
+   "signals": {
+    "en": "What the next sanctions packages say about LNG tankers, and whether Greece and France object.",
+    "zh": "看后面几轮制裁怎么写液化气船，再看希腊和法国反不反对。"
+   },
+   "against": {
+    "en": "EU governments agree in a new sanctions round to close the gap, for example because Greece trades it away for something else.",
+    "zh": "欧盟各国在新一轮制裁里谈妥，把口子堵上，比如希腊拿它换了别的好处。"
+   },
+   "from": [
+    "S4"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "technology",
+  "claim": {
+   "en": "What really hurts Russia here isn't losing European customers, it's losing Europe's nearby ports. It doesn't have enough ice-breaking ships to go further, so Yamal will have to make less gas, not just sell it to someone else.",
+   "zh": "这次真正打到俄罗斯的，不是少了欧洲买家，是少了欧洲这些近的港口。能破冰的船不够跑远路，所以亚马尔只能少产气，不是换个买家就行。"
+  },
+  "evidence": [
+   {
+    "en": "From Yamal, a ship gets to France or Spain in about 9 days. In winter it needs about 47 days to reach China. One ship that used to make several trips can now make one. That shows distance is the real problem, not demand.",
+    "zh": "从亚马尔开船，到法国或西班牙大约9天，冬天到中国大约要47天。以前能跑好几趟的船，现在只能跑一趟。这说明难的是路远，不是没人要。",
+    "sources": [
+     "https://finance.yahoo.com/energy/articles/russia-could-lose-3-8bn-185120742.html"
+    ]
+   },
+   {
+    "en": "Kpler says Yamal has no storage to park gas along the way: it leaves by ship, or the plant slows down. Its main scenario for 2027 is 14.4 million tonnes, and even its best case, 17.9 million, is below the 19.8 million possible without the new limits. So too few ships turns straight into less gas.",
+    "zh": "Kpler说，亚马尔中途没有地方存气，要么装船运走，要么减产。它对2027年的主要情景是1440万吨，就算最好的情景也只有1790万吨；要是没有这些新限制，可以到1980万吨。所以船不够，马上就变成气少产。",
+    "sources": [
+     "https://cn.kpler.com/blog/stranded-or-re-routed-what-the-eu-ban-means-for-yamal-lng"
+    ]
+   },
+   {
+    "en": "Europe can live without this gas more easily than Yamal can live without Europe. In October, Russian LNG was only 3.9% of the EU's gas imports, while the EU took about 80% of Yamal's cargoes. The ban is also a trade law, not a sanction, so it doesn't need renewing every six months. That's why the EU can hold the line.",
+    "zh": "欧洲少了这些气，日子还能过；亚马尔少了欧洲，就难多了。10月份，俄罗斯液化天然气只占欧盟天然气进口的3.9%，可亚马尔大约八成的货都去了欧盟。这项禁令还是贸易法，不是制裁，不用每半年续一次。所以欧盟撑得住。",
+    "sources": [
+     "https://finance.yahoo.com/energy/articles/russia-could-lose-3-8bn-185120742.html",
+     "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/",
+     "https://www.euinsider.eu/news/eu-russian-lng-ban-takes-effect-yamal-last-tanker-2027"
+    ]
+   },
+   {
+    "en": "The seller is already cutting its price. Bloomberg reports Novatek has talked to at least three Chinese companies and is offering discounts. The research group CREA says gas from its sanctioned sister plant sold at 30 to 40% off in late 2025. Someone who had already sorted everything out wouldn't need to do that.",
+    "zh": "卖家已经在降价了。据彭博社报道，诺瓦泰克找了至少三家中国公司谈，还给折扣。研究机构CREA说，同一家公司受制裁的另一个厂，2025年下半年的气打了六到七折才卖掉。要是真的都安排好了，用不着这样。",
+    "sources": [
+     "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/",
+     "https://finance.yahoo.com/energy/articles/russia-could-lose-3-8bn-185120742.html"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2024-10",
+    "en": "Novatek's other Arctic plant, Arctic LNG 2, stopped making gas for sale. US sanctions had cut it off from ice-class ships and scared buyers away. Eight cargoes had sailed and none had found a buyer. Its first delivery, to Beihai in China, only came on August 28, 2025. Then it bounced back. By August 2026 at least 18 ships were carrying its gas, and several older ones, mostly around 20 years old, had just been bought for the job. Its 2026 shipments reached about 4.8 million tonnes, up from 1.2 million in 2025 and its best year so far, according to LSEG data reported by Reuters.",
+    "zh": "诺瓦泰克在北极的另一个厂“北极LNG-2”停止了商业生产。美国制裁让它拿不到能破冰的船，也吓跑了买家。当时开出去八船气，一船都没卖掉。直到2025年8月28日，第一船才在中国北海卸货。可后来它缓过来了：到2026年8月，给它运气的船至少有18条，新近又添了好几条二十年左右的旧船。据路透社引用伦敦证券交易所集团的数据，它2026年运出去大约480万吨，2025年只有120万吨，这是它到现在最好的一年。",
+    "alike": {
+     "en": "Same company, same frozen sea, same shortage of ice-breaking ships. When the gas can't leave and stocks pile up, the plant has to slow down or stop.",
+     "zh": "同一家公司，同一片结冰的海，同样缺破冰运输船。气运不走，存货堆满了，厂子就得减产或者停下来。"
+    },
+    "differs": {
+     "en": "Yamal starts in better shape: it has 14 ice-breaking ships, and its buyers aren't facing the same US sanctions. So I expect a cut, not a shutdown. But it has much more gas to move. Everything Arctic LNG 2 shipped in 2026, after more than a year of rebuilding, is only about a third of what Europe bought from Russia. And winter is still the weak spot: the plant loaded four cargoes in February 2026 and nine in October.",
+     "zh": "亚马尔的底子好一些：手里有14条破冰运输船，买家也没有面对同样的美国制裁。所以会减产，但多半不会停。可它要挪的气也多得多：北极LNG-2花了一年多才缓过来，2026年全年运的气，也只有欧洲从俄罗斯买的三分之一左右。冬天也还是难关：那个厂2026年2月只装了四船，10月装了九船。"
+    },
+    "sources": [
+     "https://www.energyconnects.com/news/gas-lng/2024/october/russia-s-arctic-lng-2-plant-halts-amid-tightening-us-sanctions/",
+     "https://gcaptain.com/russias-arctic-lng-2-delivers-first-cargo-to-china-after-year-long-wait-signaling-possible-shift-in-beijings-sanctions-stance/",
+     "https://www.devdiscourse.com/article/international/4027058-russias-lng-exports-rise-125-in-2026-ahead-of-eu-ban-data-shows",
+     "https://ru.themoscowtimes.com/2026/12/11/otgruzki-na-tankery-s-podsankcionnogo-proekta-arktik-spg-2-v-2026-godu-a814118",
+     "https://www.arctictoday.com/expanding-russian-tanker-fleet-exports-more-arctic-lng-to-china/",
+     "https://theins.press/en/news/296464",
+     "https://www.upstreamonline.com/lng/russias-arctic-lng-2-exports-rise-as-two-chinese-modules-arrive/2-1-2027632"
+    ]
+   },
+   {
+    "when": "2022-12-05",
+    "en": "The EU banned Russian crude oil arriving by sea. This one went the other way: Russia found new buyers fast. By May 2023, India and China were taking close to 80% of its crude exports. The price hurt at first, about 32 dollars a barrel below Brent in March 2023, but the gap shrank to about 13 dollars by September.",
+    "zh": "欧盟禁止海运来的俄罗斯原油。这次的结果正相反：俄罗斯很快找到了新买家。到2023年5月，印度和中国买走了它接近八成的出口原油。一开始价格很吃亏，2023年3月每桶比布伦特油价低大约32美元，到9月就缩小到13美元左右。",
+    "alike": {
+     "en": "Europe shut its door, and Russia turned to Asia and sold at a discount.",
+     "zh": "都是欧洲关了门，俄罗斯转头去亚洲，打折卖。"
+    },
+    "differs": {
+     "en": "Oil goes on ordinary tankers, and there are plenty of old ones to buy. Gas from the Arctic needs special ice-breaking ships, and you can't get those in a hurry. So gas won't bounce back as fast as oil did.",
+     "zh": "石油用普通油轮就能运，旧船到处买得到。北极的气要用特制的破冰运输船，一时半会儿弄不来。所以气不会像石油那样很快缓过来。"
+    },
+    "sources": [
+     "https://www.dallasfed.org/research/economics/2024/0514",
+     "https://in.investing.com/news/india-china-bought-80-of-russian-crude-in-may-iea-3688235"
+    ]
+   },
+   {
+    "when": "2023",
+    "en": "Gazprom's pipeline gas to Europe fell from nearly 150 billion cubic metres in 2021 to just over 26 billion in 2023. It couldn't send most of that gas anywhere else. It lost 629 billion roubles in 2023, its first yearly loss since 1999.",
+    "zh": "俄气公司走管道卖到欧洲的气，从2021年的将近1500亿立方米，掉到2023年的260多亿。这些气大部分没办法转卖到别处。2023年它亏了6290亿卢布，是1999年以来第一次全年亏损。",
+    "alike": {
+     "en": "The gas was there, but the way to move it pointed at Europe.",
+     "zh": "气是有的，可运气的路是朝着欧洲修的。"
+    },
+    "differs": {
+     "en": "Pipes can't turn around, but ships can. And back then it was largely Russia that cut the flow. So Yamal should lose a part of its sales, not most of them.",
+     "zh": "管道不能掉头，船可以。而且那次主要是俄罗斯自己减的气。所以亚马尔会少卖一部分，不会少掉大半。"
+    },
+    "sources": [
+     "https://www.osw.waw.pl/en/publikacje/analyses/2024-06-14/gazprom-2023-financial-losses-hit-a-record-high",
+     "https://www.aljazeera.com/economy/2024/5/2/gazprom-falls-to-first-annual-loss-in-20-years-as-trade-with-europe-hit"
+    ]
+   },
+   {
+    "when": "2025-03",
+    "en": "The EU banned its ports from passing Russian LNG on to other countries. It changed little. EU ports still took 207 Yamal cargoes that year, against 217 the year before. Transfers between ships near Murmansk rose from 17 to just 30.",
+    "zh": "欧盟禁止在自己的港口把俄罗斯液化天然气转运到别国，结果影响不大。那一年欧盟港口还是收了207船亚马尔的气，前一年是217船。在摩尔曼斯克附近船对船转运，从17次只增加到30次。",
+    "alike": {
+     "en": "It was the same plant and the same ships, and the EU was again trying to squeeze them.",
+     "zh": "同一个厂，同一批船，也是欧盟想卡住它们。"
+    },
+    "differs": {
+     "en": "That time the short trip to Europe stayed open, so the ships kept busy. Now that short trip is gone, and the backup, passing gas from ship to ship, is still small.",
+     "zh": "那次去欧洲的近路还开着，船就一直有活干。这次近路没了，备用的办法，也就是船对船转运，规模还很小。"
+    },
+    "sources": [
+     "https://gcaptain.com/eu-takes-more-than-200-russian-lng-cargoes-in-2025-keeping-yamals-tanker-fleet-afloat/"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "About 80% of Yamal's cargoes went to the EU, a trip of about 9 days. In winter China is about 47 days away. So each ship will make far fewer trips.",
+    "zh": "亚马尔大约八成的货去欧盟，路上大约9天；冬天去中国大约要47天。所以每条船能跑的趟数会少很多。",
+    "rests_on": [
+     "F3",
+     "E1"
+    ]
+   },
+   {
+    "en": "Yamal has nowhere to keep gas that can't be shipped. Its sister plant stopped in 2024 when its stocks piled up, and it only got going properly again once it had ships and buyers in China. So output follows the ships. Until Yamal gets more of them, fewer trips means making less gas, not just selling it later.",
+    "zh": "运不走的气，亚马尔没地方放。它的兄弟厂2024年就是因为存货堆满才停的，后来有了船，也在中国找到了买家，才真正缓过来。所以有多少船，才能产多少气。亚马尔的船补上来以前，趟数少了，厂子就得少产，不只是晚点卖。",
+    "rests_on": [
+     "S1",
+     "E2",
+     "P1"
+    ]
+   },
+   {
+    "en": "Oil got away in 2023 because ordinary tankers were easy to find. Gas can find a way too: the sister plant put a fleet together. But that took more than a year, and ordinary ships mostly help once the ice has gone. In February 2026 only two ice-breaking ships were loading there. Yamal has far more gas to move, and Britain has just pulled its insurance. So Russia can get around part of this over time, but it's unlikely to fill the whole gap this year.",
+    "zh": "2023年石油能绕过去，是因为普通油轮好找。气也不是绕不过去，兄弟厂就凑出了一支船队。可那花了一年多，而且普通的船主要在冰少的时候才用得上，2026年2月去那里装货的只有两条破冰船。亚马尔要挪的气多得多，英国又刚刚不给保险了。所以时间长了，俄罗斯能绕过去一部分，但今年多半补不齐。",
+    "rests_on": [
+     "P1",
+     "P2",
+     "F5",
+     "F6",
+     "F8"
+    ]
+   },
+   {
+    "en": "In summer the Arctic route opens and China is only about 18 days away. The EU exemption also lets European firms and Greek ships keep carrying this gas elsewhere, and they want to keep it. So the squeeze is worst in winter and eases in summer.",
+    "zh": "到了夏天，北极航道一开，去中国只要18天左右。欧盟的豁免又让欧洲公司和希腊的船继续把气运到别国，它们也想把这个豁免留住。所以冬天卡得最紧，夏天会松一些。",
+    "rests_on": [
+     "F4",
+     "E1",
+     "S3"
+    ]
+   },
+   {
+    "en": "For Europe this gas is a small slice of what it buys. The ban is a trade law, so it doesn't need all 27 countries to renew it every six months. So even a tight winter isn't likely to push the EU back to long-term Russian gas.",
+    "zh": "对欧洲来说，这些气只占很小一块。这项禁令又是贸易法，不用27国每半年全体同意一次。所以就算这个冬天很紧，欧盟也不太可能回头签俄罗斯的长期合同。",
+    "rests_on": [
+     "F1",
+     "E3"
+    ]
+   },
+   {
+    "en": "Europe is likely to stay shut, and Yamal probably can't add enough ships this year to make up for it. So Yamal keeps running, but it very likely exports less this year and sells for less, with the biggest gap before the ice melts.",
+    "zh": "欧洲的门多半不会再开，缺的船今年又很难补齐。所以亚马尔会继续开工，但今年很可能卖得更少、也更便宜，冰化以前缺口最大。",
+    "rests_on": [
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "E4"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "Moscow would say we've heard all this before. Everyone said the oil ban would cripple Russia, and the oil went to India and China within months. Arctic LNG 2 ground to a halt in 2024, and last year it shipped four times as much as the year before. Sergey Kaufman, an analyst at the Russian broker Finam, told the Russian paper Vzglyad that Russia's LNG exports to China could grow by about 10 million tonnes in 2027. Alexey Belogoryev of Russia's Institute for Energy and Finance, quoted by TASS, says the exemption secures sales for about half of Yamal's peak capacity for now. Meanwhile Europe has thrown away a supplier with its storage barely half full and prices more than double last year's. Novak calls it \"energy suicide\".",
+   "zh": "莫斯科会说，这种话早就听过了。当年都说石油禁令会压垮俄罗斯，结果几个月石油就卖到了印度和中国。北极LNG-2在2024年停了下来，去年运的气却是前一年的四倍。俄罗斯券商Finam的分析师考夫曼对俄罗斯《观点报》说，2027年俄罗斯对中国的液化天然气出口可能多出大约1000万吨。塔斯社引用俄罗斯能源与金融研究所别洛戈里耶夫的话说，那个豁免暂时能保住亚马尔最高产能大约一半的销路。反过来看欧洲，储气库才半满多一点，气价比去年翻了一倍还多，还自己推掉一个卖家。诺瓦克说，这是欧洲在“能源自杀”。"
+  },
+  "answer": {
+   "en": "China may well want the gas, but wanting it doesn't get it there. Arctic LNG 2 is the other side's best example, and it does show that even a sanctioned plant can find ships and Chinese buyers. But look at the time and the size. It took more than a year to get to 4.8 million tonnes, and Europe was buying about three times that from Russia. Winter loading there is still slow. So I'd trim my view in three places. The squeeze will probably ease as Novatek finds more ships, so this is mainly about 2027, not forever. Summer will look a lot better for Russia than winter. And while world gas prices stay this high, Russia still earns good money on what it does ship. Europe pays too: it has swapped Russian gas for heavy reliance on the US.",
+   "zh": "中国可能真的想要，可想要不等于运得到。北极LNG-2是对方最有力的例子，它确实说明，就算被制裁，厂子也能找到船，找到中国买家。可要看花了多久、运了多少：一年多才做到480万吨，欧洲从俄罗斯买的差不多是它的三倍，而且那个厂冬天装货还是慢。所以这个看法有三处要打折扣：第一，船多半会慢慢找来，卡得也会慢慢松，这里说的主要是2027年，不是永远；第二，夏天俄罗斯的日子会比冬天好过得多；第三，只要全世界气价还这么高，它运出去的那部分照样挣钱。欧洲也有代价：不靠俄罗斯了，却大大依赖美国。"
+  },
+  "outlook": {
+   "en": "Yamal very likely ships less this year, and the gap is widest before summer. The EU probably keeps its ban and keeps the gap for shipping to other countries. Watch how many cargoes leave Sabetta from January to March: that will show whether Russia really has the ships.",
+   "zh": "亚马尔今年很可能出货更少，夏天以前缺得最厉害。欧盟多半会守住禁令，也会留着“运到别国”那个口子。关键看1到3月萨别塔港开出多少船，俄罗斯到底有没有船，到时候就清楚了。"
+  },
+  "confidence": "medium"
+ }
+}

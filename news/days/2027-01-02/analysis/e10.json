@@ -1,0 +1,425 @@
+{
+ "id": "e10",
+ "facts": [
+  {
+   "en": "From 1 January 2027, shops anywhere in the UK, including Northern Ireland, can't sell tobacco to anyone born on or after 1 January 2009. The rule also covers herbal smoking products and cigarette papers. It comes from the Tobacco and Vapes Act, which became law on 29 April 2026.",
+   "zh": "2027年1月1日起，英国全国的商店，包括北爱尔兰，都不能把烟草卖给2009年1月1日及以后出生的人。草本烟和卷烟纸也算在内。这条规定来自《烟草和电子烟法》，2026年4月29日正式成为法律。",
+   "sources": [
+    "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+    "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336",
+    "https://www.rte.ie/news/2027/0101/1604460-smoking-law-uk/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The law bans the sale, not the smoking. Someone born on 31 December 2008 can buy cigarettes for life, and someone born a day later never can. Adults who buy tobacco for the younger group can be fined. Vapes aren't part of the lifetime ban, but they can't be sold to under-18s.",
+   "zh": "这部法律禁的是卖烟，不是抽烟。2008年12月31日出生的人，一辈子都能买；晚一天出生的人，一辈子都不能买。大人替他们买烟，也会被罚。电子烟不在终身禁令里，但不能卖给18岁以下的人。",
+   "sources": [
+    "https://www.dawn.com/news/2055220/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
+    "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk",
+    "https://news.cancerresearchuk.org/2026/12/28/tobacco-and-vapes-act-frequently-asked-questions-mythbusting/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "About 4.9 million UK adults smoked in 2025, or 9.8%, down from 20.2% in 2011. Among people aged 18 to 24 it was 7.2%, down from 25.7% in 2011.",
+   "zh": "2025年，英国大约有490万成年人抽烟，占9.8%，2011年是20.2%。18到24岁的人里，抽烟的占7.2%，2011年是25.7%。",
+   "sources": [
+    "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/bulletins/adultsmokinghabitsingreatbritain/2025",
+    "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The UK is the first country in Europe to do this and the second in the world, after the Maldives in November 2025. New Zealand passed a similar law in 2022 but scrapped it in 2024, before the sales ban started.",
+   "zh": "英国是欧洲第一个这样做的国家，在全世界是第二个，第一个是2025年11月开始实行的马尔代夫。新西兰2022年也通过了类似的法律，可是2024年就废除了，禁售还没开始。",
+   "sources": [
+    "https://www.dawn.com/news/2055220/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
+    "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Nigel Farage, who leads Reform UK, promised in March 2026 that his party would scrap the ban if it wins power. The next general election has to be held by August 2029, but there's a lot of talk about an early one. Prime Minister Andy Burnham has said more than once that he won't call one in 2027. The Irish News points out that he used to rule out any election before 2029. The Independent reported in December that several Labour MPs have circled 27 May 2027 as a possible date.",
+   "zh": "英国改革党领导人法拉奇2026年3月承诺，如果他的党上台，就废除这条禁令。下一次大选最晚要在2029年8月举行，不过最近很多人在猜会不会提前。首相伯纳姆几次说过，2027年不会提前大选。《爱尔兰新闻报》提到，他原来说的是2029年以前都不选。据《独立报》12月报道，有几名工党议员已经把2027年5月27日圈了出来，觉得可能那天投票。",
+   "sources": [
+    "https://www.lbc.co.uk/article/farage-uk-smoking-ban-reform-5HjdWpf_2/",
+    "https://www.thinkglobalhealth.org/article/will-the-uks-generational-tobacco-ban-survive",
+    "https://www.irishnews.com/news/uk/what-will-happen-in-british-politics-in-2027-3LFRWVPALJMHVDC7KBGFHO5JO4/",
+    "https://www.aol.co.uk/articles/burnham-reopens-speculation-early-general-134513000.html",
+    "https://britbrief.co.uk/politics/westminster/burnham-rules-out-2027-general-election-in-interview.html"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The fine depends on where the shop is. In England, Wales and Scotland, selling to someone covered by the ban can mean a 200-pound on-the-spot fine, or up to 2,500 pounds in court. In Northern Ireland it's 250 pounds on the spot, or up to 5,000 pounds in court.",
+   "zh": "罚多少钱，要看店开在哪里。在英格兰、威尔士和苏格兰，把烟卖给不该卖的人，当场可以罚200英镑，告到法院最多罚2500英镑。在北爱尔兰，当场罚250英镑，告到法院最多罚5000英镑。",
+   "sources": [
+    "https://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cigarette-papers",
+    "https://www.health-ni.gov.uk/articles/northern-ireland-guidance-selling-tobacco-herbal-smoking-products-and-cigarette-papers",
+    "https://healthmedia.blog.gov.uk/2026/12/31/landmark-smoking-law-comes-into-effect-what-you-need-to-know/",
+    "https://bmmagazine.co.uk/news/tobacco-sales-ban-2009-retailers/",
+    "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Smoking kills about 75,000 people a year in the UK, according to government estimates.",
+   "zh": "英国政府估计，全国每年大约有7.5万人因为抽烟去世。",
+   "sources": [
+    "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+    "https://www.dawn.com/news/2055220/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The government has set aside up to 30 million pounds a year until 2028/29 for enforcement. A licence scheme for shops that sell tobacco isn't running yet. The government plans to ask for views on it in 2027.",
+   "zh": "英国政府说，到2028/29财年，每年最多拿出3000万英镑来执法。卖烟的商店要领执照，这个制度现在还没有，政府打算2027年先征求意见。",
+   "sources": [
+    "https://healthmedia.blog.gov.uk/2026/12/31/landmark-smoking-law-comes-into-effect-what-you-need-to-know/",
+    "https://centrethinktank.co.uk/2026/12/smoke-screen/"
+   ],
+   "status": "confirmed"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "How big is the black market? The UK tax office says about 12% of cigarettes smoked in 2024/25 were illegal. The Adam Smith Institute, a free-market think tank, says 31%. The tobacco company JTI also calls the official figure deeply flawed.",
+   "zh": "黑市到底有多大？英国税务部门说，2024/25财年抽掉的香烟里，大约12%是非法的。主张自由市场的智库亚当·斯密研究所说是31%。日本烟草国际公司也说，官方的数字问题很大。"
+  },
+  {
+   "en": "Is it fair? Simon Clark, who runs the smokers' group Forest, says adults should be treated like adults, and warns of a two-tier society. NBC says Forest gets most of its money from tobacco companies. England's chief medical officer, Chris Whitty, says addiction is what takes people's choice away.",
+   "zh": "这样公平吗？烟民团体“Forest”的负责人西蒙·克拉克说，成年人就该当成年人对待，这样会把社会分成两等人。美国全国广播公司说，这个团体的钱大部分来自烟草公司。英格兰首席医疗官惠蒂说，真正让人没得选的，是烟瘾。"
+  }
+ ],
+ "background": {
+  "en": "England raised the age for buying cigarettes from 16 to 18 in October 2007, the same year it banned smoking inside pubs and workplaces. Rishi Sunak, then the Conservative prime minister, came up with the birth-date ban in 2023. Labour took it over, and it passed in April 2026 with votes from several parties. Until now, turning 18 meant you could buy cigarettes. For people born from 2009, that day never comes.",
+  "zh": "2007年10月，英格兰把买烟的年龄从16岁提高到18岁。也是那一年，酒吧和上班的地方不让在室内抽烟了。2023年，当时的保守党首相苏纳克提出，按出生日期来禁止卖烟。后来工党接着做，2026年4月，几个党一起投票通过了。以前满18岁就能买烟，2009年以后出生的人，等不到这一天了。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "Parliament passed the Tobacco and Vapes Act in April 2026, and it set 1 January 2027 as the start. That's the day the first people born in 2009 turn 18.",
+    "zh": "2026年4月，英国议会通过了《烟草和电子烟法》，定在2027年1月1日开始。2009年出生的人，最早的就是这一天满18岁。",
+    "sources": [
+     "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+     "https://www.dawn.com/news/2055220/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban"
+    ]
+   },
+   {
+    "en": "Both big parties had a hand in it. A Conservative prime minister proposed it in 2023, and a Labour government got it through. That's probably why a change of government in 2024 didn't kill it.",
+    "zh": "两个大党都出过力。2023年是保守党首相提出来的，最后是工党政府办成的。2024年换了政府，这件事也没停，很可能就是这个原因。",
+    "sources": [
+     "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336",
+     "https://www.lbc.co.uk/article/farage-uk-smoking-ban-reform-5HjdWpf_2/"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "People get hooked young. Cancer Research UK says nine in ten smokers started before they were 21. So the government is trying to stop the first cigarette, not take the last one away from older smokers.",
+    "zh": "烟瘾大多是年轻时染上的。英国癌症研究会说，十个烟民里有九个，21岁以前就开始抽了。所以政府想拦住的是第一支烟，不是去抢老烟民手里的烟。",
+    "sources": [
+     "https://news.cancerresearchuk.org/2026/12/28/tobacco-and-vapes-act-frequently-asked-questions-mythbusting/"
+    ]
+   },
+   {
+    "en": "Smokers are now a small group. About one in five adults smoked in 2011, and now it's fewer than one in ten. That probably made a tough law much easier to pass.",
+    "zh": "抽烟的人已经不多了。2011年，五个成年人里大约有一个抽烟，现在十个里还不到一个。烟民少了，这么严的法律很可能也就更容易通过。",
+    "sources": [
+     "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/bulletins/adultsmokinghabitsingreatbritain/2025"
+    ]
+   },
+   {
+    "en": "The health service is paid for by taxes, so everyone shares the cost of smoking. Supporters use that to argue it isn't only a private choice.",
+    "zh": "英国看病主要靠税收，抽烟带来的开销是大家一起出的。支持的人就说，抽不抽烟，不只是一个人自己的事。",
+    "sources": [
+     "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "society",
+   "en": "Shop staff now have to check the year someone was born, not just whether they're 18. As this group gets older, staff will have to ask people in their twenties, and later their thirties, for ID.",
+   "zh": "店员现在要看顾客是哪一年出生的，光看满没满18岁不够了。这批人会慢慢长大，以后二十几岁、三十几岁的人来买烟，也得看证件。"
+  },
+  {
+   "field": "health",
+   "en": "Fewer young people will likely start smoking, but it'll take many years before that shows up as less cancer and heart disease.",
+   "zh": "开始抽烟的年轻人很可能会变少。不过要等很多年，才能看到癌症和心脏病跟着变少。"
+  },
+  {
+   "field": "economy",
+   "en": "The government was already collecting less tobacco tax: 8.8 billion pounds in 2023/24 and 7.6 billion in 2025/26. The ban will slowly add to that, one birth year at a time.",
+   "zh": "英国收的烟草税本来就在变少，2023/24财年是88亿英镑，2025/26财年是76亿英镑。这条禁令每年多管一批人，税收会再慢慢少一点。"
+  },
+  {
+   "field": "politics",
+   "en": "The ban has become a dividing line. Labour owns it, Reform UK promises to scrap it, and the Conservative leader, Kemi Badenoch, has criticised it even though her own party's former prime minister came up with it.",
+   "zh": "这条禁令把几个党分开了。工党把它办成了，英国改革党说要废除，保守党领导人巴德诺克也批评它，虽然当初提出来的正是她那个党的前首相。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "politics",
+   "until": "2027-12-31",
+   "leaning": "strong",
+   "en": "The ban will very likely still be law at the end of 2027, with no repeal passed by Parliament.",
+   "zh": "到2027年底，这条禁令很可能还在，议会不会通过废除它的法律。",
+   "basis": {
+    "en": "Getting rid of it takes a new law, and the people promising that aren't in government. The Commons backed the bill by 415 votes to 47 at an early vote. An election could come early: The Independent says some Labour MPs have their eye on 27 May 2027. But Burnham has said there won't be one in 2027. And even if he changes his mind, he picks the date, so he'd most likely go only if he thought Labour would win, and Labour wants to keep the ban. YouGov's December polls had Labour on about 26%, with the Conservatives and Reform UK on about 21% each. So Reform UK would have to come from behind, get into government, then get a repeal through both houses, all before the end of December.",
+    "zh": "要废除它，得再通过一部新法律，可是说要废除的人现在不掌权。这部法律早期在下议院表决时，415票赞成，47票反对。大选是有可能提前的，《独立报》说，有些工党议员盯着2027年5月27日。不过伯纳姆说过，2027年不选。就算他改了主意，日子也是他来定，多半要觉得工党能赢才会选，而工党是要留住禁令的。舆观公司12月的民调里，工党大约26%，保守党和改革党各有21%左右。所以改革党得先追上来，再进政府，再让上下两院都通过废除的法律，还要赶在12月底以前。"
+   },
+   "signals": {
+    "en": "Watch whether Burnham sticks to his promise of no election in 2027, whether Labour keeps its lead in the polls, and whether the Conservatives join Reform UK in promising repeal.",
+    "zh": "看伯纳姆说的“2027年不选”还算不算数，工党在民调里还能不能领先，再看保守党会不会也跟着承诺废除。"
+   },
+   "against": {
+    "en": "A spring election that Labour loses, with the winners in a hurry. It can be done fast: New Zealand's new government took office in late November 2023 and had scrapped its law by the end of February 2024. A court ruling that stops the ban in part of the UK would also change things.",
+    "zh": "春天就提前大选，工党输了，新政府又急着废除。真要快也快得起来：新西兰的新政府2023年11月底上台，2024年2月底就把法律废除了。另外，法院判决让英国某个地方停止执行，情况也会变。"
+   },
+   "from": [
+    "S6"
+   ]
+  },
+  {
+   "field": "health",
+   "until": "2027-12-31",
+   "leaning": "moderate",
+   "en": "The next yearly figures from the UK statistics office will probably show fewer than 9.8% of adults smoking, but those figures will be for 2026, before the ban began.",
+   "zh": "英国统计局下一次公布的年度数字里，成年人抽烟的比例多半会低于9.8%。不过那是2026年的情况，禁令当时还没开始。",
+   "basis": {
+    "en": "The rate has been falling for years: 20.2% in 2011, 10.6% in 2024, 9.8% in 2025. High prices, vaping and quitting were already pushing it down. So a good number this year won't prove the ban works.",
+    "zh": "这个比例已经降了很多年，2011年是20.2%，2024年是10.6%，2025年是9.8%。烟价高、有人改抽电子烟、有人戒烟，很可能都有关系。所以今年数字好看，也证明不了禁令有用。"
+   },
+   "signals": {
+    "en": "Watch the yearly release, which came out in October last time, and look at the 18 to 24 group on its own.",
+    "zh": "看统计局每年公布的数字，上一次是10月份出的。18到24岁的人要单独看。"
+   },
+   "against": {
+    "en": "The rate stays flat or goes up, as happened in New Zealand, where daily smoking barely moved for about three years.",
+    "zh": "比例不动，甚至往上走。新西兰就有过不动的时候，每天抽烟的人大约三年没怎么变少。"
+   },
+   "from": [
+    "S1"
+   ]
+  },
+  {
+   "field": "economy",
+   "until": "2027-10-31",
+   "leaning": "moderate",
+   "en": "Tobacco tax for the year to March 2027 will probably come in below the 7.6 billion pounds of the year before, and very little of that drop will come from this ban.",
+   "zh": "到2027年3月为止的这个财年，英国收的烟草税多半会比上一年的76亿英镑还少，而且跟这条禁令没什么关系。",
+   "basis": {
+    "en": "Tobacco tax fell from 8.8 billion to 7.6 billion pounds in two years, even though the tax rate kept going up. The ban covers only the last three months of this tax year, and only people who've just turned 18.",
+    "zh": "税率一直在涨，烟草税两年里还是从88亿英镑降到了76亿英镑。这条禁令只赶上这个财年的最后三个月，而且只多管了刚满18岁的人。"
+   },
+   "signals": {
+    "en": "Watch the tax office's tobacco figures, and its next estimate of how much is sold illegally.",
+    "zh": "看税务部门公布的烟草税数字，还有它下一次估计的黑市规模。"
+   },
+   "against": {
+    "en": "A big tax rise that brings in more money, or a crackdown that pushes buyers back to legal shops.",
+    "zh": "大幅加税，真的多收了钱；或者打击黑市很有效，买烟的人又回到正规商店。"
+   },
+   "from": [
+    "S5"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "history",
+  "claim": {
+   "en": "The biggest threat to this ban isn't teenagers or the black market. It's the next election, because the annoying part starts now and the good part comes many years later.",
+   "zh": "对这条禁令威胁最大的，不是年轻人偷偷买烟，也不是黑市，而是下一次大选。因为麻烦现在就有，好处要等很多年才看得见。"
+  },
+  "evidence": [
+   {
+    "en": "Repeal is already a campaign promise. Farage says the ban won't last long if Reform UK gets in. In a YouGov poll in early December, Reform had 20%, behind Labour on 26% and the Conservatives on 22%. That's not winning, but it's close enough to matter.",
+    "zh": "废除禁令已经成了竞选承诺。法拉奇说，英国改革党上台，这条禁令就长不了。12月初舆观公司的民调里，改革党有20%，工党26%，保守党22%。改革党没领先，但是差得也不远，所以这话不能当没听见。",
+    "sources": [
+     "https://www.lbc.co.uk/article/farage-uk-smoking-ban-reform-5HjdWpf_2/",
+     "https://yougov.com/en-gb/articles/56128-voting-intention-6-7-december-2026-lab-26-con-22-ref-20-ld-13-grn-10",
+     "https://yougov.com/en-gb/articles/56183-how-has-political-opinion-changed-over-2026"
+    ]
+   },
+   {
+    "en": "The payoff is slow. Researchers led from the University of Nottingham used careful assumptions and found that smoking among people aged 12 to 30 in England would drop below 5% in the 2040s. Even on the government's more hopeful assumptions, it's the 2030s. Either way, that's after the next election.",
+    "zh": "好处来得很慢。英国诺丁汉大学的研究人员算过，如果估计得保守一点，英格兰12到30岁的人里，抽烟的要到2040年代才会降到5%以下。就算按政府更乐观的算法，也要到2030年代。不管按哪种算，都在下一次大选之后。",
+    "sources": [
+     "https://www.nottingham.ac.uk/news/smokefree-generation-impact",
+     "https://www.thinkglobalhealth.org/article/will-the-uks-generational-tobacco-ban-survive"
+    ]
+   },
+   {
+    "en": "Most people are on its side for now. In a 2026 YouGov survey of more than 13,000 adults, 65% backed the ban and 14% were against it. The survey was paid for by ASH, which campaigns against smoking. An earlier ASH-funded survey found half of Reform UK's own supporters liked the idea. So repeal has a loud voice behind it, but not a big crowd.",
+    "zh": "现在多数人是支持的。2026年舆观公司问了1.3万多个成年人，65%支持，14%反对。这项调查是反吸烟组织ASH出钱做的。ASH出钱做的另一项更早的调查发现，改革党自己的支持者里，也有一半赞成。所以喊着要废除的人声音大，人数却不多。",
+    "sources": [
+     "https://ash.org.uk/media-centre/news/press-releases/health-leaders-hail-new-government-campaign-ushering-in-the-beginning-of-the-end-for-smoking",
+     "https://www.thinkglobalhealth.org/article/will-the-uks-generational-tobacco-ban-survive"
+    ]
+   },
+   {
+    "en": "The black market was there long before this ban, and high prices feed it. A pack of 20 costs more than 20 pounds at Tesco. Tobacco tax had already dropped from 8.8 billion pounds in 2023/24 to 7.6 billion in 2025/26, before this ban began. The government says the share of tobacco tax it loses fell from 21.7% in 2005/06 to 14.2% in 2024/25, and that stretch includes the 2007 age rise. Critics say the real loss is much bigger. The Institute of Economic Affairs, or IEA, a free-market think tank, says legal tobacco sales fell 52% from 2021 to 2025, while the share of adults who smoke only went from 12.3% in 2021 to 10.5% in 2024. It says that gap shows a big and growing black market. The IEA has taken money from British American Tobacco and doesn't name all its donors. It says its research is independent. ASH, which campaigns against smoking, disagrees. It says sales fell mainly because fewer people smoke, and more of those who do don't smoke every day. Another think tank, Centre, says you'd need several years of figures on how much illegal tobacco is sold before you could say the black market has grown. So how fast it's growing is still being argued over, but both sides are talking about years before this ban.",
+    "zh": "黑市早就有了，主要是因为烟太贵。在英国超市乐购，一包20支的烟要20多英镑。烟草税在禁令开始以前就少了，2023/24财年是88亿英镑，2025/26财年是76亿英镑。政府说，收不上来的烟草税，2005/06财年占21.7%，2024/25财年降到了14.2%，这中间就包括2007年提高买烟年龄的那一次。批评的人说，实际少收的比这多得多。主张自由市场的智库经济事务研究所说，从2021年到2025年，合法卖出的烟草少了52%，可是成年人里抽烟的，2021年是12.3%，2024年是10.5%，只少了一点。它认为，这个差距说明黑市很大，还在变大。这家智库拿过英美烟草公司的钱，也没有把捐款人全部公开，它说自己的研究是独立的。反吸烟组织ASH不同意，说卖得少，主要是抽烟的人少了，不是天天抽的人也多了。另一家智库Centre说，要看好几年里黑市到底卖了多少烟，才能说它是不是变大了。所以黑市长得有多快，现在还在争，不过两边说的都是禁令以前的事。",
+    "sources": [
+     "https://healthmedia.blog.gov.uk/2026/12/31/landmark-smoking-law-comes-into-effect-what-you-need-to-know/",
+     "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336",
+     "https://www.gov.uk/government/statistics/hmrc-tax-and-nics-receipts-for-the-uk/hmrc-tax-receipts-and-national-insurance-contributions-for-the-uk-new-annual-bulletin",
+     "https://centrethinktank.co.uk/2026/12/smoke-screen/",
+     "https://economicaffairs.co.uk/p/legal-tobacco-sales-halve-in-four",
+     "https://ash.org.uk/media-centre/news/blog/why-are-uk-tobacco-sales-falling",
+     "https://en.wikipedia.org/wiki/Institute_of_Economic_Affairs",
+     "https://www.asiantrader.biz/illegal-cigarettes-cost-government-ps3-9-billion-a-year-over-three-times-official-estimates"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2024-02",
+    "en": "New Zealand passed almost the same law in December 2022, with the same birth date, 1 January 2009. The sales ban was due to start on 1 January 2027, the very day the UK's did. But the government changed in late 2023. The new one needed money for tax cuts, and the old law was expected to cost about one billion New Zealand dollars in tax. It was repealed in February 2024.",
+    "zh": "2022年12月，新西兰通过了几乎一样的法律，出生日期也定在2009年1月1日。禁售原定2027年1月1日开始，跟英国是同一天。可是2023年底换了政府。新政府要减税，需要钱，而这部法律估计会让税收少大约10亿新西兰元。2024年2月，它就被废除了。",
+    "alike": {
+     "en": "Same idea, same birth date, and an opposition party that had promised something different.",
+     "zh": "做法一样，出生日期一样，也都有别的党不同意。"
+    },
+    "differs": {
+     "en": "New Zealand's ban never started, so nobody had got used to it. The UK's has started. New Zealand also planned to close most tobacco shops and take out nearly all the nicotine, which would have cost far more tax, far sooner. So a UK government would save much less by scrapping it.",
+     "zh": "新西兰的禁令一天都没实行过，大家还没习惯。英国的已经开始了。新西兰还打算关掉大部分卖烟的店，把烟里的尼古丁几乎全去掉，那样税收会少得又多又快。所以英国就算废除，也省不下多少钱，理由就没那么足。"
+    },
+    "sources": [
+     "https://www.health.govt.nz/system/files/2024-02/options_to_repeal_amendments_to_smokefree_env_.act_assoc_regs_black_box_pr.pdf",
+     "https://www.irishtimes.com/world/asia-pacific/2023/11/27/new-zealand-scraps-world-first-smoking-generation-ban-to-fund-tax-cuts/",
+     "https://www.indianweekender.co.nz/news/smokefree-generation-law-scrapped-by-coalition-govt"
+    ]
+   },
+   {
+    "when": "2010-10-13",
+    "en": "England banned smoking inside pubs and workplaces in July 2007. In the first months, 98% of the places inspected were following the rule. Support went from 72% just before it began to 80% by March 2010. Then the government changed. It said it wouldn't review the ban, and in October 2010 MPs voted 141 to 86 against even looking at a bill to let pubs out of it.",
+    "zh": "2007年7月，英格兰开始禁止在酒吧和上班的地方室内抽烟。头几个月去检查，98%的地方都照做了。实行前，支持的人有72%，到2010年3月涨到80%。后来换了政府，新政府说不会重新考虑。2010年10月，有议员想给酒吧开个口子，议会141票反对，86票赞成，连提出来都没通过。",
+    "alike": {
+     "en": "People also said it took away freedom and would hurt small businesses, and a new government came in about three years later.",
+     "zh": "当时也有人说，这是管得太宽，小店会受害，而且也是过了三年左右就换了政府。"
+    },
+    "differs": {
+     "en": "Everyone could feel that change straight away: the pub didn't smell of smoke any more. This time almost nobody will notice a difference in the first few years, so support may not grow as fast.",
+     "zh": "那一次，大家马上就能感觉到，酒吧里没有烟味了。这一次，头几年几乎没人会觉得有什么不同，支持的人可能不会涨得那么快。"
+    },
+    "sources": [
+     "https://ash.org.uk/resources/view/smokefree-legislation",
+     "https://www.theyworkforyou.com/debates/?id=2010-10-13b.332.0",
+     "https://en.wikipedia.org/wiki/Smoking_bans_in_the_United_Kingdom"
+    ]
+   },
+   {
+    "when": "2007-10",
+    "en": "England raised the age for buying cigarettes from 16 to 18. A study published in 2010 found smoking among 16 and 17-year-olds had dropped from about 24% to about 17%. A longer study in 2020 was more careful and said there was some evidence the law helped.",
+    "zh": "英格兰把买烟的年龄从16岁提高到18岁。2010年发表的一项研究说，16、17岁的人里，抽烟的从大约24%降到了大约17%。2020年有一项时间更长的研究，说得更谨慎，只说有一些证据表明这条规定起了作用。",
+    "alike": {
+     "en": "It's the same tool: the shop has to say no, and the young person isn't punished.",
+     "zh": "办法是一样的，都是让商店不卖，不去罚年轻人。"
+    },
+    "differs": {
+     "en": "Back then you only had to wait two years. Now the wait never ends, and these people will soon be full adults with jobs and votes. That makes it harder to defend, even if it works.",
+     "zh": "那时候多等两年就能买，现在等多久都不行。这些人很快就是上班、能投票的成年人了。就算有用，也更难跟他们讲通。"
+    },
+    "sources": [
+     "https://news.cancerresearchuk.org/2010/08/18/drop-in-teenage-smokers-after-selling-cigs-to-under-18s-was-made-illegal/",
+     "https://link.springer.com/article/10.1186/s12916-020-01541-w"
+    ]
+   },
+   {
+    "when": "2021-07",
+    "en": "Here's one that ended the other way. Bhutan banned tobacco sales for everyone in 2004. Smuggling across the open border with India never stopped. When Covid hit, smugglers were seen as a way for the virus to get in, and in July 2021 Bhutan made sales legal again.",
+    "zh": "也有结果相反的例子。不丹2004年起对所有人禁止卖烟，可是从印度边境走私进来的烟一直没断过。新冠疫情来了，大家担心走私的人把病毒带进来。2021年7月，不丹又让卖烟了。",
+    "alike": {
+     "en": "It shows that even an old ban can fall if the black market gets bad enough.",
+     "zh": "它说明，就算禁了很多年，黑市闹得太厉害，禁令也会保不住。"
+    },
+    "differs": {
+     "en": "Bhutan cut off every smoker at once. The UK still lets 4.9 million smokers buy legally, so there's no sudden crowd of addicted people with nowhere to go.",
+     "zh": "不丹是一下子让所有烟民都没地方买。英国现在的490万烟民还能照常买，不会突然有一大批有烟瘾的人去找黑市。"
+    },
+    "sources": [
+     "https://www.bbs.bt/152270/",
+     "https://www.bhutanwiki.org/articles/tobacco-control-act-of-bhutan"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "Under-18s already couldn't buy cigarettes, so this year the ban only changes things for people turning 18. Only about 7 in 100 people aged 18 to 24 smoke anyway. So at first, shops, tax and smoking figures will hardly move because of it.",
+    "zh": "18岁以下的人本来就不能买烟，所以今年真正受影响的，只有刚满18岁的人。再说，18到24岁的人里，一百个也就七个左右抽烟。所以刚开始，商店的生意、税收和抽烟的人数，都不会因为它有多大变化。",
+    "rests_on": [
+     "F1",
+     "F3"
+    ]
+   },
+   {
+    "en": "The 2007 age rise suggests this kind of rule can work on teenagers. But the big gains take ten years or more, while the odd part, two adults born a day apart with different rights, is there from day one. So opponents have an easy story to tell now, and supporters have to ask people to wait.",
+    "zh": "从2007年那次来看，这种规定对十几岁的人多半是有用的。可是大的好处要等十年以上，而奇怪的地方第一天就有：两个成年人只差一天出生，一个能买，一个不能买。所以反对的人现在就有话说，支持的人只能劝大家再等等。",
+    "rests_on": [
+     "P3",
+     "E2",
+     "F2",
+     "S1"
+    ]
+   },
+   {
+    "en": "That's why repeal is an election promise. New Zealand shows how fast it can happen: a new government came in, needed money, and dropped a law nobody had lived with yet. But the UK has already got past that weak spot, because its ban has begun.",
+    "zh": "所以才会有人拿废除它来竞选。新西兰的例子说明，这种事可以很快：新政府上台，正好缺钱，法律又还没实行，说废就废了。不过英国的禁令已经开始了，最容易被废除的那段时间已经过去了。",
+    "rests_on": [
+     "P1",
+     "E1",
+     "F1",
+     "S2"
+    ]
+   },
+   {
+    "en": "Once a smoking rule is running and life goes on, people get used to it, and politicians lose interest in fighting over it. That's what happened with pubs after 2007. This ban starts with more supporters than opponents, so every quiet year makes it harder to remove.",
+    "zh": "禁烟的规定一旦实行了，日子照常过，大家慢慢就习惯了，政治人物也懒得再为它吵。2007年以后的酒吧就是这样。这条禁令一开始，支持的人就比反对的多，所以每平平静静过一年，就更难废除一点。",
+    "rests_on": [
+     "P2",
+     "E3",
+     "S3"
+    ]
+   },
+   {
+    "en": "The black market could spoil that, as it did in Bhutan. But Bhutan cut off every smoker at once. In its first year, the UK ban only adds people who've just turned 18, and few of them smoke. The black market and the drop in tobacco tax were both there before it. So even if illegal sales grow or tax falls in 2027, it'll be hard to pin that on this ban.",
+    "zh": "黑市有可能把这件事搅黄，不丹就是这样。但是不丹一下子断了所有烟民的路，英国的禁令头一年只多管刚满18岁的人，这些人里抽烟的也不多。黑市早就有，烟草税也早就在变少。所以2027年就算黑市变大了，或者税收又少了，也很难算到这条禁令头上。",
+    "rests_on": [
+     "P4",
+     "E4",
+     "F3",
+     "S1"
+    ]
+   },
+   {
+    "en": "So the ban very likely makes it through 2027. The real test is the next election, due by August 2029, and it could come sooner. Burnham says not in 2027, but plenty of people doubt it. If he does go early, it'll most likely be because Labour looks like winning, and a Labour win would give the ban more years to settle in. The danger is an election the ban's opponents win. If shops are fed up by then and illegal sales are clearly growing, they'd have their reason to scrap it, and New Zealand shows it can take only a few months.",
+    "zh": "所以，2027年这一年，禁令很可能保得住。真正的考验是下一次大选，最晚2029年8月，也有可能提前。伯纳姆说2027年不选，可是不少人不太信。他要是真的提前选，多半是觉得工党能赢。工党赢了，禁令反而能多留几年，让大家慢慢习惯。危险的是反对禁令的人赢了。到那时候，如果商店怨气很大，黑市又明显变大，他们就有理由废除它。从新西兰来看，几个月就能办完。",
+    "rests_on": [
+     "S4",
+     "S5",
+     "F5",
+     "P1",
+     "E1"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "The strongest argument against us is that the black market will kill this law, not voters. The Adam Smith Institute says 31% of cigarettes are already illegal, not 12%. The IEA says legal sales have dropped by half in four years, far faster than smoking has, so the rest must be going underground. If they're right, a young person who wants to smoke can already find a cheap pack with no questions asked. Then the ban mostly hurts honest shops. And it'll get sillier each year, when a shop has to turn away a 27-year-old and serve a 28-year-old.",
+   "zh": "最有力的反对意见是：让这部法律失败的会是黑市，不是选民。亚当·斯密研究所说，现在31%的香烟就是非法的，不是12%。经济事务研究所说，四年里合法卖出的烟少了一半，抽烟的人却没少那么多，差的那些就是去了黑市。要是他们说得对，年轻人想抽烟，随便就能买到便宜的，也没人问年龄。那禁令害的主要是老实做生意的店。而且一年比一年别扭，以后店里会碰到27岁的不能卖、28岁的能卖。"
+  },
+  "answer": {
+   "en": "That's a serious point, and weak enforcement would make it stronger, because shops still don't need a licence to sell tobacco. The drop in legal sales is real, but ASH says it's mainly people smoking less, so it doesn't settle how big the black market is. And even if the higher figures are right, those illegal sales grew up before this ban, so they're a reason to fix prices and policing, not proof that the ban failed. And a black market doesn't repeal a law by itself. In Bhutan and New Zealand, politicians did that. So it still comes back to who wins the vote.",
+   "zh": "这话有道理。现在卖烟还不用领执照，要是执法跟不上，这个理由会更站得住。合法的烟卖得少了，这是真的，可是ASH说主要是大家抽得少了，所以光凭这一点，说不清黑市有多大。再说，就算他们的数字是对的，这些黑市烟也是禁令以前就有的。它说明烟价和执法要管，不能说明禁令失败了。而且，黑市自己废除不了法律，不丹和新西兰最后都是政治人物动的手。所以说到底，还是看谁赢得选举。"
+  },
+  "outlook": {
+   "en": "The ban will very likely still be there at the end of 2027, even if an election comes early, and the early numbers won't tell us if it works. The turning point to watch is the next election, whenever Burnham calls it: whether the Conservatives join Reform UK in promising to scrap the ban, and whether Labour is still ahead by then.",
+   "zh": "到2027年底，这条禁令很可能还在，就算提前大选也多半保得住。头一年的数字，也看不出它有没有用。最该看的转折点就是下一次大选，不管伯纳姆定在哪一天：保守党会不会也跟着改革党承诺废除它，工党到时候还能不能领先。"
+  },
+  "confidence": "medium"
+ }
+}

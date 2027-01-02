@@ -1,0 +1,966 @@
+[
+ {
+  "id": "e1",
+  "candidates": [
+   "c05",
+   "c29"
+  ],
+  "title": {
+   "en": "Trump: 'nothing imminent' on Iran; Tehran to host talks",
+   "zh": "特朗普称暂不打伊朗，五国将赴德黑兰会谈"
+  },
+  "summary": {
+   "en": "New since yesterday: President Trump says there is \"nothing imminent\" planned against Iran but that it is \"misbehaving\", while Iran says it will host talks with Egypt, Pakistan, Qatar, Saudi Arabia and Turkey. Iran's navy also says two oil tankers caught fire on Friday after hitting naval mines just east of the Strait of Hormuz.",
+   "zh": "和昨天相比，新进展有两个：特朗普说眼下没有马上要打伊朗的计划，但指责伊朗“不守规矩”；伊朗宣布将在德黑兰同埃及、巴基斯坦、卡塔尔、沙特和土耳其会谈。另外，伊朗海军说，周五有两艘油轮在霍尔木兹海峡以东触雷起火。"
+  },
+  "why": {
+   "en": "War or peace here decides how safely oil moves through Hormuz, and so what people pay for fuel in most countries.",
+   "zh": "打还是谈，关系到霍尔木兹海峡能不能安全运油，也关系到大多数国家的油价。"
+  },
+  "category": "security",
+  "impact": {
+   "scope": 5,
+   "duration": 4,
+   "irreversible": 4
+  },
+  "place": {
+   "en": "Tehran, Iran",
+   "zh": "伊朗德黑兰",
+   "lat": 35.689,
+   "lon": 51.389,
+   "countries": [
+    "IR",
+    "US",
+    "IL",
+    "SA",
+    "QA",
+    "TR",
+    "EG",
+    "PK"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Iran",
+    "zh": "伊朗",
+    "kind": "place",
+    "also": [
+     "Irán",
+     "Irã",
+     "Иран",
+     "إيران",
+     "Tehran",
+     "德黑兰"
+    ]
+   },
+   {
+    "en": "Donald Trump",
+    "zh": "特朗普",
+    "kind": "person",
+    "also": [
+     "Trump",
+     "川普",
+     "Трамп",
+     "ترامب"
+    ]
+   },
+   {
+    "en": "United States",
+    "zh": "美国",
+    "kind": "place",
+    "also": [
+     "US",
+     "U.S.",
+     "USA",
+     "EE.UU.",
+     "États-Unis",
+     "США"
+    ]
+   },
+   {
+    "en": "Abbas Araghchi",
+    "zh": "阿拉格齐",
+    "kind": "person",
+    "also": [
+     "Araghchi",
+     "Araqchi",
+     "Аракчи",
+     "عراقجي"
+    ]
+   },
+   {
+    "en": "Strait of Hormuz",
+    "zh": "霍尔木兹海峡",
+    "kind": "place",
+    "also": [
+     "Hormuz",
+     "Ormuz",
+     "霍尔木兹",
+     "Ормузский пролив",
+     "هرمز"
+    ]
+   }
+  ],
+  "footage": [
+   "Tehran skyline",
+   "Abbas Araghchi",
+   "Donald Trump",
+   "Strait of Hormuz",
+   "oil tanker",
+   "aircraft carrier"
+  ],
+  "search": {
+   "en": "Trump Iran nothing imminent",
+   "zh": "特朗普 伊朗 会谈"
+  }
+ },
+ {
+  "id": "e2",
+  "candidates": [
+   "c02",
+   "c03",
+   "c08"
+  ],
+  "title": {
+   "en": "US releases Cuba drone file; Trump revives 1954 law",
+   "zh": "美公布古巴无人机情报，并动用1954年反共法"
+  },
+  "summary": {
+   "en": "New since yesterday: a declassified US assessment says Cuba has been building up drones with foreign help, but stops short of calling it an immediate threat; Cuba admits the bombed site made drones and says they were only for defence. Trump has also told officials to use a 1954 anti-communist law against people and groups in the US involved with Cuba's government, which critics call unconstitutional.",
+   "zh": "和昨天相比，新进展有两个：美国公布解密情报，说古巴靠外国帮助发展无人机，但没有说构成眼前的威胁；古巴承认被炸的地方造无人机，说只用于防御。特朗普还下令动用1954年的反共法律，调查美国国内同古巴政府有牵连的人和组织，批评者说这违反宪法。"
+  },
+  "why": {
+   "en": "It tests the case for bombing a neighbour, and brings the conflict home to free speech and politics inside the US.",
+   "zh": "这关系到美国轰炸邻国的理由站不站得住，也把冲突带进了美国国内的言论和政治。"
+  },
+  "category": "politics",
+  "impact": {
+   "scope": 4,
+   "duration": 4,
+   "irreversible": 4
+  },
+  "place": {
+   "en": "Havana, Cuba",
+   "zh": "古巴哈瓦那",
+   "lat": 23.136,
+   "lon": -82.359,
+   "countries": [
+    "CU",
+    "US"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Cuba",
+    "zh": "古巴",
+    "kind": "place",
+    "also": [
+     "Kuba",
+     "Куба",
+     "كوبا",
+     "Havana",
+     "La Habana",
+     "哈瓦那"
+    ]
+   },
+   {
+    "en": "Donald Trump",
+    "zh": "特朗普",
+    "kind": "person",
+    "also": [
+     "Trump",
+     "川普",
+     "Трамп",
+     "ترامب"
+    ]
+   },
+   {
+    "en": "United States",
+    "zh": "美国",
+    "kind": "place",
+    "also": [
+     "US",
+     "U.S.",
+     "USA",
+     "EE.UU.",
+     "États-Unis",
+     "США"
+    ]
+   },
+   {
+    "en": "Raúl Castro",
+    "zh": "劳尔·卡斯特罗",
+    "kind": "person",
+    "also": [
+     "Raul Castro",
+     "Castro",
+     "卡斯特罗",
+     "Кастро"
+    ]
+   },
+   {
+    "en": "Miguel Díaz-Canel",
+    "zh": "迪亚斯-卡内尔",
+    "kind": "person",
+    "also": [
+     "Díaz-Canel",
+     "Diaz-Canel",
+     "Диас-Канель"
+    ]
+   }
+  ],
+  "footage": [
+   "Havana skyline",
+   "Havana harbor",
+   "Raúl Castro",
+   "Miguel Díaz-Canel",
+   "White House",
+   "military drone"
+  ],
+  "search": {
+   "en": "Cuba drones declassified",
+   "zh": "古巴 无人机 解密情报"
+  }
+ },
+ {
+  "id": "e3",
+  "candidates": [
+   "c14",
+   "c16",
+   "c32",
+   "c36"
+  ],
+  "title": {
+   "en": "Six killed in Ukraine as New Year truce frays",
+   "zh": "俄乌新年停火不稳，乌方称六名平民死亡"
+  },
+  "summary": {
+   "en": "New since yesterday: Ukraine says Russian attacks killed six people and wounded 15 after the US-brokered 48-hour truce began, and each side accuses the other of thousands of violations. No large air raids were reported, and the truce was due to run out later on January 1.",
+   "zh": "和昨天相比的新进展：乌克兰说，美国促成的48小时停火开始后，俄军袭击造成六人死亡、15人受伤，双方都指责对方违反停火几千次。目前没有大规模空袭的消息，停火原定1月1日晚些时候到期。"
+  },
+  "why": {
+   "en": "If even a two-day truce leaks, a lasting ceasefire in Europe's biggest war since 1945 looks harder to reach.",
+   "zh": "两天的停火都守不稳，要让二战后欧洲最大的这场战争长期停下来，就更难了。"
+  },
+  "category": "security",
+  "impact": {
+   "scope": 4,
+   "duration": 4,
+   "irreversible": 3
+  },
+  "place": {
+   "en": "Kharkiv, Ukraine",
+   "zh": "乌克兰哈尔科夫",
+   "lat": 49.993,
+   "lon": 36.231,
+   "countries": [
+    "UA",
+    "RU",
+    "US"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Ukraine",
+    "zh": "乌克兰",
+    "kind": "place",
+    "also": [
+     "Ucrania",
+     "Ucrânia",
+     "Украина",
+     "Україна",
+     "أوكرانيا",
+     "Kyiv",
+     "基辅"
+    ]
+   },
+   {
+    "en": "Russia",
+    "zh": "俄罗斯",
+    "kind": "place",
+    "also": [
+     "Rusia",
+     "Rússia",
+     "Russie",
+     "Россия",
+     "روسيا",
+     "Moscow",
+     "莫斯科"
+    ]
+   },
+   {
+    "en": "Volodymyr Zelensky",
+    "zh": "泽连斯基",
+    "kind": "person",
+    "also": [
+     "Zelensky",
+     "Zelenskyy",
+     "Zelenski",
+     "Зеленский"
+    ]
+   },
+   {
+    "en": "Vladimir Putin",
+    "zh": "普京",
+    "kind": "person",
+    "also": [
+     "Putin",
+     "Poutine",
+     "Путин",
+     "بوتين"
+    ]
+   }
+  ],
+  "footage": [
+   "Kharkiv",
+   "Kyiv",
+   "Volodymyr Zelensky",
+   "Vladimir Putin",
+   "Ukrainian soldiers",
+   "Shahed drone"
+  ],
+  "search": {
+   "en": "Ukraine New Year truce violations",
+   "zh": "俄乌 新年停火 违反"
+  }
+ },
+ {
+  "id": "e4",
+  "candidates": [
+   "c46"
+  ],
+  "title": {
+   "en": "Saudi-led coalition says Houthis mined the southern Red Sea",
+   "zh": "沙特联军称胡塞在红海南部布水雷"
+  },
+  "summary": {
+   "en": "The Saudi-led coalition says it has removed 26 naval mines that it accuses Yemen's Houthis of laying in the southern Red Sea; this is one side's account. Fighting is also heavy on land: Houthi-run television says a Saudi air strike north of Sanaa killed 11 people on Friday, while Yemen's government accuses the Houthis of shelling a mosque in Taiz.",
+   "zh": "沙特领导的联军说，在红海南部清除了26枚水雷，指责是也门胡塞武装布下的，这是联军一方的说法。陆上也打得很凶：胡塞的电视台说，沙特周五空袭萨那以北，炸死11人；也门政府则指责胡塞炮击塔伊兹一座清真寺。"
+  },
+  "why": {
+   "en": "With Hormuz already dangerous, the Red Sea is Saudi Arabia's other way out for oil and a main route between Asia and Europe.",
+   "zh": "霍尔木兹海峡已经很危险，红海是沙特运油的另一条出路，也是亚洲到欧洲的主要航道。"
+  },
+  "category": "security",
+  "impact": {
+   "scope": 4,
+   "duration": 4,
+   "irreversible": 3
+  },
+  "place": {
+   "en": "Southern Red Sea, off Yemen",
+   "zh": "也门附近的红海南部",
+   "lat": 14.0,
+   "lon": 42.6,
+   "countries": [
+    "YE",
+    "SA"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Houthis",
+    "zh": "胡塞武装",
+    "kind": "organization",
+    "also": [
+     "Houthi",
+     "Ansarallah",
+     "Hutíes",
+     "Huthi",
+     "胡塞",
+     "Хуситы",
+     "الحوثيين",
+     "الحوثي"
+    ]
+   },
+   {
+    "en": "Saudi Arabia",
+    "zh": "沙特",
+    "kind": "place",
+    "also": [
+     "Saudi",
+     "Arabia Saudita",
+     "Arabie saoudite",
+     "沙特阿拉伯",
+     "Саудовская Аравия",
+     "السعودية"
+    ]
+   },
+   {
+    "en": "Yemen",
+    "zh": "也门",
+    "kind": "place",
+    "also": [
+     "Yémen",
+     "Jemen",
+     "Йемен",
+     "اليمن"
+    ]
+   },
+   {
+    "en": "Red Sea",
+    "zh": "红海",
+    "kind": "place",
+    "also": [
+     "Mar Rojo",
+     "Mer Rouge",
+     "Mar Vermelho",
+     "Красное море",
+     "البحر الأحمر"
+    ]
+   }
+  ],
+  "footage": [
+   "Red Sea",
+   "Bab-el-Mandeb",
+   "naval mine",
+   "minesweeper",
+   "container ship",
+   "Sanaa"
+  ],
+  "search": {
+   "en": "Houthi mines Red Sea",
+   "zh": "胡塞 红海 水雷"
+  }
+ },
+ {
+  "id": "e5",
+  "candidates": [
+   "c04"
+  ],
+  "title": {
+   "en": "Israeli strikes in Gaza kill 20, worst day under Eisenkot",
+   "zh": "以军空袭加沙，20人死亡"
+  },
+  "summary": {
+   "en": "New since yesterday: Gaza health officials say Israeli strikes killed at least 20 people on Friday, including seven members of one family, the highest daily toll since Gadi Eisenkot became Israel's prime minister three weeks ago. Israel's military says it killed more than five Hamas and Islamic Jihad members.",
+   "zh": "和昨天相比的新进展：加沙卫生部门说，以军周五的空袭造成至少20人死亡，其中七人是一家人，这是艾森科特三周前出任以色列总理以来死亡最多的一天。以军说，打死了五名以上哈马斯和杰哈德的成员。"
+  },
+  "why": {
+   "en": "It strains the truce in place since October 2025, just after Israel gave an April deadline to disarm Hamas.",
+   "zh": "以色列刚给解除哈马斯武装定下4月的期限，2025年10月开始的停火又受到新的冲击。"
+  },
+  "category": "security",
+  "impact": {
+   "scope": 3,
+   "duration": 4,
+   "irreversible": 4
+  },
+  "place": {
+   "en": "Gaza City, Gaza Strip",
+   "zh": "加沙地带加沙城",
+   "lat": 31.5,
+   "lon": 34.466,
+   "countries": [
+    "PS",
+    "IL"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Israel",
+    "zh": "以色列",
+    "kind": "place",
+    "also": [
+     "Israël",
+     "Израиль",
+     "إسرائيل",
+     "以军"
+    ]
+   },
+   {
+    "en": "Gaza",
+    "zh": "加沙",
+    "kind": "place",
+    "also": [
+     "Gaza Strip",
+     "Franja de Gaza",
+     "Газа",
+     "غزة"
+    ]
+   },
+   {
+    "en": "Gadi Eisenkot",
+    "zh": "艾森科特",
+    "kind": "person",
+    "also": [
+     "Eisenkot",
+     "Eizenkot",
+     "Айзенкот",
+     "آيزنكوت"
+    ]
+   },
+   {
+    "en": "Hamas",
+    "zh": "哈马斯",
+    "kind": "organization",
+    "also": [
+     "Hamás",
+     "ХАМАС",
+     "حماس"
+    ]
+   }
+  ],
+  "footage": [
+   "Gaza City",
+   "Gaza destruction",
+   "Gadi Eisenkot",
+   "Gaza tents",
+   "Gaza hospital",
+   "Israeli jet"
+  ],
+  "search": {
+   "en": "Gaza strikes New Year's Day",
+   "zh": "加沙 空袭 元旦"
+  }
+ },
+ {
+  "id": "e6",
+  "candidates": [
+   "c28",
+   "c34"
+  ],
+  "title": {
+   "en": "Taiwan's Lai answers Trump and Xi in New Year speech",
+   "zh": "赖清德元旦讲话，回应特朗普和习近平"
+  },
+  "summary": {
+   "en": "Days after Donald Trump spoke of Taiwan as China, Taiwan's leader Lai Ching-te said \"Taiwan is Taiwan and China is China\", and called for peace, the status quo and stronger defences. A day earlier Chinese President Xi Jinping again called for peaceful reunification, in a tone some media describe as softer than last year's.",
+   "zh": "特朗普前几天把台湾说成中国，台湾领导人赖清德元旦回应说，台湾是台湾，中国是中国，并呼吁维持和平与现状、加强防务。前一天，中国国家主席习近平在新年贺词里再次呼吁推进和平统一，有媒体说语气比去年缓和。"
+  },
+  "why": {
+   "en": "Any change in the US line on Taiwan affects peace in the strait and the supply of most of the world's advanced chips.",
+   "zh": "美国对台湾的说法要是变了，会影响台海和平，也会影响全世界先进芯片的供应。"
+  },
+  "category": "politics",
+  "impact": {
+   "scope": 4,
+   "duration": 4,
+   "irreversible": 3
+  },
+  "place": {
+   "en": "Taipei, Taiwan",
+   "zh": "台湾台北",
+   "lat": 25.04,
+   "lon": 121.512,
+   "countries": [
+    "TW",
+    "CN",
+    "US"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Lai Ching-te",
+    "zh": "赖清德",
+    "kind": "person",
+    "also": [
+     "Lai",
+     "William Lai",
+     "賴清德",
+     "頼清徳",
+     "Лай Циндэ"
+    ]
+   },
+   {
+    "en": "Xi Jinping",
+    "zh": "习近平",
+    "kind": "person",
+    "also": [
+     "Xi",
+     "習近平",
+     "Си Цзиньпин"
+    ]
+   },
+   {
+    "en": "Donald Trump",
+    "zh": "特朗普",
+    "kind": "person",
+    "also": [
+     "Trump",
+     "川普",
+     "Трамп",
+     "ترامب"
+    ]
+   },
+   {
+    "en": "Taiwan",
+    "zh": "台湾",
+    "kind": "place",
+    "also": [
+     "Taiwán",
+     "Taïwan",
+     "臺灣",
+     "台灣",
+     "台湾",
+     "Тайвань"
+    ]
+   },
+   {
+    "en": "China",
+    "zh": "中国",
+    "kind": "place",
+    "also": [
+     "Chine",
+     "中國",
+     "Китай",
+     "الصين",
+     "Beijing",
+     "北京"
+    ]
+   }
+  ],
+  "footage": [
+   "Lai Ching-te",
+   "Taipei skyline",
+   "Presidential Office Taipei",
+   "Xi Jinping",
+   "Taiwan Strait",
+   "semiconductor factory"
+  ],
+  "search": {
+   "en": "Lai Ching-te New Year address",
+   "zh": "赖清德 元旦讲话"
+  }
+ },
+ {
+  "id": "e7",
+  "candidates": [
+   "c11"
+  ],
+  "title": {
+   "en": "US 10-year yield ends 2026 near 5.2% as inflation fears grow",
+   "zh": "美债收益率冲到近5.2%，美元全年大涨"
+  },
+  "summary": {
+   "en": "The US 10-year Treasury yield jumped to about 5.2% on the last trading day of 2026, the first year-end above 5% since 2001, according to CNBC. Investors sold bonds as the Iran reports pushed up oil and new tariffs pushed up copper, and the US dollar index finished the year up about 9%, its best since 2015.",
+   "zh": "2026年最后一个交易日，美国10年期国债收益率跳升到5.2%左右，据美国消费者新闻与商业频道报道，这是2001年以来第一次在年底高于5%。伊朗的消息推高油价，新关税推高铜价，投资者纷纷卖出债券；美元指数全年涨了约9%，是2015年以来最好的一年。"
+  },
+  "why": {
+   "en": "This rate guides home loans and government borrowing worldwide, and a strong dollar makes debt harder to pay in poorer countries.",
+   "zh": "这个利率牵动各国的房贷和政府借钱的成本，美元走强也让欠美元债的穷国更难还钱。"
+  },
+  "category": "economy",
+  "impact": {
+   "scope": 5,
+   "duration": 3,
+   "irreversible": 2
+  },
+  "place": {
+   "en": "Wall Street, New York, United States",
+   "zh": "美国纽约华尔街",
+   "lat": 40.7069,
+   "lon": -74.0089,
+   "countries": [
+    "US"
+   ]
+  },
+  "actors": [
+   {
+    "en": "US Treasury bonds",
+    "zh": "美国国债",
+    "kind": "organization",
+    "also": [
+     "Treasury",
+     "Treasuries",
+     "Treasury yield",
+     "美债",
+     "10年期"
+    ]
+   },
+   {
+    "en": "Federal Reserve",
+    "zh": "美联储",
+    "kind": "organization",
+    "also": [
+     "Fed",
+     "Reserva Federal",
+     "Réserve fédérale",
+     "ФРС",
+     "聯準會"
+    ]
+   },
+   {
+    "en": "United States",
+    "zh": "美国",
+    "kind": "place",
+    "also": [
+     "US",
+     "U.S.",
+     "USA",
+     "EE.UU.",
+     "États-Unis",
+     "США"
+    ]
+   }
+  ],
+  "footage": [
+   "Wall Street",
+   "New York Stock Exchange",
+   "Federal Reserve building",
+   "US Treasury building",
+   "dollar bills",
+   "trading floor"
+  ],
+  "search": {
+   "en": "10-year Treasury yield 5.2%",
+   "zh": "美债收益率 5.2%"
+  }
+ },
+ {
+  "id": "e8",
+  "candidates": [
+   "c31",
+   "c45"
+  ],
+  "title": {
+   "en": "Trump lifts tariff on Canadian cars and parts to 35%",
+   "zh": "美国对加拿大汽车关税提高到35%"
+  },
+  "summary": {
+   "en": "President Trump has ordered tariffs on cars and core auto parts from Canada to go up from 25% to 35%, below the 50% he first threatened; the White House says they start within a week of a formal notice. Canadian Prime Minister Mark Carney calls the move unjustified and says Canada will act to protect its workers if it goes ahead.",
+   "zh": "特朗普下令，把从加拿大进口的汽车和主要零部件的关税从25%提高到35%，低于他起初威胁的50%；白宫说，正式公告发布后一周内生效。加拿大总理卡尼说这毫无道理，要是真的实施，加拿大会采取行动保护本国工人。"
+  },
+  "why": {
+   "en": "Cars are built back and forth across this border, so higher tariffs can raise prices and cost jobs in both countries.",
+   "zh": "两国的汽车厂早就连成一体，关税一涨，两边的车价和工作都可能受影响。"
+  },
+  "category": "economy",
+  "impact": {
+   "scope": 3,
+   "duration": 4,
+   "irreversible": 2
+  },
+  "place": {
+   "en": "Windsor, Ontario, Canada",
+   "zh": "加拿大安大略省温莎",
+   "lat": 42.314,
+   "lon": -83.037,
+   "countries": [
+    "CA",
+    "US"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Canada",
+    "zh": "加拿大",
+    "kind": "place",
+    "also": [
+     "Canadá",
+     "Kanada",
+     "Канада",
+     "كندا",
+     "Canadian"
+    ]
+   },
+   {
+    "en": "Donald Trump",
+    "zh": "特朗普",
+    "kind": "person",
+    "also": [
+     "Trump",
+     "川普",
+     "Трамп",
+     "ترامب"
+    ]
+   },
+   {
+    "en": "Mark Carney",
+    "zh": "卡尼",
+    "kind": "person",
+    "also": [
+     "Carney",
+     "Карни",
+     "كارني"
+    ]
+   },
+   {
+    "en": "White House",
+    "zh": "白宫",
+    "kind": "organization",
+    "also": [
+     "Casa Blanca",
+     "Casa Branca",
+     "Maison Blanche",
+     "白宮",
+     "Белый дом"
+    ]
+   }
+  ],
+  "footage": [
+   "Mark Carney",
+   "Ambassador Bridge",
+   "car factory",
+   "Windsor Ontario",
+   "Donald Trump",
+   "car carrier"
+  ],
+  "search": {
+   "en": "Canada auto tariff 35%",
+   "zh": "加拿大 汽车关税 35%"
+  }
+ },
+ {
+  "id": "e9",
+  "candidates": [
+   "c25",
+   "c44"
+  ],
+  "title": {
+   "en": "EU ban on Russian liquefied gas takes effect",
+   "zh": "欧盟开始禁止进口俄罗斯液化天然气"
+  },
+  "summary": {
+   "en": "The European Union stopped imports of Russian liquefied natural gas on January 1, now including long-term contracts. Pipeline gas can still come in for some months: Russia's TASS says that ban starts on September 30, while The Straits Times says flows can continue until the end of 2027.",
+   "zh": "从1月1日起，欧盟不再进口俄罗斯的液化天然气，长期合同也包括在内。管道天然气还能再进一段时间：塔斯社说9月30日起禁止，《海峡时报》说可以进到2027年底。"
+  },
+  "why": {
+   "en": "It cuts a source of money for Moscow and pushes Europe to compete harder for gas while the Gulf is unsafe.",
+   "zh": "俄罗斯少了一笔收入，欧洲也得在海湾局势紧张的时候，去别处抢购天然气。"
+  },
+  "category": "economy",
+  "impact": {
+   "scope": 4,
+   "duration": 5,
+   "irreversible": 3
+  },
+  "place": {
+   "en": "Brussels, Belgium",
+   "zh": "比利时布鲁塞尔",
+   "lat": 50.843,
+   "lon": 4.383,
+   "countries": [
+    "BE",
+    "RU",
+    "FR"
+   ]
+  },
+  "actors": [
+   {
+    "en": "European Union",
+    "zh": "欧盟",
+    "kind": "organization",
+    "also": [
+     "EU",
+     "UE",
+     "Union européenne",
+     "Unión Europea",
+     "歐盟",
+     "ЕС",
+     "Ε.Ε."
+    ]
+   },
+   {
+    "en": "Russia",
+    "zh": "俄罗斯",
+    "kind": "place",
+    "also": [
+     "Rusia",
+     "Rússia",
+     "Russie",
+     "Россия",
+     "روسيا",
+     "Moscow",
+     "莫斯科"
+    ]
+   },
+   {
+    "en": "Liquefied natural gas",
+    "zh": "液化天然气",
+    "kind": "organization",
+    "also": [
+     "LNG",
+     "GNL",
+     "СПГ",
+     "天然气"
+    ]
+   }
+  ],
+  "footage": [
+   "LNG tanker",
+   "LNG terminal",
+   "Zeebrugge port",
+   "European Commission",
+   "Yamal LNG",
+   "gas pipeline"
+  ],
+  "search": {
+   "en": "EU ban Russian LNG",
+   "zh": "欧盟 俄罗斯 液化天然气 禁令"
+  }
+ },
+ {
+  "id": "e10",
+  "candidates": [
+   "c09",
+   "c10"
+  ],
+  "title": {
+   "en": "UK bans tobacco sales for life to those born from 2009",
+   "zh": "英国新法：2009年后出生者终身禁购烟"
+  },
+  "summary": {
+   "en": "From January 1, shops across the UK can never legally sell cigarettes or other tobacco to anyone born on or after January 1, 2009. It is the first ban of its kind in Europe, after the Maldives brought one in earlier.",
+   "zh": "从1月1日起，英国商店不能把香烟和其他烟草卖给2009年1月1日及以后出生的人，而且一辈子都不行。这样的禁令在欧洲是第一个，在它之前，马尔代夫已经实行。"
+  },
+  "why": {
+   "en": "It is a large real-life test of ending smoking by generation, and other governments are likely to watch the results.",
+   "zh": "这是一次让一代人不再吸烟的大规模尝试，别的国家很可能会看它的效果再作决定。"
+  },
+  "category": "health",
+  "impact": {
+   "scope": 3,
+   "duration": 5,
+   "irreversible": 2
+  },
+  "place": {
+   "en": "London, United Kingdom",
+   "zh": "英国伦敦",
+   "lat": 51.5,
+   "lon": -0.125,
+   "countries": [
+    "GB"
+   ]
+  },
+  "actors": [
+   {
+    "en": "United Kingdom",
+    "zh": "英国",
+    "kind": "place",
+    "also": [
+     "UK",
+     "Britain",
+     "Reino Unido",
+     "Royaume-Uni",
+     "Großbritannien",
+     "英國",
+     "Великобритания",
+     "بريطانيا"
+    ]
+   },
+   {
+    "en": "UK government",
+    "zh": "英国政府",
+    "kind": "organization",
+    "also": [
+     "British government",
+     "Downing Street",
+     "NHS"
+    ]
+   }
+  ],
+  "footage": [
+   "London street",
+   "Houses of Parliament",
+   "cigarette packs",
+   "corner shop",
+   "person smoking",
+   "British teenagers"
+  ],
+  "search": {
+   "en": "UK smoking ban born 2009",
+   "zh": "英国 世代禁烟"
+  }
+ }
+]

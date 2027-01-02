@@ -1,0 +1,250 @@
+{
+ "id": "e3",
+ "events": [
+  {
+   "id": "n1",
+   "when": "2026-05-11",
+   "title": {
+    "en": "May truce runs out",
+    "zh": "五月停火到期"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "id": "n2",
+   "when": "2026-05-12",
+   "title": {
+    "en": "Kyiv reports 200+ Russian drones",
+    "zh": "乌称200多架无人机来袭"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "id": "n3",
+   "when": "2026-12",
+   "title": {
+    "en": "Kyiv reports 76 Russian missiles",
+    "zh": "乌称76枚导弹来袭"
+   },
+   "rests_on": [
+    "E2"
+   ]
+  },
+  {
+   "id": "n4",
+   "when": "2026-12-25",
+   "title": {
+    "en": "Christmas truce runs out",
+    "zh": "圣诞停火到期"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n5",
+   "when": "2026-12-26",
+   "title": {
+    "en": "Kyiv reports 73 Russian drones",
+    "zh": "乌称73架无人机来袭"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n6",
+   "when": "2026-12-28",
+   "title": {
+    "en": "Moscow rejects permanent truce",
+    "zh": "俄方不接受永久停火"
+   },
+   "rests_on": [
+    "F8",
+    "E3"
+   ]
+  },
+  {
+   "id": "n7",
+   "when": "2026-12-30",
+   "title": {
+    "en": "Kyiv reports 55 Russian missiles",
+    "zh": "乌称55枚导弹来袭"
+   },
+   "rests_on": [
+    "F5",
+    "E2"
+   ]
+  },
+  {
+   "id": "n8",
+   "when": "2026-12-31",
+   "title": {
+    "en": "48-hour New Year truce starts",
+    "zh": "48小时新年停火开始"
+   },
+   "rests_on": [
+    "F4"
+   ]
+  }
+ ],
+ "things": [
+  {
+   "id": "t1",
+   "kind": "topic",
+   "name": {
+    "en": "A fixed end date",
+    "zh": "写好的结束时间"
+   }
+  },
+  {
+   "id": "t2",
+   "kind": "organization",
+   "name": {
+    "en": "Moscow",
+    "zh": "莫斯科"
+   }
+  }
+ ],
+ "links": [
+  {
+   "from": "t1",
+   "to": "n1",
+   "label": {
+    "en": "time's up",
+    "zh": "时间到"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "n1",
+   "to": "n2",
+   "label": {
+    "en": "that night",
+    "zh": "当天夜里"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "n3",
+   "to": "n4",
+   "label": {
+    "en": "2-day truce",
+    "zh": "停了两天"
+   },
+   "rests_on": [
+    "E2",
+    "P1"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n4",
+   "label": {
+    "en": "up once more",
+    "zh": "时间又到"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n4",
+   "to": "n5",
+   "label": {
+    "en": "by morning",
+    "zh": "第二天早上"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n6",
+   "label": {
+    "en": "no to long",
+    "zh": "长的不要"
+   },
+   "rests_on": [
+    "F8",
+    "E3"
+   ]
+  },
+  {
+   "from": "n6",
+   "to": "n7",
+   "label": {
+    "en": "2 days later",
+    "zh": "两天后"
+   },
+   "rests_on": [
+    "F8",
+    "F5"
+   ]
+  },
+  {
+   "from": "n7",
+   "to": "n8",
+   "label": {
+    "en": "hours later",
+    "zh": "几小时后"
+   },
+   "rests_on": [
+    "F5",
+    "F4"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n8",
+   "label": {
+    "en": "set once more",
+    "zh": "又写好了"
+   },
+   "rests_on": [
+    "F4"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n8",
+   "label": {
+    "en": "yes to short",
+    "zh": "短的答应"
+   },
+   "rests_on": [
+    "F4",
+    "P3"
+   ]
+  }
+ ],
+ "next": {
+  "title": {
+   "en": "More short truces, big raids in between",
+   "zh": "还是短停火，中间夹着大空袭"
+  },
+  "from": [
+   "n5",
+   "n6",
+   "n7"
+  ],
+  "rests_on": [
+   "S2",
+   "S3",
+   "S6"
+  ]
+ },
+ "reading": {
+  "en": "Start from the left: the May truce runs out, and Kyiv counts more than 200 drones that night. The Christmas truce runs out, and it's 73 by morning. There was a big raid just before each of the last two truces as well, and Moscow's already said no to a permanent one.",
+  "zh": "你从左往右看：五月停火一到期，乌方说当天夜里就来了200多架无人机；圣诞停火一到期，到第二天早上又是73架。最近这两次停火，开始之前也都先来了一轮大空袭，而永久停火，莫斯科已经说了不接受。"
+ }
+}

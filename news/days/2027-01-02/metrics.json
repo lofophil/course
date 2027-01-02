@@ -1,0 +1,5689 @@
+{
+ "end": "2027-01-01T19:00:02.583521+00:00",
+ "network": {
+  "nodes": [
+   {
+    "id": "e2",
+    "kind": "event",
+    "name": {
+     "en": "US releases Cuba drone file; Trump revives 1954 law",
+     "zh": "美公布古巴无人机情报，并动用1954年反共法"
+    },
+    "what": null,
+    "influence": 792,
+    "weight": 1.0,
+    "group": 0
+   },
+   {
+    "id": "e5",
+    "kind": "event",
+    "name": {
+     "en": "Israeli strikes in Gaza kill 20, worst day under Eisenkot",
+     "zh": "以军空袭加沙，20人死亡"
+    },
+    "what": null,
+    "influence": 259,
+    "weight": 0.325,
+    "group": 1
+   },
+   {
+    "id": "a:cuba",
+    "kind": "actor",
+    "name": {
+     "en": "Cuba",
+     "zh": "古巴"
+    },
+    "what": "place",
+    "influence": 257,
+    "weight": 0.323,
+    "group": 0
+   },
+   {
+    "id": "e1",
+    "kind": "event",
+    "name": {
+     "en": "Trump: 'nothing imminent' on Iran; Tehran to host talks",
+     "zh": "特朗普称暂不打伊朗，五国将赴德黑兰会谈"
+    },
+    "what": null,
+    "influence": 253,
+    "weight": 0.318,
+    "group": 2
+   },
+   {
+    "id": "a:donald trump",
+    "kind": "actor",
+    "name": {
+     "en": "Donald Trump",
+     "zh": "特朗普"
+    },
+    "what": "person",
+    "influence": 237,
+    "weight": 0.297,
+    "group": 0
+   },
+   {
+    "id": "a:united states",
+    "kind": "actor",
+    "name": {
+     "en": "United States",
+     "zh": "美国"
+    },
+    "what": "place",
+    "influence": 237,
+    "weight": 0.297,
+    "group": 0
+   },
+   {
+    "id": "e3",
+    "kind": "event",
+    "name": {
+     "en": "Six killed in Ukraine as New Year truce frays",
+     "zh": "俄乌新年停火不稳，乌方称六名平民死亡"
+    },
+    "what": null,
+    "influence": 111,
+    "weight": 0.138,
+    "group": 3
+   },
+   {
+    "id": "e10",
+    "kind": "event",
+    "name": {
+     "en": "UK bans tobacco sales for life to those born from 2009",
+     "zh": "英国新法：2009年后出生者终身禁购烟"
+    },
+    "what": null,
+    "influence": 95,
+    "weight": 0.118,
+    "group": 5
+   },
+   {
+    "id": "e9",
+    "kind": "event",
+    "name": {
+     "en": "EU ban on Russian liquefied gas takes effect",
+     "zh": "欧盟开始禁止进口俄罗斯液化天然气"
+    },
+    "what": null,
+    "influence": 88,
+    "weight": 0.109,
+    "group": 3
+   },
+   {
+    "id": "a:iran",
+    "kind": "actor",
+    "name": {
+     "en": "Iran",
+     "zh": "伊朗"
+    },
+    "what": "place",
+    "influence": 83,
+    "weight": 0.103,
+    "group": 2
+   },
+   {
+    "id": "e6",
+    "kind": "event",
+    "name": {
+     "en": "Taiwan's Lai answers Trump and Xi in New Year speech",
+     "zh": "赖清德元旦讲话，回应特朗普和习近平"
+    },
+    "what": null,
+    "influence": 83,
+    "weight": 0.103,
+    "group": 4
+   },
+   {
+    "id": "e8",
+    "kind": "event",
+    "name": {
+     "en": "Trump lifts tariff on Canadian cars and parts to 35%",
+     "zh": "美国对加拿大汽车关税提高到35%"
+    },
+    "what": null,
+    "influence": 82,
+    "weight": 0.101,
+    "group": 6
+   },
+   {
+    "id": "a:gaza",
+    "kind": "actor",
+    "name": {
+     "en": "Gaza",
+     "zh": "加沙"
+    },
+    "what": "place",
+    "influence": 80,
+    "weight": 0.099,
+    "group": 1
+   },
+   {
+    "id": "a:israel",
+    "kind": "actor",
+    "name": {
+     "en": "Israel",
+     "zh": "以色列"
+    },
+    "what": "place",
+    "influence": 69,
+    "weight": 0.085,
+    "group": 1
+   },
+   {
+    "id": "a:raúl castro",
+    "kind": "actor",
+    "name": {
+     "en": "Raúl Castro",
+     "zh": "劳尔·卡斯特罗"
+    },
+    "what": "person",
+    "influence": 59,
+    "weight": 0.072,
+    "group": 0
+   },
+   {
+    "id": "a:russia",
+    "kind": "actor",
+    "name": {
+     "en": "Russia",
+     "zh": "俄罗斯"
+    },
+    "what": "place",
+    "influence": 52,
+    "weight": 0.063,
+    "group": 3
+   },
+   {
+    "id": "a:united kingdom",
+    "kind": "actor",
+    "name": {
+     "en": "United Kingdom",
+     "zh": "英国"
+    },
+    "what": "place",
+    "influence": 42,
+    "weight": 0.051,
+    "group": 5
+   },
+   {
+    "id": "a:ukraine",
+    "kind": "actor",
+    "name": {
+     "en": "Ukraine",
+     "zh": "乌克兰"
+    },
+    "what": "place",
+    "influence": 36,
+    "weight": 0.043,
+    "group": 3
+   },
+   {
+    "id": "e7",
+    "kind": "event",
+    "name": {
+     "en": "US 10-year yield ends 2026 near 5.2% as inflation fears grow",
+     "zh": "美债收益率冲到近5.2%，美元全年大涨"
+    },
+    "what": null,
+    "influence": 33,
+    "weight": 0.039,
+    "group": 7
+   },
+   {
+    "id": "a:gadi eisenkot",
+    "kind": "actor",
+    "name": {
+     "en": "Gadi Eisenkot",
+     "zh": "艾森科特"
+    },
+    "what": "person",
+    "influence": 29,
+    "weight": 0.034,
+    "group": 1
+   },
+   {
+    "id": "a:canada",
+    "kind": "actor",
+    "name": {
+     "en": "Canada",
+     "zh": "加拿大"
+    },
+    "what": "place",
+    "influence": 26,
+    "weight": 0.03,
+    "group": 6
+   },
+   {
+    "id": "a:european union",
+    "kind": "actor",
+    "name": {
+     "en": "European Union",
+     "zh": "欧盟"
+    },
+    "what": "organization",
+    "influence": 25,
+    "weight": 0.029,
+    "group": 3
+   },
+   {
+    "id": "a:liquefied natural gas",
+    "kind": "actor",
+    "name": {
+     "en": "Liquefied natural gas",
+     "zh": "液化天然气"
+    },
+    "what": "organization",
+    "influence": 21,
+    "weight": 0.024,
+    "group": 3
+   },
+   {
+    "id": "a:miguel díaz-canel",
+    "kind": "actor",
+    "name": {
+     "en": "Miguel Díaz-Canel",
+     "zh": "迪亚斯-卡内尔"
+    },
+    "what": "person",
+    "influence": 19,
+    "weight": 0.022,
+    "group": 0
+   },
+   {
+    "id": "a:taiwan",
+    "kind": "actor",
+    "name": {
+     "en": "Taiwan",
+     "zh": "台湾"
+    },
+    "what": "place",
+    "influence": 19,
+    "weight": 0.022,
+    "group": 4
+   },
+   {
+    "id": "a:china",
+    "kind": "actor",
+    "name": {
+     "en": "China",
+     "zh": "中国"
+    },
+    "what": "place",
+    "influence": 18,
+    "weight": 0.02,
+    "group": 4
+   },
+   {
+    "id": "a:lai ching-te",
+    "kind": "actor",
+    "name": {
+     "en": "Lai Ching-te",
+     "zh": "赖清德"
+    },
+    "what": "person",
+    "influence": 13,
+    "weight": 0.014,
+    "group": 4
+   },
+   {
+    "id": "a:hamas",
+    "kind": "actor",
+    "name": {
+     "en": "Hamas",
+     "zh": "哈马斯"
+    },
+    "what": "organization",
+    "influence": 12,
+    "weight": 0.013,
+    "group": 1
+   },
+   {
+    "id": "e4",
+    "kind": "event",
+    "name": {
+     "en": "Saudi-led coalition says Houthis mined the southern Red Sea",
+     "zh": "沙特联军称胡塞在红海南部布水雷"
+    },
+    "what": null,
+    "influence": 11,
+    "weight": 0.011,
+    "group": 8
+   },
+   {
+    "id": "a:xi jinping",
+    "kind": "actor",
+    "name": {
+     "en": "Xi Jinping",
+     "zh": "习近平"
+    },
+    "what": "person",
+    "influence": 10,
+    "weight": 0.01,
+    "group": 4
+   },
+   {
+    "id": "a:abbas araghchi",
+    "kind": "actor",
+    "name": {
+     "en": "Abbas Araghchi",
+     "zh": "阿拉格齐"
+    },
+    "what": "person",
+    "influence": 7,
+    "weight": 0.006,
+    "group": 2
+   },
+   {
+    "id": "a:white house",
+    "kind": "actor",
+    "name": {
+     "en": "White House",
+     "zh": "白宫"
+    },
+    "what": "organization",
+    "influence": 7,
+    "weight": 0.006,
+    "group": 6
+   },
+   {
+    "id": "a:us treasury bonds",
+    "kind": "actor",
+    "name": {
+     "en": "US Treasury bonds",
+     "zh": "美国国债"
+    },
+    "what": "organization",
+    "influence": 5,
+    "weight": 0.004,
+    "group": 7
+   },
+   {
+    "id": "a:mark carney",
+    "kind": "actor",
+    "name": {
+     "en": "Mark Carney",
+     "zh": "卡尼"
+    },
+    "what": "person",
+    "influence": 4,
+    "weight": 0.003,
+    "group": 6
+   },
+   {
+    "id": "a:red sea",
+    "kind": "actor",
+    "name": {
+     "en": "Red Sea",
+     "zh": "红海"
+    },
+    "what": "place",
+    "influence": 4,
+    "weight": 0.003,
+    "group": 8
+   },
+   {
+    "id": "a:federal reserve",
+    "kind": "actor",
+    "name": {
+     "en": "Federal Reserve",
+     "zh": "美联储"
+    },
+    "what": "organization",
+    "influence": 3,
+    "weight": 0.001,
+    "group": 7
+   },
+   {
+    "id": "a:houthis",
+    "kind": "actor",
+    "name": {
+     "en": "Houthis",
+     "zh": "胡塞武装"
+    },
+    "what": "organization",
+    "influence": 3,
+    "weight": 0.001,
+    "group": 8
+   },
+   {
+    "id": "a:saudi arabia",
+    "kind": "actor",
+    "name": {
+     "en": "Saudi Arabia",
+     "zh": "沙特"
+    },
+    "what": "place",
+    "influence": 3,
+    "weight": 0.001,
+    "group": 8
+   },
+   {
+    "id": "a:strait of hormuz",
+    "kind": "actor",
+    "name": {
+     "en": "Strait of Hormuz",
+     "zh": "霍尔木兹海峡"
+    },
+    "what": "place",
+    "influence": 3,
+    "weight": 0.001,
+    "group": 2
+   },
+   {
+    "id": "a:uk government",
+    "kind": "actor",
+    "name": {
+     "en": "UK government",
+     "zh": "英国政府"
+    },
+    "what": "organization",
+    "influence": 2,
+    "weight": 0.0,
+    "group": 5
+   },
+   {
+    "id": "a:vladimir putin",
+    "kind": "actor",
+    "name": {
+     "en": "Vladimir Putin",
+     "zh": "普京"
+    },
+    "what": "person",
+    "influence": 2,
+    "weight": 0.0,
+    "group": 3
+   },
+   {
+    "id": "a:volodymyr zelensky",
+    "kind": "actor",
+    "name": {
+     "en": "Volodymyr Zelensky",
+     "zh": "泽连斯基"
+    },
+    "what": "person",
+    "influence": 2,
+    "weight": 0.0,
+    "group": 3
+   },
+   {
+    "id": "a:yemen",
+    "kind": "actor",
+    "name": {
+     "en": "Yemen",
+     "zh": "也门"
+    },
+    "what": "place",
+    "influence": 2,
+    "weight": 0.0,
+    "group": 8
+   }
+  ],
+  "ties": [
+   {
+    "a": "e1",
+    "b": "a:abbas araghchi",
+    "strength": 6
+   },
+   {
+    "a": "e1",
+    "b": "a:donald trump",
+    "strength": 57
+   },
+   {
+    "a": "e1",
+    "b": "a:iran",
+    "strength": 82
+   },
+   {
+    "a": "e1",
+    "b": "a:strait of hormuz",
+    "strength": 2
+   },
+   {
+    "a": "e1",
+    "b": "a:united states",
+    "strength": 44
+   },
+   {
+    "a": "e10",
+    "b": "a:uk government",
+    "strength": 1
+   },
+   {
+    "a": "e10",
+    "b": "a:united kingdom",
+    "strength": 41
+   },
+   {
+    "a": "e2",
+    "b": "a:cuba",
+    "strength": 256
+   },
+   {
+    "a": "e2",
+    "b": "a:donald trump",
+    "strength": 145
+   },
+   {
+    "a": "e2",
+    "b": "a:miguel díaz-canel",
+    "strength": 18
+   },
+   {
+    "a": "e2",
+    "b": "a:raúl castro",
+    "strength": 58
+   },
+   {
+    "a": "e2",
+    "b": "a:united states",
+    "strength": 180
+   },
+   {
+    "a": "e3",
+    "b": "a:russia",
+    "strength": 30
+   },
+   {
+    "a": "e3",
+    "b": "a:ukraine",
+    "strength": 35
+   },
+   {
+    "a": "e3",
+    "b": "a:vladimir putin",
+    "strength": 1
+   },
+   {
+    "a": "e3",
+    "b": "a:volodymyr zelensky",
+    "strength": 1
+   },
+   {
+    "a": "e4",
+    "b": "a:houthis",
+    "strength": 2
+   },
+   {
+    "a": "e4",
+    "b": "a:red sea",
+    "strength": 3
+   },
+   {
+    "a": "e4",
+    "b": "a:saudi arabia",
+    "strength": 2
+   },
+   {
+    "a": "e4",
+    "b": "a:yemen",
+    "strength": 1
+   },
+   {
+    "a": "e5",
+    "b": "a:gadi eisenkot",
+    "strength": 28
+   },
+   {
+    "a": "e5",
+    "b": "a:gaza",
+    "strength": 79
+   },
+   {
+    "a": "e5",
+    "b": "a:hamas",
+    "strength": 11
+   },
+   {
+    "a": "e5",
+    "b": "a:israel",
+    "strength": 68
+   },
+   {
+    "a": "e6",
+    "b": "a:china",
+    "strength": 17
+   },
+   {
+    "a": "e6",
+    "b": "a:donald trump",
+    "strength": 9
+   },
+   {
+    "a": "e6",
+    "b": "a:lai ching-te",
+    "strength": 12
+   },
+   {
+    "a": "e6",
+    "b": "a:taiwan",
+    "strength": 18
+   },
+   {
+    "a": "e6",
+    "b": "a:xi jinping",
+    "strength": 9
+   },
+   {
+    "a": "e7",
+    "b": "a:federal reserve",
+    "strength": 2
+   },
+   {
+    "a": "e7",
+    "b": "a:united states",
+    "strength": 10
+   },
+   {
+    "a": "e7",
+    "b": "a:us treasury bonds",
+    "strength": 4
+   },
+   {
+    "a": "e8",
+    "b": "a:canada",
+    "strength": 25
+   },
+   {
+    "a": "e8",
+    "b": "a:donald trump",
+    "strength": 22
+   },
+   {
+    "a": "e8",
+    "b": "a:mark carney",
+    "strength": 3
+   },
+   {
+    "a": "e8",
+    "b": "a:white house",
+    "strength": 6
+   },
+   {
+    "a": "e9",
+    "b": "a:european union",
+    "strength": 24
+   },
+   {
+    "a": "e9",
+    "b": "a:liquefied natural gas",
+    "strength": 20
+   },
+   {
+    "a": "e9",
+    "b": "a:russia",
+    "strength": 20
+   }
+  ],
+  "groups": [
+   "a:cuba",
+   "a:gaza",
+   "a:iran",
+   "a:russia",
+   "a:taiwan",
+   "a:united kingdom",
+   "a:canada",
+   "a:us treasury bonds",
+   "a:red sea"
+  ]
+ },
+ "events": [
+  {
+   "id": "e1",
+   "title": {
+    "en": "Trump: 'nothing imminent' on Iran; Tehran to host talks",
+    "zh": "特朗普称暂不打伊朗，五国将赴德黑兰会谈"
+   },
+   "actors": [
+    {
+     "en": "Iran",
+     "zh": "伊朗",
+     "kind": "place",
+     "also": [
+      "Irán",
+      "Irã",
+      "Иран",
+      "إيران",
+      "Tehran",
+      "德黑兰"
+     ]
+    },
+    {
+     "en": "Donald Trump",
+     "zh": "特朗普",
+     "kind": "person",
+     "also": [
+      "Trump",
+      "川普",
+      "Трамп",
+      "ترامب"
+     ]
+    },
+    {
+     "en": "United States",
+     "zh": "美国",
+     "kind": "place",
+     "also": [
+      "US",
+      "U.S.",
+      "USA",
+      "EE.UU.",
+      "États-Unis",
+      "США"
+     ]
+    },
+    {
+     "en": "Abbas Araghchi",
+     "zh": "阿拉格齐",
+     "kind": "person",
+     "also": [
+      "Araghchi",
+      "Araqchi",
+      "Аракчи",
+      "عراقجي"
+     ]
+    },
+    {
+     "en": "Strait of Hormuz",
+     "zh": "霍尔木兹海峡",
+     "kind": "place",
+     "also": [
+      "Hormuz",
+      "Ormuz",
+      "霍尔木兹",
+      "Ормузский пролив",
+      "هرمز"
+     ]
+    }
+   ],
+   "reports": 82,
+   "outlets": 62,
+   "countries": {
+    "US": 3,
+    "RU": 3,
+    "IN": 2,
+    "TR": 2,
+    "AT": 2,
+    "CY": 2,
+    "FR": 2,
+    "PK": 2,
+    "ES": 2,
+    "GB": 2,
+    "AE": 2,
+    "RS": 2,
+    "IR": 2,
+    "QA": 2,
+    "IL": 2,
+    "CN": 2,
+    "AZ": 2,
+    "BJ": 1,
+    "IQ": 1,
+    "TW": 1,
+    "HR": 1,
+    "CL": 1,
+    "PY": 1,
+    "ZM": 1,
+    "EC": 1,
+    "YE": 1,
+    "UG": 1,
+    "SG": 1,
+    "RO": 1,
+    "GH": 1,
+    "BD": 1,
+    "JO": 1,
+    "AU": 1,
+    "PE": 1,
+    "CA": 1,
+    "IT": 1,
+    "MY": 1,
+    "JP": 1,
+    "EG": 1,
+    "TZ": 1,
+    "PT": 1,
+    "MD": 1,
+    "OM": 1
+   },
+   "continents": {
+    "AS": 27,
+    "EU": 20,
+    "AF": 6,
+    "NA": 4,
+    "SA": 4,
+    "OC": 1
+   },
+   "languages": {
+    "en": 38,
+    "es": 6,
+    "fr": 3,
+    "ru": 2,
+    "zh": 2,
+    "sr": 2,
+    "ar": 2,
+    "ro": 2,
+    "de": 2,
+    "hr": 1,
+    "it": 1,
+    "pt": 1
+   },
+   "trend": {
+    "hours": [
+     4,
+     3,
+     0,
+     2,
+     0,
+     2,
+     0,
+     3,
+     4,
+     5,
+     2,
+     9,
+     2,
+     4,
+     4,
+     3,
+     1,
+     4,
+     6,
+     2,
+     1,
+     5,
+     7,
+     9
+    ],
+    "peak": 11,
+    "last6": 30,
+    "before6": 18,
+    "state": "rising"
+   },
+   "first": [
+    {
+     "outlet": "Australian Financial Review",
+     "country": "AU",
+     "time": "2026-12-31T19:30:26+00:00",
+     "title": "Mideast war risk spikes on speculation over new Iran strikes",
+     "url": "https://www.afr.com/world/middle-east/mideast-war-ris\u006b-spikes-on-speculation-over-new-iran-strikes-20270101-p61ple?ref=rss&utm_medium=rss&utm_source=rss_feed"
+    },
+    {
+     "outlet": "Expansión",
+     "country": "ES",
+     "time": "2026-12-31T19:30:44+00:00",
+     "title": "Irán asegura que no se rendirá ante la \"guerra económica\" y la presión militar de EEUU",
+     "url": "https://www.expansion.com/economia/2026/12/31/iran-asegura-rendira-guerra-economica-presion-militar-eeuu.html"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "time": "2026-12-31T19:31:01+00:00",
+     "title": "FACTBOX: Major international events of 2026",
+     "url": "https://tass.com/world/2243535"
+    },
+    {
+     "outlet": "Haaretz",
+     "country": "IL",
+     "time": "2026-12-31T19:58:43+00:00",
+     "title": "Trump says 'nothing imminent' on Iran strikes, but Tehran is 'misbehaving'",
+     "url": "https://www.haaretz.com/us-news/2026-12-31/ty-article/israels-cabinet-meets-as-iran-vows-unlimited-response-to-any-strike/000001a2-cd52-d295-a7ef-dfdba2b60000"
+    },
+    {
+     "outlet": "Haaretz",
+     "country": "IL",
+     "time": "2026-12-31T20:33:13+00:00",
+     "title": "Israeli deputy FM: Mistake to assume military strikes will make Iran surrender",
+     "url": "https://www.haaretz.com/israel-news/2026-12-31/ty-article/.premium/israeli-deputy-fm-mistake-to-assume-military-strikes-will-make-iran-surrender/000001a2-cdca-d607-a7ff-ffdf9d1d0000"
+    }
+   ],
+   "social": {
+    "微信公众号（搜狗）": 45,
+    "YouTube": 43,
+    "X": 41,
+    "TikTok": 23,
+    "小红书": 21,
+    "LinkedIn": 17,
+    "Threads": 12,
+    "Facebook": 10,
+    "Telegram": 5,
+    "Truth Social": 4
+   },
+   "voices": [
+    {
+     "voice": "Amit Segal",
+     "who": "voice",
+     "platform": "Telegram",
+     "text": "טראמפ הלילה: אין שום דבר מיידי עם איראן אבל היא לא מתנהגת יפה",
+     "url": "https://t.me/amitsegal/69235",
+     "time": "2027-01-01T04:58:45+00:00"
+    },
+    {
+     "voice": "Benjamin Netanyahu",
+     "who": "politician",
+     "platform": "X",
+     "text": "For months, I told President Trump that we must deal Iran a decisive blow and lay the groundwork for toppling the ayatollahs’ regime. As long as this regime exists, it will keep trying to acquire nuclear weapons and threaten our very existence. I prepared the IDF for two scenarios—to act together with the United States, and, if necessary, to strike first on our own.",
+     "url": "https://x.com/netanyahu",
+     "time": "2026-12-31T21:03:18+00:00"
+    },
+    {
+     "voice": "Benjamin Netanyahu",
+     "who": "politician",
+     "platform": "X",
+     "text": "For months, I told President Trump that we must deal Iran a decisive blow and lay the groundwork for toppling the ayatollahs’ regime. As long as this regime exists, it will keep trying to acquire nuclear weapons and threaten our very existence. I prepared the IDF for two scenarios—to act together with the United States, and, if necessary, to strike first on our own. Search filters People From anyone People you follow Location Anywhere Near you Advanced search Today’s News Elon Musk Hails Grok 5 as 2027 Banger After Beta Launch 19h ago · News · 247.4K posts Tesla Unveils Optimus Gen 3 Robots Pl",
+     "url": "https://x.com/netanyahu",
+     "time": "2026-12-31T21:03:18+00:00"
+    },
+    {
+     "voice": "Tucker Carlson",
+     "who": "voice",
+     "platform": "X",
+     "text": "The United States is once again on the brink of carrying out another wave of attacks on Iran. The decision will be made tomorrow at a meeting in Washington. President Trump is said to be leaning toward restarting major combat operations, which could begin in days. Leading the Show more Search filters People From anyone People you follow Location Anywhere Near you Advanced search Today’s News Elon Musk Hails Grok 5 as 2027 Banger After Beta Launch 19h ago · News · 247K posts Tesla Unveils Optimus Gen 3 Robots Playing Soccer Autonomously 1d ago · News · 145.6K posts Musk Slams New York Times Ove",
+     "url": "https://x.com/tuckercarlson",
+     "time": "2026-12-31T12:00:00+00:00"
+    },
+    {
+     "voice": "Tucker Carlson",
+     "who": "voice",
+     "platform": "X",
+     "text": "The United States is once again on the brink of carrying out another wave of attacks on Iran. The decision will be made tomorrow at a meeting in Washington. President Trump is said to be leaning toward restarting major combat operations, which could begin in days. Leading the Show more",
+     "url": "https://x.com/tuckercarlson",
+     "time": "2026-12-31T12:00:00+00:00"
+    }
+   ],
+   "official": [
+    {
+     "body": "Ministry of Foreign Affairs of Iran",
+     "country": "IR",
+     "kind": "foreign",
+     "title": "Iran UAE FMs discuss bilateral ties regional developments in phone call",
+     "text": "",
+     "url": "https://en.mfa.ir/portal/newsview/800341",
+     "time": "2027-01-01T19:00:02.583521+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs of Iran",
+     "country": "IR",
+     "kind": "foreign",
+     "title": "Araghchi: Irans conditions for ending war clear path to agreement open",
+     "text": "",
+     "url": "https://en.mfa.ir/portal/NewsView/800345",
+     "time": "2027-01-01T19:00:02.583521+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs of Iran",
+     "country": "IR",
+     "kind": "foreign",
+     "title": "Araghchi: Irans conditions for ending war clear path to agreement open",
+     "text": "",
+     "url": "https://en.mfa.ir/portal/newsview/800345",
+     "time": "2027-01-01T19:00:02.583521+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs of Iran",
+     "country": "IR",
+     "kind": "foreign",
+     "title": "Address by Iranian FM Ahead of 2027 in front of Shajareh Tayyebeh School in Minab",
+     "text": "",
+     "url": "https://en.mfa.ir/portal/NewsView/800344",
+     "time": "2027-01-01T19:00:02.583521+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs of Iran",
+     "country": "IR",
+     "kind": "foreign",
+     "title": "Address by Iranian FM Ahead of 2027 in front of Shajareh Tayyebeh School in Minab",
+     "text": "",
+     "url": "https://en.mfa.ir/portal/newsview/800344",
+     "time": "2027-01-01T19:00:02.583521+00:00"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "FACTBOX: Major international events of 2026",
+     "url": "https://tass.com/world/2243535",
+     "time": "2026-12-31T19:31:01+00:00"
+    },
+    {
+     "outlet": "华尔街见闻",
+     "country": "CN",
+     "lang": "zh",
+     "title": "布油盘中涨超7%！特朗普被曝考虑再次大规模打击伊朗，后称尚未决定动武",
+     "url": "https://wallstreetcn.com/articles/3789298",
+     "time": "2026-12-31T22:00:39+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "country": "CN",
+     "lang": "en",
+     "title": "Iran warns US it’s ready for war as Trump weighs fresh strikes",
+     "url": "https://newsus.cgtn.com/news/2027-01-01/Iran-warns-US-it-s-ready-for-war-as-Trump-weighs-fresh-strikes-1TleRsgsvUk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "time": "2027-01-01T00:46:04+00:00"
+    },
+    {
+     "outlet": "Financial Times",
+     "country": "GB",
+     "lang": "en",
+     "title": "Trump says ‘nothing imminent’ on Iran",
+     "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+     "time": "2027-01-01T02:55:23+00:00"
+    },
+    {
+     "outlet": "The Japan Times",
+     "country": "JP",
+     "lang": "en",
+     "title": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
+     "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
+     "time": "2027-01-01T03:22:00+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Trump says no attacks imminent, but Iran is ‘misbehaving’",
+     "url": "https://www.straitstimes.com/world/united-states/trump-says-no-attacks-imminent-but-iran-is-misbehaving",
+     "time": "2027-01-01T04:10:00+00:00"
+    },
+    {
+     "outlet": "BBC News",
+     "country": "GB",
+     "lang": "en",
+     "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+     "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T06:13:43+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Trump says no imminent plans to strike Iran",
+     "url": "https://tass.com/world/2244019",
+     "time": "2027-01-01T06:22:21+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Top diplomats from five countries to visit Iran for talks — journalist",
+     "url": "https://tass.com/world/2244027",
+     "time": "2027-01-01T08:43:33+00:00"
+    },
+    {
+     "outlet": "El País",
+     "country": "ES",
+     "lang": "es",
+     "title": "Trump asegura que no hay “nada inminente” contra Irán pero que se están “portando mal”",
+     "url": "https://elpais.com/internacional/2027-01-01/trump-asegura-que-no-hay-nada-inminente-contra-iran-pero-que-se-estan-portando-mal.html",
+     "time": "2027-01-01T08:54:35+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Iran to host regional summit as US weighs new attacks",
+     "url": "https://www.straitstimes.com/world/middle-east/iran-to-host-regional-summit-as-us-weighs-new-attacks",
+     "time": "2027-01-01T10:20:00+00:00"
+    },
+    {
+     "outlet": "Euronews",
+     "country": "FR",
+     "lang": "en",
+     "title": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
+     "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+     "time": "2027-01-01T12:12:48+00:00"
+    },
+    {
+     "outlet": "NPR",
+     "country": "US",
+     "lang": "en",
+     "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+     "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+     "time": "2027-01-01T12:23:19+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "country": "QA",
+     "lang": "en",
+     "title": "Iran to host meeting with five regional countries: Why it matters",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+     "time": "2027-01-01T13:20:02+00:00"
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "country": "IL",
+     "lang": "en",
+     "title": "Eisenkot, Trump held New Year’s Eve call to discuss potential strikes on Iran",
+     "url": "https://www.jpost.com/israel-news/article-920059",
+     "time": "2027-01-01T17:42:22+00:00"
+    },
+    {
+     "outlet": "The Times of India",
+     "country": "IN",
+     "lang": "en",
+     "title": "'He is considering another dust off': Trump discusses Iran with Eisenkot",
+     "url": "https://timesofindia.indiatimes.com/world/us/he-is-considering-another-dust-off-donald-trump-discusses-iran-with-israel-pm-eisenkot-amid-fresh-strike-speculation/articleshow/137231448.cms",
+     "time": "2027-01-01T17:47:25+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+     "time": "2027-01-01T18:14:21+00:00"
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "country": "IL",
+     "lang": "en",
+     "title": "Israel cannot strike Iran alone if US opts out, senior defense officials tell 'Post'",
+     "url": "https://www.jpost.com/israel-news/defense-news/article-920061",
+     "time": "2027-01-01T18:36:04+00:00"
+    },
+    {
+     "outlet": "Anadolu Agency",
+     "country": "TR",
+     "lang": "en",
+     "title": "Israel’s military action against Iran hinges on US decision: Report",
+     "url": "https://www.aa.com.tr/en/middle-east/israel-s-military-action-against-iran-hinges-on-us-decision-report/4178274",
+     "time": "2027-01-01T18:55:38+00:00"
+    },
+    {
+     "outlet": "Australian Financial Review",
+     "country": "AU",
+     "lang": "en",
+     "title": "Mideast war risk spikes on speculation over new Iran strikes",
+     "url": "https://www.afr.com/world/middle-east/mideast-war-ris\u006b-spikes-on-speculation-over-new-iran-strikes-20270101-p61ple?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "time": "2026-12-31T19:30:26+00:00"
+    },
+    {
+     "outlet": "Expansión",
+     "country": "ES",
+     "lang": "es",
+     "title": "Irán asegura que no se rendirá ante la \"guerra económica\" y la presión militar de EEUU",
+     "url": "https://www.expansion.com/economia/2026/12/31/iran-asegura-rendira-guerra-economica-presion-militar-eeuu.html",
+     "time": "2026-12-31T19:30:44+00:00"
+    },
+    {
+     "outlet": "Haaretz",
+     "country": "IL",
+     "lang": "en",
+     "title": "Trump says 'nothing imminent' on Iran strikes, but Tehran is 'misbehaving'",
+     "url": "https://www.haaretz.com/us-news/2026-12-31/ty-article/israels-cabinet-meets-as-iran-vows-unlimited-response-to-any-strike/000001a2-cd52-d295-a7ef-dfdba2b60000",
+     "time": "2026-12-31T19:58:43+00:00"
+    },
+    {
+     "outlet": "Haaretz",
+     "country": "IL",
+     "lang": "en",
+     "title": "Israeli deputy FM: Mistake to assume military strikes will make Iran surrender",
+     "url": "https://www.haaretz.com/israel-news/2026-12-31/ty-article/.premium/israeli-deputy-fm-mistake-to-assume-military-strikes-will-make-iran-surrender/000001a2-cdca-d607-a7ff-ffdf9d1d0000",
+     "time": "2026-12-31T20:33:13+00:00"
+    },
+    {
+     "outlet": "La Nouvelle Tribune",
+     "country": "BJ",
+     "lang": "fr",
+     "title": "Face aux menaces de Trump, l'Iran se dit plus prêt que jamais à la guerre",
+     "url": "https://lanouvelletribune.info/2026/12/face-aux-menaces-de-trump-liran-se-dit-plus-pret-que-jamais-a-la-guerre/",
+     "time": "2026-12-31T20:34:47+00:00"
+    },
+    {
+     "outlet": "Gulf Times",
+     "country": "QA",
+     "lang": "en",
+     "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+     "url": "https://www.gulf-times.com/article/741264/international/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes",
+     "time": "2026-12-31T21:00:00+00:00"
+    },
+    {
+     "outlet": "Haaretz",
+     "country": "IL",
+     "lang": "en",
+     "title": "Anything but a war of attrition",
+     "url": "https://www.haaretz.com/opinion/2027-01-01/ty-article-opinion/.premium/anything-but-a-war-of-attrition/000001a2-cd8b-dc56-a5ef-dfbb885c0000",
+     "time": "2026-12-31T22:09:08+00:00"
+    },
+    {
+     "outlet": "El Universo",
+     "country": "EC",
+     "lang": "es",
+     "title": "Se reportan supuestas explosiones en Irán",
+     "url": "https://eluniverso.com/internacional/asia/se-reportan-supuestas-explosiones-en-iran-nota/",
+     "time": "2027-01-01T00:25:05+00:00"
+    },
+    {
+     "outlet": "Nile Post",
+     "country": "UG",
+     "lang": "en",
+     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+     "url": "https://nilepost.co.ug/news/397662/iran-warns-it-is-locked-and-loaded-as-trump-reportedly-weighs-major-us-strikes",
+     "time": "2027-01-01T02:16:40+00:00"
+    },
+    {
+     "outlet": "Dawn",
+     "country": "PK",
+     "lang": "en",
+     "title": "Iran ready for war as Trump weighs fresh strikes",
+     "url": "https://www.dawn.com/news/2055145/iran-ready-for-war-as-trump-weighs-fresh-strikes",
+     "time": "2027-01-01T02:18:10+00:00"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "country": "CA",
+     "lang": "fr",
+     "title": "Attaque contre l’Iran : Trump dit qu’il n’y a « rien d’imminent »",
+     "url": "https://ici.radio-canada.ca/article/info/2310744/attaque-contre-iran-trump-dit-rien-imminent",
+     "time": "2027-01-01T03:13:54+00:00"
+    },
+    {
+     "outlet": "The Hill",
+     "country": "US",
+     "lang": "en",
+     "title": "Trump says ‘nothing imminent’ planned for Iran, but they’re ‘misbehaving’",
+     "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
+     "time": "2027-01-01T03:48:24+00:00"
+    },
+    {
+     "outlet": "Gulf News",
+     "country": "AE",
+     "lang": "en",
+     "title": "Middle East war: Trump says Iran 'misbehaving' as Tehran turns 'locked and loaded' threat on US; tanker explosion off Oman",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199",
+     "time": "2027-01-01T03:50:28+00:00"
+    },
+    {
+     "outlet": "Haaretz",
+     "country": "IL",
+     "lang": "en",
+     "title": "Trump weighs new strikes on Iran. Eisenkot's next move hangs on that call",
+     "url": "https://www.haaretz.com/israel-news/israel-security/2027-01-01/ty-article/.highlight/trump-weighs-new-strikes-on-iran-leaving-eisenkot-with-few-options/000001a2-cd8a-de77-a7e7-ffbb68c60000",
+     "time": "2027-01-01T04:00:34+00:00"
+    },
+    {
+     "outlet": "The Express Tribune",
+     "country": "PK",
+     "lang": "en",
+     "title": "Iran to host foreign ministers of Pakistan, Türkiye, Egypt, Saudi Arabia and Qatar on Sunday",
+     "url": "https://tribune.com.pk/story/2648426/iran-to-host-foreign-ministers-of-pakistan-and-five-other-regional-countries-in-coming-days-baqaei",
+     "time": "2027-01-01T04:24:50+00:00"
+    },
+    {
+     "outlet": "Dhaka Tribune",
+     "country": "BD",
+     "lang": "en",
+     "title": "Trump says no attacks imminent but Iran is 'misbehaving'",
+     "url": "https://www.dhakatribune.com/world/north-america/429235/trump-says-no-attacks-imminent-but-iran-is",
+     "time": "2027-01-01T04:35:41+00:00"
+    },
+    {
+     "outlet": "The National",
+     "country": "AE",
+     "lang": "en",
+     "title": "Middle East conflict: Trump says no 'imminent' strikes on Iran as Araghchi says nation 'ready for war'",
+     "url": "https://www.thenationalnews.com/news/mena/2027/01/01/live-iran-war-trump-us-strikes-araghchi/",
+     "time": "2027-01-01T04:39:31+00:00"
+    },
+    {
+     "outlet": "Mehr News",
+     "country": "IR",
+     "lang": "en",
+     "title": "FMs of six regional states to come to Tehran for security",
+     "url": "https://en.mehrnews.com/news/250510/FMs-of-six-regional-states-to-come-to-Tehran-for-security",
+     "time": "2027-01-01T05:29:21+00:00"
+    },
+    {
+     "outlet": "Mehr News",
+     "country": "IR",
+     "lang": "en",
+     "title": "Egyptian FM to visit Tehran on Saturday",
+     "url": "https://en.mehrnews.com/news/250511/Egyptian-FMr-to-visit-Tehran-on-Saturday",
+     "time": "2027-01-01T05:33:39+00:00"
+    },
+    {
+     "outlet": "Ведомости",
+     "country": "RU",
+     "lang": "ru",
+     "title": "Главы МИД пяти стран обсудят выход из тупика в переговорах между Ираном и США",
+     "url": "https://www.vedomosti.ru/politics/news/2027/01/01/1425479-glavi-mid-pyat-stran",
+     "time": "2027-01-01T06:05:17+00:00"
+    },
+    {
+     "outlet": "Shafaq News",
+     "country": "IQ",
+     "lang": "en",
+     "title": "Trump: No imminent US strikes on Iran",
+     "url": "https://shafaq.com/en/World/Trump-No-imminent-US-strikes-on-Iran",
+     "time": "2027-01-01T06:08:03+00:00"
+    }
+   ],
+   "influence": 253,
+   "group": 2
+  },
+  {
+   "id": "e2",
+   "title": {
+    "en": "US releases Cuba drone file; Trump revives 1954 law",
+    "zh": "美公布古巴无人机情报，并动用1954年反共法"
+   },
+   "actors": [
+    {
+     "en": "Cuba",
+     "zh": "古巴",
+     "kind": "place",
+     "also": [
+      "Kuba",
+      "Куба",
+      "كوبا",
+      "Havana",
+      "La Habana",
+      "哈瓦那"
+     ]
+    },
+    {
+     "en": "Donald Trump",
+     "zh": "特朗普",
+     "kind": "person",
+     "also": [
+      "Trump",
+      "川普",
+      "Трамп",
+      "ترامب"
+     ]
+    },
+    {
+     "en": "United States",
+     "zh": "美国",
+     "kind": "place",
+     "also": [
+      "US",
+      "U.S.",
+      "USA",
+      "EE.UU.",
+      "États-Unis",
+      "США"
+     ]
+    },
+    {
+     "en": "Raúl Castro",
+     "zh": "劳尔·卡斯特罗",
+     "kind": "person",
+     "also": [
+      "Raul Castro",
+      "Castro",
+      "卡斯特罗",
+      "Кастро"
+     ]
+    },
+    {
+     "en": "Miguel Díaz-Canel",
+     "zh": "迪亚斯-卡内尔",
+     "kind": "person",
+     "also": [
+      "Díaz-Canel",
+      "Diaz-Canel",
+      "Диас-Канель"
+     ]
+    }
+   ],
+   "reports": 293,
+   "outlets": 135,
+   "countries": {
+    "US": 8,
+    "FR": 5,
+    "RU": 5,
+    "GB": 4,
+    "IT": 4,
+    "DE": 4,
+    "NO": 3,
+    "AT": 3,
+    "BR": 3,
+    "ES": 3,
+    "PE": 3,
+    "RS": 3,
+    "CH": 3,
+    "CN": 3,
+    "IN": 2,
+    "PL": 2,
+    "TR": 2,
+    "PY": 2,
+    "MX": 2,
+    "IE": 2,
+    "CR": 2,
+    "CU": 2,
+    "SG": 2,
+    "RO": 2,
+    "LU": 2,
+    "CA": 2,
+    "SN": 2,
+    "JP": 2,
+    "PT": 2,
+    "GT": 2,
+    "QA": 2,
+    "HU": 2,
+    "IL": 2,
+    "IQ": 1,
+    "BJ": 1,
+    "MT": 1,
+    "KN": 1,
+    "HR": 1,
+    "ME": 1,
+    "CL": 1,
+    "BG": 1,
+    "ZM": 1,
+    "NG": 1,
+    "KG": 1,
+    "FI": 1,
+    "PH": 1,
+    "EC": 1,
+    "PR": 1,
+    "CZ": 1,
+    "DO": 1,
+    "PK": 1,
+    "AR": 1,
+    "HK": 1,
+    "BY": 1,
+    "SI": 1,
+    "VE": 1,
+    "UG": 1,
+    "NI": 1,
+    "UA": 1,
+    "GH": 1,
+    "BD": 1,
+    "JO": 1,
+    "JM": 1,
+    "AU": 1,
+    "GD": 1,
+    "XK": 1,
+    "IS": 1,
+    "BH": 1,
+    "MY": 1,
+    "EG": 1,
+    "BO": 1,
+    "IR": 1,
+    "KZ": 1,
+    "GR": 1,
+    "KR": 1,
+    "HN": 1
+   },
+   "continents": {
+    "EU": 61,
+    "AS": 27,
+    "NA": 25,
+    "SA": 13,
+    "AF": 8,
+    "OC": 1
+   },
+   "languages": {
+    "en": 55,
+    "es": 24,
+    "fr": 8,
+    "de": 8,
+    "pt": 5,
+    "ru": 5,
+    "it": 4,
+    "zh": 4,
+    "no": 3,
+    "sr": 3,
+    "hu": 2,
+    "pl": 2,
+    "ro": 2,
+    "is": 1,
+    "hr": 1,
+    "ja": 1,
+    "fi": 1,
+    "cs": 1,
+    "bg": 1,
+    "sl": 1,
+    "el": 1,
+    "ko": 1,
+    "sq": 1
+   },
+   "trend": {
+    "hours": [
+     5,
+     7,
+     6,
+     6,
+     8,
+     8,
+     7,
+     7,
+     5,
+     5,
+     4,
+     8,
+     5,
+     7,
+     9,
+     7,
+     11,
+     12,
+     23,
+     16,
+     23,
+     34,
+     33,
+     37
+    ],
+    "peak": 23,
+    "last6": 166,
+    "before6": 51,
+    "state": "rising"
+   },
+   "first": [
+    {
+     "outlet": "El Universal",
+     "country": "MX",
+     "time": "2026-12-31T19:10:42+00:00",
+     "title": "\"Entramos en pánico cuando escuchamos las bombas\"; ciudadanas tamaulipecas varadas en Cuba narran momento del ataque de EU",
+     "url": "https://www.eluniversal.com.mx/mundo/entramos-en-panico-cuando-escuchamos-las-bombas-ciudadanas-tamaulipecas-varadas-en-cuba-narran-momento-del-ataque-de-eu/"
+    },
+    {
+     "outlet": "Granma",
+     "country": "CU",
+     "time": "2026-12-31T19:12:11+00:00",
+     "title": "Fidel desde una nueva dimensión",
+     "url": "http://www.granma.cu/cuba/2026-12-31/fidel-desde-una-nueva-dimension"
+    },
+    {
+     "outlet": "Aftenposten",
+     "country": "NO",
+     "time": "2026-12-31T19:28:32+00:00",
+     "title": "Cuba tar til orde for dialog med USA",
+     "url": "https://www.aftenposten.no/verden/i/z0rvJv/cuba-tar-til-orde-for-dialog-med-usa?utm_medium=rss"
+    },
+    {
+     "outlet": "La Repubblica",
+     "country": "IT",
+     "time": "2026-12-31T19:33:15+00:00",
+     "title": "Mattarella, discorso nel nome dell’umanità: “No alle cannoniere”. Ai giovani: paura diventi coraggio",
+     "url": "https://www.repubblica.it/politica/2026/12/31/news/mattarella_discorso_fine_anno_2026_cos_ha_detto_umanita_cannoniere_giovani_odio_intelligenza_artificiale-425838866/"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "time": "2026-12-31T19:52:55+00:00",
+     "title": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
+     "url": "https://www.straitstimes.com/world/middle-east/trump-says-he-was-briefed-on-israeli-intelligence-that-cuban-drones-could-target-florida-estate-nbc"
+    }
+   ],
+   "social": {
+    "微信公众号（搜狗）": 94,
+    "X": 81,
+    "YouTube": 66,
+    "小红书": 35,
+    "LinkedIn": 32,
+    "TikTok": 25,
+    "Threads": 17,
+    "Truth Social": 15,
+    "Facebook": 6,
+    "Mastodon": 3,
+    "Telegram": 3,
+    "Bluesky": 2,
+    "Instagram": 1
+   },
+   "voices": [
+    {
+     "voice": "Natasha Bertrand",
+     "who": "voice",
+     "platform": "X",
+     "text": "New:  A recent CIA assessment found that Cuba’s homemade drones could not reach the continental US and that some within the Cuban government were wary of trying to develop long-range drone capability, three people familiar with the intelligence told CNN. with @kylieatwood @ZcohenCNN Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for... From cnn.com Search filters People From anyone People you follow Location Anywhere Near you Advanced search Today’s News Elon Musk Hails Grok 5 as 2027 Banger After Beta Launch 19h ago · News · 247.4K posts Tesla Unv",
+     "url": "https://x.com/natashabertrand",
+     "time": "2026-12-31T12:00:00+00:00"
+    },
+    {
+     "voice": "Natasha Bertrand",
+     "who": "voice",
+     "platform": "X",
+     "text": "New:  A recent CIA assessment found that Cuba’s homemade drones could not reach the continental US and that some within the Cuban government were wary of trying to develop long-range drone capability, three people familiar with the intelligence told CNN. with @kylieatwood @ZcohenCNN Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for... From cnn.com",
+     "url": "https://x.com/natashabertrand",
+     "time": "2026-12-31T12:00:00+00:00"
+    },
+    {
+     "voice": "Judge Napolitano",
+     "who": "voice",
+     "platform": "YouTube",
+     "text": "Cuba Drones: Is There Evidence of a Threat to the US? #shorts.",
+     "url": "https://www.youtube.com/shorts/aqBE9IzEDI0",
+     "time": "2027-01-01T16:54:49+00:00"
+    }
+   ],
+   "official": [
+    {
+     "body": "Ministry of Foreign Affairs",
+     "country": "BS",
+     "kind": "foreign",
+     "title": "Press Statement From the Ministry of Foreign Affairs and Immigration on Cuba Flights",
+     "text": "For Immediate Release 31 December 2026 In the wake of the hostility circumstances highlighted […] The post Press Statement From the Ministry of Foreign Affairs and Immigration on Cuba Flights appeared first on Ministry of Foreign Affairs The Commonwealth of The Bahamas .",
+     "url": "https://mofa.gov.bs/press-statement-from-the-ministry-of-foreign-affairs-and-immigration-on-cuba-flights/",
+     "time": "2027-01-01T03:01:47+00:00"
+    },
+    {
+     "body": "White House",
+     "country": "US",
+     "kind": "government",
+     "title": "Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime",
+     "text": "MEMORANDUM FOR THE ATTORNEY GENERAL THE SECRETARY OF STATE THE DIRECTOR OF NATIONAL INTELLIGENCE THE ASSISTANT TO THE PRESIDENT FOR NATIONAL SECURITY AFFAIRS THE DIRECTOR OF THE CENTRAL INTELLIGENCE AGENCY SUBJECT: Investigation and Enforcement of the Communist Control Act Against Persons and Organi",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/",
+     "time": "2026-12-31T22:00:24+00:00"
+    },
+    {
+     "body": "White House",
+     "country": "US",
+     "kind": "government",
+     "title": "ICYMI: New Poll Shows Overwhelming Support for President Trump’s Strike to Stop Communist Cuba’s Weapons Threat",
+     "text": "A new national poll finds broad bipartisan support for President Donald J. Trump’s efforts to stop the communist Cuban regime from developing offensive weapons that threaten the American homeland. The poll found: The findings underscore the importance of President Trump’s decisive leadership in conf",
+     "url": "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/",
+     "time": "2027-01-01T17:47:47+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs",
+     "country": "BS",
+     "kind": "foreign",
+     "title": "THE MINISTRY OF FOREIGN AFFAIRS AND IMMIGRATION TRAVEL ADVISORY",
+     "text": "31 December 2026 Updates include: military strikes in Havana; advice to persons in Cuba […] The post THE MINISTRY OF FOREIGN AFFAIRS AND IMMIGRATION TRAVEL ADVISORY appeared first on Ministry of Foreign Affairs The Commonwealth of The Bahamas .",
+     "url": "https://mofa.gov.bs/the-ministry-of-foreign-affairs-and-immigration-travel-advisory/",
+     "time": "2027-01-01T02:02:05+00:00"
+    },
+    {
+     "body": "White House",
+     "country": "US",
+     "kind": "government",
+     "title": "Democrats Defend Communist Cuba — a State Sponsor of Terrorism 90 Miles from Our Shores",
+     "text": "Democrats are siding with a communist regime and state sponsor of terrorism that jails dissidents, harbors terrorists, and gives our adversaries a foothold 90 miles from the American homeland. After President Donald J. Trump took decisive action to safeguard national security and neutralize Cuba’s d",
+     "url": "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/",
+     "time": "2026-12-31T20:00:31+00:00"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
+     "url": "https://www.straitstimes.com/world/middle-east/trump-says-he-was-briefed-on-israeli-intelligence-that-cuban-drones-could-target-florida-estate-nbc",
+     "time": "2026-12-31T19:52:55+00:00"
+    },
+    {
+     "outlet": "BBC News",
+     "country": "GB",
+     "lang": "en",
+     "title": "'The toughest year for Cubans' - BBC reports from Havana",
+     "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T21:09:02+00:00"
+    },
+    {
+     "outlet": "BBC News",
+     "country": "GB",
+     "lang": "en",
+     "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T21:12:28+00:00"
+    },
+    {
+     "outlet": "Fox News",
+     "country": "US",
+     "lang": "en",
+     "title": "Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike",
+     "url": "https://www.foxnews.com/world/cuba-activates-defense-network-regime-vows-die-here-if-necessary-after-us-strike",
+     "time": "2026-12-31T21:30:52+00:00"
+    },
+    {
+     "outlet": "RFI 法国国际广播电台",
+     "country": "FR",
+     "lang": "zh",
+     "title": "古巴国家主席：愿与美方通过“相互尊重的对话”解决分歧",
+     "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261231-%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD-%E6%84%BF%E4%B8%8E%E7%BE%8E%E6%96%B9%E9%80%9A%E8%BF%87-%E7%9B%B8%E4%BA%92%E5%B0%8A%E9%87%8D%E7%9A%84%E5%AF%B9%E8%AF%9D-%E8%A7%A3%E5%86%B3%E5%88%86%E6%AD%A7",
+     "time": "2026-12-31T22:43:05+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+     "url": "https://www.straitstimes.com/world/united-states/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party",
+     "time": "2026-12-31T23:07:20+00:00"
+    },
+    {
+     "outlet": "The Japan Times",
+     "country": "JP",
+     "lang": "en",
+     "title": "With Cuba strikes, Trump shows he wants return to spheres of influence",
+     "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/cuba-trump-spheres-of-influence/",
+     "time": "2026-12-31T23:29:00+00:00"
+    },
+    {
+     "outlet": "RFI 法国国际广播电台",
+     "country": "FR",
+     "lang": "zh",
+     "title": "美国空袭古巴：以中俄情报基地为由，但缺乏确凿证据",
+     "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261231-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4-%E4%BB%A5%E4%B8%AD%E4%BF%84%E6%83%85%E6%8A%A5%E5%9F%BA%E5%9C%B0%E4%B8%BA%E7%94%B1%EF%BC%8C%E4%BD%86%E7%BC%BA%E4%B9%8F%E7%A1%AE%E5%87%BF%E8%AF%81%E6%8D%AE",
+     "time": "2026-12-31T23:39:39+00:00"
+    },
+    {
+     "outlet": "NBC News",
+     "country": "US",
+     "lang": "en",
+     "title": "Trump says he was briefed on threat of Cuban drones potentially targeting Mar-a-Lago",
+     "url": "https://www.nbcnews.com/video/trump-says-he-was-briefed-on-threat-of-cuban-drones-potentially-targeting-mar-a-lago-276156997724",
+     "time": "2026-12-31T23:53:54+00:00"
+    },
+    {
+     "outlet": "The Washington Post",
+     "country": "US",
+     "lang": "en",
+     "title": "Cuba’s leaders offer defiance after U.S. strikes as revolution turns 68",
+     "url": "https://www.washingtonpost.com/world/2026/12/31/cuban-president-miguel-daz-canel-defiant-new-year-eve-message/",
+     "time": "2027-01-01T00:07:00+00:00"
+    },
+    {
+     "outlet": "NBC News",
+     "country": "US",
+     "lang": "en",
+     "title": "Trump tells NBC News he was briefed that Cuban drones could target Mar-a-Lago",
+     "url": "https://www.nbcnews.com/nightly-news/video/trump-tells-nbc-news-he-was-briefed-that-cuban-drones-could-target-mar-a-lago-276157509920",
+     "time": "2027-01-01T00:11:45+00:00"
+    },
+    {
+     "outlet": "CBS News",
+     "country": "US",
+     "lang": "en",
+     "title": "Days after U.S. strikes Havana, Cubans enter 2027 with trepidation",
+     "url": "https://www.cbsnews.com/video/days-after-us-strikes-havana-cubans-enter-2027-trepidation/",
+     "time": "2027-01-01T00:35:10+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "country": "CN",
+     "lang": "en",
+     "title": "Brazil’s Lula on claims of Cuba drone threat: “That’s a lie”",
+     "url": "https://newsus.cgtn.com/news/2027-01-01/Brazil-s-Lula-on-claims-of-Cuba-drone-threat-That-s-a-lie--1TkP2ylidGw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "time": "2027-01-01T00:45:49+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "Cuba aposta na resistência para frustrar plano de Trump de derrubar regime",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/cuba-aposta-na-resistencia-para-frustrar-plano-de-trump-de-derrubar-regime.shtml",
+     "time": "2027-01-01T02:00:00+00:00"
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "country": "US",
+     "lang": "en",
+     "title": "The Bar for American Military Intervention Has Been Slipping for Decades",
+     "url": "https://www.wsj.com/politics/national-security/cuba-strike-trump-war-powers-c5966cea?mod=rss_worldnews",
+     "time": "2027-01-01T02:00:00+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "country": "CN",
+     "lang": "en",
+     "title": "Cuban president calls for unity, resilience in face of challenges",
+     "url": "https://news.cgtn.com/news/2027-01-01/Cuban-president-calls-for-unity-resilience-in-face-of-challenges-1TlhHBlHiSc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "time": "2027-01-01T02:06:20+00:00"
+    },
+    {
+     "outlet": "中国新闻网 国际",
+     "country": "CN",
+     "lang": "zh",
+     "title": "谈及古美对话，古巴国家主席最新发声",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758363.shtml",
+     "time": "2027-01-01T02:38:23+00:00"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "country": "HK",
+     "lang": "en",
+     "title": "Trump urges US probes under Cold War-era anti-communist law",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law",
+     "time": "2027-01-01T02:52:47+00:00"
+    },
+    {
+     "outlet": "中国新闻网 国际",
+     "country": "CN",
+     "lang": "zh",
+     "title": "特朗普：正努力帮助滞留在古巴的美国公民离开",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758400.shtml",
+     "time": "2027-01-01T04:17:15+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Cubans celebrate New Year against backdrop of Trump warning",
+     "url": "https://www.straitstimes.com/world/cubans-celebrate-new-year-against-backdrop-of-trump-warning",
+     "time": "2027-01-01T04:35:00+00:00"
+    },
+    {
+     "outlet": "Financial Times",
+     "country": "GB",
+     "lang": "en",
+     "title": "Trump rekindles a decades-old dream for Miami’s Cuban exiles",
+     "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
+     "time": "2027-01-01T05:00:19+00:00"
+    },
+    {
+     "outlet": "Financial Times",
+     "country": "GB",
+     "lang": "en",
+     "title": "The cheap parts behind Cuba’s ‘very crude’ drone programme",
+     "url": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652?syn-25a6b1a6=1",
+     "time": "2027-01-01T05:00:19+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Trump expects Castro family to leave Cuba",
+     "url": "https://tass.com/world/2244017",
+     "time": "2027-01-01T06:03:58+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "In New Year address, Raul Castro says Cuba to overcome all obstacles",
+     "url": "https://tass.com/world/2244023",
+     "time": "2027-01-01T07:28:48+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "country": "JP",
+     "lang": "ja",
+     "title": "「次は衝撃と畏怖攻撃だが、キューバ打倒は無理」元CIA上級分析官",
+     "url": "http://www.asahi.com/articles/ASVD00664VD0UHBI00LM.html?ref=rss",
+     "time": "2027-01-01T08:00:00+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "country": "FR",
+     "lang": "en",
+     "title": "Raul Castro says Cuba will 'overcome obstacles' as Trump warns Castros will leave",
+     "url": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
+     "time": "2027-01-01T08:45:27+00:00"
+    },
+    {
+     "outlet": "CBC News",
+     "country": "CA",
+     "lang": "en",
+     "title": "Why Trump can't use the Venezuela model for regime change in Cuba",
+     "url": "https://www.cbc.ca/news/world/cuba-venezuela-change-trump-9.7477921?cmp=rss",
+     "time": "2027-01-01T09:00:00+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Castro says Cuba can ‘overcome all obstacles’ in first message since US strike",
+     "url": "https://www.straitstimes.com/world/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+     "time": "2027-01-01T09:03:00+00:00"
+    },
+    {
+     "outlet": "Euronews",
+     "country": "FR",
+     "lang": "en",
+     "title": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
+     "url": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+     "time": "2027-01-01T09:03:58+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "country": "FR",
+     "lang": "en",
+     "title": "A geopolitical outlook for 2027",
+     "url": "https://www.france24.com/en/video/20270101-a-geopolitical-outlook-for-2027",
+     "time": "2027-01-01T09:29:27+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+     "url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+     "time": "2027-01-01T10:02:06+00:00"
+    },
+    {
+     "outlet": "CNA",
+     "country": "SG",
+     "lang": "en",
+     "title": "Iran denies sending weapons to Cuba following US claim",
+     "url": "https://www.channelnewsasia.com/world/iran-us-cuba-attack-weapons-6745821",
+     "time": "2027-01-01T12:15:00+00:00"
+    },
+    {
+     "outlet": "德国之声中文",
+     "country": "DE",
+     "lang": "zh",
+     "title": "美情报未证实古巴研发威胁美国的导弹，特朗普空袭理由再遭质疑",
+     "url": "https://www.dw.com/zh/美情报未证实古巴研发威胁美国的导弹，特朗普空袭理由再遭质疑/a-80325259?maca=chi-rss-chi-all-1127-rdf",
+     "time": "2027-01-01T12:26:00+00:00"
+    },
+    {
+     "outlet": "CBS News",
+     "country": "US",
+     "lang": "en",
+     "title": "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
+     "url": "https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/",
+     "time": "2027-01-01T12:30:23+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Iran denies sending weapons to Cuba following US claim",
+     "url": "https://www.straitstimes.com/world/middle-east/iran-denies-sending-weapons-to-cuba-following-us-claim",
+     "time": "2027-01-01T12:38:00+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "country": "FR",
+     "lang": "en",
+     "title": "Trump raises Castro family on Cuba",
+     "url": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
+     "time": "2027-01-01T13:03:19+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "'Venceremos todos os obstáculos', diz Raúl Castro na primeira declaração desde ataque dos EUA",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/venceremos-todos-os-obstaculos-diz-raul-castro-na-primeira-declaracao-desde-ataque-dos-eua.shtml",
+     "time": "2027-01-01T13:11:00+00:00"
+    },
+    {
+     "outlet": "Financial Times",
+     "country": "GB",
+     "lang": "en",
+     "title": "Trump, Cuba and a recipe for global conflict",
+     "url": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
+     "time": "2027-01-01T14:19:19+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "Estudo aponta revolução de 1959, e não embargo, como principal causa da queda do PIB de Cuba",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/estudo-aponta-revolucao-de-1959-e-nao-embargo-como-principal-causa-da-queda-do-pib-de-cuba.shtml",
+     "time": "2027-01-01T15:00:00+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "country": "QA",
+     "lang": "en",
+     "title": "Cuba’s Castro makes first address since US attack",
+     "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+     "time": "2027-01-01T15:30:23+00:00"
+    }
+   ],
+   "influence": 792,
+   "group": 0
+  },
+  {
+   "id": "e3",
+   "title": {
+    "en": "Six killed in Ukraine as New Year truce frays",
+    "zh": "俄乌新年停火不稳，乌方称六名平民死亡"
+   },
+   "actors": [
+    {
+     "en": "Ukraine",
+     "zh": "乌克兰",
+     "kind": "place",
+     "also": [
+      "Ucrania",
+      "Ucrânia",
+      "Украина",
+      "Україна",
+      "أوكرانيا",
+      "Kyiv",
+      "基辅"
+     ]
+    },
+    {
+     "en": "Russia",
+     "zh": "俄罗斯",
+     "kind": "place",
+     "also": [
+      "Rusia",
+      "Rússia",
+      "Russie",
+      "Россия",
+      "روسيا",
+      "Moscow",
+      "莫斯科"
+     ]
+    },
+    {
+     "en": "Volodymyr Zelensky",
+     "zh": "泽连斯基",
+     "kind": "person",
+     "also": [
+      "Zelensky",
+      "Zelenskyy",
+      "Zelenski",
+      "Зеленский"
+     ]
+    },
+    {
+     "en": "Vladimir Putin",
+     "zh": "普京",
+     "kind": "person",
+     "also": [
+      "Putin",
+      "Poutine",
+      "Путин",
+      "بوتين"
+     ]
+    }
+   ],
+   "reports": 52,
+   "outlets": 44,
+   "countries": {
+    "FR": 4,
+    "NO": 3,
+    "RU": 3,
+    "GB": 3,
+    "US": 2,
+    "DE": 2,
+    "NP": 1,
+    "PL": 1,
+    "MK": 1,
+    "HR": 1,
+    "ME": 1,
+    "TR": 1,
+    "PY": 1,
+    "ZM": 1,
+    "FI": 1,
+    "NZ": 1,
+    "SV": 1,
+    "EC": 1,
+    "IE": 1,
+    "SI": 1,
+    "NL": 1,
+    "SG": 1,
+    "UA": 1,
+    "PE": 1,
+    "CA": 1,
+    "RS": 1,
+    "IT": 1,
+    "MY": 1,
+    "JP": 1,
+    "LV": 1,
+    "TZ": 1,
+    "PT": 1,
+    "CH": 1
+   },
+   "continents": {
+    "EU": 29,
+    "AS": 5,
+    "NA": 4,
+    "SA": 3,
+    "AF": 2,
+    "OC": 1
+   },
+   "languages": {
+    "en": 21,
+    "es": 4,
+    "no": 3,
+    "de": 3,
+    "pl": 1,
+    "ru": 1,
+    "zh": 1,
+    "lv": 1,
+    "sr": 1,
+    "mk": 1,
+    "nl": 1,
+    "hr": 1,
+    "sl": 1,
+    "fr": 1,
+    "pt": 1,
+    "it": 1,
+    "fi": 1
+   },
+   "trend": {
+    "hours": [
+     1,
+     1,
+     1,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     3,
+     9,
+     2,
+     2,
+     3,
+     4,
+     3,
+     4,
+     4,
+     3,
+     3,
+     4
+    ],
+    "peak": 13,
+    "last6": 21,
+    "before6": 23,
+    "state": "steady"
+   },
+   "first": [
+    {
+     "outlet": "tagesschau",
+     "country": "DE",
+     "time": "2026-12-31T19:09:53+00:00",
+     "title": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html"
+    },
+    {
+     "outlet": "BBC News",
+     "country": "GB",
+     "time": "2026-12-31T20:15:31+00:00",
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "time": "2026-12-31T21:01:00+00:00",
+     "title": "FACTBOX: New Year holidays in Russia",
+     "url": "https://tass.com/society/2243497"
+    },
+    {
+     "outlet": "Diario El Salvador",
+     "country": "SV",
+     "time": "2027-01-01T00:15:02+00:00",
+     "title": "Rusia y Ucrania mantienen la tregua de Año Nuevo",
+     "url": "https://diarioelsalvador.com/deplaneta/rusia-y-ucrania-mantienen-la-tregua-de-ano-nuevo/892383"
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "country": "US",
+     "time": "2027-01-01T00:22:07+00:00",
+     "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
+    }
+   ],
+   "social": {
+    "X": 60,
+    "YouTube": 47,
+    "微信公众号（搜狗）": 38,
+    "LinkedIn": 24,
+    "TikTok": 21,
+    "小红书": 18,
+    "Telegram": 15,
+    "Truth Social": 11,
+    "Facebook": 3,
+    "Threads": 3,
+    "Bluesky": 2,
+    "Google Trends": 1,
+    "Instagram": 1
+   },
+   "voices": [],
+   "official": [
+    {
+     "body": "Ministry of Foreign Affairs of the People's Republic of China",
+     "country": "CN",
+     "kind": "foreign",
+     "title": "Главы Китая и России обменялись новогодними поздравительными телеграммами",
+     "text": "",
+     "url": "https://www.mfa.gov.cn/rus/zxxx/202701/t20270101_12089978.html",
+     "time": "2027-01-01T19:00:02.583521+00:00"
+    },
+    {
+     "body": "Ministry of Defence of Ukraine",
+     "country": "UA",
+     "kind": "defence",
+     "title": "3 681 українець повернувся додому: підсумки обмінів полоненими у 2026 році",
+     "text": "Протягом 2026 року Україна організувала 9 офіційних обмінів полонених. За результатами року вдалося визволити 3 681 українця.",
+     "url": "https://mod.gov.ua/news/3-681-ukrainets-povernuvsia-dodomu-pidsumky-obminiv-polonenymy-u-2026-rotsi",
+     "time": "2026-12-31T13:12:46+00:00"
+    },
+    {
+     "body": "Ministry of Defence of Ukraine",
+     "country": "UA",
+     "kind": "defence",
+     "title": "Бойові втрати ворога на 1 січня 2027 року",
+     "text": "Втрати ворога за 31 грудня 2026 року: знищено 759 російських військових, 816 БПЛА, 9 артилерійських систем.",
+     "url": "https://mod.gov.ua/news/bojovi-vtrati-voroga-na-1-sichnya-2027-roku",
+     "time": "2027-01-01T04:55:00+00:00"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "BBC News",
+     "country": "GB",
+     "lang": "en",
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T20:15:31+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "FACTBOX: New Year holidays in Russia",
+     "url": "https://tass.com/society/2243497",
+     "time": "2026-12-31T21:01:00+00:00"
+    },
+    {
+     "outlet": "The Japan Times",
+     "country": "JP",
+     "lang": "en",
+     "title": "Russia and Ukraine mark the New Year after trading accusations of breaking truce",
+     "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
+     "time": "2027-01-01T01:01:00+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "US in talks with Russia, Ukraine on more prisoner swaps — Kushner",
+     "url": "https://tass.com/world/2244011",
+     "time": "2027-01-01T04:34:01+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "country": "FR",
+     "lang": "en",
+     "title": "Live: Russia and Ukraine mark New Year as truce appears to hold",
+     "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+     "time": "2027-01-01T06:10:28+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
+     "url": "https://www.straitstimes.com/world/europe/russia-kills-six-in-violation-of-ceasefire-ukraine-says",
+     "time": "2027-01-01T07:50:13+00:00"
+    },
+    {
+     "outlet": "ABC News",
+     "country": "US",
+     "lang": "en",
+     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
+     "time": "2027-01-01T08:58:20+00:00"
+    },
+    {
+     "outlet": "Euronews",
+     "country": "FR",
+     "lang": "en",
+     "title": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
+     "url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
+     "time": "2027-01-01T09:27:06+00:00"
+    },
+    {
+     "outlet": "RFI 法国国际广播电台",
+     "country": "FR",
+     "lang": "zh",
+     "title": "俄乌新年停火第二天 双方互控违反协议",
+     "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20270101-%E4%BF%84%E4%B9%8C%E4%BA%92%E6%8C%87%E8%BF%9D%E5%8F%8D%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE",
+     "time": "2027-01-01T11:44:31+00:00"
+    },
+    {
+     "outlet": "Le Monde",
+     "country": "FR",
+     "lang": "fr",
+     "title": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An semble globalement tenir, malgré des accusations réciproques de violation du cessez-le-feu",
+     "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-semble-globalement-tenir-malgre-des-accusations-reciproques-de-violer-le-cessez-le-feu_6825724_3210.html",
+     "time": "2027-01-01T14:46:35+00:00"
+    },
+    {
+     "outlet": "CBC News",
+     "country": "CA",
+     "lang": "en",
+     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+     "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss",
+     "time": "2027-01-01T15:45:47+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "country": "FR",
+     "lang": "en",
+     "title": "Russia, Ukraine accuse each other of ceasefire violations",
+     "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+     "time": "2027-01-01T16:50:24+00:00"
+    },
+    {
+     "outlet": "ABC News",
+     "country": "US",
+     "lang": "en",
+     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+     "url": "https://abcnews.com/International/wireStory/ukraine-russian-attacks-kill-6-sides-trade-accusations-139296576",
+     "time": "2027-01-01T17:20:55+00:00"
+    },
+    {
+     "outlet": "ANSA",
+     "country": "IT",
+     "lang": "it",
+     "title": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
+     "time": "2027-01-01T18:39:30+00:00"
+    },
+    {
+     "outlet": "Der Spiegel",
+     "country": "DE",
+     "lang": "de",
+     "title": "Ukraine-Krieg: Mindestens sechs Tote trotz Silvesterwaffenruhe",
+     "url": "https://www.spiegel.de/ausland/ukraine-krieg-mindestens-sechs-tote-trotz-silvesterwaffenruhe-a-c37793bb-ecd6-4c32-a588-b45df14fc9df#ref=rss",
+     "time": "2027-01-01T18:41:00+00:00"
+    },
+    {
+     "outlet": "tagesschau",
+     "country": "DE",
+     "lang": "de",
+     "title": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html",
+     "time": "2026-12-31T19:09:53+00:00"
+    },
+    {
+     "outlet": "Diario El Salvador",
+     "country": "SV",
+     "lang": "es",
+     "title": "Rusia y Ucrania mantienen la tregua de Año Nuevo",
+     "url": "https://diarioelsalvador.com/deplaneta/rusia-y-ucrania-mantienen-la-tregua-de-ano-nuevo/892383",
+     "time": "2027-01-01T00:15:02+00:00"
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "country": "US",
+     "lang": "en",
+     "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
+     "time": "2027-01-01T00:22:07+00:00"
+    },
+    {
+     "outlet": "NRK",
+     "country": "NO",
+     "lang": "no",
+     "title": "Ukrainske myndigheter: Seks drept under nyttårsvåpenhvilen",
+     "url": "https://www.nrk.no/nyheter/ukrainske-myndigheter_-seks-drept-under-nyttarsvapenhvilen-1.18099197",
+     "time": "2027-01-01T07:55:44+00:00"
+    },
+    {
+     "outlet": "Коммерсантъ",
+     "country": "RU",
+     "lang": "ru",
+     "title": "США обсуждают с Россией и Украиной новые обмены военнопленными",
+     "url": "https://www.kommersant.ru/doc/9227700",
+     "time": "2027-01-01T07:58:39+00:00"
+    },
+    {
+     "outlet": "Free Malaysia Today",
+     "country": "MY",
+     "lang": "en",
+     "title": "Ukraine army says six civilians killed amid Russian truce violations",
+     "url": "https://www.freemalaysiatoday.com/category/world/2027/01/01/ukraine-army-says-six-civilians-killed-during-truce-in-russian-violations",
+     "time": "2027-01-01T08:05:00+00:00"
+    },
+    {
+     "outlet": "Ukrinform",
+     "country": "UA",
+     "lang": "en",
+     "title": "EUCOM assesses Ukraine-Russia New Year’s Ceasefire",
+     "url": "https://www.ukrinform.net/rubric-ato/4200868-eucom-assesses-ukrainerussia-new-years-ceasefire.html",
+     "time": "2027-01-01T08:29:00+00:00"
+    },
+    {
+     "outlet": "VG",
+     "country": "NO",
+     "lang": "no",
+     "title": "Flere brudd på skjør våpenhvile i Ukraina",
+     "url": "https://www.vg.no/nyheter/i/oM6jwW/ukraina-seks-drept-under-nyttaarsvaapenhvilen?utm_medium=rss",
+     "time": "2027-01-01T08:31:27+00:00"
+    },
+    {
+     "outlet": "Aftenposten",
+     "country": "NO",
+     "lang": "no",
+     "title": "Ukraina: Seks drept under nyttårsvåpenhvilen",
+     "url": "https://www.aftenposten.no/okonomi/i/aGW5KO/ukraina-seks-drept-under-nyttaarsvaapenhvilen?utm_medium=rss",
+     "time": "2027-01-01T08:31:43+00:00"
+    },
+    {
+     "outlet": "The Citizen",
+     "country": "TZ",
+     "lang": "en",
+     "title": "Russia kills six in violation of ceasefire",
+     "url": "https://www.thecitizen.co.tz/tanzania/news/international/russia-kills-six-in-violation-of-ceasefire-11266294",
+     "time": "2027-01-01T08:32:19+00:00"
+    },
+    {
+     "outlet": "Online Khabar",
+     "country": "NP",
+     "lang": "en",
+     "title": "Russia and Ukraine exchange 1,400 prisoners of war",
+     "url": "https://english.onlinekhabar.com/russia-and-ukraine-exchange-1400-prisoners-of-war.html",
+     "time": "2027-01-01T08:33:37+00:00"
+    },
+    {
+     "outlet": "NRK",
+     "country": "NO",
+     "lang": "no",
+     "title": "Ukraina: Seks sivile drept under nyttårsvåpenhvilen",
+     "url": "https://www.nrk.no/artikkel/ukraina-seks-sivile-drept-under-nyttarsvapenhvilen-1537361",
+     "time": "2027-01-01T08:39:05+00:00"
+    },
+    {
+     "outlet": "RTÉ",
+     "country": "IE",
+     "lang": "en",
+     "title": "Russia-Ukraine New Year truce appears to hold",
+     "url": "https://www.rte.ie/news/2027/0101/1604451-ukraine-russia/",
+     "time": "2027-01-01T08:49:25+00:00"
+    },
+    {
+     "outlet": "Delo",
+     "country": "SI",
+     "lang": "sl",
+     "title": "V Ukrajini ob ruskih kršitvah premirja žrtve med civilisti",
+     "url": "https://www.delo.si/novice/svet/v-ukrajini-ob-ruskih-krsitvah-premirja-zrtve-med-civilisti",
+     "time": "2027-01-01T09:03:32+00:00"
+    },
+    {
+     "outlet": "Delfi",
+     "country": "LV",
+     "lang": "lv",
+     "title": "Krievija pamiera laikā nogalinājusi sešus civiliedzīvotājus, ziņo Ukrainas puse",
+     "url": "https://www.delfi.lv/46713439/arzemes/120148384/krievija-pamiera-laika-nogalinajusi-sesus-civiliedzivotajus-zino-ukrainas-puse",
+     "time": "2027-01-01T10:10:24+00:00"
+    },
+    {
+     "outlet": "Stuff",
+     "country": "NZ",
+     "lang": "en",
+     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+     "url": "https://www.stuff.co.nz/world-news/361076184/ukraine-says-russian-attacks-kill-6-both-sides-trade-accu",
+     "time": "2027-01-01T10:51:43+00:00"
+    },
+    {
+     "outlet": "Index",
+     "country": "HR",
+     "lang": "hr",
+     "title": "Rusija i Ukrajina na Staru godinu razmijenile 700 zarobljenika",
+     "url": "https://www.index.hr/vijesti/clanak/rusija-i-ukrajina-na-staru-godinu-razmijenile-700-zarobljenika/2874910.aspx",
+     "time": "2027-01-01T11:15:00+00:00"
+    },
+    {
+     "outlet": "RMF24",
+     "country": "PL",
+     "lang": "pl",
+     "title": "Nowy Rok bez pokoju. Kijów i Moskwa oskarżają się o łamanie rozejmu",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-nowy-rok-bez-pokoju-kijow-i-moskwa-oskarzaja-sie-o-lamanie-r,nIdn,1032429",
+     "time": "2027-01-01T11:40:00+00:00"
+    },
+    {
+     "outlet": "tagesschau",
+     "country": "DE",
+     "lang": "de",
+     "title": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
+     "time": "2027-01-01T12:15:57+00:00"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "country": "TR",
+     "lang": "en",
+     "title": "6 civilians killed as Russia-Ukraine New Year truce breaks down",
+     "url": "https://www.dailysabah.com/world/europe/6-civilians-killed-as-russia-ukraine-new-year-truce-breaks-down",
+     "time": "2027-01-01T12:19:00+00:00"
+    },
+    {
+     "outlet": "Neue Zürcher Zeitung",
+     "country": "CH",
+     "lang": "de",
+     "title": "Russland und die Ukraine stoppen den Luftkrieg über Neujahr, aber ein Frieden rückt damit nicht näher",
+     "url": "https://www.nzz.ch/international/russland-und-die-ukraine-feuerpause-aber-keine-friedensaussicht-ld.10105264",
+     "time": "2027-01-01T12:44:51+00:00"
+    },
+    {
+     "outlet": "N1 Serbia",
+     "country": "RS",
+     "lang": "en",
+     "title": "Napadi uprkos novogodišnjem primirju Rusije i Ukrajine: Kijev saopštio da je poginulo šest osoba",
+     "url": "https://n1info.rs/svet/napadi-uprkos-novogodisnjem-primirju-rusije-i-ukrajine-kijev-saopstio-da-je-poginulo-sest-osoba/",
+     "time": "2027-01-01T12:47:32+00:00"
+    },
+    {
+     "outlet": "Vijesti",
+     "country": "ME",
+     "lang": "sr",
+     "title": "Ukrajina i Rusija se optužuju za kršenje novogodišnjeg primirja,...",
+     "url": "https://www.vijesti.me/svijet/evropa/844161/ukrajina-i-rusija-se-optuzuju-za-krsenje-novogodisnjeg-primirja-ukrajina-tvrdi-da-je-poginulo-sest-ljudi",
+     "time": "2027-01-01T13:06:00+00:00"
+    },
+    {
+     "outlet": "МИА",
+     "country": "MK",
+     "lang": "mk",
+     "title": "Шест цивили загинаа во руско гранатирање во Украина и покрај новогодишното примирје",
+     "url": "https://mia.mk/story/%D1%88%D0%B5%D1%81%D1%82-%D1%86%D0%B8%D0%B2%D0%B8%D0%BB%D0%B8-%D0%B7%D0%B0%D0%B3%D0%B8%D0%BD%D0%B0%D0%B0-%D0%B2%D0%BE-%D1%80%D1%83%D1%81%D0%BA%D0%BE-%D0%B3%D1%80%D0%B0%D0%BD%D0%B0%D1%82%D0%B8%D1%80%D0%B0%D1%9A%D0%B5-%D0%B2%D0%BE-%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0-%D0%B8-%D0%BF%D0%BE%D0%BA%D1%80%D0%B0%D1%98-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%B8%D1%88%D0%BD%D0%BE%D1%82%D0%BE-%D0%BF%D1%80%D0%B8%D0%BC%D0%B8%D1%80%D1%98%D0%B5",
+     "time": "2027-01-01T13:52:45+00:00"
+    },
+    {
+     "outlet": "RTP Notícias",
+     "country": "PT",
+     "lang": "pt",
+     "title": "Rússia e Ucrânia trocam acusações de violação de cessar-fogo",
+     "url": "https://www.rtp.pt/noticias/mundo/russia-e-ucrania-trocam-acusacoes-de-violacao-de-cessar-fogo_v1788909",
+     "time": "2027-01-01T13:54:49+00:00"
+    }
+   ],
+   "influence": 111,
+   "group": 3
+  },
+  {
+   "id": "e4",
+   "title": {
+    "en": "Saudi-led coalition says Houthis mined the southern Red Sea",
+    "zh": "沙特联军称胡塞在红海南部布水雷"
+   },
+   "actors": [
+    {
+     "en": "Houthis",
+     "zh": "胡塞武装",
+     "kind": "organization",
+     "also": [
+      "Houthi",
+      "Ansarallah",
+      "Hutíes",
+      "Huthi",
+      "胡塞",
+      "Хуситы",
+      "الحوثيين",
+      "الحوثي"
+     ]
+    },
+    {
+     "en": "Saudi Arabia",
+     "zh": "沙特",
+     "kind": "place",
+     "also": [
+      "Saudi",
+      "Arabia Saudita",
+      "Arabie saoudite",
+      "沙特阿拉伯",
+      "Саудовская Аравия",
+      "السعودية"
+     ]
+    },
+    {
+     "en": "Yemen",
+     "zh": "也门",
+     "kind": "place",
+     "also": [
+      "Yémen",
+      "Jemen",
+      "Йемен",
+      "اليمن"
+     ]
+    },
+    {
+     "en": "Red Sea",
+     "zh": "红海",
+     "kind": "place",
+     "also": [
+      "Mar Rojo",
+      "Mer Rouge",
+      "Mar Vermelho",
+      "Красное море",
+      "البحر الأحمر"
+     ]
+    }
+   ],
+   "reports": 3,
+   "outlets": 3,
+   "countries": {
+    "US": 2,
+    "CN": 1
+   },
+   "continents": {
+    "NA": 2,
+    "AS": 1
+   },
+   "languages": {
+    "en": 2,
+    "ar": 1
+   },
+   "trend": {
+    "hours": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "peak": 6,
+    "last6": 1,
+    "before6": 0,
+    "state": "steady"
+   },
+   "first": [
+    {
+     "outlet": "人民网阿拉伯文版（新华社稿）",
+     "country": "CN",
+     "time": "2027-01-01T01:45:00+00:00",
+     "title": "التحالف بقيادة السعودية يتهم الحوثيين بنشر ألغام بحرية جنوب البحر الأحمر",
+     "url": "http://arabic.people.com.cn/n3/2027/0101/c31662-20535690.html"
+    },
+    {
+     "outlet": "The Defense Post",
+     "country": "US",
+     "time": "2027-01-01T04:14:02+00:00",
+     "title": "Houthis Have Begun Mining Southern Red Sea Shipping Lanes, Coalition Says",
+     "url": "https://thedefensepost.com/2026/12/31/houthis-have-begun-mining-southern-red-sea-shipping-lanes-coalition-says/"
+    },
+    {
+     "outlet": "International Business Times",
+     "country": "US",
+     "time": "2027-01-01T13:43:00+00:00",
+     "title": "Saudi Arabia Turned To The Red Sea To Escape Iran's Hormuz Threat. Now Tehran's Allies Are Threatening Its Oil Lifeline.",
+     "url": "https://www.ibtimes.com/saudi-arabia-houthi-naval-mines-red-sea-oil-exports-3811488"
+    }
+   ],
+   "social": {
+    "X": 1
+   },
+   "voices": [
+    {
+     "voice": "Moataz Matar",
+     "who": "voice",
+     "platform": "X",
+     "text": "How did the Houthis end up on America's borders?! December 30, 2026",
+     "url": "https://x.com/moatazmatar",
+     "time": "2026-12-31T12:00:00+00:00"
+    }
+   ],
+   "official": [],
+   "links": [
+    {
+     "outlet": "人民网阿拉伯文版（新华社稿）",
+     "country": "CN",
+     "lang": "ar",
+     "title": "التحالف بقيادة السعودية يتهم الحوثيين بنشر ألغام بحرية جنوب البحر الأحمر",
+     "url": "http://arabic.people.com.cn/n3/2027/0101/c31662-20535690.html",
+     "time": "2027-01-01T01:45:00+00:00"
+    },
+    {
+     "outlet": "The Defense Post",
+     "country": "US",
+     "lang": "en",
+     "title": "Houthis Have Begun Mining Southern Red Sea Shipping Lanes, Coalition Says",
+     "url": "https://thedefensepost.com/2026/12/31/houthis-have-begun-mining-southern-red-sea-shipping-lanes-coalition-says/",
+     "time": "2027-01-01T04:14:02+00:00"
+    },
+    {
+     "outlet": "International Business Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Saudi Arabia Turned To The Red Sea To Escape Iran's Hormuz Threat. Now Tehran's Allies Are Threatening Its Oil Lifeline.",
+     "url": "https://www.ibtimes.com/saudi-arabia-houthi-naval-mines-red-sea-oil-exports-3811488",
+     "time": "2027-01-01T13:43:00+00:00"
+    }
+   ],
+   "influence": 11,
+   "group": 8
+  },
+  {
+   "id": "e5",
+   "title": {
+    "en": "Israeli strikes in Gaza kill 20, worst day under Eisenkot",
+    "zh": "以军空袭加沙，20人死亡"
+   },
+   "actors": [
+    {
+     "en": "Israel",
+     "zh": "以色列",
+     "kind": "place",
+     "also": [
+      "Israël",
+      "Израиль",
+      "إسرائيل",
+      "以军"
+     ]
+    },
+    {
+     "en": "Gaza",
+     "zh": "加沙",
+     "kind": "place",
+     "also": [
+      "Gaza Strip",
+      "Franja de Gaza",
+      "Газа",
+      "غزة"
+     ]
+    },
+    {
+     "en": "Gadi Eisenkot",
+     "zh": "艾森科特",
+     "kind": "person",
+     "also": [
+      "Eisenkot",
+      "Eizenkot",
+      "Айзенкот",
+      "آيزنكوت"
+     ]
+    },
+    {
+     "en": "Hamas",
+     "zh": "哈马斯",
+     "kind": "organization",
+     "also": [
+      "Hamás",
+      "ХАМАС",
+      "حماس"
+     ]
+    }
+   ],
+   "reports": 92,
+   "outlets": 73,
+   "countries": {
+    "FR": 4,
+    "AT": 3,
+    "ES": 3,
+    "RS": 3,
+    "PS": 2,
+    "PL": 2,
+    "NO": 2,
+    "TR": 2,
+    "US": 2,
+    "IE": 2,
+    "NL": 2,
+    "SG": 2,
+    "GB": 2,
+    "CA": 2,
+    "DE": 2,
+    "QA": 2,
+    "IQ": 1,
+    "NP": 1,
+    "MA": 1,
+    "MT": 1,
+    "TW": 1,
+    "MK": 1,
+    "HR": 1,
+    "ME": 1,
+    "BG": 1,
+    "PY": 1,
+    "CY": 1,
+    "MX": 1,
+    "BR": 1,
+    "NZ": 1,
+    "PK": 1,
+    "YE": 1,
+    "SI": 1,
+    "RO": 1,
+    "GH": 1,
+    "BD": 1,
+    "JO": 1,
+    "RE": 1,
+    "AU": 1,
+    "IS": 1,
+    "AE": 1,
+    "IT": 1,
+    "MY": 1,
+    "MU": 1,
+    "SN": 1,
+    "IR": 1,
+    "PT": 1,
+    "GR": 1,
+    "CH": 1,
+    "OM": 1,
+    "IL": 1,
+    "MD": 1
+   },
+   "continents": {
+    "EU": 39,
+    "AS": 20,
+    "NA": 5,
+    "AF": 5,
+    "OC": 2,
+    "SA": 2
+   },
+   "languages": {
+    "en": 34,
+    "de": 6,
+    "es": 5,
+    "fr": 4,
+    "sr": 3,
+    "nl": 2,
+    "pt": 2,
+    "no": 2,
+    "pl": 2,
+    "zh": 2,
+    "ro": 2,
+    "ar": 2,
+    "is": 1,
+    "it": 1,
+    "hr": 1,
+    "bg": 1,
+    "sl": 1,
+    "el": 1,
+    "mk": 1
+   },
+   "trend": {
+    "hours": [
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0,
+     1,
+     7,
+     7,
+     6,
+     5,
+     6,
+     7,
+     9,
+     7,
+     10,
+     5,
+     15
+    ],
+    "peak": 23,
+    "last6": 53,
+    "before6": 32,
+    "state": "rising"
+   },
+   "first": [
+    {
+     "outlet": "شبكة قدس",
+     "country": "PS",
+     "time": "2026-12-31T19:09:58+00:00",
+     "title": "104 آلاف انتهاك في عام.. الاحتلال يواصل سياسة الاستيطان والتهجير في الضفة والقدس",
+     "url": "https://qudsn.co/post?id=219779&slug=104-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83-%D9%81%D9%8A-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D8%B7%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%AA%D9%87%D8%AC%D9%8A%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%B6%D9%81%D8%A9-%D9%88%D8%A7%D9%84%D9%82%D8%AF%D8%B3"
+    },
+    {
+     "outlet": "شبكة قدس",
+     "country": "PS",
+     "time": "2026-12-31T20:39:59+00:00",
+     "title": "غزة تودّع 2026 بـ1429 شهيداً.. خروقات إسرائيلية وكارثة إنسانية متفاقمة",
+     "url": "https://qudsn.co/post?id=219780&slug=%D8%BA%D8%B2%D8%A9-%D8%AA%D9%88%D8%AF%D9%91%D8%B9-2026-%D8%A8%D9%801429-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%8B-%D8%AE%D8%B1%D9%88%D9%82%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%88%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D8%AA%D9%81%D8%A7%D9%82%D9%85%D8%A9"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "country": "TR",
+     "time": "2026-12-31T21:05:00+00:00",
+     "title": "Banality of genocide in Gaza",
+     "url": "https://www.dailysabah.com/opinion/columns/banality-of-genocide-in-gaza"
+    },
+    {
+     "outlet": "The Express Tribune",
+     "country": "PK",
+     "time": "2027-01-01T02:22:12+00:00",
+     "title": "Israel killed 125 Palestinians in occupied West Bank in 2026: Health Ministry",
+     "url": "https://tribune.com.pk/story/2648412/israel-killed-125-palestinians-in-occupied-west-bank-in-2026-health-ministry"
+    },
+    {
+     "outlet": "Defimedia",
+     "country": "MU",
+     "time": "2027-01-01T02:53:15+00:00",
+     "title": "Gaza : 5 200 enfants attendent une évacuation pour recevoir des soins à l’étranger",
+     "url": "https://defimedia.info/gaza-5-200-enfants-attendent-une-evacuation-pour-recevoir-des-soins-letranger"
+    }
+   ],
+   "social": {
+    "X": 3,
+    "Bluesky": 2,
+    "Telegram": 2
+   },
+   "voices": [
+    {
+     "voice": "Mehdi Hasan",
+     "who": "voice",
+     "platform": "X",
+     "text": "Imagine posting this on the day multiple Palestinians in Gaza, including children, were killed by Israel. Again. But Palestinians lives and security doesn’t count. Only Israeli lives and security does. Dehumanization in a single tweet:",
+     "url": "https://x.com/mehdirhasan",
+     "time": "2027-01-01T18:03:18+00:00"
+    },
+    {
+     "voice": "Owen Jones",
+     "who": "voice",
+     "platform": "Bluesky",
+     "text": "Israel just killed a Palestinian paramedic and wiped out his family. This is what extermination looks like. And this is what the so-called “moderate” alternative to Netanyahu looks like",
+     "url": "https://bsky.app/profile/owenjones.bsky.social/post/3n62phla4522z",
+     "time": "2027-01-01T17:20:25.848000+00:00"
+    },
+    {
+     "voice": "Benjamin Netanyahu",
+     "who": "politician",
+     "platform": "Telegram",
+     "text": "מי שמוותר על היעד של הפלת השלטון האיראני - פוגע בביטחון ישראל",
+     "url": "https://t.me/bnetanyahu/7762",
+     "time": "2026-12-31T10:25:38+00:00"
+    },
+    {
+     "voice": "Benjamin Netanyahu",
+     "who": "politician",
+     "platform": "X",
+     "text": "Shabbat Shalom to the people of Israel! 🇮🇱💙",
+     "url": "https://x.com/netanyahu",
+     "time": "2027-01-01T15:03:18+00:00"
+    },
+    {
+     "voice": "Itamar Ben-Gvir",
+     "who": "politician",
+     "platform": "Telegram",
+     "text": "זהו רגע משמעותי עבורי.לראשונה בישראל, המחבל שרצח את נתנאל שוקרון הי״ד מופיע בדיון בזום מתא הנידונים למוות שהקמתי, לבוש במדים האדומים שמיועדים למחבלים שהתביעה דורשת להוציא להורג.השלב הבא -גזר דין מוות והוצאתו להורג. מקווה ששר הקייטנות למחבלים, יאיר גולן, לא יעז לעצור את המדיניות שהובלתי.",
+     "url": "https://t.me/bengvir/7473",
+     "time": "2026-12-31T15:27:47+00:00"
+    },
+    {
+     "voice": "Rula Jebreal",
+     "who": "voice",
+     "platform": "X",
+     "text": "This is like Epstein joining Save the Children. A rogue state on trial for genocide—whose ministers boast of barbaric violence that killed, maimed and orphaned 100,000 of Palestinian children —cannot credibly claim to protect children. The horror in Gaza is captured in one phrase: “Wounded child, no surviving family.” That is not child protection. It is the annihilation of childhood. x.com/firasdebunks/s… F I R A S فراس",
+     "url": "https://x.com/rulajebreal",
+     "time": "2027-01-01T18:14:52+00:00"
+    }
+   ],
+   "official": [
+    {
+     "body": "UN News",
+     "country": "INT",
+     "kind": "world",
+     "title": "Gaza and West Bank: Palestinians still facing death and violence",
+     "text": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+     "time": "2026-12-31T12:00:00+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs of the Republic of Turkey",
+     "country": "TR",
+     "kind": "foreign",
+     "title": "No: 264, 31 December 2026, Regarding Israel’s Attacks in Southern Syria",
+     "text": "We condemn in the strongest terms Israel’s recent attacks in the Daraa and Quneitra provinces of Syria and its continued violations against civilians. These attacks, which constitute flagrant violations of...",
+     "url": "http://www.mfa.gov.tr/no_-264_-israil-in-suriye-nin-guneyindeki-saldirilari-hk.en.mfa",
+     "time": "2026-12-31T20:15:50+00:00"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "El País",
+     "country": "ES",
+     "lang": "es",
+     "title": "Muerte sin fin en Gaza: ¿nos limitaremos a mirar en 2027?",
+     "url": "https://elpais.com/internacional/2027-01-01/nos-limitaremos-a-mirar-en-2027.html",
+     "time": "2027-01-01T04:30:01+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
+     "url": "https://www.straitstimes.com/world/middle-east/israeli-strikes-kill-nine-in-gaza-palestinian-health-officials-say",
+     "time": "2027-01-01T07:55:24+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "Ataques de Israel matam 20 pessoas em Gaza no primeiro dia do ano, diz Hamas",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/ataques-de-israel-matam-nove-pessoas-em-gaza-no-primeiro-dia-do-ano-diz-hamas.shtml",
+     "time": "2027-01-01T08:33:00+00:00"
+    },
+    {
+     "outlet": "ABC News",
+     "country": "AU",
+     "lang": "en",
+     "title": "Woman and child among 18 killed in Gaza strikes, officials say",
+     "url": "https://www.abc.net.au/news/2027-01-01/fresh-strikes-in-gaza-city-12-killed/107550508",
+     "time": "2027-01-01T09:58:48+00:00"
+    },
+    {
+     "outlet": "CBC News",
+     "country": "CA",
+     "lang": "en",
+     "title": "7 members of same family among 20 killed in Israeli strikes across Gaza: health officials",
+     "url": "https://www.cbc.ca/news/world/israeli-strikes-gaza-january-1-9.7478867?cmp=rss",
+     "time": "2027-01-01T10:54:22+00:00"
+    },
+    {
+     "outlet": "RFI 法国国际广播电台",
+     "country": "FR",
+     "lang": "zh",
+     "title": "以军袭击加沙致15人死亡，包括两名儿童",
+     "url": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20270101-%E4%BB%A5%E5%86%9B%E8%A2%AD%E5%87%BB%E5%8A%A0%E6%B2%99%E8%87%B415%E4%BA%BA%E6%AD%BB%E4%BA%A1%EF%BC%8C%E5%8C%85%E6%8B%AC%E4%B8%A4%E5%90%8D%E5%84%BF%E7%AB%A5",
+     "time": "2027-01-01T11:39:36+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "country": "FR",
+     "lang": "en",
+     "title": "14 killed in Israeli strikes on Gaza",
+     "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+     "time": "2027-01-01T11:43:12+00:00"
+    },
+    {
+     "outlet": "El País",
+     "country": "ES",
+     "lang": "es",
+     "title": "Varios ataques de Israel matan al menos a 20 gazatíes, entre ellos siete miembros de una misma familia",
+     "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
+     "time": "2027-01-01T12:26:48+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "country": "QA",
+     "lang": "en",
+     "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+     "time": "2027-01-01T12:54:02+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "country": "FR",
+     "lang": "en",
+     "title": "Israeli strikes in Gaza kill 20, including two children, in grisly start to 2027",
+     "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+     "time": "2027-01-01T13:34:34+00:00"
+    },
+    {
+     "outlet": "Anadolu Agency",
+     "country": "TR",
+     "lang": "en",
+     "title": "Israeli strike kills 7 members of Gaza family, leaves 14-year-old boy without immediate family",
+     "url": "https://www.aa.com.tr/en/middle-east/israeli-strike-kills-7-members-of-gaza-family-leaves-14-year-old-boy-without-immediate-family/4178115",
+     "time": "2027-01-01T14:29:08+00:00"
+    },
+    {
+     "outlet": "Anadolu Agency",
+     "country": "TR",
+     "lang": "en",
+     "title": "Israel’s killing of Gaza paramedic, 6 relatives shows genocide continues: Barghouti",
+     "url": "https://www.aa.com.tr/en/middle-east/israel-s-killing-of-gaza-paramedic-6-relatives-shows-genocide-continues-barghouti/4178123",
+     "time": "2027-01-01T14:39:17+00:00"
+    },
+    {
+     "outlet": "Anadolu Agency",
+     "country": "TR",
+     "lang": "en",
+     "title": "Israeli strikes kill 2 municipal workers, Deir al-Balah mayor’s son in central Gaza",
+     "url": "https://www.aa.com.tr/en/middle-east/israeli-strikes-kill-2-municipal-workers-deir-al-balah-mayor-s-son-in-central-gaza/4178144",
+     "time": "2027-01-01T14:59:27+00:00"
+    },
+    {
+     "outlet": "BBC News",
+     "country": "GB",
+     "lang": "en",
+     "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T16:22:45+00:00"
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "country": "IL",
+     "lang": "en",
+     "title": "IDF kills five Hamas, PIJ terrorists in first strikes on Gaza of 2027",
+     "url": "https://www.jpost.com/israel-news/defense-news/article-920058",
+     "time": "2027-01-01T17:36:45+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+     "time": "2027-01-01T18:04:27+00:00"
+    },
+    {
+     "outlet": "Anadolu Agency",
+     "country": "TR",
+     "lang": "en",
+     "title": "Israel’s Arab Joint List condemns Gaza ‘massacre,’ demands immediate halt to attacks",
+     "url": "https://www.aa.com.tr/en/middle-east/israel-s-arab-joint-list-condemns-gaza-massacre-demands-immediate-halt-to-attacks/4178256",
+     "time": "2027-01-01T18:23:33+00:00"
+    },
+    {
+     "outlet": "Euronews",
+     "country": "FR",
+     "lang": "en",
+     "title": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
+     "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
+     "time": "2027-01-01T18:28:11+00:00"
+    },
+    {
+     "outlet": "CNA",
+     "country": "SG",
+     "lang": "en",
+     "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
+     "url": "https://www.channelnewsasia.com/world/israeli-strikes-in-gaza-kill-20-in-highest-daily-toll-under-eisenkot-6746051",
+     "time": "2027-01-01T18:39:29+00:00"
+    },
+    {
+     "outlet": "ANSA",
+     "country": "IT",
+     "lang": "it",
+     "title": "Capodanno di sangue a Gaza, 18 uccisi dai raid israeliani",
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/media-salgono-a-17-i-morti-nei-raid-israeliani-a-gaza_425b4970-450d-4d8d-9a56-2fc716c52ed6.html",
+     "time": "2027-01-01T18:41:37+00:00"
+    },
+    {
+     "outlet": "شبكة قدس",
+     "country": "PS",
+     "lang": "ar",
+     "title": "104 آلاف انتهاك في عام.. الاحتلال يواصل سياسة الاستيطان والتهجير في الضفة والقدس",
+     "url": "https://qudsn.co/post?id=219779&slug=104-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83-%D9%81%D9%8A-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D8%B7%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%AA%D9%87%D8%AC%D9%8A%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%B6%D9%81%D8%A9-%D9%88%D8%A7%D9%84%D9%82%D8%AF%D8%B3",
+     "time": "2026-12-31T19:09:58+00:00"
+    },
+    {
+     "outlet": "شبكة قدس",
+     "country": "PS",
+     "lang": "ar",
+     "title": "غزة تودّع 2026 بـ1429 شهيداً.. خروقات إسرائيلية وكارثة إنسانية متفاقمة",
+     "url": "https://qudsn.co/post?id=219780&slug=%D8%BA%D8%B2%D8%A9-%D8%AA%D9%88%D8%AF%D9%91%D8%B9-2026-%D8%A8%D9%801429-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%8B-%D8%AE%D8%B1%D9%88%D9%82%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%88%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D8%AA%D9%81%D8%A7%D9%82%D9%85%D8%A9",
+     "time": "2026-12-31T20:39:59+00:00"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "country": "TR",
+     "lang": "en",
+     "title": "Banality of genocide in Gaza",
+     "url": "https://www.dailysabah.com/opinion/columns/banality-of-genocide-in-gaza",
+     "time": "2026-12-31T21:05:00+00:00"
+    },
+    {
+     "outlet": "The Express Tribune",
+     "country": "PK",
+     "lang": "en",
+     "title": "Israel killed 125 Palestinians in occupied West Bank in 2026: Health Ministry",
+     "url": "https://tribune.com.pk/story/2648412/israel-killed-125-palestinians-in-occupied-west-bank-in-2026-health-ministry",
+     "time": "2027-01-01T02:22:12+00:00"
+    },
+    {
+     "outlet": "Defimedia",
+     "country": "MU",
+     "lang": "en",
+     "title": "Gaza : 5 200 enfants attendent une évacuation pour recevoir des soins à l’étranger",
+     "url": "https://defimedia.info/gaza-5-200-enfants-attendent-une-evacuation-pour-recevoir-des-soins-letranger",
+     "time": "2027-01-01T02:53:15+00:00"
+    },
+    {
+     "outlet": "La Vanguardia",
+     "country": "ES",
+     "lang": "es",
+     "title": "Un deseo de paz para 2027 entre los escombros de Gaza",
+     "url": "https://www.lavanguardia.com/internacional/20270101/11720415/deseo-paz-2027-escombros-gaza.html",
+     "time": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "outlet": "Times of Malta",
+     "country": "MT",
+     "lang": "en",
+     "title": "Israeli strikes in Gaza kill 13 including two children: rescue services",
+     "url": "https://timesofmalta.com/article/israeli-strikes-gaza-kill-13-including-two-children-rescue-services.1139324",
+     "time": "2027-01-01T08:05:00+00:00"
+    },
+    {
+     "outlet": "RTP Notícias",
+     "country": "PT",
+     "lang": "pt",
+     "title": "8h Ataques israelitas mataram pelo menos 10 pessoas em Gaza",
+     "url": "https://www.rtp.pt/noticias/noticiario-antena1/8h-ataques-israelitas-mataram-pelo-menos-10-pessoas-em-gaza_a1_1788872",
+     "time": "2027-01-01T08:26:02+00:00"
+    },
+    {
+     "outlet": "Der Standard",
+     "country": "AT",
+     "lang": "de",
+     "title": "Nahost: Mindestens 15 Tote bei israelischen Angriffen in Gaza",
+     "url": "https://www.derstandard.at/story/3000000356517/nahost-pal228stinenser-neun-tote-bei-israelischen-angriffen-in-gaza?ref=rss",
+     "time": "2027-01-01T08:31:54+00:00"
+    },
+    {
+     "outlet": "RTÉ",
+     "country": "IE",
+     "lang": "en",
+     "title": "At least 20 people killed after Israeli strikes in Gaza",
+     "url": "https://www.rte.ie/news/middle-east/2027/0101/1604450-gaza-middle-east/",
+     "time": "2027-01-01T08:32:44+00:00"
+    },
+    {
+     "outlet": "شبكة قدس",
+     "country": "PS",
+     "lang": "ar",
+     "title": "قصف غزة في أول أيام 2027: 20 شهيدًا بينهم أطفال ونساء",
+     "url": "https://qudsn.co/post?id=219782&slug=%D9%81%D9%8A-%D8%A3%D9%88%D9%84-%D8%A3%D9%8A%D8%A7%D9%85-2027-15-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7%D9%8B-%D9%81%D9%8A-%D9%82%D8%B5%D9%81-%D8%BA%D8%B2%D8%A9-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%88%D9%86%D8%B3%D8%A7%D8%A1",
+     "time": "2027-01-01T08:37:00+00:00"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "country": "TR",
+     "lang": "en",
+     "title": "Israeli strikes kill 12 Palestinians in Gaza on New Year's Day",
+     "url": "https://www.dailysabah.com/world/mid-east/israeli-strikes-kill-12-palestinians-in-gaza-on-new-years-day",
+     "time": "2027-01-01T08:38:00+00:00"
+    },
+    {
+     "outlet": "Shafaq News",
+     "country": "IQ",
+     "lang": "en",
+     "title": "Israeli attacks kill 15+ in Gaza, West Bank raids continue",
+     "url": "https://shafaq.com/en/Middle-East/Israeli-attacks-kill-15-in-Gaza-West-Bank-raids-continue",
+     "time": "2027-01-01T09:31:32+00:00"
+    },
+    {
+     "outlet": "RTP Notícias",
+     "country": "PT",
+     "lang": "pt",
+     "title": "Pelo menos dez pessoas morreram na Faixa de Gaza",
+     "url": "https://www.rtp.pt/noticias/mundo/pelo-menos-dez-pessoas-morreram-na-faixa-de-gaza_n1788878",
+     "time": "2027-01-01T09:37:39+00:00"
+    },
+    {
+     "outlet": "Cyprus Mail",
+     "country": "CY",
+     "lang": "en",
+     "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
+     "url": "https://cyprus-mail.com/2027/01/01/israeli-strikes-kill-12-people-in-gaza-palestinian-officials-say",
+     "time": "2027-01-01T09:39:30+00:00"
+    },
+    {
+     "outlet": "Online Khabar",
+     "country": "NP",
+     "lang": "en",
+     "title": "Israeli strikes and gunfire kill 10, including 2 children, in Gaza",
+     "url": "https://english.onlinekhabar.com/israeli-strikes-and-gunfire-kill-10-including-2-children-in-gaza.html",
+     "time": "2027-01-01T09:44:07+00:00"
+    },
+    {
+     "outlet": "The Express Tribune",
+     "country": "PK",
+     "lang": "en",
+     "title": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
+     "url": "https://tribune.com.pk/story/2648456/israeli-strikes-kill-at-least-18-in-gaza-highest-daily-toll-under-eisenkot",
+     "time": "2027-01-01T09:46:06+00:00"
+    },
+    {
+     "outlet": "ORF",
+     "country": "AT",
+     "lang": "de",
+     "title": "Bericht: Viele Tote bei neuen Angriffen Israels in Gaza",
+     "url": "https://orf.at/stories/3452539/",
+     "time": "2027-01-01T09:57:13+00:00"
+    },
+    {
+     "outlet": "Дневник",
+     "country": "BG",
+     "lang": "bg",
+     "title": "Израелски удари убиха 12 души в Газа",
+     "url": "https://www.dnevnik.bg/burzi-novini/2027/01/01/4996963_izraelski_udari_ubiha_12_dushi_v_gaza/?ref=rss",
+     "time": "2027-01-01T10:12:00+00:00"
+    },
+    {
+     "outlet": "tagesschau",
+     "country": "DE",
+     "lang": "de",
+     "title": "Viele Tote bei neuen Angriffen Israels in Gaza",
+     "url": "https://www.tagesschau.de/video/video-1709240.html",
+     "time": "2027-01-01T10:17:55+00:00"
+    }
+   ],
+   "influence": 259,
+   "group": 1
+  },
+  {
+   "id": "e6",
+   "title": {
+    "en": "Taiwan's Lai answers Trump and Xi in New Year speech",
+    "zh": "赖清德元旦讲话，回应特朗普和习近平"
+   },
+   "actors": [
+    {
+     "en": "Lai Ching-te",
+     "zh": "赖清德",
+     "kind": "person",
+     "also": [
+      "Lai",
+      "William Lai",
+      "賴清德",
+      "頼清徳",
+      "Лай Циндэ"
+     ]
+    },
+    {
+     "en": "Xi Jinping",
+     "zh": "习近平",
+     "kind": "person",
+     "also": [
+      "Xi",
+      "習近平",
+      "Си Цзиньпин"
+     ]
+    },
+    {
+     "en": "Donald Trump",
+     "zh": "特朗普",
+     "kind": "person",
+     "also": [
+      "Trump",
+      "川普",
+      "Трамп",
+      "ترامب"
+     ]
+    },
+    {
+     "en": "Taiwan",
+     "zh": "台湾",
+     "kind": "place",
+     "also": [
+      "Taiwán",
+      "Taïwan",
+      "臺灣",
+      "台灣",
+      "台湾",
+      "Тайвань"
+     ]
+    },
+    {
+     "en": "China",
+     "zh": "中国",
+     "kind": "place",
+     "also": [
+      "Chine",
+      "中國",
+      "Китай",
+      "الصين",
+      "Beijing",
+      "北京"
+     ]
+    }
+   ],
+   "reports": 19,
+   "outlets": 18,
+   "countries": {
+    "US": 4,
+    "JP": 2,
+    "DE": 1,
+    "IN": 1,
+    "SR": 1,
+    "GB": 1,
+    "TZ": 1,
+    "QA": 1,
+    "AU": 1,
+    "GT": 1,
+    "NL": 1,
+    "FR": 1,
+    "RO": 1,
+    "ES": 1
+   },
+   "continents": {
+    "EU": 6,
+    "NA": 5,
+    "AS": 4,
+    "AF": 1,
+    "OC": 1,
+    "SA": 1
+   },
+   "languages": {
+    "en": 9,
+    "zh": 3,
+    "nl": 2,
+    "es": 2,
+    "ja": 1,
+    "ro": 1
+   },
+   "trend": {
+    "hours": [
+     0,
+     1,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0,
+     2,
+     1,
+     2,
+     1,
+     0,
+     1,
+     0,
+     1,
+     3,
+     0,
+     0
+    ],
+    "peak": 21,
+    "last6": 5,
+    "before6": 6,
+    "state": "steady"
+   },
+   "first": [
+    {
+     "outlet": "Gulf Times",
+     "country": "QA",
+     "time": "2026-12-31T21:00:00+00:00",
+     "title": "Taiwan's leader says relations with US remain 'strong and robust'",
+     "url": "https://www.gulf-times.com/article/741281/international/rest-of-the-world/taiwans-leader-says-relations-with-us-remain-strong-and-robust"
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "country": "US",
+     "time": "2026-12-31T23:34:00+00:00",
+     "title": "Opinion | Trump Plays With Fire on Taiwan",
+     "url": "https://www.wsj.com/opinion/donald-trump-taiwan-china-xi-jinping-683bfd71?mod=rss_worldnews"
+    },
+    {
+     "outlet": "The Japan Times",
+     "country": "JP",
+     "time": "2027-01-01T00:00:00+00:00",
+     "title": "China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+     "url": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/"
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "country": "US",
+     "time": "2027-01-01T00:06:35+00:00",
+     "title": "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message",
+     "url": "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message"
+    },
+    {
+     "outlet": "The Japan Times",
+     "country": "JP",
+     "time": "2027-01-01T03:22:00+00:00",
+     "title": "Taiwan’s leader says relations with U.S. remain ‘strong and robust’",
+     "url": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/taiwan-lai-us-trump-china/"
+    }
+   ],
+   "social": {
+    "X": 4,
+    "YouTube": 2,
+    "微信公众号（搜狗）": 2,
+    "小红书": 2,
+    "Bilibili": 1
+   },
+   "voices": [
+    {
+     "voice": "Lei's Real Talk",
+     "who": "voice",
+     "platform": "YouTube",
+     "text": "Trump on Taiwan: Is He Playing Xi, or Is Xi Playing Him?.",
+     "url": "https://www.youtube.com/watch?v=PKm_RZmCUkQ",
+     "time": "2027-01-01T03:03:59+00:00"
+    },
+    {
+     "voice": "Mao Ning",
+     "who": "politician",
+     "platform": "X",
+     "text": "May 2027 bring peace, prosperity, good health, and success to everyone. Looking forward to sharing more stories of China and China’s diplomacy with you. ✨",
+     "url": "https://x.com/spoxchn_maoning",
+     "time": "2027-01-01T01:06:30+00:00"
+    },
+    {
+     "voice": "Lai Ching-te",
+     "who": "politician",
+     "platform": "X",
+     "text": "As 2027 begins, the people of #Taiwan are committed to preserving our hard-won achievements—from new heights in economic growth & ensuring that prosperity benefits all, to stronger defense & enhanced social resilience. We will keep making great strides towards a brighter future. Search filters People From anyone People you follow Location Anywhere Near you Advanced search Today’s News Elon Musk Hails Grok 5 as 2027 Banger After Beta Launch 19h ago · News · 248.4K posts Tesla Unveils Optimus Gen 3 Robots Playing Soccer Autonomously 1d ago · News · 146.6K posts Musk Slams New York Times Over Spa",
+     "url": "https://x.com/chingtelai",
+     "time": "2027-01-01T04:07:28+00:00"
+    },
+    {
+     "voice": "Lai Ching-te",
+     "who": "politician",
+     "platform": "X",
+     "text": "As 2027 begins, the people of #Taiwan are committed to preserving our hard-won achievements—from new heights in economic growth & ensuring that prosperity benefits all, to stronger defense & enhanced social resilience. We will keep making great strides towards a brighter future.",
+     "url": "https://x.com/chingtelai",
+     "time": "2027-01-01T04:22:38+00:00"
+    },
+    {
+     "voice": "Lai Ching-te",
+     "who": "politician",
+     "platform": "X",
+     "text": "As 2027 begins, the people of #Taiwan are committed to preserving our hard-won achievements—from new heights in economic growth & ensuring that prosperity benefits all, to stronger defense & enhanced social resilience. We will keep making great strides towards a brighter future.",
+     "url": "https://x.com/chingtelai",
+     "time": "2027-01-01T04:07:28+00:00"
+    },
+    {
+     "voice": "Lai Ching-te",
+     "who": "politician",
+     "platform": "YouTube",
+     "text": "以實力守護和平 以繁榮照顧人民｜賴清德總統 2027 新年談話.",
+     "url": "https://www.youtube.com/watch?v=E6BFOwIiANo",
+     "time": "2027-01-01T12:00:10+00:00"
+    }
+   ],
+   "official": [],
+   "links": [
+    {
+     "outlet": "The Wall Street Journal",
+     "country": "US",
+     "lang": "en",
+     "title": "Opinion | Trump Plays With Fire on Taiwan",
+     "url": "https://www.wsj.com/opinion/donald-trump-taiwan-china-xi-jinping-683bfd71?mod=rss_worldnews",
+     "time": "2026-12-31T23:34:00+00:00"
+    },
+    {
+     "outlet": "The Japan Times",
+     "country": "JP",
+     "lang": "en",
+     "title": "China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+     "url": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/",
+     "time": "2027-01-01T00:00:00+00:00"
+    },
+    {
+     "outlet": "The Japan Times",
+     "country": "JP",
+     "lang": "en",
+     "title": "Taiwan’s leader says relations with U.S. remain ‘strong and robust’",
+     "url": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/taiwan-lai-us-trump-china/",
+     "time": "2027-01-01T03:22:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "country": "JP",
+     "lang": "ja",
+     "title": "台湾と中国「混同してはならない」 頼総統、トランプ大統領を念頭に",
+     "url": "http://www.asahi.com/articles/ASW1111DFW11UHBI009M.html?ref=rss",
+     "time": "2027-01-01T03:34:25+00:00"
+    },
+    {
+     "outlet": "德国之声中文",
+     "country": "DE",
+     "lang": "zh",
+     "title": "習近平新年喊「祖國統一」 賴清德駁「台灣製造」非中國",
+     "url": "https://www.dw.com/zh/習近平新年喊「祖國統一」-賴清德駁「台灣製造」非中國/a-80329580?maca=chi-rss-chi-all-1127-rdf",
+     "time": "2027-01-01T05:16:00+00:00"
+    },
+    {
+     "outlet": "ABC News",
+     "country": "US",
+     "lang": "en",
+     "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
+     "url": "https://abcnews.com/International/wireStory/taiwans-lai-calls-peace-china-xi-urges-reunification-139294734",
+     "time": "2027-01-01T08:58:20+00:00"
+    },
+    {
+     "outlet": "RFI 法国国际广播电台",
+     "country": "FR",
+     "lang": "zh",
+     "title": "赖清德元旦谈话吁维持台海和平现状",
+     "url": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20270101-%E8%B5%96%E6%B8%85%E5%BE%B7%E5%85%83%E6%97%A6%E8%B0%88%E8%AF%9D%E5%90%81%E7%BB%B4%E6%8C%81%E5%8F%B0%E6%B5%B7%E5%92%8C%E5%B9%B3%E7%8E%B0%E7%8A%B6",
+     "time": "2027-01-01T09:08:37+00:00"
+    },
+    {
+     "outlet": "Fox News",
+     "country": "US",
+     "lang": "en",
+     "title": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
+     "url": "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
+     "time": "2027-01-01T10:00:05+00:00"
+    },
+    {
+     "outlet": "El País",
+     "country": "ES",
+     "lang": "es",
+     "title": "El presidente taiwanés responde a Trump: “Taiwán es Taiwán y China es China”",
+     "url": "https://elpais.com/internacional/2027-01-01/el-presidente-taiwanes-responde-a-trump-taiwan-es-taiwan-y-china-es-china.html",
+     "time": "2027-01-01T10:15:15+00:00"
+    },
+    {
+     "outlet": "BBC 中文",
+     "country": "GB",
+     "lang": "zh",
+     "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
+     "url": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T13:44:55+00:00"
+    },
+    {
+     "outlet": "ABC News",
+     "country": "AU",
+     "lang": "en",
+     "title": "Taiwan urges peace as Xi pushes reunification in New Year address",
+     "url": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894",
+     "time": "2027-01-01T15:48:22+00:00"
+    },
+    {
+     "outlet": "The Times of India",
+     "country": "IN",
+     "lang": "en",
+     "title": "Taiwan's Lai calls for peace with China, says island must strengthen defences",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/maintain-the-peaceful-status-quo-taiwans-lai-calls-for-peace-with-china-says-island-must-strengthen-defences/articleshow/137229609.cms",
+     "time": "2027-01-01T16:46:39+00:00"
+    },
+    {
+     "outlet": "Gulf Times",
+     "country": "QA",
+     "lang": "en",
+     "title": "Taiwan's leader says relations with US remain 'strong and robust'",
+     "url": "https://www.gulf-times.com/article/741281/international/rest-of-the-world/taiwans-leader-says-relations-with-us-remain-strong-and-robust",
+     "time": "2026-12-31T21:00:00+00:00"
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "country": "US",
+     "lang": "en",
+     "title": "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message",
+     "url": "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message",
+     "time": "2027-01-01T00:06:35+00:00"
+    },
+    {
+     "outlet": "Starnieuws",
+     "country": "SR",
+     "lang": "nl",
+     "title": "Xi roept Taiwan op tot vreedzame hereniging met China",
+     "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582",
+     "time": "2027-01-01T05:57:00+00:00"
+    },
+    {
+     "outlet": "The Citizen",
+     "country": "TZ",
+     "lang": "en",
+     "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
+     "url": "https://www.thecitizen.co.tz/tanzania/news/international/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-11266310",
+     "time": "2027-01-01T08:45:27+00:00"
+    },
+    {
+     "outlet": "NU.nl",
+     "country": "NL",
+     "lang": "nl",
+     "title": "Taiwanese president wijst Trump terecht omdat die Taiwan als China omschrijft",
+     "url": "https://www.nu.nl/buitenland/6421538/taiwanese-president-wijst-trump-terecht-omdat-die-taiwan-als-china-omschrijft.html",
+     "time": "2027-01-01T11:25:18+00:00"
+    },
+    {
+     "outlet": "La Hora",
+     "country": "GT",
+     "lang": "es",
+     "title": "«Taiwán es Taiwán y China es China»: Lai Ching-te responde a Trump y llama a reforzar la defensa de la isla",
+     "url": "https://lahora.gt/internacionales/la-hora/2027/01/01/taiwan-es-taiwan-y-china-es-china-lai-ching-te-responde-a-trump-y-llama-a-reforzar-la-defensa-de-la-isla/",
+     "time": "2027-01-01T16:51:39+00:00"
+    },
+    {
+     "outlet": "Digi24",
+     "country": "RO",
+     "lang": "ro",
+     "title": "„Taiwanul este Taiwan, iar China este China”. Replica președintelui taiwanez după afirmațiile lui Donald Trump despre cipuri",
+     "url": "https://www.digi24.ro/stiri/externe/mapamond/taiwanul-este-taiwan-iar-china-este-china-replica-presedintelui-taiwanez-dupa-afirmatiile-lui-donald-trump-despre-cipuri-4102589",
+     "time": "2027-01-01T16:57:34+00:00"
+    }
+   ],
+   "influence": 83,
+   "group": 4
+  },
+  {
+   "id": "e7",
+   "title": {
+    "en": "US 10-year yield ends 2026 near 5.2% as inflation fears grow",
+    "zh": "美债收益率冲到近5.2%，美元全年大涨"
+   },
+   "actors": [
+    {
+     "en": "US Treasury bonds",
+     "zh": "美国国债",
+     "kind": "organization",
+     "also": [
+      "Treasury",
+      "Treasuries",
+      "Treasury yield",
+      "美债",
+      "10年期"
+     ]
+    },
+    {
+     "en": "Federal Reserve",
+     "zh": "美联储",
+     "kind": "organization",
+     "also": [
+      "Fed",
+      "Reserva Federal",
+      "Réserve fédérale",
+      "ФРС",
+      "聯準會"
+     ]
+    },
+    {
+     "en": "United States",
+     "zh": "美国",
+     "kind": "place",
+     "also": [
+      "US",
+      "U.S.",
+      "USA",
+      "EE.UU.",
+      "États-Unis",
+      "США"
+     ]
+    }
+   ],
+   "reports": 23,
+   "outlets": 17,
+   "countries": {
+    "ES": 3,
+    "MK": 2,
+    "DE": 1,
+    "US": 1,
+    "FR": 1,
+    "BR": 1,
+    "SV": 1,
+    "AR": 1,
+    "PE": 1,
+    "PY": 1,
+    "XK": 1,
+    "AT": 1,
+    "CN": 1,
+    "MX": 1
+   },
+   "continents": {
+    "EU": 9,
+    "SA": 4,
+    "NA": 3,
+    "AS": 1
+   },
+   "languages": {
+    "es": 8,
+    "en": 2,
+    "mk": 2,
+    "de": 2,
+    "zh": 1,
+    "pt": 1,
+    "sq": 1
+   },
+   "trend": {
+    "hours": [
+     1,
+     0,
+     3,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     2,
+     1,
+     2,
+     0,
+     1,
+     2,
+     2,
+     0,
+     1,
+     1,
+     1,
+     2,
+     1,
+     0,
+     1
+    ],
+    "peak": 2,
+    "last6": 6,
+    "before6": 6,
+    "state": "steady"
+   },
+   "first": [
+    {
+     "outlet": "La Nación",
+     "country": "PY",
+     "time": "2026-12-31T19:10:00+00:00",
+     "title": "El dólar cierra el año por encima de los G. 6.000 tras repunte en los últimos meses",
+     "url": "http://www.lanacion.com.py/negocios/2026/12/31/el-dolar-cierra-el-ano-por-encima-de-los-g-6000-tras-repunte-en-los-ultimos-meses/"
+    },
+    {
+     "outlet": "华尔街见闻",
+     "country": "CN",
+     "time": "2026-12-31T21:05:55+00:00",
+     "title": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，险创1996年以来最差收官日",
+     "url": "https://wallstreetcn.com/articles/3789343"
+    },
+    {
+     "outlet": "CNBC",
+     "country": "US",
+     "time": "2026-12-31T21:09:58+00:00",
+     "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+     "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+    },
+    {
+     "outlet": "El Financiero",
+     "country": "MX",
+     "time": "2026-12-31T21:22:03+00:00",
+     "title": "El dólar se fortalece y el peso retrocede: Así cierra el tipo de cambio este 2026",
+     "url": "https://www.elfinanciero.com.mx/mercados/2026/12/31/peso-dolar-precio-hoy-31-de-diciembre-de-2026/"
+    },
+    {
+     "outlet": "华尔街见闻",
+     "country": "CN",
+     "time": "2027-01-01T01:36:05+00:00",
+     "title": "美债年末大抛售，10年期收益率逼近5.2%，创1999年来最高年终水平",
+     "url": "https://wallstreetcn.com/articles/3789356"
+    }
+   ],
+   "social": {
+    "X": 16,
+    "YouTube": 11,
+    "Google Trends": 3,
+    "小红书": 3,
+    "Bluesky": 2,
+    "Telegram": 2,
+    "Mastodon": 1,
+    "Facebook": 1,
+    "Threads": 1,
+    "Truth Social": 1,
+    "微信公众号（搜狗）": 1
+   },
+   "voices": [
+    {
+     "voice": "Lee Jae Myung",
+     "who": "politician",
+     "platform": "YouTube",
+     "text": "2027년 정미년을 맞이하며.",
+     "url": "https://www.youtube.com/shorts/x72q7phLhSI",
+     "time": "2027-01-01T04:48:39+00:00"
+    },
+    {
+     "voice": "Mark Carney",
+     "who": "politician",
+     "platform": "YouTube",
+     "text": "Rétrospective de l'année 2026..",
+     "url": "https://www.youtube.com/shorts/6j5VKbAfRxo",
+     "time": "2026-12-31T15:42:57+00:00"
+    },
+    {
+     "voice": "Jean-Luc Mélenchon",
+     "who": "politician",
+     "platform": "YouTube",
+     "text": "C’était 2026 ! Hâte de 2027 ? 🐢🦋.",
+     "url": "https://www.youtube.com/shorts/z0reUH-Dw8o",
+     "time": "2026-12-31T09:56:20+00:00"
+    },
+    {
+     "voice": "Mark Carney",
+     "who": "politician",
+     "platform": "YouTube",
+     "text": "A look back on 2026..",
+     "url": "https://www.youtube.com/shorts/37Qpnki7RaI",
+     "time": "2026-12-31T15:43:11+00:00"
+    },
+    {
+     "voice": "Dmitry Medvedev",
+     "who": "politician",
+     "platform": "Telegram",
+     "text": "С новым, 2027 годом!",
+     "url": "https://t.me/medvedev_telegram/675",
+     "time": "2026-12-31T12:02:06+00:00"
+    },
+    {
+     "voice": "Lee Jae Myung",
+     "who": "politician",
+     "platform": "YouTube",
+     "text": "[2027 대통령 신년사] 2027년, ‘민생 역전’으로 국민 삶의 대도약을 이루겠습니다.",
+     "url": "https://www.youtube.com/watch?v=IWLl2ZUV52c",
+     "time": "2026-12-31T20:00:24+00:00"
+    },
+    {
+     "voice": "David Pakman",
+     "who": "voice",
+     "platform": "YouTube",
+     "text": "Another year, another potential escalation..",
+     "url": "https://www.youtube.com/shorts/8wkAmY8-dkM",
+     "time": "2027-01-01T15:00:05+00:00"
+    },
+    {
+     "voice": "Ignacio Escolar",
+     "who": "voice",
+     "platform": "X",
+     "text": "This is what all pensions will look like starting January 1, 2027: minimum, maximum, and non-contributory Así quedan todas las pensiones a partir del 1 de enero de 2027: mínimas, máxima y no contributivas From eldiario.es",
+     "url": "https://x.com/iescolar",
+     "time": "2027-01-01T09:01:01+00:00"
+    },
+    {
+     "voice": "Ekrem İmamoğlu",
+     "who": "politician",
+     "platform": "Telegram",
+     "text": "Geleceği 2027’de kurma zamanı geldi!",
+     "url": "https://t.me/e_imamoglu/1679",
+     "time": "2027-01-01T14:17:25+00:00"
+    },
+    {
+     "voice": "David Hundeyin",
+     "who": "voice",
+     "platform": "X",
+     "text": "Healthwise, a very inauspicious end to the year. Imagine closing 2026 with a flu🤒",
+     "url": "https://x.com/davidhundeyin",
+     "time": "2026-12-31T22:05:52+00:00"
+    },
+    {
+     "voice": "Alexander Van der Bellen",
+     "who": "politician",
+     "platform": "X",
+     "text": "Wir wissen nicht, was 2027 bringt. Aber wir können unseren Teil dazu beitragen, dass es für uns alle ein besseres Jahr wird. Ich wünsche uns allen ein friedliches, ein glückliches und ein zuversichtliches Jahr 2027. (vdb) 💬 Neujahrsansprache 2027 – youtu.be/xc2ncpiJc2c ALT",
+     "url": "https://x.com/vanderbellen",
+     "time": "2027-01-01T19:05:49+00:00"
+    },
+    {
+     "voice": "Jordan Bardella",
+     "who": "politician",
+     "platform": "YouTube",
+     "text": "Bonne année 2027 !.",
+     "url": "https://www.youtube.com/watch?v=Edb8EVEEy7M",
+     "time": "2026-12-31T10:00:10+00:00"
+    }
+   ],
+   "official": [
+    {
+     "body": "Montenegro",
+     "country": "ME",
+     "kind": "government",
+     "title": "Mjesečni makroekonomski izvještaj – novembar 2026. godine",
+     "text": "",
+     "url": "https://www.gov.me/clanak/mjesecni-makroekonomski-izvjestaj-novembar-2026-godine",
+     "time": "2026-12-31T19:22:07+00:00"
+    },
+    {
+     "body": "Central Bank of Bolivia",
+     "country": "BO",
+     "kind": "bank",
+     "title": "Programa Monetario 2027",
+     "text": "",
+     "url": "https://www.bcb.gob.bo/?q=content/programa-monetario-2027-0",
+     "time": "2026-12-30T20:03:00+00:00"
+    },
+    {
+     "body": "Reserve Bank of India",
+     "country": "IN",
+     "kind": "bank",
+     "title": "Press Releases, Rate of Interest on Floating Rate Savings Bond, 2020 (Taxable) – FRSB 2020(T) for the Period January 01, 2027 – June 30, 2027, January 01, 2027",
+     "text": "",
+     "url": "https://website.rbi.org.in/press-releases/rate-interest-floating-rate-savings-bond-2020-taxable-frsb-2020t-period-january-01-2027-june-30-2027-645781",
+     "time": "2027-01-01T19:00:02.583521+00:00"
+    },
+    {
+     "body": "Parliament of Kenya",
+     "country": "KE",
+     "kind": "government",
+     "title": "2026 - 2027 BUDGET DOCUMENTS",
+     "text": "",
+     "url": "http://www.parliament.go.ke/index.php/2026-2027-budget-documents",
+     "time": "2027-01-01T02:02:53.809741+00:00"
+    },
+    {
+     "body": "Croatian National Bank",
+     "country": "HR",
+     "kind": "bank",
+     "title": "Objava statističkih podataka o platnoj bilanci, stanju bruto inozemnog duga i stanju međunarodnih ulaganja za treće tromjesečje 2026.",
+     "text": "",
+     "url": "https://www.hnb.hr/-/objava-statistickih-podataka-o-platnoj-bilanci-stanju-bruto-inozemnog-duga-i-stanju-medjunarodnih-ulaganja-za-trece-tromjesecje-2026",
+     "time": "2027-01-01T19:00:02.583521+00:00"
+    },
+    {
+     "body": "National Bank of Moldova",
+     "country": "MD",
+     "kind": "bank",
+     "title": "Activele oficiale de rezervă şi alte active valutare, 24 Decembrie 2026",
+     "text": "",
+     "url": "http://www.bnm.md/bdi/pages/reports/dovre/DOVRE1.xhtml?lang=ro&id=81781",
+     "time": "2026-12-30T22:00:00+00:00"
+    },
+    {
+     "body": "Statistics Austria",
+     "country": "AT",
+     "kind": "statistics",
+     "title": "05.01.2027 Umsatzsteuervoranmeldungsstatistik Oktober 2026",
+     "text": "",
+     "url": "https://www.statistik.at/statistiken/volkswirtschaft-und-oeffentliche-finanzen/oeffentliche-finanzen/steuerstatistiken/umsatzsteuervoranmeldungsstatistik",
+     "time": "2027-01-01T19:00:02.583521+00:00"
+    },
+    {
+     "body": "Ministry of Economy and Finance",
+     "country": "KR",
+     "kind": "finance",
+     "title": "2027ë  1ë¶ê¸° ì ì© ê³µê³µìê¸ê´ë¦¬ê¸°ê¸ ê¸ë¦¬ ê³µì§ 2026-12-30",
+     "text": "",
+     "url": "http://www.moef.go.kr/nw/nes/detailNesDtaView.do;jsessionid=7gf1hpPCNvlYi7NbmsTDkTRmRK_IWHJTpAoGm1-r.node40?searchBbsId=MOSFBBS_000000000030&searchNttId=MOSF_000000000080409&menuNo=4050100",
+     "time": "2027-01-01T19:00:02.583521+00:00"
+    },
+    {
+     "body": "Ministry of Finance",
+     "country": "SI",
+     "kind": "finance",
+     "title": "Državni proračun v 2026 z nižjim primanjkljajem od načrtovanega",
+     "text": "Po predhodnih podatkih bo državni proračun ob koncu leta 2026 zabeležil za približno 100 milijonov evrov nižji primanjkljaj od načrtovanega, pri čemer bodo poravnane vse za to leto načrtovane obveznosti. »Za nami je zahtevno leto, vendar nam je z odgovorno politiko uspelo ohraniti zdrave javne finan",
+     "url": "https://www.gov.si/novice/2026-12-31-drzavni-proracun-v-2026-z-nizjim-primanjkljajem-od-nacrtovanega/",
+     "time": "2026-12-31T12:38:00+00:00"
+    },
+    {
+     "body": "Burkina Faso",
+     "country": "BF",
+     "kind": "government",
+     "title": "Bulletin statistique de la dette N°4-Fin septembre 2026",
+     "text": "",
+     "url": "https://gouvernement.gov.bf/actualites/bulletin-statistique-de-la-dette-n4-fin-septembre-2026/",
+     "time": "2026-12-31T22:29:18+00:00"
+    },
+    {
+     "body": "Federal Bureau of Statistics",
+     "country": "BA",
+     "kind": "statistics",
+     "title": "Bruto domaći proizvod 2025 (SB-429)",
+     "text": "Bruto domaci proizvod 2025.pdf",
+     "url": "http://fzs.ba/index.php/2026/12/31/bruto-domaci-proizvod-2025-sb-429/",
+     "time": "2026-12-31T10:54:30+00:00"
+    },
+    {
+     "body": "Reserve Bank of India",
+     "country": "IN",
+     "kind": "bank",
+     "title": "Press Releases, Indicative Calendar of Market borrowings by State Governments/ Union Territories for the Quarter January – March 2027, January 01, 2027",
+     "text": "",
+     "url": "https://website.rbi.org.in/press-releases/indicative-calendar-market-borrowings-state-governments-union-territories-quarter-january-march-2027-645793",
+     "time": "2027-01-01T19:00:02.583521+00:00"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "华尔街见闻",
+     "country": "CN",
+     "lang": "zh",
+     "title": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，险创1996年以来最差收官日",
+     "url": "https://wallstreetcn.com/articles/3789343",
+     "time": "2026-12-31T21:05:55+00:00"
+    },
+    {
+     "outlet": "CNBC",
+     "country": "US",
+     "lang": "en",
+     "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+     "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+     "time": "2026-12-31T21:09:58+00:00"
+    },
+    {
+     "outlet": "华尔街见闻",
+     "country": "CN",
+     "lang": "zh",
+     "title": "美债年末大抛售，10年期收益率逼近5.2%，创1999年来最高年终水平",
+     "url": "https://wallstreetcn.com/articles/3789356",
+     "time": "2027-01-01T01:36:05+00:00"
+    },
+    {
+     "outlet": "华尔街见闻",
+     "country": "CN",
+     "lang": "zh",
+     "title": "四连涨强势收官！美元2026年涨超9%，创2015年来最强年度表现",
+     "url": "https://wallstreetcn.com/articles/3789358",
+     "time": "2027-01-01T02:21:52+00:00"
+    },
+    {
+     "outlet": "El País",
+     "country": "ES",
+     "lang": "es",
+     "title": "La IA provoca la mayor avalancha financiera de la historia con un futuro incierto de cara a 2027",
+     "url": "https://elpais.com/economia/2027-01-01/la-ia-provoca-la-mayor-avalancha-financiera-de-la-historia-con-un-futuro-incierto-de-cara-a-2027.html",
+     "time": "2027-01-01T04:15:00+00:00"
+    },
+    {
+     "outlet": "Euronews",
+     "country": "FR",
+     "lang": "en",
+     "title": "Will 2027 be the year that investors move back to bonds?",
+     "url": "https://www.euronews.com/2027/01/01/will-2027-be-the-year-that-investors-move-back-to-bonds",
+     "time": "2027-01-01T05:20:56+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "Regras da aposentadoria do INSS mudam a partir desta sexta (1º); veja quem consegue o benefício em 2027",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/regras-da-aposentadoria-do-inss-mudam-a-partir-desta-sexta-1o-veja-quem-consegue-o-beneficio-em-2027.shtml",
+     "time": "2027-01-01T07:00:00+00:00"
+    },
+    {
+     "outlet": "华尔街见闻",
+     "country": "CN",
+     "lang": "zh",
+     "title": "从“开门红”到“关门黑”！AI交易退潮，对冲基金或迎2022年以来最差年份",
+     "url": "https://wallstreetcn.com/articles/3789372",
+     "time": "2027-01-01T08:29:22+00:00"
+    },
+    {
+     "outlet": "La Nación",
+     "country": "PY",
+     "lang": "es",
+     "title": "El dólar cierra el año por encima de los G. 6.000 tras repunte en los últimos meses",
+     "url": "http://www.lanacion.com.py/negocios/2026/12/31/el-dolar-cierra-el-ano-por-encima-de-los-g-6000-tras-repunte-en-los-ultimos-meses/",
+     "time": "2026-12-31T19:10:00+00:00"
+    },
+    {
+     "outlet": "El Financiero",
+     "country": "MX",
+     "lang": "es",
+     "title": "El dólar se fortalece y el peso retrocede: Así cierra el tipo de cambio este 2026",
+     "url": "https://www.elfinanciero.com.mx/mercados/2026/12/31/peso-dolar-precio-hoy-31-de-diciembre-de-2026/",
+     "time": "2026-12-31T21:22:03+00:00"
+    },
+    {
+     "outlet": "La Vanguardia",
+     "country": "ES",
+     "lang": "es",
+     "title": "Lo que sube y lo que baja en 2027",
+     "url": "https://www.lavanguardia.com/economia/20270101/11720371/sube-baja-2027.html",
+     "time": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "outlet": "Gestión",
+     "country": "PE",
+     "lang": "es",
+     "title": "Dólar marca en 2026 mayor alza en 5 años: ¿se acelerará en 2027?",
+     "url": "https://gestion.pe/tu-dinero/dolar-marca-en-2026-mayor-alza-en-5-anos-se-acelerara-en-2027-noticia/",
+     "time": "2027-01-01T07:00:00+00:00"
+    },
+    {
+     "outlet": "tagesschau",
+     "country": "DE",
+     "lang": "de",
+     "title": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+     "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+     "time": "2027-01-01T09:10:58+00:00"
+    },
+    {
+     "outlet": "Die Presse",
+     "country": "AT",
+     "lang": "de",
+     "title": "Homeoffice, Immobilien, Aktivpension, Barzahlungen: Was sich im neuen Jahr ändert [premium]",
+     "url": "https://www.diepresse.com/41585429/homeoffice-immobilien-aktivpension-barzahlungen-was-sich-im-neuen-jahr-aendert",
+     "time": "2027-01-01T09:41:32+00:00"
+    },
+    {
+     "outlet": "Expansión",
+     "country": "ES",
+     "lang": "es",
+     "title": "Cuota de autónomos en 2027: cuánto pagarán este año a la Seguridad Social",
+     "url": "https://www.expansion.com/economia/2027/01/01/cuota-autonomos-2027-cuanto-pagaran-ano-seguridad-social.html",
+     "time": "2027-01-01T10:18:38+00:00"
+    },
+    {
+     "outlet": "Expansión",
+     "country": "ES",
+     "lang": "es",
+     "title": "Base máxima de cotización en 2027: los salarios más altos pagarán una cuota extra más elevada que la de 2026",
+     "url": "https://www.expansion.com/economia/2027/01/01/base-maxima-cotizacion-2027-salarios-altos-pagaran-cuota-extra-elevada-2026.html",
+     "time": "2027-01-01T10:39:29+00:00"
+    },
+    {
+     "outlet": "Expansión",
+     "country": "ES",
+     "lang": "es",
+     "title": "Cuánto suben las pensiones y el salario mínimo en 2027",
+     "url": "https://www.expansion.com/economia/2027/01/01/cuanto-suben-pensiones-salario-minimo-2027.html",
+     "time": "2027-01-01T12:44:10+00:00"
+    },
+    {
+     "outlet": "Diario El Salvador",
+     "country": "SV",
+     "lang": "es",
+     "title": "Wall Street cierra un agitado 2026 airosa, pero no ilesa",
+     "url": "https://diarioelsalvador.com/dedinero/wall-street-cierra-un-agitado-2026-airosa-pero-no-ilesa/892506",
+     "time": "2027-01-01T13:37:00+00:00"
+    },
+    {
+     "outlet": "МИА",
+     "country": "MK",
+     "lang": "mk",
+     "title": "Мицкоски: Годинава до просечна плата над 55-56.000 денари, ќе растат и пензиите, очекуваме и неколку странски инвестиции",
+     "url": "https://mia.mk/story/%D0%BC%D0%B8%D1%86%D0%BA%D0%BE%D1%81%D0%BA%D0%B8-%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0%D0%B2%D0%B0-%D0%B4%D0%BE-%D0%BF%D1%80%D0%BE%D1%81%D0%B5%D1%87%D0%BD%D0%B0-%D0%BF%D0%BB%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0%D0%B4-5556.000-%D0%B4%D0%B5%D0%BD%D0%B0%D1%80%D0%B8-%D1%9C%D0%B5-%D1%80%D0%B0%D1%81%D1%82%D0%B0%D1%82-%D0%B8-%D0%BF%D0%B5%D0%BD%D0%B7%D0%B8%D0%B8%D1%82%D0%B5-%D0%BE%D1%87%D0%B5%D0%BA%D1%83%D0%B2%D0%B0%D0%BC%D0%B5-%D0%B8-%D0%BD%D0%B5%D0%BA%D0%BE%D0%BB%D0%BA%D1%83-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BA%D0%B8-%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%86%D0%B8%D0%B8",
+     "time": "2027-01-01T14:35:57+00:00"
+    },
+    {
+     "outlet": "La Nación",
+     "country": "AR",
+     "lang": "es",
+     "title": "Los aumentos establecidos para enero del 2027: qué servicios actualizan su valor este mes",
+     "url": "https://www.lanacion.com.ar/economia/los-aumentos-establecidos-para-enero-del-2027-que-servicios-actualizan-su-valor-este-mes-nid01012027/",
+     "time": "2027-01-01T15:08:55+00:00"
+    },
+    {
+     "outlet": "Telegrafi",
+     "country": "XK",
+     "lang": "sq",
+     "title": "Mickoski: Deri në fund të vitit 2027 paga mesatare do të tejkalojë 55.000 denarë, pensionet do të rriten dy herë",
+     "url": "https://telegrafi.com/mickoski-deri-ne-fund-te-vitit-2027-paga-mesatare-do-te-tejkaloje-55-000-denare-pensionet-do-te-rriten-dy-here/",
+     "time": "2027-01-01T15:45:30+00:00"
+    },
+    {
+     "outlet": "La Nación",
+     "country": "AR",
+     "lang": "es",
+     "title": "Seguro Social 2027: el nuevo límite de ingresos para quienes trabajan mientras cobran su jubilación",
+     "url": "https://www.lanacion.com.ar/estados-unidos/seguro-social-2027-el-nuevo-limite-de-ingresos-para-quienes-trabajan-mientras-cobran-su-jubilacion-nid01012027/",
+     "time": "2027-01-01T16:37:31+00:00"
+    },
+    {
+     "outlet": "Слободен печат",
+     "country": "MK",
+     "lang": "mk",
+     "title": "Мицкоски во 2027 година очекува просечни плати над 55 илјади денари, тврди дека ќе растат и пензиите",
+     "url": "https://www.slobodenpecat.mk/mickoski-vo-2027-godina-ochekuva-prosechni-plata-nad-55-iljadi-denari-tvrdi-deka-kje-rastat-i-penziite/",
+     "time": "2027-01-01T18:17:32+00:00"
+    }
+   ],
+   "influence": 33,
+   "group": 7
+  },
+  {
+   "id": "e8",
+   "title": {
+    "en": "Trump lifts tariff on Canadian cars and parts to 35%",
+    "zh": "美国对加拿大汽车关税提高到35%"
+   },
+   "actors": [
+    {
+     "en": "Canada",
+     "zh": "加拿大",
+     "kind": "place",
+     "also": [
+      "Canadá",
+      "Kanada",
+      "Канада",
+      "كندا",
+      "Canadian"
+     ]
+    },
+    {
+     "en": "Donald Trump",
+     "zh": "特朗普",
+     "kind": "person",
+     "also": [
+      "Trump",
+      "川普",
+      "Трамп",
+      "ترامب"
+     ]
+    },
+    {
+     "en": "Mark Carney",
+     "zh": "卡尼",
+     "kind": "person",
+     "also": [
+      "Carney",
+      "Карни",
+      "كارني"
+     ]
+    },
+    {
+     "en": "White House",
+     "zh": "白宫",
+     "kind": "organization",
+     "also": [
+      "Casa Blanca",
+      "Casa Branca",
+      "Maison Blanche",
+      "白宮",
+      "Белый дом"
+     ]
+    }
+   ],
+   "reports": 26,
+   "outlets": 26,
+   "countries": {
+    "US": 5,
+    "GB": 4,
+    "QA": 2,
+    "DE": 1,
+    "IN": 1,
+    "MU": 1,
+    "RU": 1,
+    "JP": 1,
+    "TW": 1,
+    "IE": 1,
+    "BD": 1,
+    "ZM": 1,
+    "HK": 1,
+    "CA": 1,
+    "CH": 1,
+    "UG": 1,
+    "SG": 1,
+    "MX": 1
+   },
+   "continents": {
+    "AS": 8,
+    "EU": 8,
+    "NA": 7,
+    "AF": 3
+   },
+   "languages": {
+    "en": 20,
+    "zh": 2,
+    "de": 2,
+    "ru": 1,
+    "es": 1
+   },
+   "trend": {
+    "hours": [
+     0,
+     1,
+     0,
+     3,
+     3,
+     3,
+     1,
+     2,
+     1,
+     2,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     3,
+     0,
+     1,
+     0,
+     1
+    ],
+    "peak": 3,
+    "last6": 5,
+    "before6": 4,
+    "state": "steady"
+   },
+   "first": [
+    {
+     "outlet": "Gulf Times",
+     "country": "QA",
+     "time": "2026-12-31T21:00:00+00:00",
+     "title": "US says tariffs on Canadian vehicles, auto parts to rise to 35%",
+     "url": "https://www.gulf-times.com/article/741275/business/us-says-tariffs-on-canadian-vehicles-auto-parts-to-rise-to-35"
+    },
+    {
+     "outlet": "NBC News",
+     "country": "US",
+     "time": "2026-12-31T22:21:36+00:00",
+     "title": "Trump announces 35% tariff on Canadian cars and auto parts",
+     "url": "https://www.nbcnews.com/video/trump-announces-35-tariff-on-canadian-cars-and-auto-parts-276155461768"
+    },
+    {
+     "outlet": "El Financiero",
+     "country": "MX",
+     "time": "2026-12-31T22:26:34+00:00",
+     "title": "Trump no descansa en Año Nuevo: Subirá a 35% los aranceles a autos y autopartes fabricados en Canadá",
+     "url": "https://www.elfinanciero.com.mx/mundo/2026/12/31/trump-no-descansa-en-ano-nuevo-subira-a-35-los-aranceles-a-autos-y-autopartes-fabricados-en-canada/"
+    },
+    {
+     "outlet": "The Hill",
+     "country": "US",
+     "time": "2026-12-31T22:29:12+00:00",
+     "title": "White House lowers Canadian auto tariffs, backing off 50 percent threat",
+     "url": "https://thehill.com/homenews/administration/6311000-us-reduces-canada-auto-tariffs/"
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "country": "US",
+     "time": "2026-12-31T23:16:00+00:00",
+     "title": "Trump Raises Tariffs on Canadian Autos to 35%",
+     "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews"
+    }
+   ],
+   "social": {
+    "X": 6,
+    "Bluesky": 1,
+    "Threads": 1
+   },
+   "voices": [
+    {
+     "voice": "Mark Carney",
+     "who": "politician",
+     "platform": "X",
+     "text": "Today, the United States announced its intention to raise tariffs on Canadian automobiles and essential auto parts to 35%. These tariff measures are completely unjustified and directly violate the United States’ obligations under the Canada–United States–Mexico Agreement (CUSMA). Show more Search filters People From anyone People you follow Location Anywhere Near you Advanced search Today’s News Elon Musk Hails Grok 5 as 2027 Banger After Beta Launch 19h ago · News · 247.4K posts Tesla Unveils Optimus Gen 3 Robots Playing Soccer Autonomously 1d ago · News · 145.9K posts Musk Slams New York Tim",
+     "url": "https://x.com/markjcarney",
+     "time": "2027-01-01T00:03:37+00:00"
+    },
+    {
+     "voice": "Mark Carney",
+     "who": "politician",
+     "platform": "X",
+     "text": "Today, the United States announced its intention to raise tariffs on Canadian automobiles and essential auto parts to 35%. These tariff measures are completely unjustified and directly violate the United States’ obligations under the Canada–United States–Mexico Agreement (CUSMA). Show more",
+     "url": "https://x.com/markjcarney",
+     "time": "2027-01-01T00:03:37+00:00"
+    },
+    {
+     "voice": "Mark Carney",
+     "who": "politician",
+     "platform": "X",
+     "text": "Today, the United States announced its intention to increase tariffs on Canadian automobiles and core parts to 35%. These tariff actions are entirely unjustified and directly violate U.S. obligations under the Canada–United States–Mexico Agreement (CUSMA). If implemented, these Show more Search filters People From anyone People you follow Location Anywhere Near you Advanced search Today’s News Elon Musk Hails Grok 5 as 2027 Banger After Beta Launch 19h ago · News · 247.4K posts Tesla Unveils Optimus Gen 3 Robots Playing Soccer Autonomously 1d ago · News · 145.9K posts Musk Slams New York Times",
+     "url": "https://x.com/markjcarney",
+     "time": "2026-12-31T23:03:37+00:00"
+    },
+    {
+     "voice": "Mark Carney",
+     "who": "politician",
+     "platform": "X",
+     "text": "Today, the United States announced its intention to increase tariffs on Canadian automobiles and core parts to 35%. These tariff actions are entirely unjustified and directly violate U.S. obligations under the Canada–United States–Mexico Agreement (CUSMA). If implemented, these Show more",
+     "url": "https://x.com/markjcarney",
+     "time": "2026-12-31T23:03:37+00:00"
+    },
+    {
+     "voice": "Pierre Poilievre",
+     "who": "politician",
+     "platform": "X",
+     "text": "We stand united with our autoworkers facing more unfair tariffs from President Trump. They will hurt Americans and Canadians. Conservatives demand immediate action to fight for Canadian jobs: - Scrap the Liberal industrial carbon tax that is driving our auto jobs south and Show more",
+     "url": "https://x.com/pierrepoilievre",
+     "time": "2027-01-01T00:03:37+00:00"
+    },
+    {
+     "voice": "Pierre Poilievre",
+     "who": "politician",
+     "platform": "X",
+     "text": "We stand with our auto workers who are facing new unfair tariffs imposed by President Trump. These tariffs will hurt Americans and Canadians. Conservatives are demanding immediate action to defend Canadian jobs: - Eliminate the Liberal industrial carbon tax that is driving our Show more",
+     "url": "https://x.com/pierrepoilievre",
+     "time": "2027-01-01T00:03:37+00:00"
+    }
+   ],
+   "official": [
+    {
+     "body": "White House",
+     "country": "US",
+     "kind": "government",
+     "title": "Fact Sheet: President Donald J. Trump Takes Action to Bolster the American Automobile Sector By Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts",
+     "text": "ADVANCING AMERICA’S ECONOMIC AND NATIONAL SECURITY: Today, President Donald J. Trump signed a proclamation that will increase tariffs on Canadian passenger vehicles and core automobile parts imported from Canada in response to actions taken by Canada that undermine the national security of the Ameri",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+     "time": "2026-12-31T21:36:33+00:00"
+    },
+    {
+     "body": "White House",
+     "country": "US",
+     "kind": "government",
+     "title": "Fact Sheet: President Donald J. Trump Takes Further Trade Action to Accelerate Investment in American Automotive Manufacturing",
+     "text": "FORTIFYING AMERICA’S AUTOMOTIVE INDUSTRIAL BASE: Today, President Donald J. Trump signed a trade proclamation to safeguard our national security by accelerating new large-scale investment in American automotive manufacturing and strengthening domestic production capacity of automobiles and automobil",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/",
+     "time": "2026-12-31T21:25:49+00:00"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "NBC News",
+     "country": "US",
+     "lang": "en",
+     "title": "Trump announces 35% tariff on Canadian cars and auto parts",
+     "url": "https://www.nbcnews.com/video/trump-announces-35-tariff-on-canadian-cars-and-auto-parts-276155461768",
+     "time": "2026-12-31T22:21:36+00:00"
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "country": "US",
+     "lang": "en",
+     "title": "Trump Raises Tariffs on Canadian Autos to 35%",
+     "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews",
+     "time": "2026-12-31T23:16:00+00:00"
+    },
+    {
+     "outlet": "CNBC",
+     "country": "US",
+     "lang": "en",
+     "title": "Trump hikes Canada auto tariffs to 35%",
+     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "time": "2026-12-31T23:22:08+00:00"
+    },
+    {
+     "outlet": "The Japan Times",
+     "country": "JP",
+     "lang": "en",
+     "title": "U.S. raises tariff on Canadian autos, intensifying trade war",
+     "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
+     "time": "2026-12-31T23:43:00+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "US raises tariff on Canadian autos to 35% from 25%, intensifying trade war",
+     "url": "https://www.straitstimes.com/world/united-states/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25",
+     "time": "2027-01-01T00:10:00+00:00"
+    },
+    {
+     "outlet": "BBC News",
+     "country": "GB",
+     "lang": "en",
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T04:10:27+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "country": "QA",
+     "lang": "en",
+     "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+     "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+     "time": "2027-01-01T14:16:47+00:00"
+    },
+    {
+     "outlet": "Gulf Times",
+     "country": "QA",
+     "lang": "en",
+     "title": "US says tariffs on Canadian vehicles, auto parts to rise to 35%",
+     "url": "https://www.gulf-times.com/article/741275/business/us-says-tariffs-on-canadian-vehicles-auto-parts-to-rise-to-35",
+     "time": "2026-12-31T21:00:00+00:00"
+    },
+    {
+     "outlet": "El Financiero",
+     "country": "MX",
+     "lang": "es",
+     "title": "Trump no descansa en Año Nuevo: Subirá a 35% los aranceles a autos y autopartes fabricados en Canadá",
+     "url": "https://www.elfinanciero.com.mx/mundo/2026/12/31/trump-no-descansa-en-ano-nuevo-subira-a-35-los-aranceles-a-autos-y-autopartes-fabricados-en-canada/",
+     "time": "2026-12-31T22:26:34+00:00"
+    },
+    {
+     "outlet": "The Hill",
+     "country": "US",
+     "lang": "en",
+     "title": "White House lowers Canadian auto tariffs, backing off 50 percent threat",
+     "url": "https://thehill.com/homenews/administration/6311000-us-reduces-canada-auto-tariffs/",
+     "time": "2026-12-31T22:29:12+00:00"
+    },
+    {
+     "outlet": "The Indian Express",
+     "country": "IN",
+     "lang": "en",
+     "title": "Trump announces 35% tariffs on Canadian cars, auto parts; Carney warns of response",
+     "url": "https://indianexpress.com/article/world/us-canada-trade-war-trump-hit-35-percent-tariff-hike-latest-11028884/",
+     "time": "2027-01-01T00:57:16+00:00"
+    },
+    {
+     "outlet": "RTÉ",
+     "country": "IE",
+     "lang": "en",
+     "title": "US to further raise tariffs on Canadian vehicles to 35%",
+     "url": "https://www.rte.ie/news/2027/0101/1604444-canadian-vehicles/",
+     "time": "2027-01-01T00:58:54+00:00"
+    },
+    {
+     "outlet": "明報",
+     "country": "HK",
+     "lang": "zh",
+     "title": "特朗普上調加拿大汽車關稅至35%",
+     "url": "https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20270101/s00005/1798767311619/%e7%89%b9%e6%9c%97%e6%99%ae%e4%b8%8a%e8%aa%bf%e5%8a%a0%e6%8b%bf%e5%a4%a7%e6%b1%bd%e8%bb%8a%e9%97%9c%e7%a8%85%e8%87%b335",
+     "time": "2027-01-01T01:56:09+00:00"
+    },
+    {
+     "outlet": "Nile Post",
+     "country": "UG",
+     "lang": "en",
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://nilepost.co.ug/news/397629/trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalation",
+     "time": "2027-01-01T02:00:39+00:00"
+    },
+    {
+     "outlet": "SRF",
+     "country": "CH",
+     "lang": "de",
+     "title": "Handelskonflikt flammt neu auf – USA wollen Autozölle gegen Kanada auf 35 Prozent erhöhen",
+     "url": "https://www.srf.ch/news/international/handelskonflikt-flammt-neu-auf-usa-wollen-autozoelle-gegen-kanada-auf-35-prozent-erhoehen",
+     "time": "2027-01-01T02:59:42+00:00"
+    },
+    {
+     "outlet": "Defimedia",
+     "country": "MU",
+     "lang": "en",
+     "title": "États-Unis : Donald Trump porte à 35 % les droits de douane sur les véhicules canadiens",
+     "url": "https://defimedia.info/etats-unis-donald-trump-porte-35-les-droits-de-douane-sur-les-vehicules-canadiens",
+     "time": "2027-01-01T03:08:43+00:00"
+    },
+    {
+     "outlet": "BBC Business",
+     "country": "GB",
+     "lang": "en",
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T04:10:27+00:00"
+    },
+    {
+     "outlet": "tagesschau",
+     "country": "DE",
+     "lang": "de",
+     "title": "USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
+     "time": "2027-01-01T06:02:13+00:00"
+    },
+    {
+     "outlet": "Sky News",
+     "country": "GB",
+     "lang": "en",
+     "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+     "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+     "time": "2027-01-01T07:28:00+00:00"
+    },
+    {
+     "outlet": "Dhaka Tribune",
+     "country": "BD",
+     "lang": "en",
+     "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
+     "url": "https://www.dhakatribune.com/world/north-america/429254/us-says-tariffs-on-canadian-vehicles-and-auto",
+     "time": "2027-01-01T09:35:46+00:00"
+    },
+    {
+     "outlet": "The Independent",
+     "country": "GB",
+     "lang": "en",
+     "title": "Trump raises tariffs on cars from Canada to 35% in latest protectionist move",
+     "url": "https://www.independent.co.uk/news/world/americas/trump-canadian-auto-tariff-news-35-b3110994.html",
+     "time": "2027-01-01T10:06:08+00:00"
+    },
+    {
+     "outlet": "Ведомости",
+     "country": "RU",
+     "lang": "ru",
+     "title": "Трамп повысил тарифы на канадские автомобили и автозапчасти до 35%",
+     "url": "https://www.vedomosti.ru/politics/news/2027/01/01/1425513-tramp-povisil",
+     "time": "2027-01-01T12:01:34+00:00"
+    },
+    {
+     "outlet": "自由時報",
+     "country": "TW",
+     "lang": "zh",
+     "title": "貿易戰升溫！美升高加國汽車關稅至35％ 豐田與本田衝擊最大",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5689994",
+     "time": "2027-01-01T14:04:32+00:00"
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "country": "US",
+     "lang": "en",
+     "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
+     "url": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move",
+     "time": "2027-01-01T14:23:29+00:00"
+    },
+    {
+     "outlet": "Global News",
+     "country": "CA",
+     "lang": "en",
+     "title": "U.S. tariff hike moves auto sector in ‘wrong direction,’ union says",
+     "url": "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction/",
+     "time": "2027-01-01T16:03:37+00:00"
+    },
+    {
+     "outlet": "Zambian Observer",
+     "country": "ZM",
+     "lang": "en",
+     "title": "Trump announced he will raise tariffs on certain Canadian passenger vehicles from 25 percent to 35 percent",
+     "url": "https://zambianobserver.com/trump-announced-he-will-raise-tariffs-on-certain-canadian-passenger-vehicles-from-25-percent-to-35-percent/",
+     "time": "2027-01-01T18:12:47+00:00"
+    }
+   ],
+   "influence": 82,
+   "group": 6
+  },
+  {
+   "id": "e9",
+   "title": {
+    "en": "EU ban on Russian liquefied gas takes effect",
+    "zh": "欧盟开始禁止进口俄罗斯液化天然气"
+   },
+   "actors": [
+    {
+     "en": "European Union",
+     "zh": "欧盟",
+     "kind": "organization",
+     "also": [
+      "EU",
+      "UE",
+      "Union européenne",
+      "Unión Europea",
+      "歐盟",
+      "ЕС",
+      "Ε.Ε."
+     ]
+    },
+    {
+     "en": "Russia",
+     "zh": "俄罗斯",
+     "kind": "place",
+     "also": [
+      "Rusia",
+      "Rússia",
+      "Russie",
+      "Россия",
+      "روسيا",
+      "Moscow",
+      "莫斯科"
+     ]
+    },
+    {
+     "en": "Liquefied natural gas",
+     "zh": "液化天然气",
+     "kind": "organization",
+     "also": [
+      "LNG",
+      "GNL",
+      "СПГ",
+      "天然气"
+     ]
+    }
+   ],
+   "reports": 26,
+   "outlets": 24,
+   "countries": {
+    "RU": 3,
+    "PT": 2,
+    "BJ": 1,
+    "MT": 1,
+    "HR": 1,
+    "FR": 1,
+    "NG": 1,
+    "IE": 1,
+    "SG": 1,
+    "RO": 1,
+    "ES": 1,
+    "DK": 1,
+    "LU": 1,
+    "AE": 1,
+    "MY": 1,
+    "DE": 1,
+    "SE": 1,
+    "GR": 1,
+    "MD": 1,
+    "AZ": 1,
+    "BY": 1
+   },
+   "continents": {
+    "EU": 18,
+    "AS": 4,
+    "AF": 2
+   },
+   "languages": {
+    "en": 12,
+    "ru": 3,
+    "pt": 2,
+    "ro": 2,
+    "el": 1,
+    "hr": 1,
+    "es": 1,
+    "fr": 1,
+    "de": 1
+   },
+   "trend": {
+    "hours": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     3,
+     0,
+     1,
+     3,
+     1,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2,
+     1,
+     0
+    ],
+    "peak": 11,
+    "last6": 10,
+    "before6": 9,
+    "state": "steady"
+   },
+   "first": [
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "time": "2026-12-31T22:02:00+00:00",
+     "title": "Europe bans Russian liquefied natural gas imports starting January 1",
+     "url": "https://tass.com/economy/2243501"
+    },
+    {
+     "outlet": "RTÉ",
+     "country": "IE",
+     "time": "2027-01-01T00:01:00+00:00",
+     "title": "EU ban on Russian natural gas imports comes into effect",
+     "url": "https://www.rte.ie/news/2027/0101/1604443-eu-russian-gas/"
+    },
+    {
+     "outlet": "Коммерсантъ",
+     "country": "RU",
+     "time": "2027-01-01T05:01:20+00:00",
+     "title": "В ЕС вступил в силу запрет на ввоз российского СПГ",
+     "url": "https://www.kommersant.ru/doc/9227677"
+    },
+    {
+     "outlet": "Euronews",
+     "country": "FR",
+     "time": "2027-01-01T05:53:23+00:00",
+     "title": "EU's Russian LNG ban marks historic break with Moscow but energy bills will remain high",
+     "url": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+    },
+    {
+     "outlet": "Ведомости",
+     "country": "RU",
+     "time": "2027-01-01T06:09:58+00:00",
+     "title": "ЕС ввел запрет на импорт российского СПГ по долгосрочным контрактам",
+     "url": "https://www.vedomosti.ru/politics/news/2027/01/01/1425480-es-vvel-zapret"
+    }
+   ],
+   "social": {
+    "微信公众号（搜狗）": 2,
+    "X": 2,
+    "Mastodon": 1,
+    "YouTube": 1
+   },
+   "voices": [
+    {
+     "voice": "Margus Tsahkna",
+     "who": "politician",
+     "platform": "X",
+     "text": "A crucial step in cutting both Europe’s energy dependence on Russia and Russia’s means to finance its bloodshed in Ukraine. As of today, Russian LNG imports into the EU are banned, bringing us closer to a Europe where Russia can no longer weaponise energy.",
+     "url": "https://x.com/tsahkna",
+     "time": "2027-01-01T16:05:52+00:00"
+    },
+    {
+     "voice": "Andrii Sybiha‎",
+     "who": "politician",
+     "platform": "X",
+     "text": "While Russia seeks to deprive Ukrainians of heat and electricity, people across Denmark are joining efforts to help our families get through this winter. We received another shipment of generators and heating equipment funded through the nationwide @UkraineFryser (“Ukraine is Show more Search filters People From anyone People you follow Location Anywhere Near you Advanced search Today’s News Elon Musk Hails Grok 5 as 2027 Banger After Beta Launch 19h ago · News · 248.4K posts Tesla Unveils Optimus Gen 3 Robots Playing Soccer Autonomously 1d ago · News · 146.6K posts Musk Slams New York Times O",
+     "url": "https://x.com/andrii_sybiha",
+     "time": "2026-12-31T12:00:00+00:00"
+    }
+   ],
+   "official": [],
+   "links": [
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Europe bans Russian liquefied natural gas imports starting January 1",
+     "url": "https://tass.com/economy/2243501",
+     "time": "2026-12-31T22:02:00+00:00"
+    },
+    {
+     "outlet": "Euronews",
+     "country": "FR",
+     "lang": "en",
+     "title": "EU's Russian LNG ban marks historic break with Moscow but energy bills will remain high",
+     "url": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high",
+     "time": "2027-01-01T05:53:23+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Russia maintains record-high gas exports to Europe via TurkStream in 2026",
+     "url": "https://tass.com/economy/2244091",
+     "time": "2027-01-01T11:38:06+00:00"
+    },
+    {
+     "outlet": "El País",
+     "country": "ES",
+     "lang": "es",
+     "title": "Europa dice adiós a las importaciones de gas natural licuado procedentes de Rusia",
+     "url": "https://cincodias.elpais.com/companias/2027-01-01/europa-dice-adios-a-las-importaciones-de-gas-natural-licuado-procedentes-de-rusia.html",
+     "time": "2027-01-01T12:42:54+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "EU ban on Russian LNG imports comes into effect",
+     "url": "https://www.straitstimes.com/world/europe/eu-ban-on-russian-lng-imports-comes-into-effect",
+     "time": "2027-01-01T14:52:27+00:00"
+    },
+    {
+     "outlet": "RTÉ",
+     "country": "IE",
+     "lang": "en",
+     "title": "EU ban on Russian natural gas imports comes into effect",
+     "url": "https://www.rte.ie/news/2027/0101/1604443-eu-russian-gas/",
+     "time": "2027-01-01T00:01:00+00:00"
+    },
+    {
+     "outlet": "Коммерсантъ",
+     "country": "RU",
+     "lang": "ru",
+     "title": "В ЕС вступил в силу запрет на ввоз российского СПГ",
+     "url": "https://www.kommersant.ru/doc/9227677",
+     "time": "2027-01-01T05:01:20+00:00"
+    },
+    {
+     "outlet": "Ведомости",
+     "country": "RU",
+     "lang": "ru",
+     "title": "ЕС ввел запрет на импорт российского СПГ по долгосрочным контрактам",
+     "url": "https://www.vedomosti.ru/politics/news/2027/01/01/1425480-es-vvel-zapret",
+     "time": "2027-01-01T06:09:58+00:00"
+    },
+    {
+     "outlet": "Digi24",
+     "country": "RO",
+     "lang": "ro",
+     "title": "„O sinucidere a Europei.” UE interzice importurile de gaz natural lichefiat din Rusia și riscă să schimbe o dependență cu alta",
+     "url": "https://www.digi24.ro/stiri/economie/energie/ue-interzice-de-astazi-importurile-de-gaz-natural-lichefiat-din-rusia-europa-risca-sa-schimbe-o-dependenta-cu-alta-4101465",
+     "time": "2027-01-01T06:18:37+00:00"
+    },
+    {
+     "outlet": "Report",
+     "country": "AZ",
+     "lang": "en",
+     "title": "EU ban on Russian LNG imports under long-term contracts takes effect",
+     "url": "https://report.az/en/other-countries/eu-ban-on-russian-lng-imports-under-long-term-contracts-takes-effect",
+     "time": "2027-01-01T06:55:25+00:00"
+    },
+    {
+     "outlet": "tagesschau",
+     "country": "DE",
+     "lang": "de",
+     "title": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
+     "url": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html",
+     "time": "2027-01-01T08:26:28+00:00"
+    },
+    {
+     "outlet": "RTP Notícias",
+     "country": "PT",
+     "lang": "pt",
+     "title": "UE inicia proibição de importações de gás natural liquefeito da Rússia",
+     "url": "https://www.rtp.pt/noticias/mundo/ue-inicia-proibicao-de-importacoes-de-gas-natural-liquefeito-da-russia_n1788854",
+     "time": "2027-01-01T09:25:18+00:00"
+    },
+    {
+     "outlet": "Коммерсантъ",
+     "country": "RU",
+     "lang": "ru",
+     "title": "Россия сохранила экспорт газа в Европу по «Турецкому потоку» на уровне 2025 года",
+     "url": "https://www.kommersant.ru/doc/9227732",
+     "time": "2027-01-01T09:25:27+00:00"
+    },
+    {
+     "outlet": "La Nouvelle Tribune",
+     "country": "BJ",
+     "lang": "fr",
+     "title": "UE : le GNL russe interdit dès ce 1er janvier, la France particulièrement concernée",
+     "url": "https://lanouvelletribune.info/2027/01/ue-le-gnl-russe-interdit-des-ce-1er-janvier-la-france-particulierement-concernee/",
+     "time": "2027-01-01T09:35:49+00:00"
+    },
+    {
+     "outlet": "RTL Today",
+     "country": "LU",
+     "lang": "en",
+     "title": "Reducing dependency on Moscow: EU ban on Russian LNG imports comes into effect",
+     "url": "https://today.rtl.lu/news/world/eu-ban-on-russian-lng-imports-comes-into-effect-1253127393",
+     "time": "2027-01-01T10:26:43+00:00"
+    },
+    {
+     "outlet": "Index",
+     "country": "HR",
+     "lang": "hr",
+     "title": "EU zabranio ruski ukapljeni plin. U deset mjeseci platio ga 7.5 milijardi eura",
+     "url": "https://www.index.hr/vijesti/clanak/krece-dosad-mozda-i-najjaci-udar-europske-unije-na-rusiju/2874919.aspx",
+     "time": "2027-01-01T11:25:51+00:00"
+    },
+    {
+     "outlet": "Observador",
+     "country": "PT",
+     "lang": "pt",
+     "title": "UE proíbe importações de gás natural liquefeito da Rússia",
+     "url": "https://observador.pt/2027/01/01/uniao-europeia-inicia-proibicao-de-importacoes-de-gas-natural-liquefeito-da-russia/",
+     "time": "2027-01-01T12:48:58+00:00"
+    },
+    {
+     "outlet": "Зеркало",
+     "country": "BY",
+     "lang": "ru",
+     "title": "Европа еще немного отказалась от российского газа. До полного эмбарго осталось меньше года",
+     "url": "https://news.zerkalo.io/europe/143914.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+     "time": "2027-01-01T13:08:00+00:00"
+    },
+    {
+     "outlet": "Η Ναυτεμπορική",
+     "country": "GR",
+     "lang": "el",
+     "title": "Ε.Ε.: Τέλος από σήμερα στις εισαγωγές ρωσικού LNG",
+     "url": "https://www.naftemporiki.gr/finance/world/2210639/e-e-telos-apo-simera-stis-eisagoges-rosikoy-lng/?utm_source=rss&utm_medium=rss&utm_campaign=e-e-telos-apo-simera-stis-eisagoges-rosikoy-lng",
+     "time": "2027-01-01T13:13:59+00:00"
+    },
+    {
+     "outlet": "Times of Malta",
+     "country": "MT",
+     "lang": "en",
+     "title": "EU ban on Russian LNG imports comes into effect",
+     "url": "https://timesofmalta.com/article/eu-ban-russian-lng-imports-comes-effect.1139343",
+     "time": "2027-01-01T13:37:00+00:00"
+    },
+    {
+     "outlet": "Free Malaysia Today",
+     "country": "MY",
+     "lang": "en",
+     "title": "EU ban on Russian LNG imports comes into effect",
+     "url": "https://www.freemalaysiatoday.com/category/world/2027/01/01/eu-ban-on-russian-lng-imports-comes-into-effect",
+     "time": "2027-01-01T14:26:00+00:00"
+    },
+    {
+     "outlet": "The Local Denmark",
+     "country": "DK",
+     "lang": "en",
+     "title": "EU ban on Russian LNG imports comes into effect",
+     "url": "https://www.thelocal.dk/20270101/eu-ban-on-russian-lng-imports-comes-into-effect",
+     "time": "2027-01-01T15:23:11+00:00"
+    },
+    {
+     "outlet": "The Local Sweden",
+     "country": "SE",
+     "lang": "en",
+     "title": "EU ban on Russian LNG imports comes into effect",
+     "url": "https://www.thelocal.se/20270101/eu-ban-on-russian-lng-imports-comes-into-effect",
+     "time": "2027-01-01T15:23:11+00:00"
+    },
+    {
+     "outlet": "Gulf News",
+     "country": "AE",
+     "lang": "en",
+     "title": "EU ends Russian LNG imports in fresh blow to Moscow",
+     "url": "https://gulfnews.com/business/energy/eu-ends-russian-lng-imports-in-fresh-blow-to-moscow-1.500802118",
+     "time": "2027-01-01T16:19:51+00:00"
+    },
+    {
+     "outlet": "Vanguard",
+     "country": "NG",
+     "lang": "en",
+     "title": "EU ban on Russian LNG imports comes into effect",
+     "url": "https://www.vanguardngr.com/2027/01/eu-ban-on-russian-lng-imports-comes-into-effect/",
+     "time": "2027-01-01T16:28:06+00:00"
+    },
+    {
+     "outlet": "Ziarul de Gardă",
+     "country": "MD",
+     "lang": "ro",
+     "title": "UE interzice, de la 1 ianuarie, importul gazelor naturale lichefiate din Rusia",
+     "url": "https://www.zdg.md/stiri/ue-interzice-de-la-1-ianuarie-importul-gazelor-naturale-lichefiate-din-rusia/",
+     "time": "2027-01-01T17:39:48+00:00"
+    }
+   ],
+   "influence": 88,
+   "group": 3
+  },
+  {
+   "id": "e10",
+   "title": {
+    "en": "UK bans tobacco sales for life to those born from 2009",
+    "zh": "英国新法：2009年后出生者终身禁购烟"
+   },
+   "actors": [
+    {
+     "en": "United Kingdom",
+     "zh": "英国",
+     "kind": "place",
+     "also": [
+      "UK",
+      "Britain",
+      "Reino Unido",
+      "Royaume-Uni",
+      "Großbritannien",
+      "英國",
+      "Великобритания",
+      "بريطانيا"
+     ]
+    },
+    {
+     "en": "UK government",
+     "zh": "英国政府",
+     "kind": "organization",
+     "also": [
+      "British government",
+      "Downing Street",
+      "NHS"
+     ]
+    }
+   ],
+   "reports": 55,
+   "outlets": 53,
+   "countries": {
+    "FR": 3,
+    "NO": 2,
+    "AT": 2,
+    "US": 2,
+    "RU": 2,
+    "HK": 2,
+    "CA": 2,
+    "MT": 1,
+    "KN": 1,
+    "TW": 1,
+    "PL": 1,
+    "KW": 1,
+    "TR": 1,
+    "CL": 1,
+    "BG": 1,
+    "CY": 1,
+    "FI": 1,
+    "BR": 1,
+    "PH": 1,
+    "SV": 1,
+    "EC": 1,
+    "IE": 1,
+    "PK": 1,
+    "CZ": 1,
+    "SG": 1,
+    "RO": 1,
+    "ES": 1,
+    "GH": 1,
+    "AZ": 1,
+    "GB": 1,
+    "AF": 1,
+    "PE": 1,
+    "BE": 1,
+    "CO": 1,
+    "RS": 1,
+    "IT": 1,
+    "MY": 1,
+    "DE": 1,
+    "MU": 1,
+    "PT": 1,
+    "QA": 1,
+    "HU": 1,
+    "LK": 1,
+    "MD": 1,
+    "BY": 1
+   },
+   "continents": {
+    "EU": 27,
+    "AS": 13,
+    "NA": 6,
+    "SA": 5,
+    "AF": 2
+   },
+   "languages": {
+    "en": 25,
+    "es": 6,
+    "zh": 3,
+    "de": 3,
+    "ru": 2,
+    "fr": 2,
+    "pt": 2,
+    "ro": 2,
+    "no": 2,
+    "pl": 1,
+    "bg": 1,
+    "hu": 1,
+    "it": 1,
+    "fi": 1,
+    "cs": 1
+   },
+   "trend": {
+    "hours": [
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     1,
+     1,
+     2,
+     1,
+     2,
+     2,
+     6,
+     3,
+     10,
+     8,
+     2,
+     3,
+     6,
+     2,
+     2
+    ],
+    "peak": 17,
+    "last6": 23,
+    "before6": 24,
+    "state": "steady"
+   },
+   "first": [
+    {
+     "outlet": "Gulf Times",
+     "country": "QA",
+     "time": "2026-12-31T21:00:00+00:00",
+     "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+     "url": "https://www.gulf-times.com/article/741279/international/ukeurope/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban"
+    },
+    {
+     "outlet": "Aftenposten",
+     "country": "NO",
+     "time": "2026-12-31T23:41:48+00:00",
+     "title": "Ny britisk lov skal skape røykfri generasjon",
+     "url": "https://www.aftenposten.no/okonomi/i/7P5bX3/ny-britis\u006b-lov-skal-skape-roeykfri-generasjon?utm_medium=rss"
+    },
+    {
+     "outlet": "SKN Observer",
+     "country": "KN",
+     "time": "2027-01-01T02:06:49+00:00",
+     "title": "Great Britain: Historic Day In Fight Against Harms Of Smoking",
+     "url": "https://www.thestkittsnevisobserver.com/great-britain-historic-day-in-fight-against-harms-of-smoking/"
+    },
+    {
+     "outlet": "Helsingin Sanomat",
+     "country": "FI",
+     "time": "2027-01-01T02:57:00+00:00",
+     "title": "Savuttomuus | Britannian uusi laki: Vuonna 2009 tai sen jälkeen syntyneet eivät saa ostaa koskaan tupakka­tuotteita",
+     "url": "https://www.hs.fi/maailma/art-2000012513275.html"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "country": "HK",
+     "time": "2027-01-01T04:03:42+00:00",
+     "title": "‘Beginning of the end for smoking’: UK’s new cigarette ban takes effect",
+     "url": "https://www.scmp.com/news/world/europe/article/3380019/beginning-end-smoking-uks-new-cigarette-ban-takes-effect"
+    }
+   ],
+   "social": {
+    "Bluesky": 2,
+    "Mastodon": 2,
+    "Google Trends": 1,
+    "Telegram": 1
+   },
+   "voices": [
+    {
+     "voice": "Ilya Varlamov",
+     "who": "voice",
+     "platform": "Telegram",
+     "text": "В Великобритании вступил в силу закон, запрещающий продажу сигарет и других табачных изделий людям, родившимся 1 января 2009 года или позднее. Те, кому исполнится 18 лет в 2027 году и позже, никогда не смогут легально приобрести табачные изделия на территории страны. За нарушение запрета предусмотрен штраф до 2500 фунтов стерлингов (около 3170 долларов США). На вейпы ограничение не распространяетс",
+     "url": "https://t.me/varlamov_news/76668",
+     "time": "2027-01-01T15:02:34+00:00"
+    },
+    {
+     "voice": "Eliot Higgins",
+     "who": "voice",
+     "platform": "Bluesky",
+     "text": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008 www.theguardian.com/society/2027...",
+     "url": "https://bsky.app/profile/eliothiggins.bsky.social/post/3n5zuqraiqc2h",
+     "time": "2027-01-01T09:22:23.114000+00:00"
+    }
+   ],
+   "official": [
+    {
+     "body": "GOV.UK news",
+     "country": "GB",
+     "kind": "government",
+     "title": "A very hopeful day- a smoke-free generation",
+     "text": "Professor Chris Whitty writes for The Times on the landmark legislation meaning anyone born on or after 1 January 2009 can never legally be sold tobacco",
+     "url": "https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation",
+     "time": "2027-01-01T11:02:03+00:00"
+    },
+    {
+     "body": "GOV.UK news",
+     "country": "GB",
+     "kind": "government",
+     "title": "Historic day in fight against harms of smoking",
+     "text": "Landmark law to create the country’s first smoke-free generation takes effect on 1 January 2027.",
+     "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+     "time": "2027-01-01T00:01:08+00:00"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "South China Morning Post",
+     "country": "HK",
+     "lang": "en",
+     "title": "‘Beginning of the end for smoking’: UK’s new cigarette ban takes effect",
+     "url": "https://www.scmp.com/news/world/europe/article/3380019/beginning-end-smoking-uks-new-cigarette-ban-takes-effect",
+     "time": "2027-01-01T04:03:42+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+     "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+     "time": "2027-01-01T05:01:05+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Law creating ‘smoke-free generation’ enters force in Britain",
+     "url": "https://www.straitstimes.com/world/europe/law-creating-smoke-free-generation-enters-force-in-britain",
+     "time": "2027-01-01T06:05:00+00:00"
+    },
+    {
+     "outlet": "BBC 中文",
+     "country": "GB",
+     "lang": "zh",
+     "title": "英國18歲或以下終身禁煙令元旦日實施",
+     "url": "https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T09:25:56+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+     "url": "https://www.straitstimes.com/world/europe/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
+     "time": "2027-01-01T10:04:06+00:00"
+    },
+    {
+     "outlet": "Euronews",
+     "country": "FR",
+     "lang": "en",
+     "title": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
+     "url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk",
+     "time": "2027-01-01T11:47:54+00:00"
+    },
+    {
+     "outlet": "Le Monde",
+     "country": "FR",
+     "lang": "fr",
+     "title": "Au Royaume-Uni, une loi interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 entre en vigueur",
+     "url": "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html",
+     "time": "2027-01-01T12:26:01+00:00"
+    },
+    {
+     "outlet": "NBC News",
+     "country": "US",
+     "lang": "en",
+     "title": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
+     "url": "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336",
+     "time": "2027-01-01T12:52:29+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "country": "FR",
+     "lang": "en",
+     "title": "Uk enforces \"smoke-free generation\" law",
+     "url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
+     "time": "2027-01-01T16:48:56+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2027/01/por-que-a-partir-desta-sexta-quem-completar-18-anos-nunca-mais-podera-comprar-cigarros-no-reino-unido.shtml",
+     "time": "2027-01-01T18:05:00+00:00"
+    },
+    {
+     "outlet": "CBC News",
+     "country": "CA",
+     "lang": "en",
+     "title": "What London teens think of the U.K.'s ban on tobacco sales to those born after 2008",
+     "url": "https://www.cbc.ca/news/world/uk-tobacco-ban-what-teens-think-9.7478935?cmp=rss",
+     "time": "2027-01-01T18:40:33+00:00"
+    },
+    {
+     "outlet": "Gulf Times",
+     "country": "QA",
+     "lang": "en",
+     "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+     "url": "https://www.gulf-times.com/article/741279/international/ukeurope/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
+     "time": "2026-12-31T21:00:00+00:00"
+    },
+    {
+     "outlet": "Aftenposten",
+     "country": "NO",
+     "lang": "no",
+     "title": "Ny britisk lov skal skape røykfri generasjon",
+     "url": "https://www.aftenposten.no/okonomi/i/7P5bX3/ny-britis\u006b-lov-skal-skape-roeykfri-generasjon?utm_medium=rss",
+     "time": "2026-12-31T23:41:48+00:00"
+    },
+    {
+     "outlet": "SKN Observer",
+     "country": "KN",
+     "lang": "en",
+     "title": "Great Britain: Historic Day In Fight Against Harms Of Smoking",
+     "url": "https://www.thestkittsnevisobserver.com/great-britain-historic-day-in-fight-against-harms-of-smoking/",
+     "time": "2027-01-01T02:06:49+00:00"
+    },
+    {
+     "outlet": "Helsingin Sanomat",
+     "country": "FI",
+     "lang": "fi",
+     "title": "Savuttomuus | Britannian uusi laki: Vuonna 2009 tai sen jälkeen syntyneet eivät saa ostaa koskaan tupakka­tuotteita",
+     "url": "https://www.hs.fi/maailma/art-2000012513275.html",
+     "time": "2027-01-01T02:57:00+00:00"
+    },
+    {
+     "outlet": "Ведомости",
+     "country": "RU",
+     "lang": "ru",
+     "title": "Британия запретила продажу сигарет родившимся после 2008 года",
+     "url": "https://www.vedomosti.ru/politics/news/2027/01/01/1425481-britaniya-zapretila",
+     "time": "2027-01-01T06:17:21+00:00"
+    },
+    {
+     "outlet": "Der Standard",
+     "country": "AT",
+     "lang": "de",
+     "title": "Tabakverbot: Gesetz für \"rauchfreie Generation\" in Großbritannien in Kraft",
+     "url": "https://www.derstandard.at/story/3000000356513/gesetz-f252r-rauchfreie-generation-in-gro223britannien-in-kraft?ref=rss",
+     "time": "2027-01-01T07:52:15+00:00"
+    },
+    {
+     "outlet": "Khaama Press",
+     "country": "AF",
+     "lang": "en",
+     "title": "UK Bans Tobacco Sales for Everyone Born After 2008 in Historic Move",
+     "url": "https://www.khaama.com/uk-generational-tobacco-ban-people-born-after-2008/",
+     "time": "2027-01-01T08:11:56+00:00"
+    },
+    {
+     "outlet": "Defimedia",
+     "country": "MU",
+     "lang": "en",
+     "title": "Le Royaume-Uni instaure une interdiction à vie de vente de tabac aux personnes nées à partir de 2009",
+     "url": "https://defimedia.info/le-royaume-uni-instaure-une-interdiction-vie-de-vente-de-tabac-aux-personnes-nees-partir-de-2009",
+     "time": "2027-01-01T08:43:10+00:00"
+    },
+    {
+     "outlet": "Telex",
+     "country": "HU",
+     "lang": "hu",
+     "title": "Történelmi szigor jön az Egyesült Királyságban, január 1-től tilos cigit eladni a 2008 után születetteknek",
+     "url": "https://telex.hu/techtud/2027/01/01/2008-utan-szuletettek-dohanyzas-eladas-tilalom-egyesult-kiralysag",
+     "time": "2027-01-01T09:49:41+00:00"
+    },
+    {
+     "outlet": "Cyprus Mail",
+     "country": "CY",
+     "lang": "en",
+     "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+     "url": "https://cyprus-mail.com/2027/01/01/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
+     "time": "2027-01-01T10:10:34+00:00"
+    },
+    {
+     "outlet": "La Vanguardia",
+     "country": "ES",
+     "lang": "es",
+     "title": "Reino Unido implanta la prohibición generacional al tabaco: quien cumpla 18 años a partir de hoy ya no podrá comprar cigarrillos",
+     "url": "https://www.lavanguardia.com/vida/20270101/11720500/reino-unido-prohibicion-generacional-tabaco.html",
+     "time": "2027-01-01T10:13:58+00:00"
+    },
+    {
+     "outlet": "Dawn",
+     "country": "PK",
+     "lang": "en",
+     "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+     "url": "https://www.dawn.com/news/2055220/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
+     "time": "2027-01-01T10:17:44+00:00"
+    },
+    {
+     "outlet": "Free Malaysia Today",
+     "country": "MY",
+     "lang": "en",
+     "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+     "url": "https://www.freemalaysiatoday.com/category/world/2027/01/01/britain-first-in-europe-to-enforce-generational-tobacco-sales-ban",
+     "time": "2027-01-01T10:29:00+00:00"
+    },
+    {
+     "outlet": "Times of Malta",
+     "country": "MT",
+     "lang": "en",
+     "title": "Law creating 'smoke-free generation' enters force in UK",
+     "url": "https://timesofmalta.com/article/law-creating-smokefree-generation-enters-force-uk.1139333",
+     "time": "2027-01-01T10:50:00+00:00"
+    },
+    {
+     "outlet": "RMF24",
+     "country": "PL",
+     "lang": "pl",
+     "title": "Dożywotni zakaz sprzedaży papierosów dla całego pokolenia. Przełomowe prawo wchodzi w życie",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-dozywotni-zakaz-sprzedazy-papierosow-dla-calego-pokolenia-pr,nIdn,1032431",
+     "time": "2027-01-01T11:16:00+00:00"
+    },
+    {
+     "outlet": "Rappler",
+     "country": "PH",
+     "lang": "en",
+     "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+     "url": "https://www.rappler.com/world/europe/britain-first-country-enforce-generational-tobacco-sales-ban/",
+     "time": "2027-01-01T12:00:00+00:00"
+    },
+    {
+     "outlet": "RTÉ",
+     "country": "IE",
+     "lang": "en",
+     "title": "UK law creating 'smoke-free generation' comes into force",
+     "url": "https://www.rte.ie/news/2027/0101/1604460-smoking-law-uk/",
+     "time": "2027-01-01T12:21:25+00:00"
+    },
+    {
+     "outlet": "Digi24",
+     "country": "RO",
+     "lang": "ro",
+     "title": "Marea Britanie interzice vânzarea țigărilor și a altor produse din tutun oricărei persoane născute după 2008",
+     "url": "https://www.digi24.ro/stiri/externe/marea-britanie-interzice-vanzarea-tigarilor-si-a-altor-produse-din-tutun-oricarei-persoane-nascute-dupa-2008-4102213",
+     "time": "2027-01-01T12:22:02+00:00"
+    },
+    {
+     "outlet": "Diario El Salvador",
+     "country": "SV",
+     "lang": "es",
+     "title": "Entra en vigor en Reino Unido ley que crea una «generación libre de humo»",
+     "url": "https://diarioelsalvador.com/deplaneta/entra-en-vigor-en-reino-unido-ley-que-crea-una-generacion-libre-de-humo/892499",
+     "time": "2027-01-01T12:32:32+00:00"
+    },
+    {
+     "outlet": "Corriere della Sera",
+     "country": "IT",
+     "lang": "it",
+     "title": "Londra vieta le sigarette ai nati nel 2009 (ma non quelle elettroniche): «È la prima generazione senza tabacco. Stop alla dipendenza prima che cominci»",
+     "url": "https://www.corriere.it/esteri/27_gennaio_01/divieto-sigarette-gran-bretagna-9b157e4e-180d-4b9b-ae25-6ca71b0b8xlk.shtml",
+     "time": "2027-01-01T12:35:42+00:00"
+    },
+    {
+     "outlet": "Observador",
+     "country": "PT",
+     "lang": "pt",
+     "title": "Reino Unido. Proibida venda de tabaco a nascidos após 2008",
+     "url": "https://observador.pt/2027/01/01/venda-de-tabaco-a-pessoas-que-nasceram-apos-2008-e-agora-proibida-no-reino-unido/",
+     "time": "2027-01-01T12:39:40+00:00"
+    },
+    {
+     "outlet": "VG",
+     "country": "NO",
+     "lang": "no",
+     "title": "Nå har britenes livslange tobakks­salgsforbud startet",
+     "url": "https://www.vg.no/nyheter/i/M514vr/naa-starter-britenes-livslange-tobakkssalgsforbud?utm_medium=rss",
+     "time": "2027-01-01T12:45:02+00:00"
+    },
+    {
+     "outlet": "Unimedia",
+     "country": "MD",
+     "lang": "ro",
+     "title": "Un stat european interzice vânzarea țigărilor unei întregi generații",
+     "url": "https://unimedia.info/ro/news/fe4c342ea312f89b/un-stat-european-interzice-vanzarea-tigarilor-unei-intregi-generatii.html?utm_source=rss&utm_medium=rss&utm_campaign=rss",
+     "time": "2027-01-01T12:52:53+00:00"
+    },
+    {
+     "outlet": "Novinky",
+     "country": "CZ",
+     "lang": "cs",
+     "title": "V Británii zakázali lidem narozeným po roce 2008 nákup cigaret",
+     "url": "https://www.novinky.cz/clanek/zahranicni-evropa-v-britanii-zakazali-lidem-narozenym-po-roce-2008-nakup-cigaret-40616353",
+     "time": "2027-01-01T12:57:37+00:00"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "country": "TR",
+     "lang": "en",
+     "title": "UK introduces historic generational ban on tobacco sales",
+     "url": "https://www.dailysabah.com/world/europe/uk-introduces-historic-generational-ban-on-tobacco-sales",
+     "time": "2027-01-01T13:08:00+00:00"
+    },
+    {
+     "outlet": "La Tercera",
+     "country": "CL",
+     "lang": "es",
+     "title": "Reino Unido: la generación que nunca podrá comprar cigarrillos legalmente",
+     "url": "https://www.latercera.com/mundo/noticia/reino-unido-la-generacion-que-nunca-podra-comprar-cigarrillos-legalmente/",
+     "time": "2027-01-01T13:12:57+00:00"
+    },
+    {
+     "outlet": "Global News",
+     "country": "CA",
+     "lang": "en",
+     "title": "U.K. bans tobacco sales for anyone under 18 years of age",
+     "url": "https://globalnews.ca/news/12211953/uk-cigarette-tobacco-ban-jan-1/",
+     "time": "2027-01-01T13:18:17+00:00"
+    },
+    {
+     "outlet": "Aftenposten",
+     "country": "NO",
+     "lang": "no",
+     "title": "Fredag trer et historisk forbud i kraft",
+     "url": "https://www.aftenposten.no/verden/i/0v4Mg6/fredag-trer-et-historis\u006b-forbud-i-kraft?utm_medium=rss",
+     "time": "2027-01-01T13:22:45+00:00"
+    },
+    {
+     "outlet": "N1 Serbia",
+     "country": "RS",
+     "lang": "en",
+     "title": "Generacija bez cigareta: Velika Britanija zabranila prodaju duvana rođenima posle 2008. godine",
+     "url": "https://n1info.rs/svet/generacija-bez-cigareta-velika-britanija-zabranila-prodaju-duvana-rodjenima-posle-2008-godine/",
+     "time": "2027-01-01T13:37:13+00:00"
+    }
+   ],
+   "influence": 95,
+   "group": 5
+  }
+ ]
+}

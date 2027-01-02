@@ -1,0 +1,255 @@
+{
+ "id": "e8",
+ "events": [
+  {
+   "id": "n1",
+   "when": "2018-06",
+   "title": {
+    "en": "US puts 25% on Canadian steel",
+    "zh": "美国对加拿大钢收25%"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "id": "n2",
+   "when": "2019-05",
+   "title": {
+    "en": "Both sides drop metal tariffs",
+    "zh": "美加取消钢铝关税"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "id": "n3",
+   "when": "2025-04",
+   "title": {
+    "en": "US puts 25% on foreign cars",
+    "zh": "美国对外国车收25%"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n4",
+   "when": "2025-10",
+   "title": {
+    "en": "Jeep Compass goes to Illinois",
+    "zh": "吉普指南者改去美国造"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n5",
+   "when": "2026-11",
+   "title": {
+    "en": "Honda picks Ohio for new plant",
+    "zh": "本田选俄亥俄建新厂"
+   },
+   "rests_on": [
+    "E3"
+   ]
+  },
+  {
+   "id": "n6",
+   "when": "2026-12-31",
+   "title": {
+    "en": "US orders 35% on Canadian cars",
+    "zh": "加拿大车税要涨到35%"
+   },
+   "rests_on": [
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "id": "n7",
+   "when": "2026-12-31",
+   "title": {
+    "en": "US cuts tariff for new US plants",
+    "zh": "去美国扩产可减税"
+   },
+   "rests_on": [
+    "F5",
+    "E2"
+   ]
+  }
+ ],
+ "things": [
+  {
+   "id": "t1",
+   "kind": "topic",
+   "name": {
+    "en": "National security law",
+    "zh": "国家安全法律"
+   }
+  },
+  {
+   "id": "t2",
+   "kind": "organization",
+   "name": {
+    "en": "US Congress",
+    "zh": "美国国会"
+   }
+  },
+  {
+   "id": "t3",
+   "kind": "topic",
+   "name": {
+    "en": "Building in the US",
+    "zh": "去美国造车"
+   }
+  }
+ ],
+ "links": [
+  {
+   "from": "t1",
+   "to": "n1",
+   "label": {
+    "en": "legal basis",
+    "zh": "法律依据"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n3",
+   "label": {
+    "en": "same law",
+    "zh": "同一部法"
+   },
+   "rests_on": [
+    "P3",
+    "P1"
+   ]
+  },
+  {
+   "from": "n1",
+   "to": "n2",
+   "label": {
+    "en": "within a year",
+    "zh": "不到一年"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n2",
+   "label": {
+    "en": "pushed for it",
+    "zh": "要求取消"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "from": "n3",
+   "to": "n4",
+   "label": {
+    "en": "6 months later",
+    "zh": "半年后"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n3",
+   "to": "n6",
+   "label": {
+    "en": "rate goes up",
+    "zh": "税率再涨"
+   },
+   "rests_on": [
+    "F1"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n6",
+   "label": {
+    "en": "short of votes",
+    "zh": "票数不够"
+   },
+   "rests_on": [
+    "E4"
+   ]
+  },
+  {
+   "from": "n6",
+   "to": "n7",
+   "label": {
+    "en": "same day",
+    "zh": "同一天"
+   },
+   "rests_on": [
+    "F5",
+    "E2"
+   ]
+  },
+  {
+   "from": "n4",
+   "to": "t3",
+   "label": {
+    "en": "model moves",
+    "zh": "车型搬走"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n5",
+   "to": "t3",
+   "label": {
+    "en": "adds capacity",
+    "zh": "新增产能"
+   },
+   "rests_on": [
+    "E3"
+   ]
+  },
+  {
+   "from": "n7",
+   "to": "t3",
+   "label": {
+    "en": "rewards it",
+    "zh": "给优惠"
+   },
+   "rests_on": [
+    "F5",
+    "E2"
+   ]
+  }
+ ],
+ "next": {
+  "title": {
+   "en": "A model likely goes to US before a deal",
+   "zh": "谈成之前，多半先有车型去美国"
+  },
+  "from": [
+   "n4",
+   "n6",
+   "n7"
+  ],
+  "rests_on": [
+   "S3",
+   "S5"
+  ]
+ },
+ "reading": {
+  "en": "The steel tariff was gone in under a year, but six months after the car tariff came in, the Jeep Compass was off to Illinois, and now the tariff's going up and there's a discount for building in the US.",
+  "zh": "钢铝关税不到一年就取消了，可汽车关税开始收才半年，吉普指南者就改去美国造了；现在税还要再涨，去美国扩产又有优惠，所以车企多半会先走一步。"
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "id": "e5",
+ "events": [
+  {
+   "id": "n1",
+   "when": "2025-03-18",
+   "title": {
+    "en": "Israel goes back to full war",
+    "zh": "以军重新全面开战"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "id": "n2",
+   "when": "2026-02-16",
+   "title": {
+    "en": "Israeli aide: 60 days to disarm",
+    "zh": "以方限哈马斯60天缴械"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n3",
+   "when": "2026-04",
+   "title": {
+    "en": "Hamas rejects disarmament plan",
+    "zh": "哈马斯拒绝缴械方案"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n4",
+   "when": "2026-05-28",
+   "title": {
+    "en": "Israel orders 70% of Gaza taken",
+    "zh": "以色列下令控制七成加沙"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n5",
+   "when": "2026-07-30",
+   "title": {
+    "en": "Hamas accepts disarmament plan",
+    "zh": "哈马斯接受缴械路线图"
+   },
+   "rests_on": [
+    "P2",
+    "F7"
+   ]
+  },
+  {
+   "id": "n6",
+   "when": "2026-08-09",
+   "title": {
+    "en": "Israel rejects that plan",
+    "zh": "以色列不接受路线图"
+   },
+   "rests_on": [
+    "P2",
+    "F7"
+   ]
+  },
+  {
+   "id": "n7",
+   "when": "2026-12-31",
+   "title": {
+    "en": "Israel sets April 15 deadline",
+    "zh": "以方定下4月15日期限"
+   },
+   "rests_on": [
+    "F6"
+   ]
+  },
+  {
+   "id": "n8",
+   "when": "2027-01-01",
+   "title": {
+    "en": "Gaza says at least 20 killed",
+    "zh": "加沙称至少20人死亡"
+   },
+   "rests_on": [
+    "F1"
+   ]
+  }
+ ],
+ "things": [
+  {
+   "id": "t1",
+   "kind": "topic",
+   "name": {
+    "en": "Hamas's weapons",
+    "zh": "哈马斯的武器"
+   }
+  },
+  {
+   "id": "t2",
+   "kind": "topic",
+   "name": {
+    "en": "Israeli strikes",
+    "zh": "以军的空袭"
+   }
+  }
+ ],
+ "links": [
+  {
+   "from": "t2",
+   "to": "n1",
+   "label": {
+    "en": "grew into war",
+    "zh": "打成大仗"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "from": "n2",
+   "to": "n3",
+   "label": {
+    "en": "2 months later",
+    "zh": "两个月后"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n3",
+   "to": "t2",
+   "label": {
+    "en": "didn't stop",
+    "zh": "一直没停"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n3",
+   "to": "n4",
+   "label": {
+    "en": "weeks later",
+    "zh": "一个多月后"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n4",
+   "to": "t1",
+   "label": {
+    "en": "still kept",
+    "zh": "还在手里"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n5",
+   "to": "t2",
+   "label": {
+    "en": "days later",
+    "zh": "没过几天"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "n5",
+   "to": "n6",
+   "label": {
+    "en": "10 days later",
+    "zh": "十天后"
+   },
+   "rests_on": [
+    "P2",
+    "F7"
+   ]
+  },
+  {
+   "from": "n5",
+   "to": "t1",
+   "label": {
+    "en": "not handed in",
+    "zh": "还没交出"
+   },
+   "rests_on": [
+    "P2",
+    "F7"
+   ]
+  },
+  {
+   "from": "n6",
+   "to": "t1",
+   "label": {
+    "en": "disarm first",
+    "zh": "要求先交"
+   },
+   "rests_on": [
+    "F7"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n7",
+   "label": {
+    "en": "new deadline",
+    "zh": "又定期限"
+   },
+   "rests_on": [
+    "F6",
+    "P1"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n8",
+   "label": {
+    "en": "no pause",
+    "zh": "不肯暂停"
+   },
+   "rests_on": [
+    "F1",
+    "E1"
+   ]
+  },
+  {
+   "from": "n7",
+   "to": "n8",
+   "label": {
+    "en": "next day",
+    "zh": "第二天"
+   },
+   "rests_on": [
+    "F1",
+    "F6"
+   ]
+  }
+ ],
+ "next": {
+  "title": {
+   "en": "Guns likely kept, more strikes or land",
+   "zh": "枪多半不交，空袭更猛或多占地"
+  },
+  "from": [
+   "n4",
+   "n7",
+   "n8"
+  ],
+  "rests_on": [
+   "S3",
+   "S4"
+  ]
+ },
+ "reading": {
+  "en": "In April Hamas said no and in July it said yes, but both times the strikes kept going and the guns stayed put, so when April 15 comes, Hamas will most likely still be armed, and Israel will probably hit harder or take more land, not all of Gaza.",
+  "zh": "去年四月哈马斯说不交枪，七月又答应交，可两次空袭都没停，枪也都没交出来，所以到了今年4月15日，它手里很可能还有枪，以色列多半会打得更猛，或者再多占一些地方，而不是占下整个加沙。"
+ }
+}

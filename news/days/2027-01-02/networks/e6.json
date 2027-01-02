@@ -1,0 +1,264 @@
+{
+ "id": "e6",
+ "events": [
+  {
+   "id": "n1",
+   "when": "2008",
+   "title": {
+    "en": "Bush clears 6 Taiwan arms sales",
+    "zh": "小布什放行六项军售"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n2",
+   "when": "2008",
+   "title": {
+    "en": "China halts military exchanges",
+    "zh": "中国中断两军交流"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n3",
+   "when": "2019-08-20",
+   "title": {
+    "en": "Trump clears 66 F-16s for Taiwan",
+    "zh": "特朗普放行66架F-16"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "id": "n4",
+   "when": "2025-12-17",
+   "title": {
+    "en": "US sends $11.1B sale to Congress",
+    "zh": "美通知111亿美元军售"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "id": "n5",
+   "when": "2025-12-29",
+   "title": {
+    "en": "China holds big drill off Taiwan",
+    "zh": "大陆在台湾周边军演"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "id": "n6",
+   "when": "2026-05",
+   "title": {
+    "en": "Trump says $14B sale is on hold",
+    "zh": "特朗普说军售先压着"
+   },
+   "rests_on": [
+    "F3",
+    "E1"
+   ]
+  },
+  {
+   "id": "n7",
+   "when": "2026-12-23",
+   "title": {
+    "en": "US-China trade truce extended",
+    "zh": "美中贸易休战延长半年"
+   },
+   "rests_on": [
+    "F6"
+   ]
+  },
+  {
+   "id": "n8",
+   "when": "2027-01-01",
+   "title": {
+    "en": "Lai says \"Taiwan is Taiwan\"",
+    "zh": "赖清德说台湾就是台湾"
+   },
+   "rests_on": [
+    "F1"
+   ]
+  }
+ ],
+ "things": [
+  {
+   "id": "t1",
+   "kind": "person",
+   "name": {
+    "en": "Donald Trump",
+    "zh": "特朗普"
+   }
+  },
+  {
+   "id": "t2",
+   "kind": "topic",
+   "name": {
+    "en": "US-China trade",
+    "zh": "美中贸易"
+   }
+  },
+  {
+   "id": "t3",
+   "kind": "place",
+   "name": {
+    "en": "China",
+    "zh": "中国"
+   }
+  }
+ ],
+ "links": [
+  {
+   "from": "n1",
+   "to": "n2",
+   "label": {
+    "en": "soon after",
+    "zh": "随后"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "t3",
+   "to": "n2",
+   "label": {
+    "en": "cuts contact",
+    "zh": "断了交流"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n3",
+   "label": {
+    "en": "talks go badly",
+    "zh": "谈得不顺"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n3",
+   "label": {
+    "en": "lets it go",
+    "zh": "点头放行"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "from": "n4",
+   "to": "n5",
+   "label": {
+    "en": "within 2 weeks",
+    "zh": "不到两周"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "from": "t3",
+   "to": "n5",
+   "label": {
+    "en": "mock blockade",
+    "zh": "演练封港"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n6",
+   "label": {
+    "en": "holds it back",
+    "zh": "先压着"
+   },
+   "rests_on": [
+    "F3",
+    "E1"
+   ]
+  },
+  {
+   "from": "t3",
+   "to": "n6",
+   "label": {
+    "en": "depends on it",
+    "zh": "要看中国"
+   },
+   "rests_on": [
+    "E1"
+   ]
+  },
+  {
+   "from": "n7",
+   "to": "t2",
+   "label": {
+    "en": "6 more months",
+    "zh": "再延半年"
+   },
+   "rests_on": [
+    "F6"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n8",
+   "label": {
+    "en": "his chip claim",
+    "zh": "芯片说法"
+   },
+   "rests_on": [
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "from": "n6",
+   "to": "n8",
+   "label": {
+    "en": "still on hold",
+    "zh": "还没放行"
+   },
+   "rests_on": [
+    "F3"
+   ]
+  }
+ ],
+ "next": {
+  "title": {
+   "en": "Arms hold most likely runs past March",
+   "zh": "这批军售很可能会拖过3月"
+  },
+  "from": [
+   "n5",
+   "n6",
+   "n7"
+  ],
+  "rests_on": [
+   "S2",
+   "S5"
+  ]
+ },
+ "reading": {
+  "en": "In 2008 and again in 2025, Washington moved on arms for Taiwan and China hit back soon after. In 2019 Trump let the jets go, but trade talks were going badly then. This time he's just extended the trade truce, so he's got good reason to keep the weapons on hold.",
+  "zh": "你看，2008年和2025年，美国一放行对台军售，中国很快就有反应；2019年特朗普也放行过，可那时候贸易正谈得不顺；这次贸易休战刚延长，他就更有理由把军售先压着。"
+ }
+}

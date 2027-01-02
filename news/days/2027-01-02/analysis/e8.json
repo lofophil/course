@@ -1,0 +1,446 @@
+{
+ "id": "e8",
+ "facts": [
+  {
+   "en": "On December 31, 2026, President Trump signed an order lifting the tariff on passenger cars from Canada from 25% to 35%. Core car parts from Canada will also be charged 35%.",
+   "zh": "2026年12月31日，特朗普签了公告，把从加拿大进口的乘用车的关税从25%提高到35%，加拿大产的主要汽车零部件也按35%收。",
+   "sources": [
+    "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+    "https://wtop.com/national/2027/01/trump-boosts-tariff-on-autos-imported-from-canada-to-35-from-25-in-latest-protectionist-move/",
+    "https://www.rte.ie/news/2027/0101/1604444-canadian-vehicles/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The new rate has no start date yet. It has to begin within a week of a notice from the US Commerce Department, and Global News said no notice had been filed as of Friday morning, January 1.",
+   "zh": "新税率还没有定下生效的日子。要等美国商务部登出通知，最晚一周内开始收。据加拿大环球新闻报道，到1月1日星期五上午，通知还没有登出来。",
+   "sources": [
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+    "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction/",
+    "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "If a car or part meets the rules of the North American trade deal, the 35% is charged only on the share that wasn't made in the US. Parts that met those rules used to be exempt, so this is the first time they'll be charged.",
+   "zh": "符合北美自贸协定的汽车和零部件，只对不是美国造的那部分价值收35%。符合协定的零部件以前不用交这笔税，这是头一回要交。",
+   "sources": [
+    "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+    "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war",
+    "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The rise is smaller than the 50% Trump threatened in August 2026, after trade talks broke down. Trucks and steel, which were part of that threat, aren't in this order.",
+   "zh": "这次涨得比原先威胁的少。2026年8月谈判破裂后，特朗普说要收50%，还点了卡车和钢铁的名，这次这两样都没有列进去。",
+   "sources": [
+    "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction/",
+    "https://www.aljazeera.com/economy/2026/8/24/trump-slams-canada-with-new-50-percent-auto-tariffs-for-2027",
+    "https://wtop.com/national/2027/01/trump-boosts-tariff-on-autos-imported-from-canada-to-35-from-25-in-latest-protectionist-move/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "On the same day, Trump set up a second scheme. Car makers that add factory capacity in the US and start building by the end of 2027 can bring in a matching number of cars at 10%, or at 20% of the non-US share for cars under the North American deal. The Commerce Department has to approve each plan. The main text doesn't name Canada, or say how the 20% fits with the new 35%.",
+   "zh": "同一天，特朗普还签了另一份公告：车企在美国扩产，并且在2027年底前动工，就能按新增的产能，用10%的税率进口同类汽车；符合北美协定的车，只对非美国部分收20%。每个方案都要美国商务部批准。公告正文没有提加拿大，也没说这个20%和新的35%怎么衔接。",
+   "sources": [
+    "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/",
+    "https://www.rte.ie/news/2027/0101/1604444-canadian-vehicles/",
+    "https://www.stocktitan.net/articles/trump-10-percent-car-tariff-carmakers-expand-us-factories-2026"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Canadian Prime Minister Mark Carney said on December 31 that the tariffs are \"entirely unjustified\" and break the North American trade deal. Carney said Canada won't hesitate to act if they start, but didn't say how. Ontario Premier Doug Ford wants a matching 35% on American vehicles.",
+   "zh": "加拿大总理卡尼12月31日说，加税“毫无道理”，违反了北美自贸协定；要是真的开始收，加拿大会毫不犹豫地采取行动，但没说具体怎么做。安大略省省长福特要求对美国车也收35%。",
+   "sources": [
+    "https://finance.yahoo.com/economy/policy/articles/statement-prime-minister-carney-proposed-004900907.html",
+    "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction/",
+    "https://wtop.com/national/2027/01/trump-boosts-tariff-on-autos-imported-from-canada-to-35-from-25-in-latest-protectionist-move/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Trade between the two countries in new cars, trucks and parts came to nearly US$80 billion from January to October 2026, according to US Commerce Department figures reported by AP. Canada bought US$16.9 billion of new American vehicles in that time. Toyota and Honda make more than three quarters of the cars built in Canada, Reuters reported in August 2026. Barclays analysts said Canadian-built cars were almost a quarter of Honda's US sales in 2025, and 17% of Toyota's.",
+   "zh": "据美联社引用美国商务部的数据，2026年1月到10月，两国之间的新车、卡车和零部件贸易接近800亿美元，其中加拿大买了169亿美元的美国新车。据路透社2026年8月报道，加拿大造的汽车里，四分之三以上出自丰田和本田。巴克莱银行的分析师说，2025年本田在美国卖的车，差不多四分之一是加拿大造的，丰田是17%。",
+   "sources": [
+    "https://wtop.com/national/2027/01/trump-boosts-tariff-on-autos-imported-from-canada-to-35-from-25-in-latest-protectionist-move/",
+    "https://www.timeslive.co.za/motoring/2026-08-31-why-toyota-and-honda-may-get-stuck-with-the-bill-for-trumps-canada-tariffs/"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "Stellantis brought back the third shift at its Windsor, Ontario, plant on February 17, 2026, with more than 1,700 workers. The 25% tariff was already in place, and the plant hadn't had a third shift since July 2020. From September to mid-November the plant was idle for nine weeks out of 11. Top Car News says all three shifts went back on November 16. The plant is now due to stop for six weeks from early January, and two more from March 15, though the company says the dates after January could change. On December 5 the union said the company had warned it may not need the third shift. The contract calls for six months' notice before a shift is cut, and in mid-December the union said it hadn't been given any.",
+   "zh": "2026年2月17日，斯特兰蒂斯在安大略省温莎的工厂恢复了第三班，有1700多人。那时25%的关税已经在收，而这个班从2020年7月起就没有了。9月到11月中旬的11周里，工厂停了9周。据Top Car News报道，11月16日三个班都复了工。接下来，工厂从1月初起要停六周，3月15日起再停两周，不过公司说，1月以后的安排还可能变。12月5日工会说，公司提醒他们，第三班可能用不着了。按劳资合同，减班要提前六个月通知；到12月中旬，工会说还没有收到通知。",
+   "sources": [
+    "https://www.cbc.ca/news/canada/windsor/stellantis-third-shift-redux-9.7093916",
+    "https://www.cbc.ca/news/canada/windsor/fca-third-shift-ends-auto-industry-windsor-1.5644274",
+    "https://ca.news.yahoo.com/stellantis-revives-third-shift-windsor-160315661.html",
+    "https://ca.finance.yahoo.com/news/theyre-not-going-alone-analyst-130000928.html",
+    "https://finance.yahoo.com/economy/policy/articles/windsor-ontario-minivan-plant-sat-180500616.html",
+    "https://www.am800cklw.com/news/third-shift-concerns-loom-as-unifor-stellantis-bargain-new-deal/",
+    "https://topcarnews.net/en/stellantis-confirms-two-week-windsor-factory-shutdown-in-january-as-1-700-third-shift-jobs-face-uncertainty-s95123.html"
+   ],
+   "status": "confirmed"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "How big is the trade gap? Trump's order says the US runs a US$90 billion deficit with Canada. Carney says that's wrong, and that the US sells C$56 billion more in manufactured goods to Canada than it buys. Al Jazeera, citing the US trade office, put the 2025 deficit at about US$48.3 billion. They aren't all counting the same things.",
+   "zh": "贸易差额到底有多大？特朗普的公告说，美国对加拿大有900亿美元逆差。卡尼说这个数字不对，光看制成品，是美国多卖了560亿加元。半岛电视台引用美国贸易代表办公室的数据，说2025年的逆差大约是483亿美元。几方算的范围并不完全一样。"
+  },
+  {
+   "en": "Who started it? The White House says the increase answers Canada's own 25% tariff on American cars, and that Canada hasn't made serious offers. Carney says the US is breaking the trade deal, and that Canada has put forward proposals again and again.",
+   "zh": "是谁先挑起来的？白宫说，加税是因为加拿大对美国车收25%的关税，又没有拿出像样的方案。卡尼说，是美国违反了协定，加拿大已经多次提出方案。"
+  },
+  {
+   "en": "Is this a step up or a step back? The BBC, Sky News and Al Jazeera called it an escalation or a restart of the trade war. The Hill's headline said the White House was backing off its 50% threat.",
+   "zh": "这算升级还是退让？英国广播公司、天空新闻和半岛电视台都说，这是贸易战升级或重新开打。美国《国会山报》的标题却说，白宫从50%的威胁上退了一步。"
+  },
+  {
+   "en": "How much tax does a typical Canadian car really face? A Canadian industry official told Reuters that about half the value of a typical car is American, which puts the rate at about 12.5% before and 17.5% after. TD Economics put the earlier rate higher, at 15% to 20%.",
+   "zh": "一辆加拿大造的车实际要交多少税？加拿大一位业内官员对路透社说，一辆车大约一半的价值来自美国，照这样算，原来大约交12.5%，现在交17.5%。多伦多道明银行的经济学家算得更高，说加税前就在15%到20%之间。"
+  }
+ ],
+ "background": {
+  "en": "The US has charged 25% on foreign cars since April 2025, and Canada answered with 25% on American ones. In July 2026 the US said it wouldn't extend the North American trade deal. Talks fell apart in August, the US put 50% tariffs on about US$20 billion of Canadian goods, and Canada hit back in September. Trump then set January 1 as the deadline for cars, and a G20 meeting in Florida in December didn't bring a deal.",
+  "zh": "2025年4月起，美国对外国汽车收25%的关税，加拿大也对美国车收25%。2026年7月，美国说不延长北美自贸协定。8月谈判破裂，美国对大约200亿美元的加拿大货物收50%的关税，加拿大9月反击。特朗普又把汽车加税的期限定在1月1日，12月在佛罗里达开的二十国集团峰会也没有谈出结果。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "The January 1 deadline Trump set in August arrived with no deal. AP reported little progress at the December G20 summit.",
+    "zh": "特朗普8月定下的1月1日期限到了，协议还是没谈成。美联社说，12月的二十国集团峰会上进展很小。",
+    "sources": [
+     "https://wtop.com/national/2027/01/trump-boosts-tariff-on-autos-imported-from-canada-to-35-from-25-in-latest-protectionist-move/"
+    ]
+   },
+   {
+    "en": "The reason the White House gives is that Canada still charges 25% on American cars, which it says weakens the US car tariff.",
+    "zh": "白宫给出的理由是，加拿大还在对美国车收25%的关税，削弱了美国汽车关税的作用。",
+    "sources": [
+     "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "Washington wants car factories on US soil. In August Trump wrote: \"Build in the U.S. and there are ZERO TARIFFS.\" The second order signed the same day rewards exactly that.",
+    "zh": "华盛顿想把汽车厂搬到美国。特朗普8月就写过，在美国造车就“零关税”。同一天签的另一份公告，奖励的正是在美国建厂。",
+    "sources": [
+     "https://www.aljazeera.com/economy/2026/8/24/trump-slams-canada-with-new-50-percent-auto-tariffs-for-2027",
+     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/"
+    ]
+   },
+   {
+    "en": "Canada's car industry leans on one customer. TD Economics says about 90% of the vehicles built there go to the US in a normal year, so Canada has few other places to send them.",
+    "zh": "加拿大的汽车业只靠一个大客户。道明银行的经济学家说，正常年份里，加拿大造的车大约九成卖到美国，一时很难找到别的买家。",
+    "sources": [
+     "https://economics.td.com/ca-auto-outlook-update"
+    ]
+   },
+   {
+    "en": "The car tariff rests on a national security law, not on the emergency powers the US Supreme Court knocked back in February 2026. CNBC says tariffs under this law have lasted better than Trump's others.",
+    "zh": "汽车关税靠的是国家安全方面的法律，不是2026年2月被美国最高法院否掉的那种紧急权力。美国消费者新闻与商业频道说，按这部法律收的关税，比特朗普的其他关税更经得住考验。",
+    "sources": [
+     "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "economy",
+   "en": "Cars built in Canada and parts sent south will cost more to bring into the US. Car makers and dealers have covered most of the tariff so far, but Oxford Economics said in August that this cushion was wearing thin. So some of the cost will very likely reach American buyers.",
+   "zh": "加拿大造的车和零部件，运进美国的成本会更高。到现在为止，大部分关税是车企和经销商自己扛的，但牛津经济研究院8月就说，他们快扛不住了。所以很可能有一部分会转到美国买车人头上。"
+  },
+  {
+   "field": "society",
+   "en": "Windsor is already hurting. Stellantis has planned six weeks without production there from early January, and two more from mid-March, because unsold cars have piled up. The union says about 1,700 jobs on the third shift are at risk. All that was before this increase.",
+   "zh": "温莎已经很难了。因为车卖不动、库存太多，斯特兰蒂斯安排当地工厂从1月初起停产六周，3月中旬再停两周。工会说，第三班大约1700个岗位可能保不住。这些都发生在这次加税之前。"
+  },
+  {
+   "field": "politics",
+   "en": "Carney is under pressure to hit back. Canada matched US tariffs in September, so it'll very likely answer again once the 35% starts. Most likely that means American cars or the tariff-free quotas it gives car makers.",
+   "zh": "卡尼面临反击的压力。9月加拿大就对等还了手，所以35%真的开始收以后，多半还会再还手，最可能动的是美国汽车，或者给车企的免税进口额度。"
+  },
+  {
+   "field": "technology",
+   "en": "Plans for new models will tilt further towards the US. A factory there can now bring a lower tariff on imported cars as well.",
+   "zh": "新车型放在哪里造，会更偏向美国。现在去美国建厂，进口的车还能少交税。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "economy",
+   "until": "2027-01-31",
+   "leaning": "moderate",
+   "en": "By the end of January, the US will most likely have started charging 35% on Canadian cars.",
+   "zh": "到1月底，美国多半已经开始对加拿大汽车收35%的关税。",
+   "basis": {
+    "en": "The order is signed and only needs a notice. In August Trump let the 50% tariffs start as soon as talks failed. And on December 9 the US ambassador to Canada, Pete Hoekstra, told CTV the increase was very likely to come on January 1 or early in the month. What holds us back from saying more is that this order has no date in it. On December 17, AP reported, Hoekstra also said the deadline might be put back, but only \"for a short period of time\", if there was a deal or enough progress.",
+    "zh": "公告已经签了，只差登一份通知。8月谈判一破裂，50%的关税马上就开始收了。美国驻加拿大大使胡克斯特拉12月9日也对加拿大电视台CTV说，1月1日或者1月初很可能就会加税。不把话说满，是因为这次公告里没写日期。据美联社报道，胡克斯特拉12月17日又说，要是谈成了，或者进展够大，期限可以往后推，不过只是推“一小段时间”。"
+   },
+   "signals": {
+    "en": "Watch for the Commerce Department notice, and whether Canada's trade minister flies to Washington.",
+    "zh": "看美国商务部什么时候登通知，也看加拿大贸易部长去不去华盛顿。"
+   },
+   "against": {
+    "en": "A short-term deal, or a notice held back while the two sides talk.",
+    "zh": "两边先达成一个临时协议，或者一边谈一边压着通知不登。"
+   },
+   "from": [
+    "S1"
+   ]
+  },
+  {
+   "field": "politics",
+   "until": "2027-06-30",
+   "leaning": "strong",
+   "en": "By the end of June, the new Congress very likely won't have managed to cancel the car tariff by law.",
+   "zh": "到6月底，美国新一届国会很可能还没办法用法律取消这项汽车关税。",
+   "basis": {
+    "en": "Democrats have both houses but not the two thirds they'd need to beat a veto. In February 2026 the House voted 219 to 211 against the Canada emergency tariffs, and only six Republicans crossed over. That's one vote on a different tariff law, but the gap to two thirds was very wide.",
+    "zh": "民主党拿下了参众两院，但票数不到三分之二，推翻不了总统的否决。2026年2月，众议院以219票对211票反对针对加拿大的紧急状态关税，只有六名共和党人倒戈。那次投的是另一种关税，也只有这一个例子，但离三分之二差得很远。"
+   },
+   "signals": {
+    "en": "Watch whether the Democrats' bill covers the national security tariffs on cars at all, and how many Republicans back it.",
+    "zh": "看民主党的法案有没有把汽车这种国家安全关税写进去，再看有多少共和党人支持。"
+   },
+   "against": {
+    "en": "Large numbers of Republicans breaking with Trump over car prices.",
+    "zh": "因为车价太高，大批共和党议员和特朗普唱反调。"
+   },
+   "from": [
+    "S4"
+   ]
+  },
+  {
+   "field": "society",
+   "until": "2027-07-31",
+   "leaning": "moderate",
+   "en": "By the end of July, Stellantis will most likely have given formal notice that it's cutting the third shift at its Windsor plant.",
+   "zh": "到7月底，斯特兰蒂斯多半会正式通知，要取消温莎工厂的第三班。",
+   "basis": {
+    "en": "There's a fact that points the other way. The third shift only came back in February 2026, when the 25% tariff was already being charged, and all three shifts were reported back at work in November. So a tariff alone doesn't kill a shift. What's changed is sales. The plant stood idle for nine weeks out of 11 in autumn, and it's due to lose eight more early this year. Analyst Sam Fiorani puts its output at about 145,000 cars a year, in a plant that can build 240,000. That's roughly two shifts' work. The company has told the union much the same, and the higher tariff makes it harder to sell its way out. Windsor lost this shift once before, in 2020. The contract says six months' notice, so the notice should come well before the jobs go.",
+    "zh": "有一件事指向相反的方向：第三班2026年2月才恢复，那时25%的关税已经在收，据报道，11月三个班也都复过工。可见光有关税，不一定会减班。现在变的是销量。去年秋天11周里停了9周，今年年初还要再停八周。分析师菲奥拉尼估计，这座厂一年大约造14.5万辆，而它能造24万辆，差不多只够两个班干。公司跟工会说的也是这个意思，关税再一涨，想靠多卖车翻身就更难了。2020年，温莎就没保住过这个班。按合同，减班要提前六个月通知，所以通知会比真正减班早很多。"
+   },
+   "signals": {
+    "en": "Watch whether the six months' notice goes to the union, and whether the plant restarts in mid-February as planned, and on how many shifts.",
+    "zh": "看工会有没有收到提前六个月的减班通知，也看2月中旬工厂能不能按计划复工，复工后开几个班。"
+   },
+   "against": {
+    "en": "A new union contract that protects the shift, or a clear pick-up in minivan sales.",
+    "zh": "工会谈下新合同，保住这个班，或者小型厢式车的销量明显回升。"
+   },
+   "from": [
+    "S3"
+   ]
+  },
+  {
+   "field": "technology",
+   "until": "2027-12-31",
+   "leaning": "moderate",
+   "en": "By the end of 2027, at least one of Toyota, Honda and Stellantis will most likely have said it's moving a model, or a new model's production, from Canada to the US.",
+   "zh": "到2027年底，丰田、本田和斯特兰蒂斯里，多半至少有一家会宣布，把某款车或者新车型的生产从加拿大放到美国去。",
+   "basis": {
+    "en": "It happened in 2025, when the tariff was 25%. The Jeep Compass left Brampton for Illinois. Now the tariff is higher, and building in the US by the end of 2027 earns a discount. The older truck tariff pushed the same way, but it took years, which is why we don't put it more strongly.",
+    "zh": "2025年关税还是25%的时候，就有过这种事：吉普指南者从布兰普顿转到了伊利诺伊州。现在关税更高，2027年底前在美国动工还有优惠。当年的卡车关税也把工厂往美国推，但用了很多年，所以话不能说得太满。"
+   },
+   "signals": {
+    "en": "Watch who applies for the new US discount scheme, and where the next versions of the RAV4 and CR-V are placed.",
+    "zh": "看谁去申请美国的新优惠，也看下一代RAV4和CR-V放在哪里造。"
+   },
+   "against": {
+    "en": "A deal that brings Canada's car tariff down to 15% or lower for good, or US plants having no room to take more work. Or Washington confirms that the new discount covers cars built in Canada, and companies use it to keep their models there.",
+    "zh": "两国谈成协议，把加拿大汽车的关税长期降到15%或更低；或者美国的工厂已经满了，接不下更多的活；或者美国明确说，新优惠也管加拿大造的车，车企就靠它把车型留在加拿大。"
+   },
+   "from": [
+    "S5"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "economy",
+  "claim": {
+   "en": "The real target of the 35% is the next factory, not today's cars. Even if the two countries make a deal, a good part of the damage to Canada's car industry will stay.",
+   "zh": "这35%真正瞄准的，是下一座工厂建在哪里，不只是今天过境的车。就算两国以后谈成了，加拿大汽车业受的伤，有一大部分也补不回来。"
+  },
+  "evidence": [
+   {
+    "en": "Cars from Japan, the EU and South Korea pay 15% in total to enter the US. Take a Canadian car that's half American. It paid about 12.5% before, and it'll pay about 17.5% once the 35% starts, unless its maker gets the new discount. So without that discount, the neighbour that shares its factories with the US pays more than a car shipped across the Pacific. On TD's numbers Canada was already worse off, and now the gap gets wider.",
+    "zh": "日本、欧盟和韩国的车进美国，一共交15%。一辆加拿大造的车，如果一半价值来自美国，原来大约交12.5%，35%开始收以后，只要车企没拿到新优惠，就大约要交17.5%。也就是说，没有优惠的话，和美国共用一条生产线的邻居，交的税比隔着太平洋运来的日本车还高。要是按道明银行的算法，加拿大原来就吃亏，现在差得更多。",
+    "sources": [
+     "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war",
+     "https://economics.td.com/ca-auto-outlook-update",
+     "https://www.stocktitan.net/articles/trump-10-percent-car-tariff-carmakers-expand-us-factories-2026"
+    ]
+   },
+   {
+    "en": "Look at what was signed on the same day. One order raises the cost of building in Canada to 35%. The other cuts the tariff for car makers who start building in the US by the end of 2027. That discount might even reach cars built in Canada. At 20% on the non-US share, our half-American car would pay about 10%. But the order doesn't say whether the 20% replaces the 35%. And either way, the price of entry is more factory space in the US. So it's a stick and a carrot, and both point to the same place.",
+    "zh": "看看同一天签了什么：一份公告把在加拿大造车的税提到35%，另一份给2027年底前在美国动工的车企减税。这个优惠说不定连加拿大造的车也能用上：非美国部分收20%，刚才那辆一半是美国造的车，就只交大约10%。但公告没说这个20%能不能代替35%。而且不管怎样，想拿优惠，都得先去美国扩产。一手大棒，一手胡萝卜，指的是同一个方向。",
+    "sources": [
+     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
+     "https://www.stocktitan.net/articles/trump-10-percent-car-tariff-carmakers-expand-us-factories-2026",
+     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/",
+     "https://www.rte.ie/news/2027/0101/1604444-canadian-vehicles/"
+    ]
+   },
+   {
+    "en": "The money is already leaning that way. In November 2026 Honda said it would spend $3 billion on a new Ohio plant able to build nearly 240,000 cars a year from 2029. Its plant in Alliston, Ontario, got $166 million, and a $15 billion electric car project there is on hold. Honda says this is about hybrids and weak electric demand, not tariffs. But it shows where the big new capacity is going.",
+    "zh": "钱已经在往那边流。2026年11月，本田宣布花30亿在俄亥俄州建新厂，2029年投产，一年能造将近24万辆。安大略省阿利斯顿的工厂只分到1.66亿，那里150亿的电动车项目还停着。本田说，这是为了多造混合动力车，电动车又不好卖，没说是因为关税。但新增的大产能去了哪里，一看就明白。",
+    "sources": [
+     "https://www.bnnbloomberg.ca/business/company-news/2026/11/09/honda-invests-166m-to-expand-hybrid-production-and-strengthen-canadian-manufacturing-in-alliston-ont/",
+     "https://hondanews.com/en-US/releases/honda-to-boost-us-hybrid-production-with-new-3-billion-us-auto-plant-and-investments-in-multiple-facilities"
+    ]
+   },
+   {
+    "en": "Help from Congress is a long way off. Democrats take over both houses in January, but they don't have the two thirds they'd need to beat a veto. When the House voted against the Canada emergency tariffs in February 2026, it was 219 to 211. So a company can't plan on Congress removing the tariff soon.",
+    "zh": "指望国会，远水解不了近渴。民主党1月接管参众两院，但票数不到三分之二，推翻不了否决。2026年2月，众议院投票反对针对加拿大的紧急状态关税，也只是219比211。所以车企做计划，不能指望国会很快把关税取消。",
+    "sources": [
+     "https://ca.finance.yahoo.com/news/democrats-pledge-repeal-trumps-tariffs-140000845.html",
+     "https://www.yahoo.com/news/articles/house-votes-overturn-trump-tariffs-165356664.html"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2025-10",
+    "en": "In October 2025, with the US car tariff at 25%, Stellantis moved the Jeep Compass it had promised to Brampton, Ontario, over to Illinois, as part of a US$13 billion US plan. Carney called it a direct result of the tariffs. Ottawa threatened to sue and cut the company's tariff-free quota by half. More than a year later, Brampton still isn't building cars, and governments agreed in December 2026 to pay to keep the plant.",
+    "zh": "2025年10月，美国汽车关税还是25%，斯特兰蒂斯就把原本答应放在安大略省布兰普顿的吉普指南者，改到伊利诺伊州去造，这是它在美国投资130亿美元计划的一部分。卡尼说，这就是关税造成的。加拿大政府说要告它，还把它的免税额度砍了一半。一年多过去，布兰普顿还是没有造车，2026年12月，政府又答应出钱保住这座厂。",
+    "alike": {
+     "en": "Same tariff law, same border, and a company choosing where a new model goes.",
+     "zh": "同一种关税，同一条边境，也是车企在选新车型放在哪里造。"
+    },
+    "differs": {
+     "en": "The tariff is higher now and there's a US discount on top, so the pull is stronger. But Toyota and Honda run busier plants in Canada than Stellantis did in Brampton, which was already shut for refitting. They'll move more slowly.",
+     "zh": "现在关税更高，美国还给优惠，拉力更大。不过布兰普顿当时本来就停产改造，丰田和本田在加拿大的工厂却一直在大量造车，要搬也会慢一些。"
+    },
+    "sources": [
+     "https://fortune.com/2025/10/16/stellantis-leaves-brampton-ontario-canada-for-illinois-doug-ford-trump",
+     "https://www.nationalobserver.com/2025/10/24/news/ottawa-limits-tariff-relief-some-american-cars-due-stellantis-gm-cuts",
+     "https://finance.yahoo.com/economy/policy/articles/ottawa-ontario-pledged-stellantis-477-140500986.html"
+    ]
+   },
+   {
+    "when": "1964-01-07",
+    "en": "The US put a 25% tariff on light trucks in January 1964, in a fight with Europe over chicken. The other goods on that list were let off over time. The truck tariff is still there more than sixty years later. Volkswagen's vans and pickups almost vanished from the US market, and over the years Toyota, Nissan and Honda built plants in North America.",
+    "zh": "1964年1月，美国和欧洲因为鸡肉闹矛盾，对轻型卡车收25%的关税。同一批加税的其他东西后来都取消了，卡车这一项六十多年了还在。大众的货车和皮卡几乎从美国市场消失，丰田、日产和本田后来陆续到北美建厂。",
+    "alike": {
+     "en": "A tariff that started as payback in a trade fight, on goods where local factories are happy to be protected.",
+     "zh": "都是贸易争端里的报复，加税的又都是汽车，本国的工厂乐得有人保护。"
+    },
+    "differs": {
+     "en": "That tariff applied to almost everyone. This one singles out Canada, and US car makers need Canadian parts, so there's more pressure at home to drop it. It may not last anywhere near as long, but it doesn't need to. One model cycle is enough to shift a plant.",
+     "zh": "当年那项关税几乎对所有国家都一样，这次单单针对加拿大，美国车企自己也要用加拿大零件，国内要求取消的压力更大。它多半撑不了那么久，但也不需要那么久，只要拖过一代车型，工厂就可能换地方。"
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chicken_tax",
+     "https://carcody.com/what-is-the-chicken-tax-how-a-1960s-poultry-fight-still-makes-imported-trucks-expensive/"
+    ]
+   },
+   {
+    "when": "2019-05-17",
+    "en": "This one went the other way. In June 2018 the US put 25% on Canadian steel and 10% on aluminium, using the same security law. Canada hit back with matching tariffs. In May 2019 both sides dropped them, after less than a year, because leading members of Congress wanted them gone before approving the new trade deal.",
+    "zh": "这次的结果正好相反。2018年6月，美国用同一部国家安全法律，对加拿大的钢收25%、铝收10%。加拿大对等反击。不到一年，2019年5月双方都取消了，因为国会的重要议员要求先取消关税，再批准新的贸易协定。",
+    "alike": {
+     "en": "Same law, same two countries, the same president, and Canada hitting back.",
+     "zh": "同一部法律，同样两个国家，同一位总统，加拿大也同样还了手。"
+    },
+    "differs": {
+     "en": "Back then Trump needed Congress to pass a deal he wanted. Now he has said no to extending that deal, so Congress has less to trade with. And steel mills don't get moved because of one year's tariff. A new car model can be placed anywhere.",
+     "zh": "那时候特朗普需要国会批准他想要的协定，国会手里有筹码。现在是他自己不肯延长这份协定，国会的筹码就少了。再说，钢厂不会因为一年的关税就搬走，新车型放在哪里造却可以随时改。"
+    },
+    "sources": [
+     "https://www.cnbc.com/2019/05/17/us-to-announce-deal-to-lift-steel-and-aluminum-tariffs-on-canada-and-mexico-as-soon-as-today-sources.html",
+     "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2019/may/united-states-announces-deal-canada-and",
+     "https://www.publicsafety.gc.ca/cnt/trnsprnc/brfng-mtrls/prlmntry-bndrs/20201201/006/index-en.aspx"
+    ]
+   },
+   {
+    "when": "2025-09-16",
+    "en": "Japan got its US car tariff cut from 27.5% to 15% in September 2025, after promising US$550 billion of investment in the US. The rate came down, but it didn't go back to the old 2.5%. At the end of 2026 it was still 15%.",
+    "zh": "2025年9月，日本答应在美国投资5500亿美元，换来汽车关税从27.5%降到15%。税是降了，但没有回到原来的2.5%。到2026年底，还是15%。",
+    "alike": {
+     "en": "A close US partner whose biggest worry was cars, bargaining under a high tariff.",
+     "zh": "都是美国的亲密伙伴，最怕的都是汽车加税，都是顶着高关税去谈。"
+    },
+    "differs": {
+     "en": "Canada has hit back with its own tariffs, and its car plants depend on the US far more than Japan's do. So a deal is harder to reach, and a leftover tariff of 15% would hurt Canada more.",
+     "zh": "加拿大还了手，日本没有走到这一步；加拿大的汽车厂又比日本更离不开美国。所以协议更难谈，就算最后剩下15%，加拿大也更疼。"
+    },
+    "sources": [
+     "https://www.cbtnews.com/u-s-cuts-tariffs-on-japanese-autos-to-15-under-trade-deal/",
+     "https://www.stocktitan.net/articles/trump-10-percent-car-tariff-carmakers-expand-us-factories-2026"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "The order is signed but has no date, and Trump says a deal is likely. So for Washington the 35% is a tool for bargaining. But a threat that never lands stops working, and the August tariffs did land. So this one will most likely start too.",
+    "zh": "公告签了，却没写日期，特朗普又说多半能谈成，可见35%是用来讨价还价的。但光吓唬、不动手，以后就没人怕了，8月那次说收就真收了。所以这一次多半也会真的开始收。",
+    "rests_on": [
+     "F2",
+     "F4"
+    ]
+   },
+   {
+    "en": "Once it starts, a typical Canadian car that doesn't get the discount pays more to get into the US than one from Japan. Parts that used to cross free get charged as well. A car maker may be able to get around that, but only by adding factory space in the US. So building in Canada no longer gives easy access to American buyers on its own, and that was the main reason to do it.",
+    "zh": "一旦开始收，加拿大造的车只要没拿到优惠，进美国的税就比日本车还高，以前免税的零部件也要交钱。车企也许能靠优惠躲过去，但得先去美国扩产。在加拿大造车，图的就是卖到美国方便，现在光在加拿大建厂，已经换不来这个方便了。",
+    "rests_on": [
+     "F3",
+     "F5",
+     "E1",
+     "E2",
+     "S1"
+    ]
+   },
+   {
+    "en": "Car makers don't shut a busy plant overnight. They cut shifts at the weak ones first, and they decide where the next model goes. Windsor looks like the weak one now. Its third shift came back only last February, but the plant then stood idle for most of the autumn, it's stopping for eight more weeks early this year, and the company says it may not need that shift. And Brampton shows that once a model goes to the US, threats and penalties from Ottawa don't bring it back.",
+    "zh": "车企不会一夜之间关掉正忙的工厂，会先在弱的厂减班，再决定下一款车放在哪里。眼下看，温莎就很弱：第三班去年2月才恢复，可秋天大半时间都在停工，今年年初还要再停八周，公司也说第三班可能用不着了。布兰普顿的例子也说明，车型一旦去了美国，加拿大政府再警告、再罚，也要不回来。",
+    "rests_on": [
+     "F8",
+     "P1",
+     "S2"
+    ]
+   },
+   {
+    "en": "Could the tariff go away quickly, as it did in 2019? Back then Congress had something Trump wanted. This time it doesn't, and it's short of the votes to beat a veto. Japan's case shows that even a deal tends to leave 15% behind. So companies have to plan as if some tariff will stay.",
+    "zh": "关税会不会像2019年那样很快取消？那时国会手里有特朗普想要的东西，这次没有，票数也不够推翻否决。日本的例子还说明，就算谈成了，多半也要留下15%。所以车企只能当关税会一直在，来做打算。",
+    "rests_on": [
+     "P2",
+     "P3",
+     "P4",
+     "E4"
+    ]
+   },
+   {
+    "en": "A new plant runs for decades, and the US discount only goes to those who start building by the end of 2027. So the big choices get made this year, while the tariff is at its highest. That's why, even if a deal comes later, some of the new models will very likely have gone to the US already.",
+    "zh": "一座厂要用几十年，美国的优惠又只给2027年底前动工的企业，所以大主意今年就得拿，偏偏今年关税最高。等以后谈成了，有些新车型很可能早就去了美国。",
+    "rests_on": [
+     "F5",
+     "E2",
+     "E3",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "The strongest case against this goes like so. The US needs Canada as much as Canada needs the US. American parts makers sell US$29 billion a year to Canadian car plants, according to Canada's parts industry group, and Canada is the biggest foreign buyer of American cars. New factories take years and cost billions, and Honda is still putting money into Alliston. The second order could even help Canada's plants. Say Honda gets its Ohio plant approved. A half-American car from Alliston might then pay about 10%, less than the 15% on a Japanese car today. In that case, building in the US is what keeps the Canadian plant going. And in 2019 the same kind of tariff was gone in under a year. With American prices up 3.7% and the Republicans beaten in the midterms, Trump has every reason to take a deal soon, before anyone moves a plant.",
+   "zh": "最有力的反对意见是：美国也离不开加拿大。加拿大零部件行业协会说，美国零件厂一年卖给加拿大车厂290亿美元的货，加拿大又是美国汽车最大的海外买家。建新厂要好几年，要花几十亿，本田也还在往阿利斯顿投钱。第二份公告甚至可能帮到加拿大的工厂：假如本田的俄亥俄新厂获批，阿利斯顿造的车，要是一半价值来自美国，可能只交大约10%，比日本车现在的15%还低。这样一来，去美国建厂，反倒保住了加拿大的厂。再说，2019年，同样的关税不到一年就取消了。现在美国物价涨了3.7%，共和党又输了中期选举，特朗普完全有理由赶快谈成，不等工厂搬走，事情就过去了。"
+  },
+  "answer": {
+   "en": "A deal this year is quite possible, and it would help. But look at who can wait. Washington can sign in March or in November, and it's fine either way. A car maker has to pick a site now to get the discount. So the delay itself does the work, and that's why the Brampton case tells us more than the steel one. As for the discount, it's limited. It covers only as many cars as the new US capacity allows, for a set period, and the Commerce Department has to say yes. There's no start date. Nobody has said whether it beats the 35% for cars built in Canada, or whether plants announced earlier, like Honda's in Ohio, count. And even if it all works, you still have to build in the US to get it. A car from Japan can drop to 10% under the same scheme too, so Canada gains no real edge. It may protect the cars Canada makes now, but the new capacity goes south. So we do take one thing off. Toyota and Honda's busy plants won't empty out. What Canada loses first is the next round of growth.",
+   "zh": "今年谈成协议是有可能的，也确实有用。但要看谁等得起。华盛顿3月签也行，11月签也行，都不着急；车企想拿优惠，现在就得选地方。所以光是拖着，就已经起作用了。这也是为什么布兰普顿的例子比钢铝关税更说明问题。至于那个优惠，限制很多：能进口多少辆，要看在美国新增多少产能；只管一段时间；还要商务部点头。什么时候开始，没有日子。加拿大造的车能不能用它代替35%，像本田俄亥俄厂这种早就宣布的项目算不算，都还没说清。就算全都行得通，前提也还是去美国扩产，而且日本造的车走同一个优惠，也能降到10%，加拿大并不占便宜。它也许能保住加拿大现在造的车，但新增的产能还是去了美国。所以话要打个折扣：丰田和本田那些正忙的工厂不会一下子搬空，加拿大先丢掉的，是下一轮的增长。"
+  },
+  "outlook": {
+   "en": "The 35% will most likely start in January, and Congress very likely won't be able to stop it. The turning point to watch is which comes first this year: a deal that gets Canada down to Japan's 15% or lower, or a car maker saying its next model is going to the US. More likely than not, it's the car maker.",
+   "zh": "35%多半1月就会开始收，国会很可能拦不住。今年要看一个转折点：是两国先谈成，把加拿大的税降到和日本一样的15%或更低，还是先有车企宣布，下一款车放到美国去造。多半是车企先走一步。"
+  },
+  "confidence": "medium"
+ }
+}
