@@ -316,11 +316,11 @@ def look(day):
 # ---------------------------------------------------------------- pages on OzAtlas
 
 W = dict(
-    en=dict(news='World News, Analysed', hero='World news, <span class="grad-text">analysed.</span>', read='Read the analysis', film='Full video', brief='Short', earlier='Earlier days', intro='The events of each day that matter most to the world: what happened, why, and where it is heading.', full='Full analysis', short='News in under 3 minutes', other='Watch in Chinese', view='Commentary: our view', proof='Evidence', past='What happened before', steps='How the evidence leads to what comes next', alike='The same', differs='Different this time', counter='The strongest objection', answer='Our answer', outlook='Where this leads', what='What happened', press='How the world reported it',
+    en=dict(news='World News, Analysed', stories='In this edition', hero='World news, <span class="grad-text">analysed.</span>', read='Read the analysis', film='Full video', brief='Short', earlier='Earlier days', intro='The events of each day that matter most to the world: what happened, why, and where it is heading.', full='Full analysis', short='News in under 3 minutes', other='Watch in Chinese', view='Commentary: our view', proof='Evidence', past='What happened before', steps='How the evidence leads to what comes next', alike='The same', differs='Different this time', counter='The strongest objection', answer='Our answer', outlook='Where this leads', what='What happened', press='How the world reported it',
             why='Why it happened', effects='What it changes', next='Where it is heading', path='What led to what', together='What belongs together', until='by', basis='Based on', signals='Watch for', against='Would change our view', sources='Sources', disputes='What is disputed', outlets='outlets', countries='countries', trend='Reports per hour, last 24 hours', where='Outlets by continent',
             links='Who is connected', days='All days', footage='Footage and maps', rising='Coverage rising', falling='Coverage falling', steady='Coverage steady', single='one source', disputed='disputed', actors='The most connected actors today, by reports that name them together with these events.', method='Method', background='Background',
             how='Reports come from the public feeds of more than 400 news outlets on six continents. Reports of the same event are grouped by the meaning of their text. An event counts by outlets, countries and continents, not by clicks.'),
-    zh=dict(news='每日世界大事', hero='每日<span class="grad-text">世界大事</span>', read='看图文分析', film='完整视频', brief='短视频', earlier='往日新闻', intro='每天影响世界的大事：发生了什么，为什么发生，事情会往哪走。', full='完整分析', short='3 分钟看新闻', other='观看英文版', view='评论：我们的观点', proof='证据', past='过往的新闻和事实', steps='由证据推出走向', alike='相同', differs='这次不同', counter='最有力的反对意见', answer='我们的回应', outlook='据此判断', what='发生了什么', press='各国媒体怎样报道', why='为什么发生', effects='改变了什么', next='事情会往哪走', path='来龙去脉', together='哪些事连在一起', until='截至', basis='依据', signals='观察',
+    zh=dict(news='每日世界大事', stories='本期新闻', hero='每日<span class="grad-text">世界大事</span>', read='看图文分析', film='完整视频', brief='短视频', earlier='往日新闻', intro='每天影响世界的大事：发生了什么，为什么发生，事情会往哪走。', full='完整分析', short='3 分钟看新闻', other='观看英文版', view='评论：我们的观点', proof='证据', past='过往的新闻和事实', steps='由证据推出走向', alike='相同', differs='这次不同', counter='最有力的反对意见', answer='我们的回应', outlook='据此判断', what='发生了什么', press='各国媒体怎样报道', why='为什么发生', effects='改变了什么', next='事情会往哪走', path='来龙去脉', together='哪些事连在一起', until='截至', basis='依据', signals='观察',
             against='什么会推翻它', sources='来源', disputes='有争议的地方', outlets='家媒体', countries='个国家', trend='过去 24 小时每小时报道量', where='各洲媒体数', links='谁和谁有关', days='所有日期', footage='影像和地图', rising='热度上升', falling='热度回落', steady='热度平稳', single='单一来源', disputed='有争议',
             actors='今天与这些大事联系最多的角色，按共同出现的报道数计算。', method='方法', background='背景', how='报道来自六大洲 400 多家新闻媒体的公开订阅源。程序按文字含义把同一事件的报道归在一起，用媒体数、国家数和洲数衡量影响，不看点击量。'))
 WEEK = ('Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday')
@@ -331,10 +331,12 @@ CSS = '''/* AI News pages. Written by a program, see github.com/lofophil/course/
 .nw-map img{display:block;width:100%}
 .nw-map a{position:absolute;transform:translate(-50%,-50%);min-width:26px;height:26px;border-radius:13px;background:#f97316;color:#fff;font:700 13px/26px system-ui;text-align:center;text-decoration:none;box-shadow:0 0 0 5px rgba(249,115,22,.25)}
 .nw-map a:hover,.nw-map a:focus{background:#fff;color:#c2410c;z-index:2}
-.nw-video{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;background:#000}
+.nw-video{position:relative;aspect-ratio:16/9;max-width:560px;border-radius:14px;overflow:hidden;background:#000}
 .nw-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.nw-video.tall{padding-top:0;height:min(600px,150vw);aspect-ratio:9/16;margin:0 auto}
-.nw-two{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:start}
+/* Phil, 2027-01-02, as on the courses page: a video is at most 560 px wide, so that it is seen together with the stories */
+.nw-video.tall{width:225px;height:400px;aspect-ratio:auto}
+.nw-two{display:grid;grid-template-columns:minmax(0,560px) auto minmax(0,1fr);gap:28px clamp(24px,2.6vw,44px);align-items:start}
+.nw-two h2{font-size:20px;line-height:1.3;margin:0 0 12px}.nw-two .nw-list{margin:0}.nw-two .nw-list li:first-child a{border-top:0;padding-top:0}
 .nw-list{margin:18px 0 0;padding:0;list-style:none}
 .nw-list a{display:grid;grid-template-columns:34px 1fr;padding:9px 0;color:inherit;text-decoration:none;border-top:1px solid rgba(148,163,184,.14)}
 .nw-list b{color:#f97316}
@@ -352,13 +354,13 @@ CSS = '''/* AI News pages. Written by a program, see github.com/lofophil/course/
 .nw-tag{font-size:.75rem;border:1px solid currentColor;border-radius:4px;padding:0 5px;opacity:.7;white-space:nowrap}
 .nw-pic{display:block;width:100%;height:auto;border-radius:12px;border:1px solid rgba(148,163,184,.18)}
 /* the directory */
-.nw-newest{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px clamp(24px,2.6vw,48px);align-items:start;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:clamp(16px,2vw,32px)}
+.nw-newest{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:24px clamp(24px,2.6vw,48px);align-items:start;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:clamp(16px,2vw,32px)}
 .nw-newest .actions{margin-top:18px}
 .nw-newest h2{font-size:clamp(21px,1.8vw,29px);line-height:1.3;margin:8px 0 14px;text-wrap:balance}
 .nw-newest h2 a,.nw-row h3 a{color:var(--text)}
 .nw-newest h2 span{display:inline-block}
-.nw-stories{list-style:none}
-.nw-stories li{border-top:1px solid var(--border)}
+.nw-stories{list-style:none;columns:2 300px;column-gap:36px}
+.nw-stories li{border-top:1px solid var(--border);break-inside:avoid}
 .nw-stories li>a,.nw-stories li:not(:has(a)){color:var(--text);font-size:15px;line-height:1.45}
 .nw-stories li>a,.nw-stories li:not(:has(a)){display:grid;grid-template-columns:30px 1fr;padding:8px 0}
 .nw-stories b{font-family:var(--mono);font-weight:500;color:var(--cyan)}
@@ -373,6 +375,7 @@ CSS = '''/* AI News pages. Written by a program, see github.com/lofophil/course/
 .nw-row h3{font-size:18.5px;line-height:1.4}
 .nw-row p{color:var(--muted);font-size:14.5px;margin:4px 0 8px;max-width:110ch}
 .nw-links{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14.5px}
+@media(max-width:1180px){.nw-two{grid-template-columns:minmax(0,560px) auto;justify-content:start}.nw-two .nw-stand{grid-column:1/-1}}
 @media(max-width:960px){.nw-newest{grid-template-columns:1fr}}
 @media(max-width:600px){.nw-row{grid-template-columns:50px minmax(0,1fr);gap:14px}.nw-row time b{font-size:26px}}
 @media(max-width:820px){.nw-two{grid-template-columns:1fr}.nw-f{grid-template-columns:1fr;gap:4px}}
@@ -433,12 +436,12 @@ def page(day, lang, films):
             x += 2.5
         spots.append((x, y))
         pins.append(f'<a href="#{e["id"]}" style="left:{min(x, 98):.1f}%;top:{y:.1f}%" title="{e_(e["title"][lang])}" aria-label="{n}. {e_(e["title"][lang])}">{n}</a>')
-    parts = [f'''    <link rel="stylesheet" href="{up}{base["en"]}news.css">
+    parts = [f'''    <link rel="stylesheet" href="{up}{base["en"]}news.css?v={hashlib.sha256(CSS.encode()).hexdigest()[:8]}">
     <section class="page-head"><div class="container"><div class="eyebrow">// NEWS · {f'{date_of(day)} {label_of(day, lang)}'.strip()}</div><h1>{e_(post["title"])}</h1><p>{e_(post["text"])}</p></div></section>
-    <section class="section" style="padding-top:12px"><div class="container"><div class="nw-two"><div><h2>{w["full"]}</h2>{frame("full-" + lang)}</div><div><h2>{w["short"]}</h2>{frame("short-" + lang, " tall")}</div></div>
+    <section class="section" style="padding-top:12px"><div class="container"><div class="nw-two"><div><h2>{w["full"]}</h2>{frame("full-" + lang)}</div><div><h2>{w["short"]}</h2>{frame("short-" + lang, " tall")}</div>
+    <div class="nw-stand"><h2>{w["stories"]}</h2><ol class="nw-list">{"".join(f'<li><a href="#{e["id"]}"><b>{n}</b><span>{e_(e["title"][lang])}</span></a></li>' for n, e in enumerate(events, 1))}</ol></div></div>
     <p style="margin-top:16px"><a href="{up}{other}index.html">{w["other"]}</a></p></div></section>
-    <section class="section" style="padding-top:0"><div class="container"><div class="nw-map"><img src="{up}{base["en"]}world.svg" alt="" width="1080" height="414">{"".join(pins)}</div>
-    <ol class="nw-list">{"".join(f'<li><a href="#{e["id"]}"><b>{n}</b><span>{e_(e["title"][lang])}</span></a></li>' for n, e in enumerate(events, 1))}</ol></div></section>''']
+    <section class="section" style="padding-top:0"><div class="container"><div class="nw-map"><img src="{up}{base["en"]}world.svg" alt="" width="1080" height="414">{"".join(pins)}</div></div></section>''']
     def opinion(v):
         if not v:
             return ''

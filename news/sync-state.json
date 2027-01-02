@@ -2,7 +2,7 @@
  "note": "自动同步记录，请勿修改",
  "files": {
   "news/README.md": "d11b2908e8108473f087431aa8afc0290ded9488",
-  "news/设计方案.md": "3135b2c4b84603409354296f765f4a24ba51818e",
+  "news/设计方案.md": "949b1d6d2794123744c993007941434c1fe2bc7f",
   "news/config/companies.json": "1498009231133f74c4c2a74c13b16eb391430921",
   "news/config/news.json": "01a2f086a0ddba3670c888529874e3c68ed3f970",
   "news/config/official.json": "2f90bc37cb80d632a3aa78b8b544a4c7cdfcd09e",
@@ -25,7 +25,7 @@
   "news/engine/news_ui.py": "8caa173125e93e3617014a08ec42190aeb3ae676",
   "news/engine/official.py": "309fb7083abe3352a28536cac73d4b0923531232",
   "news/engine/omnideck.py": "f9536eab75763c019a9e541207bcc82ba65d8e37",
-  "news/engine/publish.py": "f55f44011f6dde0f4cf9535d9e4737a4e100055a",
+  "news/engine/publish.py": "ef8fdd636beda32800c4b437aaf3f8a0e7445db8",
   "news/engine/tasks.py": "1bec9ec12710e11d204cfb88b6100ab990d9a910",
   "news/engine/test_news.py": "eed9e82a060433223c3ecc88d9335461f00a09e3",
   "news/engine/upkeep.py": "e39580c48e57bf841f73af9d982997b273bbcb8f",
