@@ -57,7 +57,7 @@ def every():
 
 def record(day, feeds, bodies, people, pages):
     """After every search: what answered and what did not. A day on which most of a group failed says something about the connection, not about the sources."""
-    h, d = read_json(HEALTH, {}) or {}, date.fromisoformat(day)
+    h, d = read_json(HEALTH, {}) or {}, date.fromisoformat(day[:10])
 
     def one(key, ok, why, newest=None, limit=None):
         x = h.setdefault(key, dict(bad=0))
@@ -232,7 +232,7 @@ def sure(u, key, value, day):
     """True when the same was already seen some days ago. Until then it waits."""
     p = u['pending'].get(key)
     if p and p['value'] == value:
-        if (date.fromisoformat(day) - date.fromisoformat(p['first'])).days >= SURE:
+        if (date.fromisoformat(day[:10]) - date.fromisoformat(p['first'][:10])).days >= SURE:
             del u['pending'][key]
             return True
     else:
@@ -244,7 +244,7 @@ def sure(u, key, value, day):
 
 def mend(u, h, day, say, failed=FAILED, most=80):
     """New addresses for media and official bodies that have failed on several days. Returns what nobody found, for the search editor."""
-    known, left, d = every(), [], date.fromisoformat(day)
+    known, left, d = every(), [], date.fromisoformat(day[:10])
     due = lambda k: not h[k].get('tried') or (d - date.fromisoformat(h[k]['tried'])).days >= AGAIN
     todo = sorted((k for k, x in h.items() if x['bad'] >= failed and k in known and known[k][0] != 'people' and due(k)), key=lambda k: -h[k]['bad'])[:most]
     say(f'{len(todo)} 个媒体和官方来源需要找新地址')
@@ -295,7 +295,7 @@ def persons(u, h, day, say, failed=FAILED):
     left, base = [], read_json(HERE.parent / 'config/voices.json')
     say('核对大V和政治人物的账号与职务')
     people = {key_of('people', p): {**p, **u['change'].get(key_of('people', p), {})} for p in base['people'] + u['added']}
-    never, d = base.get('without') or {}, date.fromisoformat(day)
+    never, d = base.get('without') or {}, date.fromisoformat(day[:10])
     ids = [p['wikidata'] for p in people.values() if p.get('wikidata')]
     data = wikidata(ids)
     bad = lambda k, site_: (h.get(f'{k}:{site_}') or dict(bad=0))['bad']
@@ -498,7 +498,7 @@ def _run(day, say, failed, ai):
             if os.environ.get('AINEWS_TRACE'):
                 traceback.print_exc()
         write_json(UPDATE, u), write_json(HEALTH, h)
-    due = not u.get('asked') or (date.fromisoformat(day) - date.fromisoformat(u['asked'])).days >= AGAIN
+    due = not u.get('asked') or (date.fromisoformat(day[:10]) - date.fromisoformat(u['asked'][:10])).days >= AGAIN
     if ai and due and left:
         say(f'检索员正在为 {min(len(left), 25)} 个失效来源找新地址')
         try:

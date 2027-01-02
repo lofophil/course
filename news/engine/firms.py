@@ -202,7 +202,7 @@ def refresh(u, h, day, say, failed=3):
     """Once a month: the newest list, who leads each company, accounts and news pages. A new chief executive counts when two looks some days apart
     agree. Returns nothing for the search of lost addresses; whom only the search editor can settle stands in u['firms']['ask']."""
     import upkeep
-    f, d = u.setdefault('firms', {}), date.fromisoformat(day)
+    f, d = u.setdefault('firms', {}), date.fromisoformat(day[:10])
     due = (d - date.fromisoformat(f.get('checked') or listed().get('checked') or '2000-01-01')).days >= MONTH
     if not listed() or not due and not any(k.startswith(('ceo:', 'name:')) for k in u['pending']):
         return []
@@ -218,7 +218,7 @@ def refresh(u, h, day, say, failed=3):
     told = key_people(data) if due else {}
     wait = {c['wikidata']: c['key'] for c in rows if 'name:' + c['key'] in u['pending'] and c.get('wikidata')}
     again_ = {} if due else {wait[i]: t for i, t in key_people({i: data[i] for i in wait if i in data}).items()}   # the second look
-    for k in [k for k, p in u['pending'].items() if k.startswith(('ceo:', 'name:')) and (not p['value'] or (d - date.fromisoformat(p['first'])).days > 10)]:
+    for k in [k for k, p in u['pending'].items() if k.startswith(('ceo:', 'name:')) and (not p['value'] or (d - date.fromisoformat(p['first'][:10])).days > 10)]:
         del u['pending'][k]   # never confirmed
     ask = []
     for c in rows:

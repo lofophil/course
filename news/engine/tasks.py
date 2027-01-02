@@ -19,8 +19,15 @@ def both(x, most=None):
 def head(role, cfg, r, day):
     return '\n\n'.join([f'# 你的角色\n你是「{role["name"]}」（{role["id"]}），每日新闻流程 AI News 中的一名智能体。使命：{role["mission"]}',
                         '# 规则\n' + '\n'.join('- ' + x for x in cfg['rules']),
-                        f'# 任务\n- 新闻日期：{date_of(day)}（统计到 {str(get(day, "collect.json", {}).get("end"))[:16]} UTC 为止的 {cfg["window_hours"]} 小时）\n- 当前工作目录就是当天的文件夹，所有路径相对此目录\n- 文件一律 UTF-8 JSON。字符串里的英文双引号要转义，中文引用用“”'] +
+                        f'# 任务\n- 新闻日期：{date_of(day)}（统计到 {str(get(day, "collect.json", {}).get("end"))[:16]} UTC 为止的 {cfg["window_hours"]} 小时）\n{which(day)}- 当前工作目录就是当天的文件夹，所有路径相对此目录\n- 文件一律 UTF-8 JSON。字符串里的英文双引号要转义，中文引用用“”'] +
                        ([f'# Phil 对本角色的长期要求\n{n}'] if (n := settings().get('role_notes', {}).get(role['id'])) else []))
+
+
+def which(day):
+    """Which edition this is, and until when the one before it knew the news."""
+    if not (name := label_of(day, 'zh')) or not (p := previous(day)):
+        return f'- 本期：{name}\n' if name else ''
+    return f'- 本期：{name}，每天早晚各一期。上一期是 {date_of(p[0])} {label_of(p[0], "zh")}，只知道 {p[1]:%Y-%m-%d %H:%M} UTC 以前的事。局势几小时就会变：写最新的情况，发现更新的报道时以它为准，不照抄上一期的说法\n'
 
 
 def site(u):
@@ -300,7 +307,7 @@ def brief(day):
     """The candidates as a short text; the full record stays in candidates.json."""
     out, names = [], sources()['countries']
     for c in get(day, 'candidates.json'):
-        out.append(f'## {c["id"]} · {c["outlets"]} 家媒体，{c["countries"]} 国，洲 {"/".join(c["continents"])}，{c["reports"]} 条，走势 {(c.get("trend") or {}).get("state", "steady")}（近 6 小时 {(c.get("trend") or {}).get("last6", 0)} 条，前 6 小时 {(c.get("trend") or {}).get("before6", 0)} 条），社交 {"、".join(c["social"]) or "无"}，相近 {"、".join(c["close"]) or "无"}' + (f'。【检索员补充：{c["added"]}】' if c.get('added') else ''))
+        out.append(f'## {c["id"]} · {c["outlets"]} 家媒体，{c["countries"]} 国，洲 {"/".join(c["continents"])}，{c["reports"]} 条' + (f'（上一期之后新增 {c["fresh"]} 条）' if 'fresh' in c else '') + f'，走势 {(c.get("trend") or {}).get("state", "steady")}（近 6 小时 {(c.get("trend") or {}).get("last6", 0)} 条，前 6 小时 {(c.get("trend") or {}).get("before6", 0)} 条），社交 {"、".join(c["social"]) or "无"}，相近 {"、".join(c["close"]) or "无"}' + (f'。【检索员补充：{c["added"]}】' if c.get('added') else ''))
         out += [f'- [{names[s["country"]]["en"]} · {s["outlet"]}] {s["title"]} — {s["text"][:130]}' for s in c['samples'][:7]]
         out += [f'- （官方发布）[{names[s["country"]]["en"] if s["country"] in names else "International"} · {s["body"]}] {s["title"]}' for s in c.get('official') or []]
     rows = {x['id']: x for x in get(day, 'official.json', [])}
@@ -309,9 +316,16 @@ def brief(day):
     (folder(day) / 'candidates.md').write_text('\n'.join(out), encoding='utf-8')
 
 
+AGAIN = '''每天有两期，听众不想在同一天听两遍同样的话：
+- 优先选上一期之后才发生的事。候选后面写着“上一期之后新增”多少条，样本也把最新的排在前面。
+- 上一期讲过的事，只有之后出现了实质变化（新的决定、新的行动、数字大变、局势反转）才再选。这时 title 写新的变化，summary 第一句写明从上一期到现在变了什么。
+- 只有新增报道、没有新变化的，不再选，在 left_out 写明“上一期已讲，没有新变化”。宁可少几件，也不重复。
+'''
+
+
 def select(day, cfg, notes):
     low, high = cfg['events']
-    old = [f'- {d}：' + '；'.join(e['title']['zh'] for e in ev['events']) for d in sorted((p.name for p in DAYS.iterdir() if p.is_dir() and DATE.fullmatch(p.name) and p.name < date_of(day)), reverse=True)[:3] if (ev := get(d, 'events.json'))]
+    old = [f'- {date_of(d)}{label_of(d, "zh")}：' + '；'.join(e['title']['zh'] for e in ev['events']) for d in issues(day)[::-1][:5 if edition(day) else 3] if (ev := get(d, 'events.json'))]
     return f'''# 本步骤：选大事
 读 clusters.json 和 candidates.md。clusters.json 是网络分析员整理好的事件（stories）和它们的热度走势，candidates.md 是每个候选的报道样本，按报道范围排序。选出 {low}–{high} 件影响世界的大事，写到 events.json。
 - 看影响，不看热度：影响多少国家和人口、持续多久、能不能逆转。体育、娱乐、名人和节日内容不选，除非影响到政治、经济或公共安全。
@@ -324,7 +338,7 @@ def select(day, cfg, notes):
 - actors 是 2–6 个主要国家、机构或公众人物，kind 写 person、organization 或 place（国家写 place），also 写其他语言或简称中的常见写法，程序用它们在报道中计数。
 - footage 写 4–6 个英文检索词作备用，写人物、地点和拍得到的东西，每个 1–3 个词；素材研究员会另外选词。
 - search 是在社交媒体上检索用的短语。
-''' + ('最近几天选过的（同一件事有重大进展才再选，并写明新在哪里）：\n' + '\n'.join(old) + '\n' if old else '') + f'''
+''' + ('最近几天选过的（同一件事有重大进展才再选，并写明新在哪里）：\n' + '\n'.join(old) + '\n' + (AGAIN if edition(day) else '') if old else '') + f'''
 格式：
 {{"events":[{{"id":"e1","candidates":["c01","c02"],"title":{{"en":"不超过 60 字符","zh":"不超过 22 字"}},"summary":{{"en":"两句话","zh":"两句话"}},"why":{{"en":"为什么影响世界，一句话","zh":""}},"category":"{'|'.join(FIELDS)}","impact":{{"scope":1到5,"duration":1到5,"irreversible":1到5}},"place":{{"en":"Havana, Cuba","zh":"古巴哈瓦那","lat":23.1,"lon":-82.4,"countries":["CU","US"]}},"actors":[{{"en":"United States","zh":"美国","kind":"place","also":["US","EE.UU.","USA"]}}],"footage":["Havana skyline"],"search":{{"en":"Cuba strikes","zh":"古巴 空袭"}}}}],
 "left_out":[{{"candidate":"c05","why":"没有选的主要候选和原因，一句话"}}]}}
@@ -871,7 +885,7 @@ def frame(day, cfg, notes):
 各件大事的稿子由编导同时在写，你不用等。依据 events.json、analysis/（已核查）和 metrics.json 的 network，写 frame.json：
 - open：频道介绍、日期和“今天分享 {n} 件新闻”由程序按固定的话写在最前面，说完就直接开始第一件新闻，中间不加任何话。你只写 head：今天这一期的标题
 - links：这几件事怎样连在一起，谁夹在中间，依据 metrics.json 的 network，说出观众自己不容易看到的那层关系。不念影响力的数字。英文 35–70 个单词，中文 65–140 个字。画面必须有 {{"type":"chart","chart":"clusters"}}：连在一起的事放在同一块，一块一块出现，台词按 network.groups 的顺序讲
-- close：接下来最该盯住什么，你怎么看。不说自己可能看错。最后一句谢谢听众，并说明天再见。英文 30–65 个单词，中文 50–120 个字。画面用 card
+- close：接下来最该盯住什么，你怎么看。不说自己可能看错。最后一句谢谢听众，并说{'今晚再见（see you this evening）' if edition(day) == 'am' else '明天早上再见（see you tomorrow morning）' if edition(day) else '明天再见'}。英文 30–65 个单词，中文 50–120 个字。画面用 card
 - 每个镜头 en 和 zh 是句数相同的数组，1–4 句，英文每句不超过 24 个单词，中文每句不超过 40 个字。card：{{"type":"card","title":{{"en":"","zh":""}},"lines":[{{"en":"不超过 60 字符","zh":"不超过 26 字"}}]}}，最多 4 行
 ''' + JUDGED + f'''
 - posts：full 和 short 各有 en、zh 的标题和简介

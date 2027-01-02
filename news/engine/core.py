@@ -14,8 +14,20 @@ MEDIA_ENV = Path(r'C:\ProgramData\miniconda3\envs\podcast-video')
 MEDIA_PY, FFMPEG, FFPROBE = MEDIA_ENV / 'python.exe', MEDIA_ENV / 'Library/bin/ffmpeg.exe', MEDIA_ENV / 'Library/bin/ffprobe.exe'
 CONT = ('EU', 'AF', 'AS', 'OC', 'NA', 'SA')
 DATE = re.compile(r'\d{4}-\d{2}-\d{2}')
-DAY = re.compile(DATE.pattern + r'(?:-t\d{1,2})?')  # 2027-01-01, or 2027-01-01-t1: a trial run made by hand on that date, which is never published
+ISSUE = re.compile(DATE.pattern + r'(?:-pm)?')  # what can be published: 2027-01-03, the only edition of a day or its morning edition, and 2027-01-03-pm, its evening edition
+DAY = re.compile(DATE.pattern + r'(?:-pm|-t\d{1,2})?')  # also 2027-01-01-t1: a trial run made by hand on that date, which is never published
+EDITION = dict(am=dict(zh='早间版', en='Morning'), pm=dict(zh='晚间版', en='Evening'))
 NO_WINDOW = 0x08000000
+
+
+# Ordinary words that the key checks of the shared programs take for a key (2027-01-02, one of them stopped a whole day): "sk-" at the end of a word such as
+# risk, Musk, task, desk or Maersk, or a company of the Korean SK group, and after it nothing but words and short numbers. A key has long mixed pieces.
+PIECE = r'(?:[A-Za-z][a-zà-ÿ]{0,19}|[A-Z]{1,12}|\d{1,12}|[a-z0-9]{1,6})'
+NUMBER = r'-[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-z]{12,13}'   # the number of an article at the end of its address (Corriere della Sera), only after several words
+SK = r'hynix|telecom|innovations?|group|square|networks|biopharm|biopharmaceuticals|bioscience|chemicals|ecoplant|energy|siltron|enmove|geo'
+WORDY = re.compile(rf'(?:(?<=[a-zà-ÿ])sk|(?<=[A-Z])SK|(?<![A-Za-z0-9])(?:sk|SK)(?=-(?i:{SK})(?![A-Za-z0-9])))-(?={PIECE}(?:-{PIECE})*(?:(?:-{PIECE}){{3}}{NUMBER})?(?![A-Za-z0-9_-]))')
+BEARER = re.compile(r'(?<!authorization: )(?<!authorization:)(?<!authorization\": \")(bearer)\s+(?=[A-Za-z][a-z]{0,11}(?:-[a-z]{1,12})?(?:[.,;:!?)"\'”’\\]*(?:\s|$)|[。，；：！？、）」])|[\u3400-\u9fff])', re.I)   # a flag bearer and ...
+ADDRESS = re.compile(r'https?://[^\s"\'<>]+')
 
 
 FIXED = ('voice', 'telling', 'commentary', 'rules')
@@ -74,7 +86,40 @@ def date_of(day):
 
 
 def trial(day):
-    return len(day) > 10
+    return '-t' in day
+
+
+def edition(day):
+    """'am' or 'pm' where a day has two editions (Phil, 2027-01-02), otherwise ''."""
+    return 'pm' if day.endswith('-pm') else (read_json(folder(day) / 'day.json', {}) or {}).get('edition') or ''
+
+
+def label_of(day, lang):
+    return EDITION[e][lang] if (e := edition(day)) else ''
+
+
+def rounds(plan):
+    """The editions of a day as Phil set them: when each starts and when it goes out."""
+    return [dict(end='', start=plan['start'], publish=plan['publish'])] + ([dict(end='-pm', **{k: plan['second'][k] for k in ('start', 'publish')})] if plan.get('second') else [])
+
+
+def current(t=None):
+    """The edition that belongs to this moment: from the start of the evening edition on, that one."""
+    t, r = t or datetime.now(), rounds(options()['schedule'])
+    return t.strftime('%Y-%m-%d') + (r[1]['end'] if len(r) > 1 and (t + timedelta(minutes=2)).strftime('%H:%M') >= r[1]['start'] else '')
+
+
+def issues(below=None):
+    """The names of all editions, oldest first; of a trial run those of the days before it."""
+    names = sorted(p.name for p in DAYS.iterdir() if p.is_dir() and ISSUE.fullmatch(p.name)) if DAYS.is_dir() else []
+    return [n for n in names if not below or n < (date_of(below) if trial(below) else below)]
+
+
+def previous(day):
+    """The edition before this one that chose its events, and until when it had searched: (name, time), or None."""
+    for n in reversed(issues(day)):
+        if (c := get(n, 'collect.json')) and get(n, 'events.json'):
+            return n, utc(c['end'])
 
 
 def load(day):

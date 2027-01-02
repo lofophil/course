@@ -151,6 +151,19 @@ class Publishing(unittest.TestCase):
     def tearDownClass(cls):
         network.picture = cls.drawn
 
+    def test_youtube_never_goes_through_socialync(self):
+        """Phil, 2027-01-02: long videos and Shorts go to YouTube through its own interface on this computer; the other platforms stay as they are."""
+        import publish
+        from unittest import mock
+        self.assertFalse({'youtube', 'shorts'} & set(publish.SOCIAL))
+        with mock.patch.object(publish.publisher, 'send_social', lambda *a: self.fail('sent')):
+            for plan, chs in ((dict(publish=dict(channels={'tiktok': {}, 'youtube': {}})), ['tiktok']), (dict(publish=dict(channels={})), ['youtube'])):
+                with self.assertRaisesRegex(ValueError, 'Socialync'):
+                    publish.to_social(plan, chs, lambda: None)
+        self.go('youtube', 'tiktok')
+        self.assertEqual(len(self.tube.videos), 4)   # two long ones and two Shorts, all at YouTube itself
+        self.assertEqual(set(core.get(DAY, 'publish.json')['publish']['channels']), {'tiktok'})
+
     def test_a_stopped_day_is_shown(self):
         """2027-01-02: the window stayed empty because it took the reason why a day stopped for a failed call."""
         import news_ui
@@ -165,7 +178,7 @@ class Publishing(unittest.TestCase):
         """2027-01-02: the address of an article about a Maersk ship stopped all ten stories."""
         from unittest import mock
         from urllib.parse import unquote
-        import agent_cli
+        import agent_cli, publish, publisher
 
         def sent(text):
             with mock.patch.object(agent_cli, 'auth_status', lambda p: (False, 'reached')):
@@ -178,6 +191,13 @@ class Publishing(unittest.TestCase):
         for url in ('https://a.org/maers' + 'k-box-ship-reportedly-hit-90962', 'https://a.org/x-ri' + 'sk-assessment.html'):
             self.assertTrue(sent(f'来源：{url}。'))
             self.assertEqual(unquote(news.links(url)), url)
+        for word in ('ris' + 'k-assessment', 'A RIS' + 'K-ASSESSMENT', 'Elon-Mus' + 'k-700-invitados-118th-60s', 'elon-mus' + 'k-chiude-il-2026-con-un-81c68750-1b83-4bf0-bf09-4af7858a4xlk', 's' + 'k-hynix-shares-jump-9', 'S' + 'K-Innovation', 'des' + 'k-based-work的人', 'the flag bea' + 'rer and a standard bea' + 'rer, Ana', 'Spain bea' + 'rer of', 'NPP flagbea' + 'rer aspirant'):
+            self.assertTrue(sent(f'他说 {word}。') and sent(f'"{word}"') and sent(word), word)
+            self.assertEqual(news.links(word).split('\n\n（')[0].replace('\u2010', '-').replace('rer_', 'rer '), word)
+            self.assertEqual(json.loads(publish.addresses(json.dumps(word, ensure_ascii=False).encode(), False)), word)
+            self.assertIsNone(publisher.SECRET.search(publish.addresses(word.encode()).decode()))
+        for bad in ('Authorization: Bea' + 'rer abcdef', 'bea' + 'rer aB3dEfgh12345678', 'bea' + 'rer abcdefghijklmnopqrst', 'ris' + 'k-ant-api03-' + 'aB3dEfgh' * 3, 's' + 'k-proj-' + 'aB3dEfgh' * 3, 's' + 'k-hynix-' + 'aB3dEfgh' * 3, 's' + 'k-abcdef-ghijkl', 'ris' + 'k-81c68750-1b83-4bf0-bf09-4af7858a4abc', 'pass' + 'word: x1'):
+            self.assertFalse(sent(bad), bad)
         for bad in ('sk-' + 'abcdefgh' * 3, 'https://a.org/?k=sk-' + 'abcdefgh' * 3, 'https://a.org/risk-' + 'aB3dEfgh' * 3, 'https://a.org/risk-' + 'abc-def-' + 'aB3dEfgh' * 3, 'https://a.org/risk-' + 'abcdefgh' * 4):
             self.assertFalse(sent(bad), bad)
 
@@ -776,6 +796,57 @@ class Making(unittest.TestCase):
             self.assertEqual(collect.signed_in(DAY), '')
             self.assertEqual(asked, ['zh-CN', 'en-US'])
             self.assertIn('没有读到社交媒体', collect.signed_in(DAY))   # neither works: said, and the day goes on
+
+    def test_two_editions_a_day(self):
+        """Phil, 2027-01-02: 06:00 to 09:00 and 18:00 to 21:00, because the news had changed a lot by noon."""
+        import publish, news_ui
+        from datetime import datetime as T
+        before = core.options()['schedule']
+        plan = dict(on=True, start='06:00', publish='09:00', mode='auto', second=dict(start='18:00', publish='21:00'))
+        made = []
+        try:
+            core.save_options(schedule=plan)
+            at = lambda h, m=0: T(2027, 3, 4, h, m)
+            self.assertEqual([core.current(at(*x)) for x in ((6,), (17, 30), (17, 59), (23,))], ['2027-03-04', '2027-03-04', '2027-03-04-pm', '2027-03-04-pm'])
+            self.assertEqual([news.started(at(*x)) for x in ((5, 59), (11,), (18,), (1,), (5,))], ['2027-03-04', '2027-03-04', '2027-03-04-pm', '2027-03-03-pm', None])   # missed: made up for, unless the next one is near
+            am, pm = (news.create(d) for d in ('2027-03-04', '2027-03-04-pm'))
+            made += [am, pm]
+            self.assertEqual([core.load(d)['publish_at'][:16] for d in (am, pm)], ['2027-03-04T09:00', '2027-03-04T21:00'])
+            self.assertEqual([(core.label_of(d, 'zh'), core.label_of(d, 'en'), core.trial(d), core.date_of(d)) for d in (am, pm)], [('早间版', 'Morning', False, am), ('晚间版', 'Evening', False, am)])
+            self.assertEqual(core.issues()[-2:], [am, pm])
+            self.assertEqual(core.label_of(DAY, 'zh'), '')   # days before this stay as they were
+            self.assertLess(core.issues('2027-03-04-t1')[-1], am)
+            core.put(am, 'collect.json', dict(end='2027-03-03T19:10:00+00:00'))
+            core.put(am, 'events.json', dict(events=[dict(id='e1', title=dict(zh='早上讲过的事', en='Told'))]))
+            core.put(pm, 'clusters.json', dict(stories=[]))
+            self.assertEqual(core.previous(pm)[0], am)
+            told = tasks.select(pm, core.config(), [])
+            self.assertTrue('2027-03-04早间版：早上讲过的事' in told and '实质变化' in told, told[-900:])
+            self.assertIn('晚间版，每天早晚各一期。上一期是 2027-03-04 早间版，只知道 2027-03-03 19:10 UTC 以前的事', tasks.head(core.config()['roles'][0], core.config(), None, pm))
+            core.put(pm, 'events.json', dict(events=[dict(id='e1')]))
+            with mock.patch.object(publish, 'problems', lambda d: {}):
+                self.assertTrue(any('晚间版' in x and '旧了' in x for x in publish.holds(am)))   # the morning edition does not go out after the evening one has begun
+                self.assertFalse(any('旧了' in x for x in publish.holds(pm)))
+            self.assertIn('今晚再见', tasks.frame(am, core.config(), []))
+            self.assertIn('明天早上再见', tasks.frame(pm, core.config(), []))
+            with core.edit(am) as r:
+                r.update(status='RUNNING', runner=dict(pid=1, heartbeat=core.now()))
+            self.assertEqual(news.make_way(pm, 0), [am])
+            self.assertEqual((core.load(am)['pause'], core.load(am)['gave_way'], news.make_way(am, 0)), (True, pm, []))
+            xml = news_ui.task_xml(['06:00', '18:00'], 'daily')
+            self.assertEqual((xml.count('<CalendarTrigger>'), 'T06:00:00' in xml, 'T18:00:00' in xml, '-pmT' in xml), (2, True, True, False))
+            with mock.patch.object(news_ui, 'tasks_set', lambda p: None):
+                ask = lambda **q: news_ui.answer(dict(dict(cmd='schedule', req=1, on=True, mode='auto', start='06:00', publish='09:00'), **q))
+                self.assertIn('error', ask(second=dict(start='08:00', publish='21:00')))
+                self.assertIn('error', ask(second=dict(start='18:00', publish='18:00')))
+                self.assertIn('21:00', ask(second=dict(start='18:00', publish='21:00'))['message'])
+                self.assertEqual(len(core.rounds(core.options()['schedule'])), 2)
+                ask(second=None)
+                self.assertEqual(len(core.rounds(core.options()['schedule'])), 1)
+        finally:
+            core.save_options(schedule=before)
+            for d in made:
+                shutil.rmtree(core.folder(d))
 
     def test_what_cannot_be_read_is_left_out(self):
         """Phil, 2027-01-01: when something cannot be read, the news is made from what can be read."""

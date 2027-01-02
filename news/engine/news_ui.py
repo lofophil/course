@@ -16,7 +16,7 @@ def need(ok, why):
 
 
 def today():
-    return datetime.now().strftime('%Y-%m-%d')
+    return current()   # from the start of the evening edition on, that one
 
 
 def days():
@@ -25,7 +25,7 @@ def days():
         r = read_json(d / 'day.json')
         if r:
             ev = get(d.name, 'events.json') or {}
-            out.append(dict(day=d.name, status=status(r), error=r.get('error'), title=((get(d.name, 'film.json') or {}).get('posts') or {}).get('full', {}).get('zh', {}).get('title'), events=[e['title']['zh'] for e in ev.get('events') or []] if r['steps']['select']['status'] == 'done' else [],
+            out.append(dict(day=d.name, edition=edition(d.name), status=status(r), error=r.get('error'), title=((get(d.name, 'film.json') or {}).get('posts') or {}).get('full', {}).get('zh', {}).get('title'), events=[e['title']['zh'] for e in ev.get('events') or []] if r['steps']['select']['status'] == 'done' else [],
                             done=sum(x['status'] == 'done' for x in r['steps'].values()), total=len(r['steps']), now='、'.join(news.TITLE[k] for k, x in r['steps'].items() if x['status'] == 'running') or None, at=(get(d.name, 'publish.json') or {}).get('at') or r.get('publish_at'), held=r.get('held')))
     return out
 
@@ -37,8 +37,8 @@ def status(r):
 
 def auto():
     r = subprocess.run(['schtasks', '/Query', '/TN', TASK, '/XML'], capture_output=True, creationflags=NO_WINDOW)
-    t = re.search(rb'<StartBoundary>[^<]*T(\d\d:\d\d)', r.stdout.replace(b'\0', b'')) if r.returncode == 0 else None
-    return t[1].decode() if t else None
+    t = re.findall(rb'<StartBoundary>[^<]*T(\d\d:\d\d)', r.stdout.replace(b'\0', b'')) if r.returncode == 0 else []
+    return '、'.join(sorted(x.decode() for x in t)) or None
 
 
 def wider():
@@ -363,13 +363,13 @@ def roles_default(q):
     return dict(message='全部角色已恢复默认：Claude Code 最强模型')
 
 
-def task_xml(at, command):
-    """A daily task that wakes the computer and is made up for when the computer was off at that hour."""
+def task_xml(hours, command):
+    """A daily task, with every hour of the day at which it starts, that wakes the computer and is made up for when the computer was off at that hour."""
     from xml.sax.saxutils import escape
     exe = Path(sys.executable).with_name('pythonw.exe')
     return f'''<?xml version="1.0" encoding="UTF-16"?>
 <Task version="1.3" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
-<Triggers><CalendarTrigger><StartBoundary>{today()}T{at}:00</StartBoundary><Enabled>true</Enabled><ScheduleByDay><DaysInterval>1</DaysInterval></ScheduleByDay></CalendarTrigger></Triggers>
+<Triggers>{''.join(f'<CalendarTrigger><StartBoundary>{date_of(today())}T{at}:00</StartBoundary><Enabled>true</Enabled><ScheduleByDay><DaysInterval>1</DaysInterval></ScheduleByDay></CalendarTrigger>' for at in hours)}</Triggers>
 <Settings><MultipleInstancesPolicy>Parallel</MultipleInstancesPolicy><DisallowStartIfOnBatteries>false</DisallowStartIfOnBatteries><StopIfGoingOnBatteries>false</StopIfGoingOnBatteries><StartWhenAvailable>true</StartWhenAvailable><WakeToRun>true</WakeToRun><ExecutionTimeLimit>PT0S</ExecutionTimeLimit><Enabled>true</Enabled></Settings>
 <Actions><Exec><Command>{escape(str(exe))}</Command><Arguments>-I -B -X utf8 {escape('"' + str(HERE / 'news.py') + '"')} {command}</Arguments></Exec></Actions>
 </Task>'''
@@ -377,10 +377,10 @@ def task_xml(at, command):
 
 def tasks_set(plan):
     """The two tasks of Windows: the start, and the publishing hour."""
-    for name, at, command in ((TASK, plan['start'], 'daily'), (TASK_OUT, plan['publish'], 'due')):
+    for name, hours, command in ((TASK, [r['start'] for r in rounds(plan)], 'daily'), (TASK_OUT, [r['publish'] for r in rounds(plan)], 'due')):
         if plan['on']:
             p = HOME / 'task.xml'
-            p.write_text(task_xml(at, command), encoding='utf-16')
+            p.write_text(task_xml(hours, command), encoding='utf-16')
             r = subprocess.run(['schtasks', '/Create', '/F', '/TN', name, '/XML', str(p)], capture_output=True, creationflags=NO_WINDOW)
             p.unlink()
             need(r.returncode == 0, 'Windows 没有接受这个计划：' + r.stderr.decode('mbcs', 'replace')[:200])
@@ -391,15 +391,16 @@ def tasks_set(plan):
 
 def schedule(q):
     """Only when Phil presses the button: when each day starts, when it goes out, and whether it waits for Phil."""
-    plan = dict(on=bool(q.get('on')), start=str(q.get('start') or ''), publish=str(q.get('publish') or ''), mode=q.get('mode'))
-    need(all(re.fullmatch(r'([01]\d|2[0-3]):[0-5]\d', plan[k]) for k in ('start', 'publish')), '时间格式应为 07:00')
+    plan = dict(on=bool(q.get('on')), start=str(q.get('start') or ''), publish=str(q.get('publish') or ''), mode=q.get('mode'), second={k: str(q['second'].get(k) or '') for k in ('start', 'publish')} if q.get('second') else None)
+    need(all(re.fullmatch(r'([01]\d|2[0-3]):[0-5]\d', r[k]) for r in rounds(plan) for k in ('start', 'publish')), '时间格式应为 07:00')
     need(plan['mode'] in ('manual', 'auto'), '请选择手动或自动发布')
-    need(plan['start'] != plan['publish'], '开始时间和发布时间不能相同')
+    need(all(r['start'] != r['publish'] for r in rounds(plan)), '开始时间和发布时间不能相同')
+    need(not plan['second'] or plan['start'] < plan['publish'] <= plan['second']['start'], '早间版要在晚间版开始之前发布')
     tasks_set(plan)
     save_options(schedule=plan)
     if not plan['on']:
         return dict(message='已关闭每天定时')
-    return dict(message=f'每天 {plan["start"]} 开始制作，' + (f'检查全部通过后 {plan["publish"]} 自动发布' if plan['mode'] == 'auto' else f'做好后等你批准，可在 {plan["publish"]} 定时公开'))
+    return dict(message='；'.join(f'每天 {r["start"]} 开始制作，' + (f'检查全部通过后 {r["publish"]} 自动发布' if plan['mode'] == 'auto' else f'做好后等你批准，可在 {r["publish"]} 定时公开') for r in rounds(plan)))
 
 
 def sync(q):

@@ -66,6 +66,8 @@ def cluster(day, note=lambda t: None):
     np.save(folder(day) / 'vectors.npy', vi)
     np.save(folder(day) / 'official.npy', vo)
     found, end = [], utc(get(day, 'collect.json')['end'])
+    last = (previous(day) or (None, None))[1]   # what the edition before this one could not know yet
+    fresh = lambda r: bool(last) and utc(r['time']) > last
     parts, missed = [list(c) for c in groups(vi)], {}
     for i, x in enumerate(items):
         if x.get('event'):
@@ -96,12 +98,12 @@ def cluster(day, note=lambda t: None):
     top += [f for f in found[cfg['candidates']:] if f['added']]
     for n, f in enumerate(top):
         rows, picked, seen = [items[i] for i in f['rows']], [], Counter()
-        for r in sorted(rows, key=lambda r: (not r['world'], r['lang'] not in ('en', 'zh'))):
+        for r in sorted(rows, key=lambda r: (not fresh(r), not r['world'], r['lang'] not in ('en', 'zh'))):
             if seen[r['continent']] < 2 and seen['all'] < 9:
                 picked.append(r)
                 seen[r['continent']] += 1
                 seen['all'] += 1
-        out.append(dict({k: f[k] for k in ('score', 'outlets', 'countries', 'continents', 'social', 'speed', 'trend')}, id=f'c{n + 1:02d}', reports=len(rows), items=[r['id'] for r in rows],
+        out.append(dict({k: f[k] for k in ('score', 'outlets', 'countries', 'continents', 'social', 'speed', 'trend')}, id=f'c{n + 1:02d}', reports=len(rows), **(dict(fresh=sum(map(fresh, rows))) if last else {}), items=[r['id'] for r in rows],
                         samples=[{k: r[k] for k in ('title', 'text', 'outlet', 'country', 'lang', 'time', 'url')} for r in picked],
                         **(dict(added=f['added']) if f['added'] else {}),
                         official=[{k: papers[i][k] for k in ('body', 'country', 'title', 'url')} for i in nearest(vo, f['mid'][None], 3)],

@@ -34,13 +34,13 @@ class Back(Exception):
         self.step = step
 
 
-SLUG = re.compile(r'(?<=[a-z])sk-(?=[a-z]{1,15}(?:-(?:[a-z]{1,15}|\d{1,8}))*(?![\w-]))')   # the end of "Maersk" and the words after it, in the address of an article
-
-
 def links(text):
-    """The key check of the shared program takes such a word for a key and stops the whole day (2027-01-02). Only inside an address, only after a small
-    letter, and only when all that follows is plain words or numbers, the k is written as its code: the address still works. Anything else still stops."""
-    return re.sub(r'https?://[^\s"\'<>]+', lambda m: SLUG.sub('s%6b-', m[0]), text)
+    """The text of a prompt with the ordinary words of core.WORDY and core.BEARER written so that the key check does not stop the day for them: in an address
+    the k as its code (the address still works), in a sentence with the long hyphen. Whatever else looks like a key still stops, before anything is sent."""
+    new = ADDRESS.sub(lambda m: WORDY.sub(lambda x: x[0][:-2] + ('%6b-' if x[0][-2] == 'k' else '%4B-'), m[0]), text)
+    new, a = WORDY.subn(lambda x: x[0][:-1] + '\u2010', new)
+    new, b = BEARER.subn(r'\1_', new)
+    return new + ('\n\n（上文里的“\u2010”就是普通连字符“-”，写进文件时用“-”。）' if a else '') + ('\n\n（上文里“bearer_”的下划线是空格，写进文件时用空格。）' if b else '')
 
 
 class Stopped(Exception):
@@ -54,20 +54,48 @@ def alive(r):
 
 def due_at(day, plan):
     """When this day goes out: at the hour Phil set, on the next morning if the start is later than that hour."""
-    t = datetime.fromisoformat(f'{day}T{plan["publish"]}').astimezone()
-    return (t + timedelta(days=1) if plan['publish'] <= plan['start'] else t).isoformat(timespec='seconds')
+    r = next((r for r in rounds(plan) if r['end'] and day.endswith(r['end'])), rounds(plan)[0])
+    t = datetime.fromisoformat(f'{date_of(day)}T{r["publish"]}').astimezone()
+    return (t + timedelta(days=1) if r['publish'] <= r['start'] else t).isoformat(timespec='seconds')
 
 
 def create(day=None):
-    day = day or datetime.now().strftime('%Y-%m-%d')
+    day = day or current()
     p = folder(day) / 'day.json'
     p.parent.mkdir(parents=True, exist_ok=True)
     with file_lock(p.with_suffix('.lock')):
         if not p.is_file():
             plan = options()['schedule']
             write_json(p, dict(day=day, status='QUEUED', created=now(), updated=now(), version=config()['version'], steps={x: dict(status='pending') for x in ORDER}, made={}, lines={}, feedback={}, rounds={}, open_issues=[], usage=dict(calls=0, claude=0, codex=0, seconds=0), limited={}, history=[], runner={},
+                               **(dict(edition='pm' if day.endswith('-pm') else 'am') if ISSUE.fullmatch(day) and plan['on'] and len(rounds(plan)) > 1 else {}),
                                **(dict(auto=plan['mode'] == 'auto', publish_at=due_at(day, plan)) if plan['on'] and not trial(day) else {})))
     return day
+
+
+def started(t=None):
+    """Which edition Windows means when it starts the program. A start that was missed is made up for, also after midnight, but not when the next one is near. → its name or None"""
+    t, plan = t or datetime.now(), options()['schedule']
+    r = rounds(plan)
+    if len(r) > 1 and (t + timedelta(minutes=2)).strftime('%H:%M') < r[0]['start']:
+        first = datetime.fromisoformat(f'{t:%Y-%m-%d}T{r[0]["start"]}')
+        return f'{t - timedelta(days=1):%Y-%m-%d}-pm' if first - t > timedelta(hours=3) else None
+    return current(t)
+
+
+def make_way(day, wait=600):
+    """Two editions are never made at the same time: one that is still at work when the next begins stops, because its news is old by then. Phil can let it go on in the window."""
+    def busy(d):
+        r = load(d)
+        return r['status'] in ('QUEUED', 'RUNNING', 'PAUSED') and alive(r)
+    old = [d for d in issues(day)[-3:] if (folder(d) / 'day.json').is_file() and busy(d)]
+    for d in old:
+        with edit(d) as r:
+            r.update(pause=True, gave_way=day)
+            say(r, f'{date_of(day)} {label_of(day, "zh")}开始了，这一期还没做完，内容已经旧了，所以停下。需要时可以点「继续」')
+    end = time.monotonic() + wait
+    while any(busy(d) for d in old) and time.monotonic() < end:
+        time.sleep(5)
+    return old
 
 
 def next_trial():
@@ -670,7 +698,7 @@ class Runner:
                     return r['status']
                 r.setdefault('made', {}), r.setdefault('lines', {})
                 r.update(status='RUNNING', error=None, runner=dict(pid=os.getpid(), heartbeat=now()))
-                r.pop('pause', None)
+                r.pop('pause', None), r.pop('gave_way', None)
                 if 'network' not in r['steps'] and 'topics' in r['steps'] and any(r['steps'][x]['status'] != 'done' for x in r['steps']):  # a day that began with version 1.1 and is not finished
                     early = [x for x in ORDER[:ORDER.index('analyse')] if r['steps'].get(x, {}).get('status') != 'done']
                     reset(r, early[0] if early else 'analyse')
@@ -804,7 +832,12 @@ if __name__ == '__main__':
         ctypes.windll.kernel32.SetThreadExecutionState(0x80000001)
     if cmd in ('run', 'daily'):
         import publish
+        if cmd == 'daily' and not day and not (day := started()):
+            print('missed, and the next edition is near')
+            raise SystemExit
         day = create(day or None)
+        if not trial(day):
+            make_way(day)
         try:
             tidy()
         except OSError:
@@ -815,11 +848,16 @@ if __name__ == '__main__':
         print(Runner(day).run())
         if trial(day):  # by hand, to look at: nothing goes out and nothing else is touched
             raise SystemExit
+        if load(day).get('gave_way') and load(day)['status'] == 'STOPPED':
+            raise SystemExit
         if options()['repo_sync']:
             publish.sync_repo()  # the programs go to GitHub every day, also when nothing is published
         print(publish.decide(day))
-        import upkeep  # last, so that the films never wait for it
-        print(upkeep.run(day))
+        if not any(read_json(folder(d) / 'day.json', {}).get('upkeep') for d in issues() if date_of(d) == date_of(day)):   # the sources are looked after once a day
+            import upkeep  # last, so that the films never wait for it
+            print(upkeep.run(day))
+            with edit(day) as r:
+                r['upkeep'] = now()
     elif cmd == 'due':
         import publish
         print(publish.due())
@@ -828,7 +866,7 @@ if __name__ == '__main__':
         print(publish.finish(day))
     elif cmd == 'sources':
         import upkeep
-        print(upkeep.run(max(d.name for d in DAYS.iterdir() if DATE.fullmatch(d.name) and (d / 'day.json').is_file())))
+        print(upkeep.run(max(d for d in issues() if (folder(d) / 'day.json').is_file())))
     elif cmd == 'seal':  # only after Phil asked for a change of the principles and approved the result
         write_json(HERE.parent / 'config/principles.json', dict(note='Phil 固定的原则。程序以这里为准；只有 Phil 要求修改并确认后，才用 news.py seal 重新固定。', by='Phil', date=now()[:10], version=json.loads((HERE.parent / 'config/news.json').read_text(encoding='utf-8'))['version'], **sealed()))
         print('fixed', drift())

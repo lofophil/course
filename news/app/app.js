@@ -59,14 +59,19 @@ async function load(quiet) {
     const s = ['settings', 'roles', 'schedule'].includes(page) && (!quiet || !S) ? await request({cmd: 'setup'}) : S;
     if (at !== page || page === 'day' && was !== dayId) return;
     D = d; X = x; S = s;
-  } catch (e) { return; }
+  } catch (e) {
+    const wait = $('#content > p.muted:only-child');   // say it on the page too: it stays when the note in the corner is gone
+    if (wait) wait.textContent = `没有读到：${e.message}。几秒后自动再试。`;
+    return;
+  }
   const now = JSON.stringify([D, X, ['settings', 'roles', 'schedule'].includes(page) ? S : 0], (k, v) => k === 'req' || k === 'updated' || k === 'heartbeat' ? undefined : v);
   if (quiet && now === last) return;
   if (quiet && ($$('video,audio').some(m => !m.paused && !m.ended) || /TEXTAREA|INPUT|SELECT/.test(document.activeElement.tagName) || $$('input[name=keep]').some(x => !x.checked))) return;   // do not disturb watching or typing
   last = now; render();
   document.body.dataset.ready = 'yes';
 }
-const named = d => d.length > 10 ? `${d.slice(0, 10)} 手动测试 ${d.split('-t')[1]}` : d;
+const tried = d => /-t\d+$/.test(d);
+const named = d => tried(d) ? `${d.slice(0, 10)} 手动测试 ${d.split('-t')[1]}` : d.slice(0, 10) + (d.endsWith('-pm') ? ' 晚间版' : ((D && D.days.find(x => x.day === d)) || {}).edition === 'am' ? ' 早间版' : '');
 function go(p, id) {
   if (p === 'home' || p === 'day' && D && (id || dayId) === D.today) p = 'today';
   page = p;
@@ -80,17 +85,17 @@ function go(p, id) {
 function render() {
   const now = D.days.find(x => x.day === D.today), left = D.days.filter(x => x.day !== D.today && ['WAITING', 'REVIEW'].includes(x.status)).length;
   const mark = {today: now && ['WAITING', 'REVIEW'].includes(now.status) ? '等你' : now && now.status === 'RUNNING' ? `${now.done}/${now.total}` : '', past: left || ''};
-  $('#side').innerHTML = `<div class="brand">AI News<span>每日世界大事</span></div>` + MENU.map(([g, ks]) => `<div class="group">${g}</div>` + ks.map(k => `<button class="${page === k || page === 'day' && k === 'past' ? 'on' : ''}" data-go="${k}">${PAGES[k]}${mark[k] ? `<span class="${k === 'today' && now.status === 'RUNNING' ? 'prog' : 'count'}">${mark[k]}</span>` : ''}</button>`).join('')).join('') + `<div class="foot">${D.auto ? `每天 ${esc(D.auto)} 开始制作<br>${D.options.schedule.mode === 'auto' ? `${esc(D.options.schedule.publish)} 自动发布` : '发布前等你批准'}` : '没有开启每天定时'}</div>`;
+  $('#side').innerHTML = `<div class="brand">AI News<span>每日世界大事</span></div>` + MENU.map(([g, ks]) => `<div class="group">${g}</div>` + ks.map(k => `<button class="${page === k || page === 'day' && k === 'past' ? 'on' : ''}" data-go="${k}">${PAGES[k]}${mark[k] ? `<span class="${k === 'today' && now.status === 'RUNNING' ? 'prog' : 'count'}">${mark[k]}</span>` : ''}</button>`).join('')).join('') + `<div class="foot">${D.auto ? `每天 ${esc(D.auto)} 开始制作<br>${D.options.schedule.mode === 'auto' ? `${[D.options.schedule, D.options.schedule.second].filter(Boolean).map(r => esc(r.publish)).join('、')} 自动发布` : '发布前等你批准'}` : '没有开启每天定时'}</div>`;
   const c = $('#content'), y = c.scrollTop;
-  $('#bar').innerHTML = `<div class="title">${page === 'day' ? `<a data-go="past">往期</a> › ${esc(named(dayId))}` : page === 'today' ? `今天 · ${esc(D.today)}` : PAGES[page]}</div>`;
+  $('#bar').innerHTML = `<div class="title">${page === 'day' ? `<a data-go="past">往期</a> › ${esc(named(dayId))}` : page === 'today' ? `今天 · ${esc(named(D.today))}` : PAGES[page]}</div>`;
   c.innerHTML = {today: day, day, past, schedule, roles, settings}[page]();
   c.scrollTop = y;
   c.classList.remove('x');
 }
 
 function fresh() {   // today, before anything was started
-  return `<div class="hero"><h1>${esc(D.today)}</h1><p>今天还没有开始。${D.auto ? `每天 ${esc(D.auto)} 自动开始。` : ''}${D.options.review_topics ? '选好大事后会先请你审核。' : '选题不审核，直接制作。'}</p>
-    <div class="row" style="margin-top:14px"><button class="primary" data-act="start" data-day="${esc(D.today)}">开始制作今天的新闻</button></div></div>${media()}`;
+  return `<div class="hero"><h1>${esc(named(D.today))}</h1><p>这一期还没有开始。${D.auto ? `每天 ${esc(D.auto)} 自动开始。` : ''}${D.options.review_topics ? '选好大事后会先请你审核。' : '选题不审核，直接制作。'}</p>
+    <div class="row" style="margin-top:14px"><button class="primary" data-act="start" data-day="${esc(D.today)}">开始制作这一期新闻</button></div></div>${media()}`;
 }
 function media() {
   return `<h2>社交媒体</h2><div class="card">${D.options.omnideck && D.linked.found ? `<p>使用 OmniDeck 里的登录：${D.linked.have.map(esc).join('、')}</p>${D.linked.miss.length ? `<p class="small muted">OmniDeck 里没有登录：${D.linked.miss.map(esc).join('、')}。在 OmniDeck 里添加并登录后会自动包括${D.linked.miss.includes('Reddit') ? '；Reddit 目前读公开内容' : ''}。</p>` : ''}` : '<p>没有使用 OmniDeck 的登录，只读取公开内容。</p>'}</div>`;
@@ -162,7 +167,7 @@ function working() {
   return rows.length ? `<div class="works"><h3>正在工作的角色</h3>${rows.join('')}</div>` : '';
 }
 function day() {
-  if (!X || X.day !== dayId) return page === 'today' && !D.days.some(x => x.day === D.today) ? fresh() : `<div class="card"><p>${esc(dayId)} 还没有记录。</p></div>`;
+  if (!X || X.day !== dayId) return page === 'today' && !D.days.some(x => x.day === D.today) ? fresh() : `<div class="card"><p>${esc(named(dayId))} 还没有记录。</p></div>`;
   const live = ['RUNNING', 'PAUSED', 'QUEUED', 'REVIEW'].includes(X.status), done = X.status === 'WAITING', src = n => `../days/${X.day}/video/${n}`;
   const steps = PHASES.map(([t, ks], n) => { const mine = ks.filter(k => X.order.includes(k)); return mine.length ? `<div class="phase">${n + 1}　${t}${n === 1 && X.lines && Object.keys(X.lines).length ? '<span>各件大事同时进行</span>' : ''}</div><div class="steps">${mine.map(step).join('')}${n === 3 ? release() : ''}</div>` : ''; }).join('');
   const v = X.videos && !X.films_gone && Object.entries(FILMS).map(([k, t]) => { const x = X.videos[k], [kind, lang] = k.split('-'); return [kind, `<div><h3>${t} <span class="muted small">${Math.floor(x.seconds / 60)}:${String(Math.floor(x.seconds % 60)).padStart(2, '0')}</span></h3><video controls preload="metadata" src="${src(k)}.mp4#t=1"></video><p class="small">${esc(X.posts[kind][lang].title)}</p></div>`]; });
@@ -173,7 +178,7 @@ function day() {
     ${X.films_gone ? '<h2>视频</h2><div class="card"><p>已经发布，电脑里的视频和下载的素材已自动删除。请用上面「发布」中的链接观看。</p></div>' : ''}${v ? `<h2>视频</h2><div class="card"><div class="films">${v.filter(x => x[0] === 'full').map(x => x[1]).join('')}</div><div class="shorts" style="margin-top:16px">${v.filter(x => x[0] === 'short').map(x => x[1]).join('')}</div>
       <p class="small muted">配音：${X.voice && X.voice.zh ? `中文 ${esc(X.voice.zh)}，英文 ${esc(X.voice.en)}` : '旧版声音'}</p>${X.unsure.length ? `<details><summary class="small">有 ${X.unsure.length} 句配音，机器听到的和原文不同，请留意（多半是人名、地名）</summary>${X.unsure.map(u => `<div class="issue">原文：${esc(u.text)}<br>听到：${esc(u.heard)}</div>`).join('')}</details>` : ''}</div>` : ''}
     ${X.open_issues.length && done ? `<h2>核查员留下的意见</h2><div class="card">${X.open_issues.map(i => `<div class="issue ${esc(i.severity)}">${esc(i.detail)}</div>`).join('')}</div>` : ''}
-    ${done && X.day.length > 10 ? '<h2>手动测试</h2><div class="card"><p>这是测试，不会发布。需要修改的地方可以在下面写明。</p></div>' : done ? `<h2>你的决定</h2><div class="card gate"><h3>批准并发布</h3>${X.held ? `<p style="color:var(--warn)">没有自动发布：${esc(X.held)}</p>` : ''}<p class="small">公开之后不能在这里撤回。</p><div class="picks2">${Object.entries(X.channel_names).map(([k, t]) => `<label title="${esc(X.cannot[k] || '')}"><input type="checkbox" name="ch" value="${k}" ${X.cannot[k] ? 'disabled' : D.options.channels.includes(k) ? 'checked' : ''}>${esc(t)}${X.cannot[k] ? ` <span class="muted small">${esc(X.cannot[k])}</span>` : ''}</label>`).join('')}</div>
+    ${done && tried(X.day) ? '<h2>手动测试</h2><div class="card"><p>这是测试，不会发布。需要修改的地方可以在下面写明。</p></div>' : done ? `<h2>你的决定</h2><div class="card gate"><h3>批准并发布</h3>${X.held ? `<p style="color:var(--warn)">没有自动发布：${esc(X.held)}</p>` : ''}<p class="small">公开之后不能在这里撤回。</p><div class="picks2">${Object.entries(X.channel_names).map(([k, t]) => `<label title="${esc(X.cannot[k] || '')}"><input type="checkbox" name="ch" value="${k}" ${X.cannot[k] ? 'disabled' : D.options.channels.includes(k) ? 'checked' : ''}>${esc(t)}${X.cannot[k] ? ` <span class="muted small">${esc(X.cannot[k])}</span>` : ''}</label>`).join('')}</div>
       <div class="row" style="margin-top:8px">${X.publish_at && new Date(X.publish_at) > new Date() ? `<button class="primary" data-act="approve" data-timed="1">批准，${when(X.publish_at)} 发布</button><button data-act="approve">批准，立即发布</button>` : '<button class="primary" data-act="approve">批准，立即发布</button>'}</div></div>` : ''}
     ${p ? `<h2>发布</h2><div class="card">${p.at && new Date(p.at) > new Date() && X.status === 'APPROVED' ? `<div class="row spread"><p>${p.by === 'auto' ? '全部检查通过，' : ''}${when(p.at)} 自动公开。</p><button data-act="recall">撤回</button></div>` : ''}${Object.entries(p.state).map(([k, s]) => `<div class="need"><div><b>${esc(X.channel_names[k])}</b>${p.errors[k] ? `<div class="small" style="color:var(--bad)">${esc(p.errors[k])}</div>` : ''}${k === 'youtube' ? Object.entries(p.films).filter(([, f]) => f.url).map(([n, f]) => `<div><a data-url="${esc(f.url)}">${FILMS[n]}</a></div>`).join('') : k === 'website' && p.website ? `<div><a data-url="${esc(p.website.url_zh)}">中文页面</a>　<a data-url="${esc(p.website.url)}">英文页面</a></div>` : ''}</div><span class="st ${s === 'FAILED' ? 'failed' : s === 'ONLINE' ? 'done' : 'running'}">${PUB[s]}</span></div>`).join('')}
       <div class="row" style="margin-top:8px">${Object.values(p.state).includes('FAILED') ? '<button class="primary" data-act="retry">重试没有成功的渠道</button>' : ''}${Object.values(p.state).includes('SUBMITTED') ? '<button data-act="look">查看各平台结果</button>' : ''}${p.doing ? `<span class="muted">${esc(p.doing)}</span>` : ''}</div></div>` : ''}
@@ -189,10 +194,13 @@ function day() {
 
 function schedule() {
   if (!S) return '';
-  const p = S.options.schedule, on = !!S.auto;
+  const p = S.options.schedule, on = !!S.auto, b = p.second || {start: '18:00', publish: '21:00'}, two = !('second' in p) || !!p.second;
   return `<div class="card"><div class="row spread"><h3>${on ? `已开启：每天 ${esc(S.auto)} 开始` : '没有开启'}</h3>${on ? '<button data-act="planOff">关闭每天定时</button>' : ''}</div>
-      <p class="small muted">到时间自动检索新闻并制作视频。电脑要登录着；睡眠时会被唤醒，关机错过的会在开机后补做。</p>
-      <div class="grid g2"><div><label>每天开始制作</label><input id="pStart" type="time" value="${esc(p.start)}"></div><div><label>每天发布</label><input id="pPublish" type="time" value="${esc(p.publish)}"></div></div>
+      <p class="small muted">到时间自动检索新闻并制作视频。每一期都重新检索，只讲新发生的事和有新变化的事。电脑要登录着；睡眠时会被唤醒，关机错过的会在开机后补做。</p>
+      <h3>早间版</h3><div class="grid g2"><div><label>开始制作</label><input id="pStart" type="time" value="${esc(p.start)}"></div><div><label>发布</label><input id="pPublish" type="time" value="${esc(p.publish)}"></div></div>
+      <label class="inline" style="margin-top:12px"><input type="checkbox" id="pTwo" ${two ? 'checked' : ''}><b>每天再做一期晚间版</b></label>
+      <div class="grid g2"><div><label>开始制作</label><input id="pStart2" type="time" value="${esc(b.start)}"></div><div><label>发布</label><input id="pPublish2" type="time" value="${esc(b.publish)}"></div></div>
+      ${on && two && !p.second ? '<p style="color:var(--warn)">晚间版还没有开启。点下面的「保存」后生效。</p>' : ''}
       <label>发布方式</label>
       <label class="topic"><input type="radio" name="mode" value="manual" ${p.mode !== 'auto' ? 'checked' : ''}><div><b>手动</b><div class="small muted">做好后等你看视频。批准时可以选“到发布时间公开”或“立即发布”。</div></div></label>
       <label class="topic"><input type="radio" name="mode" value="auto" ${p.mode === 'auto' ? 'checked' : ''}><div><b>自动</b><div class="small muted">全部检查通过就按时公开，不等你看。核查员留下重要意见、配音可能读错、YouTube 没有绑定或做好得太晚时，不发布，等你决定。渠道用你上次选的：${S.options.channels.map(k => ({youtube: 'YouTube', website: 'OzAtlas 网站', tiktok: 'TikTok', instagram: 'Instagram', facebook: 'Facebook', x: 'X'})[k]).join('、')}。</div></div></label>
@@ -293,7 +301,7 @@ document.addEventListener('click', async e => {
   else if (a === 'planOn' || a === 'planOff') {
     const mode = ($('input[name=mode]:checked') || {}).value;
     if (a === 'planOn' && mode === 'auto' && !t.dataset.sure) return twice(t, '再点一次：以后不等我看就公开发布');
-    act({cmd: 'schedule', on: a === 'planOn', start: $('#pStart').value, publish: $('#pPublish').value, mode}, t);
+    act({cmd: 'schedule', on: a === 'planOn', start: $('#pStart').value, publish: $('#pPublish').value, second: $('#pTwo').checked ? {start: $('#pStart2').value, publish: $('#pPublish2').value} : null, mode}, t);
   }
   else if (a === 'topics') act({cmd: 'topics', day: dayId, keep: $$('input[name=keep]:checked').map(x => x.value)}, t);
   else if (a === 'again') { const n = $('#againNote').value; if (!n.trim()) return toast('请写明你想要怎样的选题', true); act({cmd: 'again', day: dayId, note: n}, t); }
@@ -314,6 +322,7 @@ function twice(t, text) {
 function selfTest() {
   const bad = [];
   if (!D) bad.push('no state');
+  if ($('#content > p.muted:only-child')) bad.push('page not read');
   if (isDay() && X && $$('.sp[data-step]').length !== X.order.length) bad.push('day');
   const v = $$('video').map(x => [x.readyState, Math.round(x.duration), x.videoWidth]);
   const wide = $('#content').scrollWidth > $('#content').clientWidth + 2;

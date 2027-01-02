@@ -1,7 +1,7 @@
 {
  "schema": "ai-news/1",
  "name": "AI News",
- "version": "2.3.1",
+ "version": "2.4.0",
  "file": "10_AI_News/config/news.json",
  "every_day": {"since": "2027-01-01", "rule": "每天同时检索六大洲的新闻媒体、Phil 在 OmniDeck 里登录的全部社交媒体、各平台的新闻大V和各国主要政治人物，以及世界各国的新闻办公室、政府发布、军事报告、经济报告和社会报告，再用这些内容选大事、做新闻。官方发布是一方的说法，大V的话是线索和观点，政治人物的话是当事一方的说法，都要核对。", "continents": ["EU", "AF", "AS", "OC", "NA", "SA"], "social_media": "omnideck"},
  "voices": {"round_days": 5, "checks": 8, "events": 24},

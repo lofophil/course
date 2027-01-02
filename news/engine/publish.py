@@ -57,7 +57,10 @@ def text_of(day, name, by='Phil', site=True):
     film, timing = get(day, 'film.json'), get(day, 'timing.json')['shots'][name]
     p, events = film['posts'][kind][lang], get(day, 'events.json')['events']
     clean = lambda t: re.sub(r'[<>]', '', str(t)).strip()
-    title, w = clean(p['title'])[:100], dict(en=('Chapters', 'Sources', 'Footage', 'Full report, network pictures and sources: '), zh=('章节', '来源', '画面', '完整报道、来龙去脉图和来源：'))[lang]
+    title = clean(p['title'])[:100]
+    if (mark := label_of(day, lang)) and len(title) + len(mark) < 100:   # the two editions of a day are told apart
+        title += ' ' + mark
+    w = dict(en=('Chapters', 'Sources', 'Footage', 'Full report, network pictures and sources: '), zh=('章节', '来源', '画面', '完整报道、来龙去脉图和来源：'))[lang]
     lines = [clean(p['text']), *(['', w[3] + page_url(day, lang)] if site else []), '', about(day, lang, by)]  # no link to a page that is not made
     if kind == 'full':
         rows, seen = [(0, dict(en='Today', zh='今日要闻')[lang])], set()
@@ -117,6 +120,8 @@ def holds(day):
         out.append(why)
     if datetime.now().astimezone() > datetime.fromisoformat(r['publish_at']) + timedelta(hours=config()['limits']['late_hours']):
         out.append('已经比发布时间晚太多')
+    if later := [d for d in issues() if d > day and get(d, 'events.json')]:
+        out.append(f'新的一期（{date_of(later[-1])} {label_of(later[-1], "zh")}'.strip() + '）已经开始，这一期的内容旧了')
     return out
 
 
@@ -139,7 +144,7 @@ def decide(day):
 def due():
     """Started by Windows at the publishing hour, in case the process that waited for it is gone."""
     out = {}
-    for d in sorted(x.name for x in DAYS.iterdir() if DATE.fullmatch(x.name))[-3:] if DAYS.is_dir() else []:
+    for d in issues()[-4:]:
         try:
             status = load(d)['status']
             if status == 'WAITING':
@@ -281,6 +286,7 @@ publisher.frozen = frozen  # in this process only: the approved files of a news 
 
 
 def to_social(plan, chs, save):
+    need(set(chs) <= set(SOCIAL) and not {'youtube', 'shorts'} & set(plan['publish']['channels']), 'YouTube 的长视频和 Shorts 只用本机的 YouTube 接口上传，不经过 Socialync')   # Phil, 2027-01-02
     bad = publisher.send_social(plan, chs, save)
     for ch in chs:
         if ch in bad:
@@ -428,7 +434,7 @@ def page(day, lang, films):
         spots.append((x, y))
         pins.append(f'<a href="#{e["id"]}" style="left:{min(x, 98):.1f}%;top:{y:.1f}%" title="{e_(e["title"][lang])}" aria-label="{n}. {e_(e["title"][lang])}">{n}</a>')
     parts = [f'''    <link rel="stylesheet" href="{up}{base["en"]}news.css">
-    <section class="page-head"><div class="container"><div class="eyebrow">// NEWS · {day}</div><h1>{e_(post["title"])}</h1><p>{e_(post["text"])}</p></div></section>
+    <section class="page-head"><div class="container"><div class="eyebrow">// NEWS · {f'{date_of(day)} {label_of(day, lang)}'.strip()}</div><h1>{e_(post["title"])}</h1><p>{e_(post["text"])}</p></div></section>
     <section class="section" style="padding-top:12px"><div class="container"><div class="nw-two"><div><h2>{w["full"]}</h2>{frame("full-" + lang)}</div><div><h2>{w["short"]}</h2>{frame("short-" + lang, " tall")}</div></div>
     <p style="margin-top:16px"><a href="{up}{other}index.html">{w["other"]}</a></p></div></section>
     <section class="section" style="padding-top:0"><div class="container"><div class="nw-map"><img src="{up}{base["en"]}world.svg" alt="" width="1080" height="414">{"".join(pins)}</div>
@@ -471,7 +477,7 @@ def published():
 def listed(days):
     """Every published day, newest first: those with a page here, and those that went to YouTube only."""
     out = []
-    here = [p.name for p in DAYS.glob('*') if DATE.fullmatch(p.name)]  # never a trial run
+    here = issues()  # never a trial run
     for d in sorted({*days, *here}, reverse=True):
         plan, ev, film = plan_of(d) or {}, (get(d, 'events.json') or {}).get('events') or [], get(d, 'film.json') or {}
         if d not in days and not ((plan.get('state') or {}).get('youtube') == 'ONLINE' and ev and film.get('posts')):
@@ -483,15 +489,31 @@ def listed(days):
 
 
 def weekday(day, lang):
-    n = datetime.strptime(day, '%Y-%m-%d').weekday()
+    n = datetime.strptime(date_of(day), '%Y-%m-%d').weekday()
     return '周' + '一二三四五六日'[n] if lang == 'zh' else WEEK[n][:3]
 
 
 def spoken_date(day, lang, year=True):
-    t = datetime.strptime(day, '%Y-%m-%d')
+    t = datetime.strptime(date_of(day), '%Y-%m-%d')
     if lang == 'zh':
         return f'{t.year}年' * year + f'{t.month}月{t.day}日 星期{"一二三四五六日"[t.weekday()]}'
     return f'{WEEK[t.weekday()]} {t.day} {MONTHS[t.month - 1]}' + f' {t.year}' * year
+
+
+# A browser may keep the page for some minutes, or for days in an open tab: it asks once whether there is a newer edition, and shows that.
+NEWEST = """
+    <script>
+    addEventListener('pageshow', function () {
+      var mine = document.getElementById('news-data').textContent;
+      fetch(location.href.split('#')[0], { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (html) {
+        var now = new DOMParser().parseFromString(html, 'text/html').getElementById('news-data');
+        if (now && now.textContent !== mine && sessionStorage.getItem('news-seen') !== now.textContent) {
+          sessionStorage.setItem('news-seen', now.textContent);
+          location.reload();
+        }
+      }).catch(function () {});
+    });
+    </script>"""
 
 
 def index(lang, days):
@@ -511,10 +533,10 @@ def index(lang, days):
         video = f'<div class="nw-video"><iframe src="https://www.youtube-nocookie.com/embed/{e_(film(x, "full"))}" title="{e_(head(x))}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>' if film(x, 'full') else ''
         buttons = (link(goal(x), w['read'] + ' →', ' class="btn btn-primary btn-sm"') if x['page'] else '') + (link(watch(x, 'short'), w['short'], ' class="btn btn-ghost btn-sm"') if film(x, 'short') else '')
         return f'''    <section class="section section-top"><div class="container"><article class="nw-newest"><div>{video}<div class="actions">{buttons}</div></div>
-    <div><div class="eyebrow"><time datetime="{x["day"]}">{spoken_date(x["day"], lang)}</time></div><h2>{link(goal(x), clauses(head(x)))}</h2>{stories(x)}</div></article></div></section>'''
+    <div><div class="eyebrow"><time datetime="{date_of(x["day"])}">{spoken_date(x["day"], lang)}{" · " + m if (m := label_of(x["day"], lang)) else ""}</time></div><h2>{link(goal(x), clauses(head(x)))}</h2>{stories(x)}</div></article></div></section>'''
     def row(x):
         links = ''.join([link(goal(x), w['read']) if x['page'] else '', link(watch(x, 'full'), w['film']) if film(x, 'full') else '', link(watch(x, 'short'), w['brief']) if film(x, 'short') else ''])
-        return f'<li class="nw-row"><time datetime="{x["day"]}"><b>{int(x["day"][8:])}</b>{weekday(x["day"], lang)}</time><div><h3>{link(goal(x), e_(head(x)))}</h3><p>{e_(("；" if lang == "zh" else "; ").join(x["events"][lang][1:5]))}</p><div class="nw-links">{links}</div></div></li>'
+        return f'<li class="nw-row"><time datetime="{date_of(x["day"])}"><b>{int(x["day"][8:10])}</b>{weekday(x["day"], lang)}{"<br>" + m if (m := label_of(x["day"], lang)) else ""}</time><div><h3>{link(goal(x), e_(head(x)))}</h3><p>{e_(("；" if lang == "zh" else "; ").join(x["events"][lang][1:5]))}</p><div class="nw-links">{links}</div></div></li>'
     months = []
     for x in rows[1:]:
         if not months or months[-1][0] != x['day'][:7]:
@@ -522,22 +544,20 @@ def index(lang, days):
         months[-1][1].append(x)
     named = lambda m: f'{m[:4]}年{int(m[5:])}月' if lang == 'zh' else f'{MONTHS[int(m[5:]) - 1]} {m[:4]}'
     older = ''.join(f'<details class="nw-month"{" open" if n < 2 else ""}><summary>{named(m)}<span>{len(v)}</span></summary><ul>{"".join(map(row, v))}</ul></details>' for n, (m, v) in enumerate(months))
-    data = [dict(date=x['day'], title=head(x), events=x['events'][lang][:8], url=goal(x), video=film(x, 'full')) for x in rows[:3]]
+    data = [dict(date=date_of(x['day']), edition=label_of(x['day'], lang), title=head(x), events=x['events'][lang][:8], url=goal(x), video=film(x, 'full')) for x in rows[:3]]
     body = f'''    <link rel="stylesheet" href="{up}{base["en"]}news.css?v={hashlib.sha256(CSS.encode()).hexdigest()[:8]}">
     <section class="hero hero-sub"><div class="container"><div class="eyebrow">// NEWS</div><h1>{w["hero"]}</h1><p class="lead">{w["intro"]}</p></div></section>
 {newest(rows[0]) if rows else ""}
     ''' + (f'<section class="section" style="padding-top:28px"><div class="container"><div class="section-head"><h2>{w["earlier"]}</h2></div>{older}</div></section>' if older else '') + '''
-    <script type="application/json" id="news-data">''' + json.dumps(data, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
+    <script type="application/json" id="news-data">''' + json.dumps(data, ensure_ascii=False).replace('<', '\\u003c') + '</script>' + NEWEST
     return base[lang] + 'index.html', frame_page(lang, base[lang], base['zh' if lang == 'en' else 'en'], w['news'], w['intro'], body)
 
 
-WORDS = re.compile(r'(?<=[a-z])sk-(?=[a-z]+-[a-z-]*[a-z](?![A-Za-z0-9_]))')  # "ri|sk-uncertain-..." in the address of an article
-
-
 def addresses(data, html=True):
-    """The key check takes a plain word such as "risk-..." in the address of a source for a key. Only there, and only when all of it is
-    small letters after a letter, the k is written as its code, which a reader's browser shows as before. Anything else still stops."""
-    return re.sub(r'https?://[^\s"\'<>]+', lambda m: WORDS.sub('s&#107;-' if html else r's\\u006b-', m[0]), data.decode()).encode()
+    """The key check before an upload takes ordinary words (core.WORDY) for a key. Only there the k is written as its code, which a
+    reader's browser or program shows as before. Anything else still stops."""
+    code = lambda m: m[0][:-2] + (f'&#{ord(m[0][-2])};-' if html else f'\\u{ord(m[0][-2]):04x}-')
+    return WORDY.sub(code, data.decode()).encode()
 
 
 def pages(day, films):
@@ -580,7 +600,7 @@ def day_files(day):
         out[f'analysis/{e["id"]}.json'] = show(get(day, f'analysis/{e["id"]}.json'))
         if n := get(day, f'networks/{e["id"]}.json'):
             out[f'networks/{e["id"]}.json'] = show(n)
-    lines = [f'# AI News · {day}', '', *(f'{n}. {e["title"]["zh"]} / {e["title"]["en"]}' for n, e in enumerate(ev, 1)), '', '## 视频 / Videos', '', *(f'- [{f["title"]}]({f["url"]})' for f in plan['films'].values() if f.get('url')), '', '## 画面 / Footage', '', *('- ' + x for x in credits(day, None, 'zh')), '', about(day, 'zh'), '', about(day, 'en'), '']
+    lines = [f'# AI News · {date_of(day)} {label_of(day, "zh")}'.strip(), '', *(f'{n}. {e["title"]["zh"]} / {e["title"]["en"]}' for n, e in enumerate(ev, 1)), '', '## 视频 / Videos', '', *(f'- [{f["title"]}]({f["url"]})' for f in plan['films'].values() if f.get('url')), '', '## 画面 / Footage', '', *('- ' + x for x in credits(day, None, 'zh')), '', about(day, 'zh'), '', about(day, 'en'), '']
     out['README.md'] = '\n'.join(lines).encode()
     return {f'{config()["publishing"]["repo_folder"]}days/{day}/{k}': v for k, v in out.items()}
 
