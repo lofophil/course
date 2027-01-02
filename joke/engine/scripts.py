@@ -1,11 +1,12 @@
 """AI Joke · the library of scripts: what may be used, what was used, what has happened in the family so far, and whether something
 is too much like what was there before.
 
-    library/<id>.json: {id, status: ready | used | dropped, day, script, scores, source}"""
+    library/<id>.json: {id, status: ready | used | dropped, day, script, scores, source, next: Phil wants it for the next episode}"""
 import difflib
 from core import *
 
-STATUS = dict(ready='可用', used='已用', dropped='不用')
+STATUS = dict(ready='备用', used='已用', dropped='不用')
+MINE = '你的点子'
 CHINESE = re.compile(r'[\u3400-\u9fff]')
 KEYS = ('kind', 'twist_kind', 'scene')  # what must change from one episode to the next
 FIXED = ('lead', 'point_id', 'kind', 'twist_kind', 'scene', 'thread')  # what a writer may not change
@@ -34,7 +35,26 @@ def mark(sid, status, day=None):
     if status not in STATUS:
         raise ValueError('没有这种状态')
     with file_lock(LIBRARY / 'library.lock'):
-        write_json(LIBRARY / f'{sid}.json', dict(entry(sid), status=status, day=day))
+        write_json(LIBRARY / f'{sid}.json', dict({k: v for k, v in entry(sid).items() if k != 'next'}, status=status, day=day))
+
+
+def queued():
+    """The script that Phil wants for the next episode, or None."""
+    return next((x for x in entries('ready') if x.get('next')), None)
+
+
+def queue(sid=None):
+    """Only one script at a time is the next; without a number there is none."""
+    with file_lock(LIBRARY / 'library.lock'):
+        for x in entries():
+            if bool(x.get('next')) != (x['id'] == sid):
+                write_json(LIBRARY / f'{x["id"]}.json', dict({k: v for k, v in x.items() if k != 'next'}, **(dict(next=True) if x['id'] == sid else {})))
+
+
+def origin(x):
+    """Where a script came from, in a word or two for the window."""
+    source = str(x.get('source') or '')
+    return MINE if source.startswith(MINE) else '自动检索' if DATE.match(source) else '开发时写的'
 
 
 def recent(day, n=None):
@@ -113,7 +133,7 @@ def length(script):
 
 def rested(script, day):
     """What the last episodes had: the same kind of joke, twist or place twice in a row, or a point of language that was used before."""
-    out, last = [], recent(day, config()['episode']['rest'])
+    out, last = [], [] if wish(day) else recent(day, config()['episode']['rest'])  # what is written for the library waits for its day
     for k, name, n in (('kind', '笑点类型', 2), ('twist_kind', '反转方式', 2), ('scene', '场景', 1)):
         for x in last[:n]:
             if script.get(k) and script[k] == x['script'].get(k):
@@ -137,9 +157,10 @@ def alike(a, b):
 
 
 def repeats(script, others=(), own=None):
-    """Compared with every script in the library, whatever became of it, and with the others of the day. own: a script, or the
-    day whose earlier versions do not count."""
-    rows = [(f'剧本库 {x["id"]}', x['script']) for x in entries() if not own or x['id'] != own and not x['id'].startswith(own + '-i')] + list(others)
+    """Compared with every script in the library, whatever became of it, and with the others of the day. own: scripts, or days,
+    whose earlier versions do not count."""
+    own = [own] if isinstance(own, str) else [o for o in own or () if o]
+    rows = [(f'剧本库 {x["id"]}', x['script']) for x in entries() if x['id'] not in own and not any(x['id'].startswith(o + '-i') for o in own)] + list(others)
     return [f'和{name}雷同：{why}' for name, x in rows if (why := alike(script, x))]
 
 

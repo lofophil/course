@@ -56,9 +56,23 @@ def hear(files, lang, work):
     return read_json(out)
 
 
+ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
+TENS = 'twenty thirty forty fifty sixty seventy eighty ninety'.split()
+
+
+def spelled(n):
+    """24 as it is spoken; the listening program writes figures."""
+    if n < 20:
+        return ONES[n]
+    if n < 100:
+        return TENS[n // 10 - 2] + (' ' + ONES[n % 10] if n % 10 else '')
+    k, name = (100, 'hundred') if n < 1000 else (1000, 'thousand')
+    return f'{spelled(n // k)} {name}' + (' ' + spelled(n % k) if n % k else '')
+
+
 def plain(text, lang):
     text = unicodedata.normalize('NFKC', text)
-    return ''.join(c for c in text if '\u4e00' <= c <= '\u9fff' or c.isalnum()) if lang == 'zh' else ' '.join(SAME.get(w, w) for w in re.findall(r"[a-z0-9']+", text.lower()))
+    return ''.join(c for c in text if '\u4e00' <= c <= '\u9fff' or c.isalnum()) if lang == 'zh' else ' '.join(spelled(int(w)) if w.isdecimal() and len(w) < 6 else SAME.get(w, w) for w in re.findall(r"[a-z0-9']+", text.lower()))
 
 
 def alike(told, heard, lang):

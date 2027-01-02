@@ -12,7 +12,7 @@ from common import now, read_json, write_json, file_lock, settings, save_setting
 HOME = Path(os.environ.get('AIJOKE_HOME') or HERE.parent)  # another folder in the tests
 DAYS, LIBRARY, CAST = HOME / 'days', HOME / 'library', HOME / 'cast'
 DATE = re.compile(r'\d{4}-\d{2}-\d{2}')
-DAY = re.compile(DATE.pattern + r'(?:-t\d{1,2})?')  # 2027-01-05-t1 is a trial made by hand, which is never published
+DAY = re.compile(DATE.pattern + r'(?:-[tp]\d{1,2})?')  # 2027-01-05-t1 is a trial made by hand, which is never published; -p1 is an idea of Phil's that becomes a script for the library
 NO_WINDOW = 0x08000000
 
 # Ordinary words that the key check of the shared programs takes for a key: "sk-" at the end of risk, task, desk … (as in AI News)
@@ -54,6 +54,10 @@ def folder(day):
 
 def trial(day):
     return '-t' in day
+
+
+def wish(day):
+    return '-p' in day
 
 
 def load(day):

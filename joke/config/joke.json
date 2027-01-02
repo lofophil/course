@@ -1,6 +1,6 @@
 {
  "name": "AI Joke",
- "version": "0.4.0",
+ "version": "0.5.0",
  "video": {
   "width": 1080,
   "height": 1920,
@@ -43,8 +43,7 @@
   "before_news_minutes": 30
  },
  "episode": {
-  "ideas": 6,
-  "finalists": 3,
+  "ideas": 3,
   "shots": [
    14,
    36
@@ -113,7 +112,7 @@
    "executor": "claude",
    "cross": "off",
    "network": false,
-   "mission": "掌管整部剧：人物不走样，剧情线往前走；每天定下 6 个不同的故事，写好后排出前 3 个给 Phil 选。",
+   "mission": "掌管整部剧：人物不走样，剧情线往前走；每天定下 3 个不同的故事，写好后比较，只把最好的 1 个交给 Phil；也把 Phil 自己的点子变成故事。",
    "duties": [
     "读前情，让新故事接得上",
     "四个家人轮流当主角，六条剧情线都慢慢推进，不能一集讲完",

@@ -135,12 +135,12 @@ class Base(unittest.TestCase):
         if callable(mine):
             return mine(where)
         if step == 'research': put('trends.json', mine or TREND)
-        elif step == 'ideas': put('ideas.json', mine or dict(ideas=[idea(x) for x in range(1, 7)]))
+        elif step == 'ideas': put('ideas.json', mine or dict(ideas=[idea(x) for x in ([1] if core.wish(Path(where).name) else range(1, 4))]))
         elif step == 'write': put(f'scripts/{k}.json', mine or script(n))
         elif step == 'polish' and mine: put(f'scripts/{k}.json', mine)
         elif step == 'facts': put(f'verdicts/facts-{k}.json', mine or OK)
         elif step in ('taste', 'watch'): put('taste.json', mine or TASTE)
-        elif step == 'rank': put('rank.json', mine or dict(order=[dict(id=x, why='好', worry='无') for x in core.load(DAY)['good'][:3]]))
+        elif step == 'rank': put('rank.json', mine or dict(order=[dict(id=x, why='好', worry='无') for x in core.load(Path(where).name)['good']]))
         elif step == 'board': put('board.json', mine or board(core.get(Path(where).name, 'script.json')))
         elif step in ('keycheck', 'screen'): put(f'verdicts/{step}.json', mine or OK)
         elif step == 'takes': put('takes.json', mine or dict(retakes=[], summary='都可以'))
@@ -166,8 +166,7 @@ class Base(unittest.TestCase):
             while not over.wait(.02):
                 r = core.load(day)
                 if r['status'] == 'REVIEW' and not r.get('choice'):
-                    order = core.get(day, 'rank.json')['order']
-                    joke.choose(day, self.pick or (order[0]['id'] if order else scripts.entries('ready')[0]['id']))
+                    joke.choose(day, self.pick or r['offer']['script'])
         t = threading.Thread(target=phil)
         t.start()
         try:
@@ -175,6 +174,16 @@ class Base(unittest.TestCase):
         finally:
             over.set()
             t.join()
+
+    def review(self, day=DAY):
+        """Runs until Phil has to read the script, and leaves it waiting there."""
+        t = threading.Thread(target=self.runner(day).run)
+        t.start()
+        end = time.monotonic() + 20
+        while core.load(day)['status'] != 'REVIEW' and t.is_alive() and time.monotonic() < end:
+            threading.Event().wait(.05)
+        self.assertEqual(core.load(day)['status'], 'REVIEW', core.load(day).get('error'))
+        return t
 
     def run_all(self, day=DAY):
         state = self.go(day)
@@ -186,12 +195,12 @@ class Flow(Base):
         self.run_all()
         r = core.load(DAY)
         self.assertEqual({x['status'] for x in r['steps'].values()}, {'done'})
-        self.assertEqual((r['choice'], len(r['good']), r['open_issues']), ('i1', 6, []))
-        self.assertEqual(self.done('write-i4'), 1)
-        self.assertEqual({x['id'] for x in scripts.entries('ready')}, {f'{DAY}-i{n}' for n in range(2, 7)})  # the others are kept for later
+        self.assertEqual((r['choice'], len(r['good']), r['open_issues']), ('i1', 3, []))
+        self.assertEqual(self.done('write-i3'), 1)
+        self.assertEqual({x['id'] for x in scripts.entries('ready')}, {f'{DAY}-i{n}' for n in (2, 3)})  # the others are kept for later
         self.assertEqual(scripts.entry(f'{DAY}-i1')['status'], 'used')
         self.assertEqual(len(self.made['move']), N)
-        self.assertLessEqual(r['usage']['calls'], 34)
+        self.assertLessEqual(r['usage']['calls'], 22)
         self.assertEqual(core.get(DAY, 'report.json')['sha256'], core.sha(core.folder(DAY) / 'film.mp4'))
         calls = len(self.calls)
         self.assertEqual(self.runner().run(), 'WAITING')  # once more: nothing is made again
@@ -215,6 +224,7 @@ class Flow(Base):
     def test_reminder_after_an_hour(self):
         r = self.runner()
         r.cfg['limits']['remind_minutes'] = 0
+        scripts.keep('SPARE', script(9), 'x')
         t = threading.Thread(target=lambda: self.assertRaises(joke.Stopped, r.do_choose, print))
         t.start()
         end = time.monotonic() + 10
@@ -255,7 +265,7 @@ class Flow(Base):
         self.assertFalse(re.search('反转|这个不好说|误会2', box[2].split('# 要做的事')[1]))
 
     def test_all_scripts_bad_uses_the_library(self):
-        for n in range(1, 7):
+        for n in range(1, 4):
             self.says[f'facts-i{n}'] = revise(severity='blocker')
         self.assertEqual(self.go(), 'BLOCKED')
         self.assertIn('剧本库里也没有', core.load(DAY)['error'])
@@ -264,9 +274,9 @@ class Flow(Base):
         self.assertEqual((core.load(DAY)['choice'], scripts.entry('YNM-001')['day']), ('YNM-001', DAY))
 
     def test_one_broken_writer_does_not_stop_the_others(self):
-        self.says['write-i5'] = dict(script(5), title='')
+        self.says['write-i3'] = dict(script(3), title='')
         self.run_all()
-        self.assertEqual((self.done('write-i5'), core.load(DAY)['good']), (3, ['i1', 'i2', 'i3', 'i4', 'i6']))
+        self.assertEqual((self.done('write-i3'), core.load(DAY)['good']), (3, ['i1', 'i2']))
 
     def test_length_by_the_words_sends_the_draft_back(self):
         short = script(1)
@@ -424,13 +434,10 @@ class Window(Asking):
         self.assertIsNone(self.good('day', day=DAY)['scripts'][0]['script'])
 
     def test_phil_chooses_in_the_window(self):
-        t = threading.Thread(target=self.runner().run)
-        t.start()
-        end = time.monotonic() + 20
-        while core.load(DAY)['status'] != 'REVIEW' and time.monotonic() < end:
-            threading.Event().wait(.05)
+        t = self.review()
         x = self.good('day', day=DAY)
-        self.assertEqual(([s['id'] for s in x['scripts'] if s['rank']], x['status']), (['i1', 'i2', 'i3'], 'REVIEW'))
+        o = x['offer']
+        self.assertEqual((o['id'], o['script']['title'], o['why'], o['worry'], o['origin'], o['laugh'], o['others'], [q['id'] for q in o['topics']], len(x['found'])), ('i1', 'Title number 1', '好', '无', '自动检索', 4, 2, ['t1'], 8))
         self.assertIn('error', self.ask('choose', day=DAY, script='i9'))
         self.good('choose', day=DAY, script='i2')
         t.join(30)
@@ -447,18 +454,16 @@ class Window(Asking):
         self.good('redo', day=DAY, step='board', key='s03', note='更冷面')
         self.run_all()
         self.assertIn('s03：更冷面', [c for c in self.calls if c[0] == 'board'][-1][2])
-        self.good('redo', day=DAY, step='write', key='i2', note='开头再快')
+        self.good('redo', day=DAY, step='write', note='开头再快')
         self.run_all()
-        self.assertEqual((self.done('write-i2'), self.done('write-i3')), (2, 1))
+        self.assertEqual((self.done('write-i1'), self.done('write-i3'), core.load(DAY)['choice']), (2, 1, 'i1'))
         self.good('redo', day=DAY, step='choose')
         self.assertIsNone(core.load(DAY).get('choice'))
+        self.run_all()
+        self.assertEqual((core.load(DAY)['choice'], scripts.entry(f'{DAY}-i1')['status'], scripts.entry(f'{DAY}-i2')['status']), ('i2', 'ready', 'used'))  # he wanted another one, so not the same again
 
     def test_going_back_while_it_waits_for_him(self):
-        t = threading.Thread(target=self.runner().run)
-        t.start()
-        end = time.monotonic() + 20
-        while core.load(DAY)['status'] != 'REVIEW' and time.monotonic() < end:
-            threading.Event().wait(.05)
+        t = self.review()
         self.good('redo', day=DAY, step='ideas', note='多一点学校')
         t.join(10)
         r = core.load(DAY)
@@ -503,11 +508,164 @@ class Window(Asking):
 
     def test_today_with_a_script_of_the_library(self):
         shutil.rmtree(core.DAYS)
-        scripts.keep('YNM-001', FIRST, 'x')
-        self.assertEqual(self.good('start', script='YNM-001')['day'], DAY)
-        self.run_all()
+        scripts.keep('YNM-001', FIRST, 'x'), scripts.keep('OTHER', script(9), 'x')
+        self.good('queue', script='OTHER'), self.good('queue', script='YNM-001')
+        self.assertEqual(([x['id'] for x in scripts.entries() if x.get('next')], self.good('state')['next']['id'], self.good('library')['rows'][0]['id']), (['YNM-001'], 'YNM-001', 'YNM-001'))  # only one is the next
+        self.assertEqual(self.good('start')['day'], DAY)
+        t = self.review()  # it is shown to him before anything is made
+        self.assertEqual((self.good('day', day=DAY)['offer']['shelf'], self.calls, self.made['voice']), ('YNM-001', [], 0))
+        self.good('choose', day=DAY, script='YNM-001')
+        t.join(30)
+        self.assertIsNone(scripts.queued())
         self.assertEqual((self.done('research'), scripts.entry('YNM-001')['day'], self.good('day', day=DAY)['channels'] is not None), (0, DAY, True))
         self.assertIn('已经做好', self.ask('start')['error'])
+
+    def test_another_script(self):
+        scripts.keep('SPARE', script(9), 'x')
+        t = self.review()
+        seen = []
+        for _ in range(3):
+            seen.append(self.good('day', day=DAY)['offer']['shelf'])
+            self.good('another', day=DAY)
+        self.assertEqual((seen, self.good('day', day=DAY)['offer']['shelf'], self.started), ([f'{DAY}-i{n}' for n in (1, 2, 3)], 'SPARE', []))  # first what is left of today, then the library
+        self.good('another', day=DAY)  # nothing left: new ones are written
+        t.join(10)
+        r = core.load(DAY)
+        self.assertEqual((r['status'], r['steps']['research']['status'], r['steps']['ideas']['status'], self.started), ('QUEUED', 'done', 'pending', [('run', DAY)]))
+        self.assertIn('Title number 9', r['feedback']['ideas'][0]['text'])
+        self.assertEqual({x['status'] for x in scripts.entries()}, {'ready'})  # nothing is lost
+        self.assertIn('没有等你审核', self.ask('another', day=DAY)['error'])
+
+    def test_a_script_is_changed_before_it_is_made(self):
+        better = script(1)
+        scripts.shots(better)[3]['say'] = ['A much better line for everybody here.']
+        self.says['write-i1'] = [None, better]
+        t = self.review()
+        self.assertIn('要求', self.ask('revise', day=DAY, note=' ')['error'])
+        self.good('another', day=DAY)
+        with core.edit(DAY) as r:
+            r.update(passed=[], offer=dict(script='i1'))
+        self.good('revise', day=DAY, note='更快')
+        t.join(10)
+        t = self.review()
+        x = self.good('day', day=DAY)['offer']
+        self.assertEqual((x['id'], x['script']['lines'][3]['text'], self.done('write-i1'), self.done('write-i2'), self.done('research')), ('i1', 'A much better line for everybody here.', 2, 1, 1))
+        self.assertIn('更快', [c for c in self.calls if c[0] == 'write-i1'][1][2])
+        self.assertEqual(scripts.entry(f'{DAY}-i1')['script'], better)
+        self.good('choose', day=DAY, script='i1')
+        t.join(30)
+        self.assertEqual((core.load(DAY)['status'], core.get(DAY, 'script.json')), ('WAITING', better))
+
+    def test_a_library_script_is_changed_by_the_writer(self):
+        scripts.keep('SPARE', script(9), '你的点子：x'), scripts.queue('SPARE')
+        t = self.review()
+        new = dict(script(9), id='i1', title='Changed by the writer')
+        self.says['write-i1'] = [new]
+        self.good('revise', day=DAY, note='换个标题')
+        t.join(10)
+        t = self.review()
+        o, e = self.good('day', day=DAY)['offer'], scripts.entry('SPARE')
+        self.assertEqual((o['id'], o['shelf'], o['origin'], o['script']['title'], e['script']['title'], self.done('facts-i1'), self.done('research')), ('i1', 'SPARE', '你的点子', 'Changed by the writer', 'Changed by the writer', 1, 0))
+        self.good('choose', day=DAY, script='i1')
+        t.join(30)
+        self.assertEqual((core.load(DAY)['status'], [(x['id'], x['status']) for x in scripts.entries()]), ('WAITING', [('SPARE', 'used')]))
+
+    def test_a_change_that_fails_is_told(self):
+        t = self.review()
+        bad = script(1)
+        scripts.shots(bad)[3]['say'] = ['A rude line that nobody wants to hear.']
+        self.says.update({'write-i1': bad, 'facts-i1': revise(severity='blocker')})
+        self.good('revise', day=DAY, note='更凶')
+        t.join(10)
+        t = self.review()
+        o = self.good('day', day=DAY)['offer']
+        self.assertEqual(o['id'], 'i2')
+        self.assertIn('没有通过检查（修改', o['note'])
+        self.good('pause', day=DAY)
+        t.join(10)
+
+    def test_what_phil_corrects_by_hand_is_what_is_made(self):
+        t = self.review()
+        sid = f'{DAY}-i1'
+        rows = {s['id']: dict(texts=list(s['texts']), said=list(s['said']), zh=s['zh']) for s in next(x for x in self.good('library')['rows'] if x['id'] == sid)['parts']}
+        rows['s04']['texts'][0] = 'My own words for this moment.'
+        self.good('rewrite', script=sid, lines=rows)
+        self.assertEqual(self.good('day', day=DAY)['offer']['script']['lines'][3]['text'], 'My own words for this moment.')
+        self.good('choose', day=DAY, script='i1')
+        t.join(30)
+        self.assertEqual(scripts.said(scripts.shots(core.get(DAY, 'script.json'))[3]), ['My own words for this moment.'])
+
+    def test_nothing_found_uses_a_spare(self):
+        self.says['research'] = dict(topics=[])
+        self.assertEqual(self.go(), 'BLOCKED')  # and without a spare he is told
+        scripts.keep('DULL', script(8), 'x', dict(laugh=2)), scripts.keep('FUNNY', script(9), 'x', dict(laugh=5))
+        t = self.review()
+        x = self.good('day', day=DAY)
+        self.assertEqual((x['offer']['shelf'], x['found'], x['scripts'], self.done('write-i1')), ('FUNNY', [], [], 0))
+        self.assertIn('没有找到好故事', x['steps']['ideas']['summary'])
+        self.good('another', day=DAY), self.good('another', day=DAY)
+        t.join(10)
+        self.assertEqual((core.load(DAY)['steps']['research']['status'], core.load(DAY)['feedback']['ideas'][0]['from']), ('pending', 'Phil'))  # there was no search to go on from
+
+    def test_a_reserved_script_that_cannot_be_used_today(self):
+        scripts.keep('OLD', script(2), 'x', status='used', day='2027-01-04')
+        scripts.keep('SAME', script(13, twist_kind=script(2)['twist_kind']), 'x')
+        self.assertIn('现在还不能用', self.ask('queue', script='SAME')['error'])
+        self.assertIn('只有备用', self.ask('queue', script='OLD')['error'])
+        scripts.queue('SAME')
+        self.says['ideas'] = dict(ideas=[idea(n) for n in (3, 4, 5)])
+        self.says['ideas']['ideas'] = [dict(x, id=f'i{k}') for k, x in enumerate(self.says['ideas']['ideas'], 1)]
+        for k, n in enumerate((3, 4, 5), 1):
+            self.says[f'write-i{k}'] = script(n, k=f'i{k}')
+        t = self.review()
+        self.assertEqual((self.done('research'), self.good('day', day=DAY)['offer']['id'], scripts.queued()['id']), (1, 'i1', 'SAME'))
+        self.assertIn('今天不能用', ' '.join(h['text'] for h in core.load(DAY)['history']))
+        self.good('queue'), self.assertIsNone(scripts.queued())
+        self.good('pause', day=DAY)
+        t.join(10)
+
+    def test_an_idea_of_phil_becomes_a_script(self):
+        self.assertIn('一两句话', self.ask('idea', text='hm')['error'])
+        self.good('idea', text='妈妈把 not bad 听成不错')
+        day = self.started[0][1]
+        self.assertTrue(core.wish(day))
+        x = self.good('library')
+        self.assertEqual([(i['text'], i['status']) for i in x['ideas']], [('妈妈把 not bad 听成不错', 'QUEUED')])
+        self.assertIn('还在写', self.ask('idea', text='另外一个好笑的点子')['error'])
+        self.assertEqual([d['day'] for d in self.good('state')['days']], [DAY])  # no episode and no trial
+        self.says['facts-i1'] = revise(severity='blocker')
+        self.assertEqual(self.runner(day).run(), 'BLOCKED')
+        self.assertIn('不对', self.good('library')['ideas'][0]['error'])
+        self.says.pop('facts-i1')
+        self.good('ideaAgain', day=day)
+        self.assertEqual(self.runner(day).run(), 'SHELVED')
+        self.assertIn('not bad', next(c[2] for c in self.calls if c[0] == 'ideas'))
+        self.assertEqual((self.done('research'), self.done('rank'), self.made['voice']), (0, 0, 0))
+        x = self.good('library')
+        self.assertEqual((x['ideas'], [(r['id'], r['origin'], r['status']) for r in x['rows']]), ([], [(f'{day}-i1', '你的点子', 'ready')]))
+
+    def test_an_idea_is_written_beside_an_episode(self):
+        t = self.review()
+        self.good('idea', text='妈妈把 not bad 听成不错')
+        day = self.started[-1][1]
+        with core.edit(day) as r:
+            r.update(status='RUNNING', runner=dict(heartbeat=core.now()))
+        self.good('choose', day=DAY, script='i1')
+        t.join(30)
+        self.assertEqual(core.load(DAY)['status'], 'WAITING')
+        self.assertIn('正在写', self.ask('ideaHide', day=day)['error'])
+        with core.edit(day) as r:
+            r.update(status='BLOCKED', error='x', runner={})
+        self.good('ideaHide', day=day)
+        self.assertEqual(self.good('library')['ideas'], [])
+
+    def test_list_of_episodes(self):
+        self.run_all()
+        trial = joke.next_trial()
+        rows = {x['day']: x for x in self.good('state')['days']}
+        a, b = rows[DAY], rows[trial]
+        self.assertEqual((a['number'], a['title'], a['story'], bool(a['cover']), a['stage'], a['plan']), (1, 'Title number 1', '第1件事', True, '发布', None))
+        self.assertEqual((b['trial'], b['number'], b['title'], b['stage']), (True, None, None, '检索'))
 
     def test_one_shot_is_spoken_again(self):
         self.run_all()
@@ -867,16 +1025,21 @@ class Roles(Base):
     def test_ideas(self):
         core.put(DAY, 'trends.json', TREND)
         check = lambda rows: '；'.join(core.put(DAY, 'ideas.json', dict(ideas=rows)) or tasks.ideas_problems(DAY, core.config(), 'dad'))
-        good = [idea(n) for n in range(1, 7)]
+        good = [idea(n) for n in range(1, 4)]
         self.assertEqual(check(good), '')
-        self.assertIn('i1–i6', check(good[:5]))
+        self.assertIn('i1–i3', check(good[:2]))
         self.assertIn('不同', check([dict(x, point_id='same') for x in good]))
         self.assertIn('scene 至少', check([dict(x, scene='cafe') for x in good]))
         self.assertIn('lead 只能是 dad', check([dict(x, lead='leo') for x in good]))
         self.assertIn('推进剧情线', check([dict(x, thread='') for x in good]))
         self.assertIn('thread 只能', check([dict(x, thread='romance') for x in good]))
+        self.assertIn('最多 1 个在家里', check([dict(good[0], scene='kitchen'), dict(good[1], scene='dining'), good[2]]))
+        mine = lambda x, day=DAY + '-p1': '；'.join(core.put(day, 'ideas.json', dict(ideas=[x])) or tasks.ideas_problems(day, core.config(), 'dad', 'x'))
+        self.assertEqual(mine(dict(good[0], lead='leo', topics=[])), '')
         scripts.keep('E', script(1), 'x', status='used', day='2027-01-04')
         self.assertIn('刚用过', check(good))
+        self.assertIn('用过', mine(good[0]))  # the same point never comes twice
+        self.assertEqual(mine(dict(good[0], point_id='new-point')), '')  # but the place may: it waits in the library
 
     def test_board(self):
         core.put(DAY, 'script.json', script(1))
@@ -1083,8 +1246,12 @@ class Publishing(Asking):
         self.assertEqual(self.go_out(self.EVERY), 'APPROVED')
         self.assertIn('Instagram', core.load(DAY)['error'])
         self.web.off = ()
-        self.good('resend', day=DAY)
-        self.assertEqual(publish.run(DAY), 'SCHEDULED')
+        self.assertEqual(self.good('state')['days'][0]['plan']['state']['instagram'], 'FAILED')
+        self.assertIn('没有这个平台', self.ask('resend', day=DAY, channel='website')['error'])
+        self.good('resend', day=DAY, channel='instagram')
+        self.assertEqual(self.started[-1], ('run', DAY, 'instagram'))
+        self.assertEqual(publish.run(DAY, 'facebook'), 'APPROVED')  # that one is there already: nothing is sent
+        self.assertEqual(publish.run(DAY, 'instagram'), 'SCHEDULED')
         self.assertEqual(([x['platforms'] for x in self.web.posts][1], len(self.tube.videos)), (['instagram'], 1))
 
     def test_upload_whose_answer_was_lost_is_not_repeated(self):
@@ -1187,6 +1354,8 @@ class Sound(unittest.TestCase):
         self.assertEqual((film.frozen(text(.2, 1), timing), film.frozen(text(3, 1.4), timing), film.frozen(text(4.5, 1), timing)), (['s01'], [], ['s02']))
         rows = dict(a=('s01', 0, 'Hello there my friend', 'Hello there my friend'), b=('s02', 0, 'I am fine today', 'I am fine today'))
         self.assertEqual([b['shot'] for b in film.misheard(dict(a=dict(text='hello there, my friend'), b=dict(text='banana')), rows, 'en')], ['s02'])
+        self.assertEqual(film.misheard(dict(a=dict(text='24 plates?')), dict(a=('s01', 0, 'Twenty-four plates?', 'Twenty-four plates?')), 'en'), [])
+        self.assertEqual([voices.spelled(n) for n in (0, 13, 80, 101, 2350)], ['zero', 'thirteen', 'eighty', 'one hundred one', 'two thousand three hundred fifty'])
         self.assertEqual(film.misheard(dict(a=dict(text='May.')), dict(a=('s02', 0, 'Mei.', 'Mei.')), 'en'), [])
         self.assertEqual(film.misheard(dict(a=dict(text='隋便。')), dict(a=('s02', 0, 'Anything is fine.', '随便。')), 'zh'), [])  # another character of the same sound
 

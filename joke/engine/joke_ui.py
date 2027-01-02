@@ -5,9 +5,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from core import *
 import joke, scripts, publish, voices, agent_cli as cli
 
-PHASES = [('写剧本', ('research', 'ideas', 'write', 'polish', 'facts', 'taste', 'rank', 'choose')), ('拍摄', ('voice', 'board', 'keys', 'keycheck', 'shots')), ('成片', ('film', 'measure', 'screen', 'posts'))]
+PHASES = [('检索', ('research', 'ideas')), ('剧本', ('write', 'polish', 'facts', 'taste', 'rank', 'choose')), ('画面', ('voice', 'board', 'keys', 'keycheck', 'shots')), ('成片', ('film', 'measure', 'screen', 'posts'))]  # the fifth stage, publishing, belongs to publish.py
 TASK = 'AI Joke Daily'
-REDO = dict(ideas='重新定故事', write='重写剧本', choose='换一个剧本', voice='改配音或重说一句', board='改表情、首帧或表演', shots='重拍一个镜头', film='重新剪字幕和合成', posts='重写标题和文案')
+REDO = dict(ideas='重新检索和定故事', write='修改剧本', choose='换一个剧本', voice='改配音或重说一句', board='改表情、首帧或表演', shots='重拍一个镜头', film='重新剪字幕和合成', posts='重写标题和文案')
 ROUNDS = dict(script=('剧本退回编剧', 3), keys=('首帧退回导演', 3), film=('成片退回导演', 2))
 SAMPLE = dict(dad=[('My lawn is not bad? What is wrong with my lawn?', 'en'), ('我的草坪，哪里不好？', 'zh')], mum=[('I am not angry. I am only asking.', 'en'), ('你们随便，我都可以。', 'zh')],
               ethan=[('What Mum means is, she would love some help.', 'en'), ('妈，我不是那个意思。', 'zh')], leo=[('Mum, why did you say it was cheap? You said it was very expensive.', 'en'), ('爸爸，我吃饱了。', 'zh')])
@@ -24,7 +24,7 @@ def today():
 
 def records():
     """{day: record}, newest first."""
-    names = sorted((d.name for d in DAYS.iterdir() if DAY.fullmatch(d.name)), key=lambda n: (n[:10], int(n.split('-t')[1]) if trial(n) else 0), reverse=True)[:90] if DAYS.is_dir() else []
+    names = sorted((d.name for d in DAYS.iterdir() if DAY.fullmatch(d.name)), key=lambda n: (n[:10], int(n[12:] or 0)), reverse=True)[:120] if DAYS.is_dir() else []
     return {n: r for n in names if (r := read_json(DAYS / n / 'day.json'))}
 
 
@@ -38,12 +38,22 @@ def running(d):
 
 
 def state(q):
-    rows = [dict(day=d, trial=trial(d), status=status(r), error=r.get('error'), title=(get(d, 'script.json') or {}).get('title') if r.get('choice') else None, choice=r.get('choice'),
-                 done=sum(x['status'] == 'done' for x in r['steps'].values()), total=len(r['steps']), now='、'.join(joke.TITLE[k] for k, x in r['steps'].items() if x['status'] == 'running') or None) for d, r in records().items()]
+    used = sorted({x['day'] for x in scripts.entries('used') if x.get('day')})  # an episode counts from the day its script was taken
+    rows = [dict(day=d, trial=trial(d), status=status(r), error=r.get('error'), choice=r.get('choice'), done=sum(x['status'] == 'done' for x in r['steps'].values()), total=len(r['steps']),
+                 now='、'.join(joke.TITLE[k] for k, x in r['steps'].items() if x['status'] == 'running') or None, **result(d, r, used)) for d, r in records().items() if not wish(d)]
+    queued = scripts.queued()
     late = publish.waiting()
     if late and not os.environ.get('AIWF_NOSPAWN'):
         joke.spawn('look', program='publish.py')  # at most every ten minutes, see publish.waiting
-    return dict(today=today(), days=rows, options=options(), series={k: config('series')[k] for k in ('series', 'zh')}, names={k: x['call'] for k, x in config('series')['people'].items()}, library={k: len(scripts.entries(k)) for k in scripts.STATUS}, version=config()['version'])
+    return dict(today=today(), days=rows, options=options(), series={k: config('series')[k] for k in ('series', 'zh')}, names={k: x['call'] for k, x in config('series')['people'].items()}, library={k: len(scripts.entries(k)) for k in scripts.STATUS}, next=dict(id=queued['id'], title=queued['script']['title']) if queued else None, version=config()['version'])
+
+
+def result(d, r, used):
+    """What the list of episodes tells about one."""
+    x = (get(d, 'script.json') or {}) if r.get('choice') else {}
+    plan = publish.plan_of(d) if r['status'] in ('APPROVED', 'SCHEDULED', 'PUBLISHED') else None
+    return dict(title=x.get('title'), story=x.get('recap'), number=used.index(d) + 1 if d in used else None, cover=stamp(folder(d) / 'keys/s01.png') if x and r['steps']['keys']['status'] == 'done' else None,
+                stage=next((t for t, ks in PHASES if any(r['steps'][k]['status'] != 'done' for k in ks)), '发布'), plan={k: plan.get(k) for k in ('at', 'state', 'errors', 'doing')} if plan else None)
 
 
 def lines(x):
@@ -80,7 +90,7 @@ def day(q):
     out['scripts'] = []
     for k, i in ideas.items():
         x, t = get(d, f'scripts/{k}.json'), get(d, f'tastes/{k}.json')
-        row = dict(id=k, point=i.get('point'), story=i.get('story'), rank=order.get(k), good=k in (r.get('good') or []), dropped=next((c.get('text') for c in ((r.get('lines') or {}).get(k) or {}).values() if c['status'] == 'dropped'), None))
+        row = dict(id=k, point=i.get('point'), story=i.get('story'), rank=order.get(k), good=k in (r.get('good') or []), dropped=(r.get('dropped') or {}).get(k))
         try:
             row['script'] = card(x) if x else None
         except (KeyError, TypeError, AttributeError):  # the writer is still at it
@@ -96,12 +106,23 @@ def day(q):
     out['report'] = get(d, 'report.json') if ready('measure') else None
     out['viewer'] = get(d, 'tastes/film.json') if ready('screen') else None
     out['posts'] = get(d, 'posts.json') if ready('posts') else None
-    out['spare'] = [dict(id=x['id'], title=x['script']['title']) for x in scripts.entries('ready') if trial(d) or not scripts.rested(x['script'], d) and not scripts.outdated(x)] if r['status'] == 'REVIEW' or not ready('choose') and ready('rank') else []
+    topics = {t['id']: {k: t.get(k) for k in ('id', 'moment', 'why_now', 'sources')} for t in (get(d, 'trends.json') or {}).get('topics') or []} if ready('research') else {}
+    out['found'], out['passed'] = list(topics.values()), len(r.get('passed') or [])
+    out['offer'] = offer(d, r['offer'], ideas, order, topics) if r.get('offer') and not r.get('choice') and ready('rank') else None
     plan = publish.plan_of(d) or {}
     out['plan'] = dict({k: plan.get(k) for k in ('at', 'state', 'errors', 'doing')}, url=(plan.get('youtube') or {}).get('url')) if plan and r['status'] != 'WAITING' else None
     out['channels'] = dict(names=publish.NAMES, bad=publish.problems(d), chosen=options()['channels'], at=next_time()) if r['status'] == 'WAITING' and not trial(d) else None
-    out['redo'] = {} if r['status'] in ('APPROVED', 'SCHEDULED', 'PUBLISHED') else {k: t for k, t in REDO.items() if ideas or joke.ORDER.index(k) >= joke.ORDER.index('voice')}  # a trial of a library script has no steps before the voices
+    out['redo'] = {} if r['status'] in ('APPROVED', 'SCHEDULED', 'PUBLISHED') else {k: t for k, t in REDO.items() if ideas or not trial(d) or joke.ORDER.index(k) >= joke.ORDER.index('voice')}  # a trial of a library script has no steps before the voices
     return out
+
+
+def offer(d, o, ideas, order, topics):
+    """The one script that Phil is asked about, with the reasons for it."""
+    k, sid = o['script'], joke.shelf_id(d, o['script'])
+    x = read_json(LIBRARY / f'{sid}.json') or {}
+    t = get(d, f'tastes/{k}.json') or dict(laugh=(x.get('scores') or {}).get('laugh'))
+    return dict(id=k, shelf=sid, note=o.get('note'), origin=scripts.origin(x) if x else '自动检索', script=card(joke.words_of(d, k)), why=(order.get(k) or {}).get('why'), worry=(order.get(k) or {}).get('worry'),
+                laugh=t.get('laugh'), topics=[topics[i] for i in (ideas.get(k) or {}).get('topics') or [] if i in topics], others=len(order) - 1 if k in order else 0)
 
 
 def next_time():
@@ -116,7 +137,7 @@ def next_time():
 # ---------------------------------------------------------------- the work
 
 def others(d=None):
-    return next((n for n, r in records().items() if n != d and joke.alive(r) and r['status'] != 'REVIEW'), None)  # one that waits for Phil's choice is in nobody's way
+    return next((n for n, r in records().items() if n != d and joke.alive(r) and r['status'] != 'REVIEW' and not wish(n)), None)  # one that waits for Phil is in nobody's way, nor is an idea that is being written
 
 
 def start(q):
@@ -126,11 +147,7 @@ def start(q):
         need(not running(d), '正在制作')
     else:
         need(d == today(), '只能开始今天的短片')
-        if q.get('script'):
-            need(not (why := scripts.rested(scripts.entry(q['script'])['script'], d)), '；'.join(why))
         joke.create(d)
-        if q.get('script'):
-            joke.take(d, q['script'])
     need(load(d)['status'] not in ('WAITING', 'APPROVED', 'SCHEDULED', 'PUBLISHED'), '今天这一集已经做好')
     with edit(d) as r:
         r.pop('pause', None)
@@ -165,23 +182,14 @@ def choose(q):
         with edit(d) as r:
             r.update(status='QUEUED', error=None)
         joke.spawn('run', d)
-    return dict(message='已选定，开始配音和拍摄')
+    return dict(message='已同意，开始配音和拍摄')
 
 
-def redo(q):
-    """Phil sends the episode back to a step, with his reason."""
-    d, step, key, note = q['day'], q['step'], str(q.get('key') or '') or None, str(q.get('note') or '').strip()
-    need(step in day(q)['redo'], '不能从这一步重做')
+def halt(d):
+    """Makes the process that only waits for Phil go away, so that the work can begin somewhere else."""
     need(not (o := others(d)), f'{o} 正在制作，做完后再改')
-    need(note or step in ('choose', 'shots', 'film') or step == 'voice' and key, '请写明你的要求')
-    shots = [x['id'] for x in scripts.shots(get(d, 'script.json') or dict(chapters=[]))]
-    need(step != 'shots' or key in shots, '请选择要重拍的镜头')
-    need(step != 'voice' or key in (None, *shots), '没有这个镜头')
-    need(step != 'write' or key in (None, *(x['id'] for x in get(d, 'ideas.json')['ideas'])), '没有这个剧本')
-    first = 'write' if step in joke.LINES else step
-    need(all(load(d)['steps'][k]['status'] == 'done' for k in joke.ORDER[:joke.ORDER.index(first)]), '还没有做到这一步')
     if running(d):
-        need(load(d)['status'] == 'REVIEW', '正在制作，请先暂停')  # at the review it only waits for him
+        need(load(d)['status'] == 'REVIEW', '正在制作，请先暂停')
         with edit(d) as r:
             r['pause'] = True
         for _ in range(60):
@@ -189,8 +197,71 @@ def redo(q):
                 break
             time.sleep(.5)
         need(not running(d), '程序还没有停下，请稍后再试')
+
+
+def again(d, why):
+    """New stories; what was found today is used again when there is something."""
+    start = 'ideas' if get(d, 'trends.json') else 'research'
     with edit(d) as r:
-        joke.reset(r, step, (f'{key}：{note}' if key and note and step in ('board', 'voice') else note) or None, key=key if step == 'write' else None)
+        joke.reset(r, start)
+        r['feedback'].setdefault('ideas', []).append({'from': 'Phil', 'text': why})
+        r.update(status='QUEUED')
+        say(r, '重新检索和定故事：' + why)
+    joke.spawn('run', d)
+
+
+def another(q):
+    """Another script instead of the one that Phil is shown."""
+    d = q['day']
+    need(load(d).get('offer') and not load(d).get('choice'), '现在没有等你审核的剧本')
+    need(running(d) or not others(d), '另一期正在制作，做完后再选')
+    if joke.another(d):
+        return dict(message='已换成下一个，原来的留在剧本库')
+    halt(d)
+    again(d, '前面的故事 Phil 都没有选，请定完全不同的：' + '；'.join(scripts.entry(s)['script']['title'] for s in load(d)['passed'] if (LIBRARY / f'{s}.json').is_file()))
+    return dict(message='没有备用剧本了，已开始重新检索和写作')
+
+
+def revise(q):
+    """Phil says what he wants different in the script; the writer changes it and everything is checked again."""
+    d, note = q['day'], str(q.get('note') or '').strip()
+    need(note, '请写明你的要求')
+    r = load(d)
+    need(r['status'] not in ('APPROVED', 'SCHEDULED', 'PUBLISHED'), '这一集已经批准发布，不能再改剧本')
+    sid = r.get('choice') or (r.get('offer') or {}).get('script')
+    need(sid, '现在没有可以修改的剧本')
+    halt(d)
+    k = sid if joke.INSIDE.fullmatch(sid) else joke.adopt(d, sid)
+    with edit(d) as r:
+        joke.reset(r, 'write', note, key=k)
+        for s in ('research', 'ideas'):
+            r['steps'][s].update(status='done')
+        r.update(status='QUEUED', want=k, passed=[s for s in r.get('passed') or [] if s != joke.shelf_id(d, k)])
+        say(r, f'Phil 要求修改剧本：{note}')
+    joke.spawn('run', d)
+    return dict(message='编剧开始修改，改好后再给你看')
+
+
+def redo(q):
+    """Phil sends the episode back to a step, with his reason."""
+    d, step, key, note = q['day'], q['step'], str(q.get('key') or '') or None, str(q.get('note') or '').strip()
+    need(step in day(q)['redo'], '不能从这一步重做')
+    need(note or step in ('choose', 'shots', 'film') or step == 'voice' and key, '请写明你的要求')
+    if step == 'write':
+        return revise(q)
+    if step == 'ideas':
+        halt(d)
+        again(d, note)
+        return dict(message='已开始：' + REDO[step])
+    shots = [x['id'] for x in scripts.shots(get(d, 'script.json') or dict(chapters=[]))]
+    need(step != 'shots' or key in shots, '请选择要重拍的镜头')
+    need(step != 'voice' or key in (None, *shots), '没有这个镜头')
+    need(all(load(d)['steps'][k]['status'] == 'done' for k in joke.ORDER[:joke.ORDER.index(step)]), '还没有做到这一步')
+    halt(d)
+    with edit(d) as r:
+        if step == 'choose' and r.get('choice'):
+            r['passed'] = [*(r.get('passed') or []), joke.shelf_id(d, r['choice'])]
+        joke.reset(r, step, (f'{key}：{note}' if key and note and step in ('board', 'voice') else note) or None)
         if step == 'shots':
             r.setdefault('retake', {})[key] = r.get('retake', {}).get(key, 0) + 1
             r['rounds']['shots'] = 1  # Phil has looked himself
@@ -214,8 +285,9 @@ def approve(q):
 
 def resend(q):
     need(load(q['day'])['status'] == 'APPROVED', '没有需要重新提交的平台')
-    joke.spawn('run', q['day'], program='publish.py')
-    return dict(message='正在重新提交没有成功的平台')
+    need(q.get('channel') in (None, '', *publish.NAMES), '没有这个平台')
+    joke.spawn('run', q['day'], *([q['channel']] if q.get('channel') else []), program='publish.py')
+    return dict(message='正在重新提交' + (publish.NAMES[q['channel']] if q.get('channel') else '没有成功的平台'))
 
 
 def recall(q):
@@ -261,7 +333,7 @@ def schedule(q):
     elif windows('/Query', '/TN', TASK).returncode == 0:
         need(windows('/Delete', '/TN', TASK, '/F').returncode == 0, '没有关闭成功')
     save_options(schedule=dict(on=on, start=start_, publish=out_))
-    return dict(message=f'已开启：每天 {start_} 开始制作，剧本排好后等你选' if on else '已保存，每天定时是关闭的')
+    return dict(message=f'已开启：每天 {start_} 开始检索和写剧本，写好后等你审核' if on else '已保存，每天定时是关闭的')
 
 
 def sync(q):
@@ -273,16 +345,67 @@ def sync(q):
 # ---------------------------------------------------------------- library
 
 def library(q):
-    rows = [dict(card(x['script']), id=x['id'], status=x['status'], day=x.get('day'), source=x.get('source'), laugh=(x.get('scores') or {}).get('laugh'), added=x.get('added'),
+    rows = [dict(card(x['script']), id=x['id'], status=x['status'], day=x.get('day'), origin=scripts.origin(x), source=x.get('source'), next=bool(x.get('next')), laugh=(x.get('scores') or {}).get('laugh'), added=x.get('added'),
                  outdated=x['status'] == 'ready' and scripts.outdated(x), parts=[dict(id=s['id'], who=s['who'], zh=s.get('zh'), texts=scripts.said(s), said=[y.get('zh') if isinstance(y, dict) else None for y in s['say'] if scripts.spoken(y)]) for s in scripts.shots(x['script'])]) for x in scripts.entries()]
-    return dict(rows=sorted(rows, key=lambda x: (list(scripts.STATUS).index(x['status']), str(x['added'])), reverse=False), names=scripts.STATUS)
+    rows.sort(key=lambda x: str(x['day'] or x['added']), reverse=True)  # the newest first, and the next episode before everything
+    return dict(rows=sorted(rows, key=lambda x: not x['next']), names=scripts.STATUS, ideas=[dict(day=d, text=r['idea'], status=status(r), error=r.get('error'), now='、'.join(joke.TITLE[k] for k, x in r['steps'].items() if x['status'] == 'running') or None) for d, r in records().items() if wish(d) and r['status'] != 'SHELVED' and not r.get('hidden')])
+
+
+def idea(q):
+    """A sentence of Phil's becomes a script for the library; an episode may be made meanwhile."""
+    text = ' '.join(str(q.get('text') or '').split())
+    need(5 <= len(text) <= 500, '请用一两句话写下你的点子')
+    need(not (o := writing()), f'上一个点子还在写：{o}')
+    d = joke.create(joke.free('p'), text)
+    joke.spawn('run', d)
+    return dict(message='已开始写，写好后放进剧本库')
+
+
+def writing():
+    return next((r['idea'][:30] for d, r in records().items() if wish(d) and status(r) in ('QUEUED', 'RUNNING', 'PAUSED')), None)
+
+
+def idea_again(q):
+    d = q['day']
+    need(wish(d) and not running(d), '这个点子正在写')
+    need(not (o := writing()), f'上一个点子还在写：{o}')
+    with edit(d) as r:
+        if all(x['status'] == 'done' for x in r['steps'].values()):  # it was written and did not pass
+            joke.reset(r, 'ideas', '上次写的没有通过：' + str(r.get('error') or '')[:600], who='程序')
+            r['rounds'] = {}
+        for x in r['steps'].values():
+            if x['status'] == 'failed':
+                x['status'] = 'pending'
+        r.update(status='QUEUED', error=None)
+    joke.spawn('run', d)
+    return dict(message='已重新开始写')
+
+
+def idea_hide(q):
+    need(wish(q['day']) and not running(q['day']), '这个点子正在写')
+    with edit(q['day']) as r:
+        r['hidden'] = True
+    return dict(message='已从列表中拿掉')
+
+
+def queue(q):
+    """Sets a script aside for the next episode, or takes that back."""
+    if not q.get('script'):
+        scripts.queue()
+        return dict(message='已取消，下一集照常自动检索')
+    x = scripts.entry(q['script'])
+    need(x['status'] == 'ready', '只有备用的剧本可以定为下一集')
+    need(not scripts.outdated(x), '后来的剧情已经走到它前面，请先修改台词')
+    need(not (why := scripts.rested(x['script'], today())), '现在还不能用：' + '；'.join(why))
+    scripts.queue(x['id'])
+    return dict(message=f'下一集用《{x["script"]["title"]}》，开始后先给你审核')
 
 
 def shelf(q):
     x = scripts.entry(q['script'])
     need(x['status'] != 'used', '已经用过的剧本不能改状态')
     need(q['status'] in ('ready', 'dropped'), '没有这种状态')
-    scripts.mark(x['id'], q['status'])
+    scripts.mark(x['id'], q['status'])  # a script that is put aside is no longer the next one
     return dict(message='已改为' + scripts.STATUS[q['status']])
 
 
@@ -394,7 +517,7 @@ def show(q):
     return {}
 
 
-CALLS = dict(state=state, day=day, start=start, tryOut=try_out, pause=pause, choose=choose, redo=redo, library=library, shelf=shelf, rewrite=rewrite, setup=setup, save=save, role=role, rolesDefault=roles_default, sample=sample, show=show, approve=approve, resend=resend, recall=recall, accounts=accounts, schedule=schedule, sync=sync)
+CALLS = dict(state=state, day=day, start=start, tryOut=try_out, pause=pause, choose=choose, another=another, revise=revise, redo=redo, idea=idea, ideaAgain=idea_again, ideaHide=idea_hide, queue=queue, library=library, shelf=shelf, rewrite=rewrite, setup=setup, save=save, role=role, rolesDefault=roles_default, sample=sample, show=show, approve=approve, resend=resend, recall=recall, accounts=accounts, schedule=schedule, sync=sync)
 
 
 def answer(q):

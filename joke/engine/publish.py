@@ -55,7 +55,7 @@ def problems(day=None):
 
 def approve(day, channels, at=None):
     """Phil has watched the film. at: local time, or None for at once. Freezes the film and its words."""
-    need(not trial(day), '测试做的短片不会发布。要发布，请在剧本库里用这个剧本做今天这一集')
+    need(not trial(day), '测试做的短片不会发布。要发布，请在剧本库里把这个剧本定为下一集')
     bad, opt, chosen = problems(day), options(), [c for c in NAMES if c in set(channels or [])]
     need(chosen, '请至少勾选一个平台')
     for c in chosen:
@@ -177,8 +177,8 @@ publisher.frozen = frozen  # in this process only: the approved film lies in the
 
 # ---------------------------------------------------------------- sending, asking, taking back
 
-def run(day):
-    """Sends what was approved and has not been sent. What is sent already is never sent again."""
+def run(day, only=None):
+    """Sends what was approved and has not been sent. What is sent already is never sent again. only: this one platform, which failed before."""
     with file_lock(folder(day) / 'publish.lock', timeout=5):
         plan = plan_of(day)
         need(plan and load(day)['status'] in ('APPROVED', 'SCHEDULED', 'PUBLISHED'), '这一集还没有批准')
@@ -187,7 +187,7 @@ def run(day):
         def note(text):
             plan['doing'] = text
             save()
-        todo = [c for c, x in plan['state'].items() if x in ('PENDING', 'FAILED')]
+        todo = [c for c, x in plan['state'].items() if x in ('PENDING', 'FAILED') and only in (None, '', c)]
         if 'youtube' in todo:
             note('上传 YouTube')
             try:
@@ -300,9 +300,9 @@ def look_all():
     return out
 
 
-def finish(day, turns=15, wait=120):
+def finish(day, only=None, turns=15, wait=120):
     """Sends, and then asks for up to half an hour when it was to go out at once. Later the window and the daily start ask."""
-    status = run(day)
+    status = run(day, only)
     for _ in range(turns):
         if status != 'SCHEDULED' or plan_of(day)['at']:
             break
@@ -352,13 +352,13 @@ def sync_repo():
 
 
 if __name__ == '__main__':
-    cmd, day = (sys.argv + ['', ''])[1:3]
+    cmd, day, only = (sys.argv + ['', '', ''])[1:4]
     if sys.stdout is None:
         sys.stdout = sys.stderr = open(os.devnull, 'w', encoding='utf-8')
     else:
         sys.stdout.reconfigure(encoding='utf-8')
     if cmd == 'run':
-        print(finish(day))
+        print(finish(day, only))
     elif cmd == 'look':
         print(look_all())
     elif cmd == 'sync':

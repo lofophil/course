@@ -88,24 +88,29 @@ def used(day):
     return dump([dict(day=x['day'], **{k: x['script'].get(k) for k in ('lead', 'point', 'point_id', 'kind', 'scene', 'twist_kind', 'thread', 'title')}) for x in rows]) if rows else '还没有播出过'
 
 
-def ideas(day, cfg, lead, notes):
-    s, n = config('series'), cfg['episode']['ideas']
+def ideas(day, cfg, lead, notes, mine=None):
+    """mine: a sentence of Phil's; then one story is made of it, for the library."""
+    s, n = config('series'), 1 if mine else cfg['episode']['ideas']
+    rows = '- 正好 1 个，id 为 i1。主角选最适合这个点子的家人；至少 3 个家人有戏。\n- point_id 不能用前面用过的。能自然推进一条剧情线就推进一小步，不能就把 thread 写空。\n- 两边都有道理，不分对错。' if mine else f'''- 正好 {n} 个，id 为 i1–i{n}。今天的主角是 {lead}，每个故事都由{s["people"][lead]["call"]}推动；至少 3 个家人有戏。
+- {n} 个的 point_id 各不相同，也不能用前面用过的；scene、kind、twist_kind 各至少 {min(4, n)} 种。至少 {n // 3} 个推进剧情线，至少 {n // 3} 个不推进（thread 写空）。一集只把剧情线推进一小步，不能跳到结局。
+- 这部剧以文化差异的笑话为主：至少 {n - max(1, n // 3)} 个的核心是中国和澳洲的习惯、礼貌或想法不同，其余可以是语言误会。两边都有道理，不分对错。'''
+    task = f'''Phil 写了一个点子，把它变成 1 个完整的故事，写进 ideas.json。它会交给编剧写成 60–115 秒的竖屏情景剧，放进剧本库，以后再拍。
+Phil 的点子：{mine}
+- 保留 Phil 想笑的地方，不换成别的故事。缺少的误会、升级和反转由你补上。''' if mine else f'''读 trends.json 和前情，为今天这一集定 {n} 个互不相同的故事，写进 ideas.json。每个会交给一名编剧单独写成 60–115 秒的竖屏情景剧。'''
     return f'''# 要做的事
-读 trends.json 和前情，为今天这一集定 {n} 个互不相同的故事，写进 ideas.json。每个会交给一名编剧单独写成 60–115 秒的竖屏情景剧。
+{task}
 {cast()}
 
 # 前情
 {before(day)}
 
 # 写法
-{{"ideas": [{{"id": "i1", "lead": "{lead}", "point": "中文，这一集的语言或文化误会，例如：“随便”不是随便", "point_id": "english-slug", "kind": "笑点类型编号", "scene": "场景编号", "thread": "推进的剧情线编号，没有就写空", "story": "中文，三四句话：开头的误会、怎样一步步升级、四个人各自想要什么", "twist": "中文，反转", "twist_kind": "反转编号", "hook": "英文，第一句台词的方向", "topics": ["t1"]}}]}}
-- 正好 {n} 个，id 为 i1–i{n}。今天的主角是 {lead}，每个故事都由{s["people"][lead]["call"]}推动；至少 3 个家人有戏。
-- {n} 个的 point_id 各不相同，也不能用前面用过的；scene、kind、twist_kind 各至少 4 种。至少 2 个推进剧情线，至少 2 个不推进（thread 写空）。一集只把剧情线推进一小步，不能跳到结局。
-- 这部剧以文化差异的笑话为主：至少 {n - 2} 个的核心是中国和澳洲的习惯、礼貌或想法不同，其余可以是语言误会。两边都有道理，不分对错。
+{{"ideas": [{{"id": "i1", "lead": "{"主角：" + " | ".join(s["people"]) if mine else lead}", "point": "中文，这一集的语言或文化误会，例如：“随便”不是随便", "point_id": "english-slug", "kind": "笑点类型编号", "scene": "场景编号", "thread": "推进的剧情线编号，没有就写空", "story": "中文，三四句话：开头的误会、怎样一步步升级、四个人各自想要什么", "twist": "中文，反转", "twist_kind": "反转编号", "hook": "英文，第一句台词的方向", "topics": {"[]" if mine else '["t1"]'}}}]}}
+{rows}
 - 情境要完全真实：澳洲华人家庭真会遇到的事、真会说的话、真会有的反应和时间地点。不为了笑话安排不可能的巧合。
 - 每一集没看过前面的人也要能看懂，看过的人会多笑一次。
 - scene 只能用：{'；'.join(f'{s["places"][g]}：' + '、'.join(f'{k}（{x["zh"]}）' for k, x in s['sets'].items() if x['group'] == g) for g in s['places'])}
-- 主要围绕家庭、超市、中学、小学、公交、游乐场、公园和海滩。{n} 个故事里，最多 3 个在家里，最多 1 个在“偶尔用的地方”，其余分散开。故事要离不开它的地点：换个地方就不成立最好。
+- 主要围绕家庭、超市、中学、小学、公交、游乐场、公园和海滩。{'' if mine else f'{n} 个故事里，最多 {max(1, n // 2)} 个在家里，最多 1 个在“偶尔用的地方”，其余分散开。'}故事要离不开它的地点：换个地方就不成立最好。
 - kind 只能用：{'；'.join(f'{k}（{x}）' for k, x in s['kinds'].items())}
 - twist_kind 只能用：{'；'.join(f'{k}（{x}）' for k, x in s['twists'].items())}
 - 画面是每次一个人的近景，另有全家同框的无声反应。故事靠说话和表情，不靠动作和道具；外人不出镜。
@@ -114,29 +119,29 @@ def ideas(day, cfg, lead, notes):
 {used(day)}{told(notes)}'''
 
 
-def ideas_problems(day, cfg, lead):
-    d, s, n = get(day, 'ideas.json'), config('series'), cfg['episode']['ideas']
+def ideas_problems(day, cfg, lead, mine=None):
+    d, s, n = get(day, 'ideas.json'), config('series'), 1 if mine else cfg['episode']['ideas']
     rows = d.get('ideas') if isinstance(d, dict) else None
     if not isinstance(rows, list) or [x.get('id') for x in rows if isinstance(x, dict)] != [f'i{k}' for k in range(1, n + 1)]:
         return [f'ideas.json 的 ideas 要正好是 i1–i{n}']
     out, topics = [], {t['id'] for t in (get(day, 'trends.json') or {}).get('topics', [])}
     for x in rows:
         out += [f'{x["id"]} 缺少 {k}' for k in ('point', 'story', 'twist', 'hook') if not text_of(x.get(k), 1, 900)]
-        for k, allowed in (('lead', [lead]), ('scene', s['sets']), ('kind', s['kinds']), ('twist_kind', s['twists']), ('thread', ['', *s['threads']])):
+        for k, allowed in (('lead', list(s['people']) if mine else [lead]), ('scene', s['sets']), ('kind', s['kinds']), ('twist_kind', s['twists']), ('thread', ['', *s['threads']])):
             if (x.get(k) or '') not in allowed:
                 out.append(f'{x["id"]} 的 {k} 只能是 ' + '、'.join(a or '空' for a in allowed))
         if not re.fullmatch(r'[a-z][a-z0-9-]{2,40}', str(x.get('point_id'))):
             out.append(f'{x["id"]} 的 point_id 用小写英文和连字符')
-        if not isinstance(x.get('topics'), list) or not x['topics'] or not set(x['topics']) <= topics:
+        if not mine and (not isinstance(x.get('topics'), list) or not x['topics'] or not set(x['topics']) <= topics):
             out.append(f'{x["id"]} 的 topics 要写 trends.json 里的编号')
         out += [f'{x["id"]} 的{t}' for t in scripts.rested(x, day)]
     if len({x.get('point_id') for x in rows}) < n:
         out.append('每个故事的 point_id 要不同')
-    out += [f'{k} 至少要用 4 种' for k in ('scene', 'kind', 'twist_kind') if len({x.get(k) for x in rows}) < min(4, n)]
-    if (g := [s['sets'].get(x.get('scene'), {}).get('group') for x in rows]).count('home') > 3 or g.count('other') > 1:
-        out.append('最多 3 个在家里，最多 1 个在偶尔用的地方')
-    if not 2 <= sum(bool(x.get('thread')) for x in rows) <= n - 2:
-        out.append('至少 2 个推进剧情线，至少 2 个不推进')
+    out += [f'{k} 至少要用 {min(4, n)} 种' for k in ('scene', 'kind', 'twist_kind') if len({x.get(k) for x in rows}) < min(4, n)]
+    if (g := [s['sets'].get(x.get('scene'), {}).get('group') for x in rows]).count('home') > max(1, n // 2) or g.count('other') > 1:
+        out.append(f'最多 {max(1, n // 2)} 个在家里，最多 1 个在偶尔用的地方')
+    if not n // 3 <= sum(bool(x.get('thread')) for x in rows) <= n - n // 3:
+        out.append(f'至少 {n // 3} 个推进剧情线，至少 {n // 3} 个不推进')
     return out[:12]
 
 
@@ -266,17 +271,17 @@ def taste_problems(where, ids):
 
 
 def rank(day, cfg, good, notes):
-    n = min(cfg['episode']['finalists'], len(good))
+    n = len(good)
     return f'''# 要做的事
-这些剧本通过了检查：{'、'.join(good)}。读 scripts/ 里的剧本、tastes/ 里试看观众的反应和 verdicts/facts-*.json，排出最好的 {n} 个给 Phil 选。写进 rank.json：
+这些剧本通过了检查：{'、'.join(good)}。读 scripts/ 里的剧本、tastes/ 里试看观众的反应和 verdicts/facts-*.json，从最好的到最差的排好。只有第 1 名会给 Phil 看，Phil 不想用才看下一个。写进 rank.json：
 {{"order": [{{"id": "{good[0]}", "why": "中文，一两句：哪里好笑、适合谁", "worry": "中文，最担心的一点"}}]}}
-- 正好 {n} 个，最好的在前。没看懂的、要解释才好笑的排在后面。
+- {n} 个都要排进去，最好的在前。没看懂的、要解释才好笑的排在后面。
 - 看重：前 3 秒、反转是否意外、四个人是不是像真的一家人、只看字幕能不能笑、看完想不想看下一集。{told(notes)}'''
 
 
 def rank_problems(day, cfg, good):
     d = get(day, 'rank.json')
-    rows, n = d.get('order') if isinstance(d, dict) else None, min(cfg['episode']['finalists'], len(good))
+    rows, n = d.get('order') if isinstance(d, dict) else None, len(good)
     if not isinstance(rows, list) or len(rows) != n or len({x.get('id') for x in rows}) != n or not {x.get('id') for x in rows} <= set(good) or not all(text_of(x.get('why')) and text_of(x.get('worry')) for x in rows):
         return [f'rank.json 的 order 要有 {n} 个不同的剧本，只能从 {"、".join(good)} 里选，都写 why 和 worry']
     return []
@@ -284,7 +289,7 @@ def rank_problems(day, cfg, good):
 
 def fit(day, cfg, trouble, notes):
     return f'''# 要做的事
-Phil 选定的剧本 script.json 用真实配音读过，有下面的问题。只改必要的地方，原地保存，格式不变：
+Phil 同意的剧本 script.json 用真实配音读过，有下面的问题。只改必要的地方，原地保存，格式不变：
 {chr(10).join('- ' + t for t in trouble)}
 - 太短：先加长笑点前后的停顿，再考虑补一句真正好笑的话。太长：先删词。
 - 读音不对：给那一句加 "read"（让配音读对的写法，中文句子用中文写同音字）；英文句子写成 {{"text": "字幕上的原话", "read": "…"}}。太快或太慢加 "rate": "slow" 或 "fast"。短问句听起来不像提问时加 "rise": 8（抬高句尾，0–9）。

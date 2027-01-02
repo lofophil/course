@@ -1,13 +1,13 @@
 'use strict';
 /* AI Joke. Talks to joke_ui.py through the WebView2 host (one JSON request per message). */
-let D = null, page = 'today', dayId = '', X = null, S = null, L = null, seq = 0, last = '', busy = new Set(), openIt = new Set(), editing = '', touched = false, accounts = null;
+let D = null, page = 'today', dayId = '', X = null, S = null, L = null, seq = 0, last = '', busy = new Set(), openIt = new Set(), editing = '', revising = false, stage = -1, tab = {past: '', library: 'ready'}, touched = false, accounts = null;
 const pending = new Map();
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
-const STATUS = {QUEUED: '准备开始', RUNNING: '制作中', PAUSED: '等额度，会自动继续', REVIEW: '等你选剧本', STOPPED: '已停下', BLOCKED: '出错停下', WAITING: '做好了，等你审核', APPROVED: '已批准，正在提交', SCHEDULED: '已提交，等公开', PUBLISHED: '已发布'};
+const STATUS = {QUEUED: '准备开始', RUNNING: '制作中', PAUSED: '等额度，会自动继续', REVIEW: '等你审核剧本', STOPPED: '已停下', BLOCKED: '出错停下', WAITING: '做好了，等你审核', APPROVED: '已批准，正在提交', SCHEDULED: '已提交，等公开', PUBLISHED: '已发布'};
 const EXEC = {claude: 'Claude Code', codex: 'Codex'}, PLACED = {PENDING: '等待提交', SCHEDULED: '已提交', ONLINE: '已公开', FAILED: '没有提交成功', LOST: '平台没有发出'};
 const WHO = new Proxy({}, {get: (_, k) => k === 'family' ? '全家' : D.names[k] || k});
-const PAGES = {today: '今天', past: '往期和测试', library: '剧本库', flow: '完整流程', roles: '角色', people: '家庭和剧情', settings: '平台和定时'};
+const PAGES = {today: '今天', past: '往期', library: '剧本库', flow: '完整流程', roles: '角色', people: '家庭和剧情', settings: '平台和定时'};
 const MENU = [['制作', ['today', 'past', 'library']], ['设置', ['flow', 'roles', 'people', 'settings']]];
 const CROSSES = {off: () => '不交叉验证，只用所选平台', fix: o => `出错时由 ${o} 修改`, check: o => `完成后由 ${o} 复核`};
 const S_NAMES = {youtube: 'YouTube Shorts', tiktok: 'TikTok', instagram: 'Instagram', facebook: 'Facebook', x: 'X'};
@@ -50,7 +50,7 @@ async function load(quiet) {
     if (page === 'today' || !dayId) dayId = d.today;
     const x = isDay() && d.days.some(r => r.day === dayId) ? await request({cmd: 'day', day: dayId}) : null;
     const s = needs(page) && (!quiet || !S) ? await request({cmd: 'setup'}) : S;
-    const l = page === 'library' && (!quiet || !L) ? await request({cmd: 'library'}) : L;
+    const l = page === 'library' ? await request({cmd: 'library'}) : L;
     if (at !== page || page === 'day' && was !== dayId) return;
     D = d; X = x; S = s; L = l;
   } catch (e) {
@@ -69,16 +69,16 @@ function go(p, id) {
   page = p;
   if (id) dayId = id;
   if (p === 'today' && D) dayId = D.today;
-  editing = ''; touched = false;
+  editing = ''; revising = false; stage = -1; touched = false;
   $('#content').scrollTop = 0;
   $('#content').innerHTML = '<p class="muted">正在读取…</p>';
   return load();
 }
 function render() {
-  const now = D.days.find(x => x.day === D.today), left = D.days.filter(x => x.day !== D.today && ['WAITING', 'REVIEW'].includes(x.status)).length;
+  const now = D.days.find(x => x.day === D.today), left = D.days.filter(x => x.day !== D.today && !x.trial && ['WAITING', 'REVIEW'].includes(x.status)).length;
   const mark = {today: now && (['WAITING', 'REVIEW'].includes(now.status) ? '等你' : now.status === 'RUNNING' ? `${now.done}/${now.total}` : ''), past: left || '', library: D.library.ready || ''};
   $('#side').innerHTML = `<div class="brand">AI Joke<span>${esc(D.series.zh)}</span></div>` + MENU.map(([g, ks]) => `<div class="group">${g}</div>` + ks.map(k => `<button class="${page === k || page === 'day' && k === 'past' ? 'on' : ''}" data-go="${k}">${PAGES[k]}${mark[k] ? `<span class="${k === 'library' || k === 'today' && now.status === 'RUNNING' ? 'prog' : 'count'}">${mark[k]}</span>` : ''}</button>`).join('')).join('') + `<div class="foot">版本 ${esc(D.version)}<br>${D.options.schedule.on ? `每天 ${esc(D.options.schedule.start)} 开始制作` : '每天定时：关'}<br>发布前都要你批准</div>`;
-  $('#bar').innerHTML = `<div class="title">${page === 'day' ? `<a data-go="past">往期和测试</a> › ${esc(named(dayId))}` : page === 'today' ? `今天 · ${esc(D.today)}` : PAGES[page]}</div>`;
+  $('#bar').innerHTML = `<div class="title">${page === 'day' ? `<a data-go="past">往期</a> › ${esc(named(dayId))}` : page === 'today' ? `今天 · ${esc(D.today)}` : PAGES[page]}</div>`;
   const c = $('#content'), y = c.scrollTop;
   c.innerHTML = {today: day, day, past, library, flow, roles, people, settings}[page]();
   c.scrollTop = y;
@@ -89,9 +89,14 @@ const fold = (id, head, body, open) => `<details data-fold="${esc(id)}" ${openIt
 
 /* ---------------- an episode */
 function fresh() {
-  return `<div class="hero"><h1>${esc(D.series.series)}</h1><p>今天（${esc(D.today)}）这一集还没有开始。会先接着前面的剧情写 6 个剧本，排出前 3 个请你选。你选好后才配音和拍摄，成片也要你审核后才发布。</p>
-    <div class="row" style="margin-top:14px"><button class="primary" data-act="start" data-day="${esc(D.today)}">开始制作今天这一集</button></div></div>
-    <div class="card"><h3>已有现成的剧本？</h3><p>剧本库里有 ${D.library.ready} 个可用的剧本。可以直接用来做今天这一集，也可以只做测试，都会从配音开始。</p><button data-go="library" style="margin-top:8px">打开剧本库</button></div>`;
+  const p = D.options.schedule;
+  return `<div class="hero"><p>现在需要你的</p><h1>今天这一集还没有开始</h1><p>${D.next ? `会用你在剧本库里定的《${esc(D.next.title)}》，不再检索。开始后先给你审核。` : '程序会上网检索，写 3 个剧本，比较后只把最好的 1 个交给你审核。'}</p>
+    <div class="row" style="margin-top:14px"><button class="primary" data-act="start" data-day="${esc(D.today)}">开始制作今天这一集</button><button data-go="library">${D.next ? '改用别的剧本' : '从剧本库里挑一个'}</button></div>
+    <p class="small" style="margin-top:12px">${p.on ? `已开启每天定时：${esc(p.start)} 自动开始。` : '每天定时现在是关闭的。想让它每天自动开始，请到「平台和定时」选时间。'}</p></div>${stages()}${others()}`;
+}
+function others() {   // what waits for him in other episodes
+  const rows = D.days.filter(x => x.day !== dayId && !x.trial && ['WAITING', 'REVIEW'].includes(x.status));
+  return page === 'today' && rows.length ? `<div class="card row spread" style="margin-top:14px"><span>往期还有 ${rows.length} 集等你：${rows.slice(0, 3).map(x => `<a data-go="day" data-day="${esc(x.day)}">${esc(x.title || named(x.day))}</a>`).join('、')}</span></div>` : '';
 }
 function who(k) {
   const p = X.people[k];
@@ -117,20 +122,57 @@ function board() {
   const t = Object.fromEntries(X.scripts.map(s => [s.id, s.point + (X.steps.rank.status === 'done' && !s.good ? '（没有通过，不用）' : '')]));
   return `<div class="board" style="grid-template-columns:minmax(160px,1.6fr) repeat(${X.side.length},minmax(0,1fr))"><span></span>${X.side.map(k => `<b>${esc(X.titles[k])}</b>`).join('')}${ids.map(id => `<span class="name" title="${esc(t[id])}">${id.slice(1)}. ${esc(t[id])}</span>${X.side.map(k => { const c = (X.lines[id] || {})[k] || {status: 'pending'}; return `<i class="${c.status === 'dropped' ? 'back' : c.status}" title="${esc(c.text || '')}">${CELL[c.status] || ''}</i>`; }).join('')}`).join('')}</div>`;
 }
-function choice(x, pick) {
+function choice(x) {
   const s = x.script, t = x.taste;
-  return `<div class="choice"><div class="row spread"><span class="tag">${x.rank ? `第 ${x.rank.place} 名` : x.dropped ? '没有通过' : '备选'}</span>${t ? `<span class="small muted">试看观众：笑点 ${t.laugh}/5${t.understood ? '' : '，没看懂'}</span>` : ''}</div>
-    <h3 style="margin-top:8px">${esc(s ? s.title : x.point)}</h3>${s ? `<p class="small muted">主角 ${WHO[s.lead]} · ${esc(s.place)} · 约 ${Math.round(s.seconds)} 秒${s.thread ? ` · 剧情线：${esc(s.thread)}` : ''}</p><p class="small"><b>误会：</b>${esc(s.point)}</p><p class="small">${esc(s.story)}</p>` : `<p class="small">${esc(x.story)}</p>`}
+  return `<div class="choice"><div class="row spread"><span class="tag">${x.rank ? `第 ${x.rank.place} 名` : x.dropped ? '没有通过检查' : '正在写'}</span>${t ? `<span class="small muted">试看观众：笑点 ${t.laugh}/5${t.understood ? '' : '，没看懂'}</span>` : ''}</div>
+    <h3 style="margin-top:8px">${esc(s ? s.title : x.point)}</h3><p class="small"><b>误会：</b>${esc(x.point)}</p><p class="small">${esc(s ? s.story : x.story)}</p>
     ${x.rank ? `<p class="small"><b>好在哪里：</b>${esc(x.rank.why)}</p><p class="small"><b>担心：</b>${esc(x.rank.worry)}</p>` : ''}${x.dropped ? `<p class="small" style="color:var(--bad)">${esc(x.dropped)}</p>` : ''}
-    ${pick && x.good ? `<button class="${x.rank && x.rank.place === 1 ? 'primary' : ''}" data-act="choose" data-script="${x.id}" style="margin:8px 0">用这个剧本</button>` : ''}
-    ${s ? fold('s-' + x.id, '台词和中文意思', talk(s.lines) + `<p class="small"><b>反转：</b>${esc(s.twist)}</p>${s.change && s.change !== '无' ? `<p class="small"><b>以后的变化：</b>${esc(s.change)}</p>` : ''}`, pick && x.rank) : ''}</div>`;
+    ${s ? fold('s-' + x.id, '看台词', talk(s.lines)) : ''}</div>`;
 }
-function picking() {
-  if (X.status !== 'REVIEW' && !(X.steps.rank.status === 'done' && X.steps.choose.status !== 'done')) return '';
-  const top = X.scripts.filter(x => x.rank), more = X.scripts.filter(x => x.good && !x.rank);
-  return `<div class="card gate" style="margin-bottom:16px"><h2 style="margin-top:0">第 1 次审核：请选剧本</h2><p>选 1 个。选好后才开始配音和拍摄。都不满意，可以在下面“要求修改”里退回重写。</p><div class="choices" style="margin-top:10px">${top.map(x => choice(x, true)).join('')}</div>
-    ${more.length ? fold('more', `其他通过检查的剧本（${more.length}）`, `<div class="choices">${more.map(x => choice(x, true)).join('')}</div>`) : ''}
-    ${X.spare.length ? `<label>或者用剧本库里的</label><div class="row"><select id="spare" style="width:auto;max-width:60%">${X.spare.map(s => `<option value="${esc(s.id)}">${esc(s.title)}</option>`).join('')}</select><button data-act="chooseSpare">用它</button></div>` : ''}</div>`;
+function picking() {   // the first review: one script
+  const o = X.offer, s = o && o.script;
+  if (!o) return '';
+  return `<div class="card gate"><p class="ask">需要你：审核今天的剧本</p>${o.note ? `<p class="small" style="color:var(--warn)">${esc(o.note)}</p>` : ''}
+    <div class="row"><h2 style="margin:4px 0">${esc(s.title)}</h2><span class="tag">${esc(o.origin)}</span>${X.passed ? `<span class="small muted">已换过 ${X.passed} 个</span>` : ''}</div>
+    <p class="small muted">主角 ${WHO[s.lead]} · ${esc(s.place)} · 约 ${Math.round(s.seconds)} 秒${s.thread ? ` · 剧情线：${esc(s.thread)}` : ''}${o.laugh ? ` · 试看笑点 ${o.laugh}/5` : ''}</p>
+    <p><b>误会：</b>${esc(s.point)}</p><p>${esc(s.story)}</p>
+    ${o.why ? `<p class="small"><b>为什么选它：</b>${esc(o.why)}</p><p class="small"><b>担心：</b>${esc(o.worry)}</p>` : ''}
+    <div class="row" style="margin:12px 0"><button class="primary" data-act="choose" data-script="${esc(o.id)}">同意，开始制作</button><button data-act="revising">修改</button><button data-act="another">换一个</button></div>
+    ${revising ? `<div class="revise"><label>想怎么改</label><textarea id="reviseNote" placeholder="例如：开头再快一点；妈妈最后那句改成中文；Leo 多说一句"></textarea><div class="row" style="margin-top:8px"><button class="primary" data-act="revise">按要求修改</button><button data-act="revising">取消</button><span class="small muted">编剧改好、重新检查后，再给你看。</span></div></div>` : ''}
+    ${fold('offer', '台词和中文意思（可以上下滚动）', `<div class="lines">${talk(s.lines)}</div>` + `<p class="small"><b>反转：</b>${esc(s.twist)}</p><p class="small"><b>为什么好笑：</b>${esc(s.why_funny)}</p>${s.change && s.change !== '无' ? `<p class="small"><b>以后的变化：</b>${esc(s.change)}</p>` : ''}`, true)}
+    <p class="small muted">同意后才开始配音和画面。换一个时，这个剧本留在剧本库的备用里；没有备用时，会重新检索和写作。</p></div>`;
+}
+/* the card on top: one thing at a time */
+function need() {
+  const live = X.alive || X.status === 'QUEUED', hold = live ? '<button data-act="pause">暂停</button>' : '', box = (title, text, buttons, kind) => `<div class="card top ${kind || ''}"><div class="row spread"><div style="flex:1;min-width:240px"><p class="ask">${title}</p>${text}</div><div class="row">${buttons}</div></div></div>`;
+  if (X.offer) return picking();
+  if (X.status === 'WAITING') return X.trial ? box('测试做好了', '<p>这是测试，不会发布。</p>', '') + result() : `<div class="card top you"><p class="ask">需要你：看成片，决定发不发布</p><p>在下面看完短片，再选平台和时间。</p></div>${result()}`;
+  if (['BLOCKED', 'STOPPED'].includes(X.status)) return box(X.status === 'BLOCKED' ? '需要你：制作停下了' : '制作已暂停', `<p style="${X.status === 'BLOCKED' ? 'color:var(--bad)' : ''}">${esc(X.error || '程序中途停下了')}</p><p class="small muted">已经做好的部分都保留，继续时从停下的地方开始。</p>`, '<button class="primary" data-act="start">继续</button>', 'you');
+  if (X.status === 'PAUSED') return box('现在不需要你', `<p>${esc(X.error || '额度用尽')}${X.resume_at ? `，${esc(clock(X.resume_at))} 自动继续` : ''}</p>`, hold);
+  if (['APPROVED', 'SCHEDULED', 'PUBLISHED'].includes(X.status)) {
+    const bad = X.plan && Object.values(X.plan.state || {}).includes('FAILED') && !X.plan.doing;
+    return box(bad ? '需要你：有平台没有提交成功' : X.status === 'PUBLISHED' ? '这一集已经发布' : '现在不需要你', `<p>${bad ? '可以在下面单独重新提交。' : X.status === 'PUBLISHED' ? '全部平台都已公开。' : '已提交，到时间由平台公开。'}</p>`, '', bad ? 'you' : '') + sent();
+  }
+  const ks = X.order.filter(k => X.steps[k].status === 'running');
+  return box('现在不需要你', `<p>${ks.length ? `正在${esc(ks.map(k => X.titles[k]).join('、'))}：${esc(X.steps[ks[0]].doing || '进行中')}` : '正在准备开始'}</p><p class="small muted">${X.choice ? '成片做好后请你审核。' : '剧本写好后请你审核。'}关闭窗口也会继续。</p>`, hold);
+}
+/* five stages; the steps of one are shown when it is clicked */
+function stages() {
+  if (!X || X.day !== dayId) return `<div class="stages">${['检索', '剧本', '画面', '成片', '发布'].map((t, n) => `<div class="stage"><b>${n + 1}　${t}</b><span>未开始</span></div>`).join('')}</div>`;
+  const halted = ['STOPPED', 'BLOCKED'].includes(X.status), rows = X.phases.map(([t, ks]) => {
+    const all = ks.map(k => X.steps[k]), at = ks.find(k => X.steps[k].status === 'running'), done = all.filter(x => x.status === 'done').length;
+    const now = X.offer && ks.includes('choose') ? ['you', '等你审核'] : done === ks.length ? ['done', '完成'] : all.some(x => x.status === 'failed') ? ['failed', '停下了'] : at ? ['running', X.titles[at]] : done ? [halted ? 'halt' : 'running', halted ? '已暂停' : `${done}/${ks.length}`] : ['', '未开始'];
+    return [t, ...now, `<div class="steps">${ks.map(step).join('')}</div>${ks.includes('write') ? board() : ''}`];
+  });
+  const bad = X.plan && Object.values(X.plan.state || {}).includes('FAILED') && !X.plan.doing;
+  rows.push(['发布', ...(X.trial ? ['', '测试不发布'] : {WAITING: ['you', '等你审核'], APPROVED: bad ? ['failed', '有平台没成功'] : ['running', '正在提交'], SCHEDULED: ['running', '已提交，等公开'], PUBLISHED: ['done', '完成']}[X.status] || ['', '未开始']), `<div class="steps"><div class="sp ${X.status === 'PUBLISHED' ? 'done' : ''}"><b>审核和发布</b><em>你</em><span>看成片，选平台和时间；批准后程序才提交</span></div></div>`]);
+  return `<div class="stages">${rows.map(([t, c, text], n) => `<div class="stage ${c}${stage === n ? ' on' : ''}" data-act="stage" data-n="${n}" title="点一下看详细步骤"><b>${n + 1}　${t}</b><span>${esc(text)}</span></div>`).join('')}</div>
+    ${rows.map(([t, , , body], n) => `<div class="card stage-box" ${stage === n ? '' : 'hidden'}>${body}</div>`).join('')}${working()}`;
+}
+function found() {   // what was searched and written today
+  const top = X.offer && X.offer.topics || [], src = t => `${(t.sources || []).slice(0, 3).map((u, n) => `<a data-act="url" data-url="${esc(u)}">来源 ${n + 1}</a>`).join('　')}`;
+  const row = t => `<div class="topic"><b>${esc(t.moment)}</b><p class="small">${esc(t.why_now)}</p><p class="small">${src(t)}</p></div>`;
+  return `${X.found.length ? fold('found', `今天检索到的生活误会（${X.found.length}）${top.length ? `，这个剧本来自：${esc(top.map(t => t.moment).join('；'))}` : ''}`, X.found.map(row).join('')) : ''}${X.scripts.length ? fold('written', `今天写的剧本（${X.scripts.length}）`, `<div class="choices">${X.scripts.map(choice).join('')}</div>`) : ''}`;
 }
 function result() {
   if (!X.film) return '';
@@ -140,7 +182,7 @@ function result() {
     ${v ? `<h3 style="margin-top:14px">试看观众</h3><p>笑点 ${v.laugh}/5，${v.understood ? '看懂了' : '没看懂'}。</p>${v.funny.map(x => `<p class="small">${x.shot}　${esc(x.why)}</p>`).join('')}${v.lost.map(x => `<p class="small" style="color:var(--warn)">${x.shot}　${esc(x.why)}</p>`).join('')}` : ''}
     ${X.open_issues.length ? `<h3 style="margin-top:14px">请你留意</h3>${X.open_issues.map(i => `<div class="issue ${esc(i.severity)}">${i.shot ? esc(i.shot) + '：' : ''}${esc(i.detail)}</div>`).join('')}` : ''}
     ${p ? `<h3 style="margin-top:14px">标题和文案</h3><p class="small">${esc(p.zh)}</p>${fold('posts', '英文文案', `<p class="small">${esc(p.youtube.text)}</p><p class="small muted">标签：${p.youtube.tags.map(esc).join('、')}</p><p class="small"><b>社交平台：</b>${esc(p.social.text)}</p>`)}` : ''}
-    ${X.trial && X.status === 'WAITING' ? '<p class="small muted" style="margin-top:14px">这是测试，不会发布。</p>' : ''}</div></div>${publish()}${sent()}`;
+    ${X.trial && X.status === 'WAITING' ? '<p class="small muted" style="margin-top:14px">这是测试，不会发布。</p>' : ''}</div></div>${publish()}`;
 }
 function publish() {
   const c = X.channels;
@@ -155,56 +197,67 @@ function sent() {
   const p = X.plan;
   if (!p || !p.state) return '';
   const wait = p.at && new Date(p.at) > new Date();
-  return `<div class="card" style="margin-top:16px"><div class="row spread"><h3 style="margin:0">发布${p.at ? `　${esc(clock(p.at))}` : '　立刻'}</h3><div class="row">${p.url ? `<button data-act="url" data-url="${esc(p.url)}">打开 YouTube</button>` : ''}${Object.values(p.state).some(v => v === 'FAILED') && !p.doing ? '<button class="primary" data-act="resend">重新提交没成功的</button>' : ''}${wait && X.status !== 'PUBLISHED' ? '<button class="danger" data-act="recall">撤回发布</button>' : ''}</div></div>
-    ${p.doing ? `<p class="small">${esc(p.doing)}…</p>` : ''}<table style="margin-top:8px">${PLATS.filter(k => p.state[k]).map(k => [k, p.state[k]]).map(([k, v]) => `<tr><td>${esc(S_NAMES[k] || k)}</td><td>${PLACED[v] || esc(v)}</td><td style="color:var(--bad)">${esc((p.errors || {})[k] || '')}</td></tr>`).join('')}</table></div>`;
+  return `<div class="card" style="margin-top:14px"><div class="row spread"><h3 style="margin:0">各平台${p.at ? `　${esc(clock(p.at))} 公开` : '　立刻公开'}</h3><div class="row">${p.url ? `<button data-act="url" data-url="${esc(p.url)}">打开 YouTube</button>` : ''}${wait && X.status !== 'PUBLISHED' ? '<button class="danger" data-act="recall">撤回发布</button>' : ''}</div></div>
+    ${p.doing ? `<p class="small">${esc(p.doing)}…</p>` : ''}<table style="margin-top:8px">${PLATS.filter(k => p.state[k]).map(k => `<tr><td>${esc(S_NAMES[k])}</td><td>${PLACED[p.state[k]] || esc(p.state[k])}</td><td style="color:var(--bad)">${esc((p.errors || {})[k] || '')}</td><td>${p.state[k] === 'FAILED' && !p.doing ? `<button data-act="resend" data-channel="${k}">重新提交</button>` : ''}</td></tr>`).join('')}</table></div>`;
 }
 function shots() {
   if (!X.shots.length) return '';
-  return `<h2>镜头（${X.shots.length}）</h2><div class="card keys">${X.shots.map(s => `<figure>${s.film ? `<video controls preload="none" poster="../days/${X.day}/keys/${s.id}.png?${s.key}" src="../days/${X.day}/shots/${s.id}/shot.mp4?${s.film}"></video>` : s.key ? `<img src="../days/${X.day}/keys/${s.id}.png?${s.key}" alt="">` : '<img alt="">'}<figcaption><b>${s.id} ${WHO[s.who]}</b>${s.seconds ? ` ${s.seconds.toFixed(1)} 秒` : ''}<br>${s.silent ? esc(s.zh) : esc(s.text)}</figcaption></figure>`).join('')}</div>`;
+  return fold('shots', `镜头（${X.shots.length}）`, `<div class="keys">${X.shots.map(s => `<figure>${s.film ? `<video controls preload="none" poster="../days/${X.day}/keys/${s.id}.png?${s.key}" src="../days/${X.day}/shots/${s.id}/shot.mp4?${s.film}"></video>` : s.key ? `<img src="../days/${X.day}/keys/${s.id}.png?${s.key}" alt="">` : '<img alt="">'}<figcaption><b>${s.id} ${WHO[s.who]}</b>${s.seconds ? ` ${s.seconds.toFixed(1)} 秒` : ''}<br>${s.silent ? esc(s.zh) : esc(s.text)}</figcaption></figure>`).join('')}</div>`);
 }
 function repair() {
-  if (!['WAITING', 'STOPPED', 'BLOCKED', 'REVIEW'].includes(X.status)) return '';
+  if (!['WAITING', 'STOPPED', 'BLOCKED'].includes(X.status) || X.offer) return '';
   const can = ['film', 'posts', 'shots', 'board', 'voice', 'choose', 'write', 'ideas'].filter(k => X.redo[k]).map(k => [k, X.redo[k]]).filter(([k]) => { const at = X.order.indexOf(X.side.includes(k) ? 'write' : k); return X.order.slice(0, at).every(s => X.steps[s].status === 'done'); });
   if (!can.length) return '';
-  return `<h2>要求修改</h2><div class="card"><div class="grid g2"><div><label>改什么</label><select id="redoStep">${can.map(([k, t]) => `<option value="${k}">${esc(t)}</option>`).join('')}</select></div>
-    <div id="redoKeyBox"><label>针对哪一个</label><select id="redoKey"></select></div></div><label>你的要求</label><textarea id="redoNote" placeholder="例如：第 3 个镜头爸爸要更严肃；结尾停久一点。“改配音”选了镜头又不写要求，就是同一句重说一遍"></textarea><button data-act="redo" style="margin-top:8px">按要求重做</button><p class="small muted">只重做受影响的部分，其余保留。</p></div>`;
+  return fold('repair', '要求修改', `<div class="grid g2"><div><label>改什么</label><select id="redoStep">${can.map(([k, t]) => `<option value="${k}">${esc(t)}</option>`).join('')}</select></div>
+    <div id="redoKeyBox"><label>针对哪一个</label><select id="redoKey"></select></div></div><label>你的要求</label><textarea id="redoNote" placeholder="例如：第 3 个镜头爸爸要更严肃；结尾停久一点。“改配音”选了镜头又不写要求，就是同一句重说一遍"></textarea><button data-act="redo" style="margin-top:8px">按要求重做</button><p class="small muted">只重做受影响的部分，其余保留。</p>`, X.status === 'WAITING');
 }
 function keysFor() {   // what can be named for the chosen step
   const s = $('#redoStep'), box = $('#redoKeyBox');
   if (!s) return;
-  const rows = s.value === 'write' ? [['', '全部剧本'], ...X.scripts.map(x => [x.id, `${x.id.slice(1)}. ${x.point}`])] : s.value === 'shots' ? X.shots.map(x => [x.id, `${x.id} ${x.text}`]) : ['board', 'voice'].includes(s.value) ? [['', '全部镜头'], ...(X.script ? X.script.lines : []).map(x => [x.id, `${x.id} ${WHO[x.who]}：${x.text || x.zh}`])] : [];
+  const rows = s.value === 'shots' ? X.shots.map(x => [x.id, `${x.id} ${x.text}`]) : ['board', 'voice'].includes(s.value) ? [['', '全部镜头'], ...(X.script ? X.script.lines : []).map(x => [x.id, `${x.id} ${WHO[x.who]}：${x.text || x.zh}`])] : [];
   box.style.display = rows.length ? '' : 'none';
   $('#redoKey').innerHTML = rows.map(([k, t]) => `<option value="${k}">${esc(t)}</option>`).join('');
 }
 function day() {
   if (!X || X.day !== dayId) return page === 'today' ? fresh() : `<div class="card"><p>${esc(named(dayId))} 还没有记录。</p></div>`;
-  const live = X.alive || X.status === 'QUEUED';
-  return `${picking()}<div class="card"><div class="row spread"><div class="row"><span class="st ${X.status}">${STATUS[X.status] || esc(X.status)}</span><span class="muted small">AI 工作 ${X.usage.calls} 次，${Math.round(X.usage.seconds / 60)} 分钟</span></div><div class="row">
-      ${live ? '<button data-act="pause">暂停</button>' : ''}${['STOPPED', 'BLOCKED'].includes(X.status) ? '<button class="primary" data-act="start">继续</button>' : ''}<button data-act="folder">打开文件夹</button></div></div>
-      ${X.error ? `<p style="color:var(--bad)">${esc(X.error)}</p>` : ''}${X.resume_at ? `<p class="small">${esc(clock(X.resume_at))} 自动继续</p>` : ''}${working()}
-      ${X.phases.map(([t, ks], n) => `<div class="phase">${n + 1}　${t}</div><div class="steps">${ks.map(step).join('')}</div>`).join('')}${board()}</div>
-    ${result()}
-    ${X.script ? `<h2>选定的剧本</h2><div class="card">${fold('script', esc(X.script.title), talk(X.script.lines) + `<p class="small"><b>反转：</b>${esc(X.script.twist)}</p><p class="small"><b>为什么好笑：</b>${esc(X.script.why_funny)}</p>`)}${X.voice ? `<div class="row" style="margin-top:10px"><span class="small">只听配音</span><audio controls preload="none" src="../days/${X.day}/voice.wav?${X.voice}"></audio></div>` : ''}</div>` : ''}
-    ${shots()}${repair()}
-    <h2>记录</h2><div class="card log">${X.history.slice().reverse().map(h => `<div>${esc(clock(h.time))}　${esc(h.text)}</div>`).join('')}</div>`;
+  return `${need()}${stages()}${others()}
+    <div class="folds">${found()}
+    ${X.script ? fold('script', `剧本：${esc(X.script.title)}`, talk(X.script.lines) + `<p class="small"><b>反转：</b>${esc(X.script.twist)}</p><p class="small"><b>为什么好笑：</b>${esc(X.script.why_funny)}</p>${X.voice ? `<div class="row" style="margin-top:10px"><span class="small">只听配音</span><audio controls preload="none" src="../days/${X.day}/voice.wav?${X.voice}"></audio></div>` : ''}`) : ''}
+    ${X.status !== 'WAITING' && X.film ? fold('film', '成片', result()) : ''}${shots()}${repair()}
+    ${fold('log', `记录（AI 工作 ${X.usage.calls} 次，${Math.round(X.usage.seconds / 60)} 分钟）`, `<div class="log">${X.history.slice().reverse().map(h => `<div>${esc(clock(h.time))}　${esc(h.text)}</div>`).join('')}</div><button data-act="folder" style="margin-top:8px">打开文件夹</button>`)}</div>`;
 }
+const tabs = rows => `<div class="tabs">${rows.map(([k, t, n]) => `<button class="${tab[page] === k ? 'on' : ''}" data-act="tab" data-to="${k}">${esc(t)}<i>${n}</i></button>`).join('')}</div>`;
+const PAST = [['out', '已发布', x => x.status === 'PUBLISHED'], ['ready', '待发布', x => ['WAITING', 'APPROVED', 'SCHEDULED'].includes(x.status)], ['open', '没做完', x => x.day !== D.today && !['PUBLISHED', 'WAITING', 'APPROVED', 'SCHEDULED'].includes(x.status)]];
 function past() {
-  const rows = D.days.filter(x => x.day !== D.today);
-  return `<div class="row" style="margin-bottom:12px"><button data-act="tryOut">从头做一次测试</button><span class="small muted">从找生活误会到成片走完全部步骤，约调用 AI 30 多次，做好后不会发布。想快一点，可以在剧本库里用现成的剧本测试。</span></div>
-    <div class="card list" style="padding:0">${rows.map(x => `<div class="item" data-go="day" data-day="${esc(x.day)}"><b>${esc(named(x.day))}</b><div>${esc(x.title || x.now || '')}${x.error ? `<div class="small" style="color:var(--bad)">${esc(x.error)}</div>` : ''}</div><span class="st ${x.status}">${STATUS[x.status] || esc(x.status)}</span></div>`).join('') || '<p class="empty">还没有往期和测试</p>'}</div>`;
+  const real = D.days.filter(x => !x.trial), rows = Object.fromEntries([...PAST.map(([k, , f]) => [k, real.filter(f)]), ['trial', D.days.filter(x => x.trial)]]);
+  if (!tab.past) tab.past = ['ready', 'out', 'open', 'trial'].find(k => rows[k].length) || 'out';
+  const hint = {out: '全部平台都已公开的短片。', ready: '做好了等你审核，或者已经提交、等平台公开。', open: '以前开始了、还没有做完的短片。打开后可以继续。今天正在做的在「今天」里。', trial: '测试单独放在这里，不算正式的集数，也不会发布。'}[tab.past];
+  return `${tabs([...PAST.map(([k, t]) => [k, t, rows[k].length]), ['trial', '测试', rows.trial.length]])}<div class="row spread" style="margin:10px 0"><span class="small muted">${hint}</span>${tab.past === 'trial' ? '<button data-act="tryOut">从头做一次测试</button>' : ''}</div>
+    ${rows[tab.past].map(film).join('') || '<div class="card empty">没有</div>'}`;
 }
-
+function film(x) {
+  const p = x.plan, late = !p && x.stage && !['WAITING', 'PUBLISHED'].includes(x.status);
+  return `<div class="card film" data-go="day" data-day="${esc(x.day)}">${x.cover ? `<img src="../days/${esc(x.day)}/keys/s01.png?${x.cover}" alt="">` : '<div class="nopic">还没有画面</div>'}<div>
+    <div class="row"><span class="tag">${x.trial ? '测试' : x.number ? `第 ${x.number} 集` : '还没有定剧本'}</span><span class="small muted">${esc(named(x.day))}</span><span class="st ${x.status}">${STATUS[x.status] || esc(x.status)}</span></div>
+    <h3 style="margin-top:8px">${esc(x.title || '还没有定剧本')}</h3>${x.story ? `<p class="small">${esc(x.story)}</p>` : ''}${late ? `<p class="small muted">做到：${esc(x.now || x.stage)}（${x.done}/${x.total}）</p>` : ''}${x.error && !p ? `<p class="small" style="color:var(--bad)">${esc(x.error)}</p>` : ''}
+    ${p ? `<div class="row" style="margin-top:6px">${PLATS.filter(k => p.state[k]).map(k => `<span class="plat ${p.state[k]}" title="${esc((p.errors || {})[k] || '')}">${S_NAMES[k]}：${PLACED[p.state[k]] || esc(p.state[k])}${p.state[k] === 'FAILED' && !p.doing ? ` <button data-act="resend" data-day="${esc(x.day)}" data-channel="${k}">重新提交</button>` : ''}</span>`).join('')}</div>${p.at ? `<p class="small muted">公开时间：${esc(clock(p.at))}</p>` : ''}` : ''}</div></div>`;
+}
 /* ---------------- library */
 function library() {
   if (!L) return '';
-  return `<p class="small muted">写好但当天没有选上的好剧本会自动放进来。新剧本会和这里的全部剧本对比，不会重复。</p>${['ready', 'used', 'dropped'].map(k => [k, L.names[k]]).map(([k, t]) => { const rows = L.rows.filter(x => x.status === k); return `<h2>${esc(t)}（${rows.length}）</h2>${rows.map(shelf).join('') || '<div class="card empty">没有</div>'}`; }).join('')}`;
+  const n = k => L.rows.filter(x => x.status === k), rows = n(tab.library);
+  const hint = {ready: '写好、检查过、还没有拍的剧本。没找到好故事，或者你在「今天」点“换一个”时，程序从这里拿。', used: '已经用来做短片的剧本。新剧本会和它们对比，不会重复。', dropped: '你不想用的剧本。程序不会再拿它们，写新剧本时也会避开。'}[tab.library];
+  return `<div class="card idea"><h3>我的点子</h3><textarea id="ideaText" maxlength="500" placeholder="用一两句话写一个好笑的生活场面。例如：妈妈去家长会，老师说 not bad，她以为老师在批评"></textarea><div class="row" style="margin-top:8px"><button class="primary" data-act="idea">写成剧本</button><span class="small muted">程序会把它写成完整剧本，检查后放进备用。不影响今天的制作。</span></div>
+      ${L.ideas.map(x => `<div class="need"><div><b>${esc(x.text)}</b><p class="small" ${x.status === 'BLOCKED' ? 'style="color:var(--bad)"' : ''}>${['BLOCKED', 'STOPPED', 'PAUSED'].includes(x.status) ? esc(x.error || '中途停下了') : `正在写：${esc(x.now || '准备开始')}`}</p></div><div class="row">${['BLOCKED', 'STOPPED'].includes(x.status) ? `<button data-act="ideaAgain" data-day="${esc(x.day)}">再写一次</button><button data-act="ideaHide" data-day="${esc(x.day)}">不要了</button>` : `<button data-act="pause" data-day="${esc(x.day)}">暂停</button>`}</div></div>`).join('')}</div>
+    ${tabs(['ready', 'used', 'dropped'].map(k => [k, L.names[k], n(k).length]))}<p class="small muted" style="margin:10px 0">${hint}</p>${rows.map(shelf).join('') || '<div class="card empty">没有</div>'}`;
 }
 function shelf(x) {
-  const own = editing === x.id;
-  return `<div class="card" style="margin-bottom:12px"><div class="row spread"><div><h3>${esc(x.title)}</h3><p class="small muted">${esc(x.id)} · 主角 ${WHO[x.lead]} · ${esc(x.place)} · 约 ${Math.round(x.seconds)} 秒 · ${esc(x.point)}${x.thread ? ` · 剧情线：${esc(x.thread)}` : ''}${x.laugh ? ` · 试看笑点 ${x.laugh}/5` : ''}${x.day ? ` · ${esc(x.day)} 用过` : ''}</p>${x.outdated ? '<p class="small" style="color:var(--warn)">后来的剧情已经走到它前面，正式集不再使用，可以改好台词再用或只做测试。</p>' : ''}</div><div class="row">
-      ${x.status === 'ready' ? `${!D.days.some(d => d.day === D.today) && !x.outdated ? `<button class="primary" data-act="startWith" data-script="${esc(x.id)}">用它做今天这一集</button>` : ''}<button data-act="tryScript" data-script="${esc(x.id)}">用它做一次测试</button>` : ''}${x.status !== 'used' && !own ? `<button data-act="edit" data-script="${esc(x.id)}">修改台词</button>` : ''}${x.status === 'ready' ? `<button data-act="shelf" data-script="${esc(x.id)}" data-to="dropped">不用</button>` : x.status === 'dropped' ? `<button data-act="shelf" data-script="${esc(x.id)}" data-to="ready">恢复可用</button>` : ''}</div></div>
+  const own = editing === x.id, id = `data-script="${esc(x.id)}"`;
+  return `<div class="card shelf${x.next ? ' next' : ''}"><div class="row">${x.next ? '<span class="st WAITING">下一集用它</span>' : ''}<span class="tag">${esc(x.origin)}</span><span class="small muted">${esc(x.id)}${x.day ? ` · <a data-go="day" data-day="${esc(x.day)}">${esc(x.day)} 这一集</a>` : ''}</span></div>
+    <h3 style="margin-top:8px">${esc(x.title)}</h3><p class="small muted">主角 ${WHO[x.lead]} · ${esc(x.place)} · 约 ${Math.round(x.seconds)} 秒${x.thread ? ` · 剧情线：${esc(x.thread)}` : ''}${x.laugh ? ` · 试看笑点 ${x.laugh}/5` : ''}</p><p class="small">${esc(x.story)}</p>${x.outdated ? '<p class="small" style="color:var(--warn)">后来的剧情已经走到它前面，正式集不再使用。可以改好台词再用，或只做测试。</p>' : ''}
+    ${own ? '' : `<div class="row" style="margin:10px 0 4px">${x.status === 'ready' ? `${x.next ? '<button data-act="queue" data-script="">取消下一集</button>' : x.outdated ? '' : `<button class="primary" data-act="queue" ${id}>下一集用它</button>`}` : ''}${x.status !== 'used' ? `<button data-act="edit" ${id}>修改台词</button>` : ''}${x.status === 'ready' ? `<button data-act="tryScript" ${id}>做一次测试</button><button data-act="shelf" ${id} data-to="dropped">不用</button>` : x.status === 'dropped' ? `<button data-act="shelf" ${id} data-to="ready">放回备用</button>` : ''}</div>`}
     ${own ? `${x.parts.map(s => `<div class="edit" data-shot="${s.id}"><b class="small">${s.id} ${WHO[s.who]}</b><div>${s.texts.map((t, n) => `<input type="text" data-text value="${esc(t)}"><input type="text" data-said placeholder="这句说中文就写在这里" value="${esc(s.said[n])}">`).join('') || '<span class="small muted">不说话，只有表情</span>'}</div><input type="text" data-zh value="${esc(s.zh)}"></div>`).join('')}<div class="row" style="margin-top:10px"><button class="primary" data-act="rewrite" data-script="${esc(x.id)}">保存</button><button data-act="edit" data-script="">取消</button><span class="small muted">左边上面是英文台词（也是字幕），下面是要说的中文原话，不说中文就空着；右边是给你看的意思。每个镜头最多 14 个英文词。停顿不变。</span></div>`
-    : fold('l-' + x.id, '台词和中文意思', talk(x.lines) + `<p class="small"><b>反转：</b>${esc(x.twist)}</p><p class="small"><b>为什么好笑：</b>${esc(x.why_funny)}</p>`)}</div>`;
+    : fold('l-' + x.id, '看台词', `<p class="small"><b>误会：</b>${esc(x.point)}</p>` + talk(x.lines) + `<p class="small"><b>反转：</b>${esc(x.twist)}</p><p class="small"><b>为什么好笑：</b>${esc(x.why_funny)}</p>`)}</div>`;
 }
 
 /* ---------------- settings */
@@ -212,8 +265,9 @@ function flow() {
   if (!S) return '';
   const back = {facts: 'script', taste: 'script', keycheck: 'keys', screen: 'film'};
   const model = p => p.id ? `${EXEC[p.platform]} · ${esc(p.model || '最强模型')}` : '';
-  return `<p class="small muted">共 ${S.steps.length + 1} 步。程序负责执行，角色负责判断，你只审核两次：选剧本，看成片并决定发布。点角色名可以改平台、模型、交叉验证和长期要求。</p>
-    <div class="card" style="margin-top:10px"><table class="flowt"><tr><th>步骤</th><th>负责</th><th>做什么</th><th>平台和模型</th><th>不合格时</th></tr>${S.phases.map(([t, ks]) => `<tr class="ph"><td colspan="5">${t}</td></tr>` + ks.map(k => { const s = S.steps.find(x => x.id === k), p = S.people[k], b = back[k]; return `<tr><td>${S.steps.indexOf(s) + 1}　${esc(s.title)}</td><td>${p.id ? `<a data-role-go="${p.id}">${p.id} ${esc(p.name)}</a>${k === 'screen' ? '<br><a data-role-go="J6">J6 试看观众</a>' : ''}` : '你'}</td><td>${esc(s.work)}</td><td>${model(p)}</td><td>${b ? `最多退回 ${S.rounds[b].now} 次` : k === 'shots' ? '重拍 1 次' : k === 'choose' ? '可以退回重做' : ''}</td></tr>`; }).join('')).join('')}<tr class="ph"><td colspan="5">发布</td></tr><tr><td>${S.steps.length + 1}　审核和发布</td><td>你</td><td>你看成片，勾选平台，选发布时间；批准后程序才提交，并确认各平台已经公开</td><td></td><td>可以退回重做</td></tr></table></div>
+  return `<p class="small muted">共 ${S.steps.length + 1} 步。程序负责执行，角色负责判断，你只审核两次：剧本，成片和发布。点角色名可以改平台、模型、交叉验证和长期要求。</p>
+    <div class="card" style="margin-top:10px"><table class="flowt"><tr><th>步骤</th><th>负责</th><th>做什么</th><th>平台和模型</th><th>不合格时</th></tr>${S.phases.map(([t, ks]) => `<tr class="ph"><td colspan="5">${t}</td></tr>` + ks.map(k => { const s = S.steps.find(x => x.id === k), p = S.people[k], b = back[k]; return `<tr><td>${S.steps.indexOf(s) + 1}　${esc(s.title)}</td><td>${p.id ? `<a data-role-go="${p.id}">${p.id} ${esc(p.name)}</a>${k === 'screen' ? '<br><a data-role-go="J6">J6 试看观众</a>' : ''}` : '你'}</td><td>${esc(s.work)}</td><td>${model(p)}</td><td>${b ? `最多退回 ${S.rounds[b].now} 次` : k === 'shots' ? '重拍 1 次' : k === 'choose' ? '可以修改或换一个' : ''}</td></tr>`; }).join('')).join('')}<tr class="ph"><td colspan="5">发布</td></tr><tr><td>${S.steps.length + 1}　审核和发布</td><td>你</td><td>你看成片，勾选平台，选发布时间；批准后程序才提交，并确认各平台已经公开</td><td></td><td>可以退回重做</td></tr></table></div>
+    <h2>每天的剧本从哪里来</h2><div class="card"><p>1. 你在剧本库里定为“下一集用它”的剧本：直接用，不检索。</p><p>2. 没有定：自动检索，写 3 个，把最好的 1 个交给你，其余好的进剧本库。</p><p>3. 没找到好故事，或者你点“换一个”：用当天剩下的，再用剧本库的备用剧本。</p><p class="small muted">不管从哪里来，都要你同意后才开始配音和画面。</p></div>
     <h2>退回次数</h2><div class="card"><div class="row">${['script', 'keys', 'film'].map(k => [k, S.rounds[k]]).map(([k, r]) => `<div><label>${esc(r.text)}</label><select class="short" data-save="${k}">${[...Array(r.most + 1).keys()].map(n => `<option ${n === r.now ? 'selected' : ''} value="${n}">最多 ${n} 次</option>`).join('')}</select></div>`).join('')}</div>
     <p class="small muted">用完次数后：剧本不合格就不用它；画面还有严重错误就停下等你决定。</p></div>
     <h2>固定要求</h2><div class="card"><p>全屏竖屏 1080×1920，${S.seconds[0]}–${S.seconds[1]} 秒，英文对白加少量中文，全部有英文字幕，中文台词再加中文字幕。</p><p>每集讲完整的小故事，剧情接着前面走。语言点永不重复，场景和笑点类型不连着用，四个人轮流当主角。</p><p>显卡被占用时等待，并避开 AI News 的制作时间，不关闭其他程序。</p><button data-act="plan" style="margin-top:8px">打开设计方案</button></div>`;
@@ -245,7 +299,7 @@ function settings() {
   return `<h2 style="margin-top:0">每天定时</h2><div class="card" id="plan"><p>${S.task ? `<span class="st done">已开启</span>　每天 ${esc(p.start)} 开始制作` : '<span class="st pending">关闭</span>　现在每一集都由你手动开始'}</p>
       <div class="row"><div><label>每天几点开始制作</label><input type="time" id="startAt" style="width:auto" value="${esc(p.start)}"></div><div><label>平时想几点发布（批准时还能改）</label><input type="time" id="outAt" style="width:auto" value="${esc(p.publish)}"></div></div>
       <div class="row" style="margin-top:12px"><button class="primary" data-act="scheduleOn">${S.task ? '按新时间保存' : '开启每天定时'}</button>${S.task ? '<button data-act="scheduleOff">关闭每天定时</button>' : '<button data-act="scheduleOff">只保存时间，不开启</button>'}</div>
-      <p class="small muted">定时只负责开始写剧本，写好后停下等你选。没有你的批准，什么都不会发布。建议和 AI News 的时间错开 2 小时以上。</p></div>
+      <p class="small muted">定时只负责开始写剧本，写好后停下等你审核。没有你的批准，什么都不会发布。建议和 AI News 的时间错开 2 小时以上。</p></div>
     <h2>发布平台</h2><div class="card"><p>平时默认勾选（批准时还能改）：</p><div class="plats">${PLATS.map(k => [k, S.channels[k]]).map(([k, n]) => `<label class="inline"><input type="checkbox" data-default="${k}" ${o.channels.includes(k) ? 'checked' : ''}>${esc(n)}${S.bad[k] ? `<span class="small">（${esc(S.bad[k])}）</span>` : ''}</label>`).join('')}</div>
       <div class="row" style="margin-top:8px"><button data-act="accounts">读取我的账号</button><span class="small muted">只读取，不会发布。账号和 AI Course 用的是同一套绑定。</span></div>
       ${a ? `<p class="small">YouTube：${a.youtube.ok ? esc(a.youtube.channel) : esc(a.youtube.error || '没有绑定')}</p>${a.social.ok === false ? `<p class="small" style="color:var(--bad)">Socialync：${esc(a.social.error)}</p>` : ''}${pf.length ? `<label>Socialync 资料组</label><div class="row">${pf.map(x => `<button data-act="profile" data-id="${esc(x.id)}" class="${x.id === o.profile ? 'primary' : ''}">${esc(x.name || x.id)}：${PLATS.filter(k => x.accounts[k] && k !== 'youtube').map(k => [k, x.accounts[k]]).map(([k, v]) => `${esc(S.channels[k])} ${esc(v.name || '')}${v.ok ? '' : '（要重新授权）'}`).join('、')}</button>`).join('')}</div><p class="small muted">${o.profile ? '紫色是正在用的。' : '请点一下要用的资料组。'}</p>` : ''}` : o.profile ? '<p class="small muted">已选好 Socialync 资料组。</p>' : ''}
@@ -275,7 +329,23 @@ document.addEventListener('click', async e => {
   if (t.dataset.go) return void go(t.dataset.go, t.dataset.day);
   const a = t.dataset.act, d = t.dataset.day || dayId;
   if (a === 'start') act({cmd: 'start', day: d}, t);
-  else if (a === 'startWith') { const r = await act({cmd: 'start', day: D.today, script: t.dataset.script}, t); if (r) go('today'); }
+  else if (a === 'stage') { stage = stage === +t.dataset.n ? -1 : +t.dataset.n; render(); }
+  else if (a === 'tab') { tab[page] = t.dataset.to; render(); }
+  else if (a === 'another') act({cmd: 'another', day: dayId}, t);
+  else if (a === 'revising') { revising = !revising; render(); if (revising) $('#reviseNote').focus(); }
+  else if (a === 'revise') {
+    const note = $('#reviseNote').value.trim();
+    if (!note) return toast('请写明你的要求', true);
+    revising = false;
+    if (!await act({cmd: 'revise', day: dayId, note}, t)) revising = true;
+  }
+  else if (a === 'idea') {
+    const text = $('#ideaText').value.trim();
+    if (text.length < 5) return toast('请用一两句话写下你的点子', true);
+    act({cmd: 'idea', text}, t);
+  }
+  else if (a === 'ideaAgain' || a === 'ideaHide') act({cmd: a, day: t.dataset.day}, t);
+  else if (a === 'queue') act({cmd: 'queue', script: t.dataset.script}, t);
   else if (a === 'approveNow' || a === 'approveAt') {
     const channels = $$('[data-plat]').filter(x => x.checked).map(x => x.dataset.plat), at = $('#publishAt').value;
     if (!channels.length) return toast('请至少勾选一个平台', true);
@@ -283,15 +353,14 @@ document.addEventListener('click', async e => {
     const r = await act({cmd: 'approve', day: dayId, channels, at: a === 'approveAt' ? at : ''}, t);
     if (!r) touched = true;
   }
-  else if (a === 'recall' || a === 'resend') act({cmd: a, day: dayId}, t);
+  else if (a === 'recall' || a === 'resend') act({cmd: a, day: d, channel: t.dataset.channel || ''}, t);
   else if (a === 'scheduleOn' || a === 'scheduleOff') act({cmd: 'schedule', on: a === 'scheduleOn', start: $('#startAt').value, publish: $('#outAt').value}, t);
   else if (a === 'accounts') { const r = await act({cmd: 'accounts'}, t); if (r) { accounts = r; render(); } }
   else if (a === 'profile') { const x = accounts.social.profiles.find(p => p.id === t.dataset.id); act({cmd: 'save', profile: x.id, accounts: Object.fromEntries(Object.entries(x.accounts).filter(([, v]) => v.ok).map(([k, v]) => [k, v.id]))}, t); }
   else if (a === 'sync') act({cmd: 'sync'}, t);
   else if (a === 'url') request({cmd: 'show', what: 'url', url: t.dataset.url}).catch(() => 0);
-  else if (a === 'pause') act({cmd: 'pause', day: dayId}, t);
+  else if (a === 'pause') act({cmd: 'pause', day: d}, t);
   else if (a === 'choose') act({cmd: 'choose', day: dayId, script: t.dataset.script}, t);
-  else if (a === 'chooseSpare') act({cmd: 'choose', day: dayId, script: $('#spare').value}, t);
   else if (a === 'redo') {
     const s = $('#redoStep').value, n = $('#redoNote').value.trim();
     if (!n && !['choose', 'voice', 'shots', 'film'].includes(s)) return toast('请写明你的要求', true);
@@ -318,7 +387,8 @@ function selfTest() {
   const bad = [], c = $('#content');
   if (!D) bad.push('no state');
   if ($('#content > p.muted:only-child')) bad.push('page not read');
-  if (isDay() && X && $$('.sp[data-step]').length !== X.order.length) bad.push('steps');
+  if (isDay() && X && $$('.sp[data-step]').length !== X.order.length || isDay() && $$('.stage').length !== 5) bad.push('steps');
+  if (page === 'past' && $$('.tabs button').length !== 4 || page === 'library' && $$('.tabs button').length !== 3) bad.push('tabs');
   if (page === 'roles' && $$('.role-card').length !== S.roles.length) bad.push('roles');
   if (page === 'flow' && $$('.flowt tr').length !== S.steps.length + S.phases.length + 3) bad.push('flow');
   if (c.scrollWidth > c.clientWidth + 2) bad.push('too wide');
