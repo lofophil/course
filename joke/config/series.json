@@ -1,0 +1,234 @@
+{
+ "series": "Yeah Nah, Mum",
+ "zh": "一家四口的澳洲生活",
+ "about": "陈家住在澳洲的普通郊区。父母来自中国，两个儿子在澳洲出生，一个上中学，一个上小学。同一张饭桌上有两种语言、两种客气和两种着急。每一集是一个完整的小故事，人物和剧情连着走。",
+ "warmth": "这一家人互相爱护。父母聪明、有本事，英文够用；儿子不嫌弃父母。谁都会出丑，谁都有赢的时候。笑的是误会和各自的道理，不是口音、穷或者“土”。",
+ "style": "High-quality warm family comedy, full-frame cinema camera, 50mm lens, shallow depth of field, bright natural Australian daylight, the face clearly lit by soft light from the front, natural skin tones and natural skin texture.",
+ "people": {
+  "dad": {
+   "name": "David Chen",
+   "zh_name": "陈卫东",
+   "call": "爸爸",
+   "age": 42,
+   "he": true,
+   "side": "right",
+   "voice": "dad",
+   "look": "A Chinese man of 42 with a broad friendly face, light tan skin with a few fine lines around the eyes, short neat black hair, thick straight eyebrows and thin silver-framed rectangular glasses, clean-shaven. He looks calm, practical and quietly stubborn.",
+   "wear": "a navy blue polo shirt with a plain collar; no logo, no jewellery.",
+   "neutral": "a calm, serious face, mouth closed",
+   "zh": "来自中国北方，做过工程师，现在在市政管道公司上班。什么都按字面理解，爱讲道理、爱省钱、爱修东西。一本正经，从不觉得自己在说笑话。",
+   "speaks": "英文简短、准确、没有俚语，偶尔直接把成语翻成英文。着急时说中文。"
+  },
+  "mum": {
+   "name": "Mei Chen",
+   "zh_name": "刘梅",
+   "call": "妈妈",
+   "age": 40,
+   "he": false,
+   "side": "right",
+   "voice": "mum",
+   "look": "A Chinese woman of 40 with a soft round face, fair smooth skin, warm dark brown eyes, shaped eyebrows, light natural make-up and a wavy chin-length dark brown bob. She looks warm, quick-witted and always one step ahead.",
+   "wear": "a soft coral-red knitted cardigan over a plain white blouse; no logo, no jewellery.",
+   "neutral": "a warm, knowing look, mouth closed",
+   "zh": "来自中国南方，做会计。话里有话，“随便”从来不是随便。关心人的方式是切水果和提问题。全家真正做决定的人。",
+   "speaks": "英文流利、客气，越客气越危险。关键的一句常用中文。"
+  },
+  "ethan": {
+   "name": "Ethan Chen",
+   "zh_name": "陈一鸣",
+   "call": "大儿子",
+   "age": 13,
+   "he": true,
+   "side": "left",
+   "voice": "ethan-a",
+   "look": "A Chinese Australian boy of 13 in his first years of high school, slim, with an oval face, light skin, dark brown eyes and short straight black hair with a soft side fringe. He looks kind, thoughtful and permanently diplomatic.",
+   "wear": "a plain light grey crew-neck sweatshirt; no logo, no jewellery.",
+   "neutral": "a patient, slightly worried look, mouth closed",
+   "zh": "13 岁，在澳洲出生，上八年级。全家的翻译，替父母接电话、看学校邮件，翻译时会偷偷把话变温和。最怕父母在同学面前出现。中文能听懂，说得还行。",
+   "speaks": "自然的澳洲中学生英文，句子里常有犹豫和圆场，爱说 “It is fine” 其实不 fine。"
+  },
+  "leo": {
+   "name": "Leo Chen",
+   "zh_name": "陈一乐",
+   "call": "小儿子",
+   "age": 8,
+   "he": true,
+   "side": "left",
+   "voice": "leo-a",
+   "look": "A Chinese Australian boy of 8 with a round childlike face, smooth light skin, big lively dark brown eyes, a slightly messy black bowl haircut and a cheeky smile. He looks cheerful, curious and completely unbothered.",
+   "wear": "a plain mustard-yellow T-shirt; no logo, no jewellery.",
+   "neutral": "a relaxed, curious look, mouth closed",
+   "zh": "8 岁，在澳洲出生，上三年级。想到什么说什么，常把家里的秘密说出来。俚语是在学校操场学的，中文只会吃的和挨骂的词，但很敢说。常常歪打正着。",
+   "speaks": "很短的句子，直接、认真、好奇。说中文时会用错词，意思就变了。"
+  }
+ },
+ "offscreen": {
+  "grandma": "奶奶，在国内，只在电话和视频里被提到",
+  "barry": "邻居 Barry，土生土长的澳洲人，草坪修得比爸爸好，只被提到"
+ },
+ "sets": {
+  "dining": {
+   "zh": "家里饭桌",
+   "group": "home",
+   "prompt": "Cosy dining area of an Australian family home at breakfast time, seen at eye level from across a light wooden dining table whose empty top is at the lower edge of the picture. A large window with soft morning sunlight and green gum trees outside on the left. Behind, softly out of focus: a pale wall, a wooden sideboard with a white rice cooker, a fruit bowl and a round warm pendant lamp on the right."
+  },
+  "kitchen": {
+   "zh": "家里厨房",
+   "group": "home",
+   "prompt": "Bright lived-in kitchen of an Australian family home in the morning, seen at eye level. A window above the sink with daylight on the left. Softly out of focus behind: white cabinets, a gas cooktop with a steel wok, jars of dried goods without labels and a green plant on the right."
+  },
+  "living-room": {
+   "zh": "家里客厅",
+   "group": "home",
+   "prompt": "Comfortable living room of an Australian family home in the late afternoon, seen at eye level. Sliding glass doors to a green garden on the left. Softly out of focus behind: a beige sofa with a folded blanket, a wooden shelf with family photo frames that are too blurred to recognise and a floor lamp on the right."
+  },
+  "backyard": {
+   "zh": "后院烧烤",
+   "group": "home",
+   "prompt": "Sunny suburban Australian backyard, seen at eye level. A lawn and a tall gum tree on the left. Softly out of focus behind: a timber fence, a stainless steel barbecue, a rotary clothes line and a lemon tree on the right."
+  },
+  "front-yard": {
+   "zh": "家门口草坪",
+   "group": "home",
+   "prompt": "Front lawn of a single-storey brick house in an Australian suburb in the morning, seen at eye level. A quiet tree-lined street on the left. Softly out of focus behind: a neat green lawn, a plain letterbox without numbers, a low hedge and a red-brown brick wall on the right."
+  },
+  "supermarket": {
+   "zh": "超市",
+   "group": "supermarket",
+   "prompt": "Bright modern Australian supermarket in the fresh produce section, seen at eye level. Wide glass entrance with daylight on the left. Softly out of focus behind: neat rows of apples, bananas and lettuces, tall shelves with plain packages without readable labels and a row of round ceiling lamps on the right. No signs."
+  },
+  "asian-grocer": {
+   "zh": "亚洲超市",
+   "group": "supermarket",
+   "prompt": "Bright Asian grocery shop in Australia in the produce section, seen at eye level. Large shop window with daylight on the left. Softly out of focus behind: crates of leafy greens and fruit without signs, shelves of jars without readable labels and round ceiling lamps on the right."
+  },
+  "high-school": {
+   "zh": "中学",
+   "group": "high-school",
+   "prompt": "Courtyard of an Australian high school on a sunny afternoon, seen at eye level. Tall shady gum trees on the left. Softly out of focus behind: a modern two-storey brick school building with large windows, a covered walkway, grey metal lockers and a long wooden bench on the right. No signs, no readable text."
+  },
+  "primary-school": {
+   "zh": "小学",
+   "group": "primary-school",
+   "prompt": "Entrance of a small Australian primary school on a sunny afternoon, seen at eye level. Large shady gum trees on the left. Softly out of focus behind: a low cream-coloured weatherboard classroom with a veranda, colourful hopscotch painted on the ground, a low green fence and empty school bag hooks on the right. No signs, no readable text."
+  },
+  "bus": {
+   "zh": "公交车上",
+   "group": "bus",
+   "prompt": "Inside of a clean modern Australian city bus in daylight, seen at eye level from the front towards the rear seats. Large side windows with blurred green suburban trees on the left. Softly out of focus behind: rows of dark blue fabric seats, yellow grab poles and the rear window on the right. No signs, no readable text."
+  },
+  "bus-stop": {
+   "zh": "公交车站",
+   "group": "bus",
+   "prompt": "Suburban Australian bus stop on a bright morning, seen at eye level. A quiet tree-lined street on the left. Softly out of focus behind: a glass and steel bus shelter with an empty bench, a low hedge and a brick fence on the right. No signs, no posters, no readable text."
+  },
+  "playground": {
+   "zh": "游乐场",
+   "group": "playground",
+   "prompt": "Colourful outdoor children's playground in an Australian suburb on a sunny day, seen at eye level. Shady green trees on the left. Softly out of focus behind: a red and yellow slide, a climbing frame, swings, soft rubber ground and a blue shade sail on the right. No signs."
+  },
+  "park": {
+   "zh": "公园",
+   "group": "park",
+   "prompt": "Large green Australian suburban park on a clear morning, seen at eye level. A calm duck pond and tall gum trees on the left. Softly out of focus behind: a wide lawn, a wooden picnic table, a curved walking path and a small timber shelter on the right. No signs."
+  },
+  "beach": {
+   "zh": "海滩",
+   "group": "beach",
+   "prompt": "Wide Australian beach on a clear morning, seen at eye level. Blue sea and gentle waves on the left. Softly out of focus behind: pale golden sand, low green dunes and a wooden walkway on the right."
+  },
+  "car": {
+   "zh": "车里",
+   "group": "other",
+   "prompt": "Interior of a clean family car parked in daylight, seen from the dashboard towards the seats at eye level. A side window with blurred green trees on the left. Softly out of focus behind: grey fabric headrests, the rear window and a soft glow of sun on the right."
+  },
+  "market": {
+   "zh": "周末市集",
+   "group": "other",
+   "prompt": "Relaxed weekend community market in an Australian park in the morning, seen at eye level. Sunlit trees on the left. Softly out of focus behind: white canvas stall roofs, wooden crates of vegetables and strings of round lamps on the right. No signs, no readable text."
+  },
+  "chinese-school": {
+   "zh": "周六中文学校教室",
+   "group": "other",
+   "prompt": "Bright classroom in the morning, seen at eye level. Large windows with daylight and green trees on the left. Softly out of focus behind: small wooden desks and chairs, a clean empty green board, a shelf with blurred books and a globe on the right. No writing, no posters."
+  },
+  "cafe": {
+   "zh": "街角咖啡馆",
+   "group": "other",
+   "prompt": "Sunny corner cafe in an Australian suburb, seen at eye level from a small round table. Tall window with green street trees on the left. Softly out of focus behind: a pale tiled wall, a wooden counter with a coffee machine without a brand, two round warm pendant lamps and a plant on the right."
+  }
+ },
+ "kinds": {
+  "literal": "按字面理解英文",
+  "hidden-meaning": "话里有话，没说出来的才是重点",
+  "slang": "澳洲俚语",
+  "wrong-mandarin": "儿子的中文说错了，意思全变",
+  "proverb": "成语谚语直译",
+  "interpreter": "大儿子的“温和翻译”",
+  "habit": "生活习惯不同",
+  "expectation": "父母的期望和澳洲的“随意”（成绩、作业、兴趣班）",
+  "politeness": "客气、面子、抢着买单",
+  "money": "省钱、还价、免费的东西",
+  "family-chat": "家庭群、语音和表情",
+  "festival": "两边的节日",
+  "more-aussie": "父母比儿子更像澳洲人",
+  "school": "澳洲学校里的事，父母第一次听说"
+ },
+ "twists": {
+  "swap": "两代人互换了立场",
+  "knew-it": "父母早就知道了",
+  "backfire": "办法反过来用到自己身上",
+  "bigger-problem": "小问题背后是更大的问题",
+  "wrong-target": "说了半天，说的是另一件事",
+  "mistake-works": "说错了，结果却对了",
+  "sincere": "最后突然说了真心话",
+  "already-did": "正在反对的事自己已经做了",
+  "agreement": "争了半天，意思完全一样",
+  "translation": "翻译才是骗人的那一个",
+  "mum-wins": "妈妈早就安排好了"
+ },
+ "threads": {
+  "comedy-club": {
+   "zh": "Ethan 的秘密",
+   "start": "Ethan 报名了学校的单口喜剧比赛，不敢告诉父母，因为素材全是他们。只有 Leo 知道。",
+   "goal": "比赛那天父母坐在第一排，反应和他想的完全不同。"
+  },
+  "citizen-dad": {
+   "zh": "爸爸学做澳洲人",
+   "start": "爸爸决定认真“融入”，把烧烤、草坪和俚语当作工程项目来学。",
+   "goal": "他成了整条街最像澳洲人的人，两个儿子反而跟不上。"
+  },
+  "leo-mandarin": {
+   "zh": "Leo 学中文",
+   "start": "奶奶说想和 Leo 好好聊一次，Leo 被送进周六中文学校。",
+   "goal": "他和奶奶视频，用错了词，却说到了她心里。"
+  },
+  "dumplings": {
+   "zh": "妈妈的饺子摊",
+   "start": "邻居尝了妈妈的饺子，劝她去周末市集摆摊，她说“随便做做”。",
+   "goal": "“随便做做”变成全家排班的正式生意。"
+  },
+  "barry": {
+   "zh": "和邻居 Barry 的草坪",
+   "start": "邻居 Barry 说爸爸的草坪 “not bad”，爸爸认为这是批评。",
+   "goal": "爸爸明白了 not bad 是很高的夸奖，也学会了这样夸儿子。"
+  },
+  "grandma-visit": {
+   "zh": "奶奶要来了",
+   "start": "奶奶说“可能”会来澳洲住一阵，全家都在猜“可能”的意思。",
+   "goal": "奶奶真的要来了，发现行李里全是给他们带的吃的。"
+  }
+ },
+ "children": "两个儿子是未成年人：只写日常、温暖、健康的情节。不写恋爱、身材和外貌评价、危险行为、体罚和羞辱；孩子出丑时，家人是善意的。",
+ "places": {
+  "home": "家庭",
+  "supermarket": "超市",
+  "high-school": "中学",
+  "primary-school": "小学",
+  "bus": "公交",
+  "playground": "游乐场",
+  "park": "公园",
+  "beach": "海滩",
+  "other": "偶尔用的地方"
+ }
+}

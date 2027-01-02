@@ -1,0 +1,71 @@
+{
+ "note": "全部样本由本机的开源 Kokoro 模型合成，不是真人录音。孩子的声音是把合成的声音整体调高得到的。",
+ "pace": {
+  "start": 0.37,
+  "en": 0.06,
+  "start_zh": 0.2,
+  "zh": 0.165
+ },
+ "choices": {
+  "ethan": [
+   "ethan-a",
+   "ethan-b",
+   "ethan-c"
+  ],
+  "leo": [
+   "leo-a",
+   "leo-b",
+   "leo-c"
+  ]
+ },
+ "samples": {
+  "dad": {
+   "file": "dad.wav",
+   "sha256": "99167fb6f9078d234f19dfb168bb1006699e125821f4380d472a6181cf636cfd",
+   "text": "今天早上我把草坪又修了一遍，修得很整齐。邻居走过来看了看，说还不错。我想了一上午，不知道他到底是什么意思。",
+   "made_from": "zm_010（Kokoro v1.1-zh）"
+  },
+  "mum": {
+   "file": "mum.wav",
+   "sha256": "52dbd225ef108c1c0c1efdaca0df3513f64daa79d812c0dc7dc4a4b7e45663ee",
+   "text": "你们先吃，不用等我，我一点都不饿。水果在冰箱里，已经切好了。晚上早点回来，外面冷，多穿一件衣服。",
+   "made_from": "zf_001（Kokoro v1.1-zh）"
+  },
+  "ethan-a": {
+   "file": "ethan-a.wav",
+   "sha256": "a70950e99a8ea030b5df14a873a6dc21a647ab56618a40a15918f61e992331dd",
+   "text": "So, um, what Mum is trying to say is that she would really like you to stay for dinner. And Dad agrees. He just shows it in a very quiet way.",
+   "made_from": "am_puck，调高"
+  },
+  "ethan-c": {
+   "file": "ethan-c.wav",
+   "sha256": "e7efeb4aaed7fadccf6dcc6aa49d8117c8d240fd9428f8f9d22ff1e115ae14a4",
+   "text": "So, um, what Mum is trying to say is that she would really like you to stay for dinner. And Dad agrees. He just shows it in a very quiet way.",
+   "made_from": "af_heart，略调低"
+  },
+  "ethan-b": {
+   "file": "ethan-b.wav",
+   "sha256": "4bbb8077208ddb8faea23842c6252b41089ff4f1e5fbebd7209fe08d0346ccc5",
+   "text": "So, um, what Mum is trying to say is that she would really like you to stay for dinner. And Dad agrees. He just shows it in a very quiet way.",
+   "made_from": "af_nicole"
+  },
+  "leo-c": {
+   "file": "leo-c.wav",
+   "sha256": "e0dcfe4bf6a8e9d6ed6c1346ff266af40c70eb39a0152f72a0a790fad53c9102",
+   "text": "I told my teacher that we eat chicken feet, and she said wow. Then everyone at school wanted some. Can we bring some tomorrow? Please?",
+   "made_from": "am_puck，调高很多"
+  },
+  "leo-b": {
+   "file": "leo-b.wav",
+   "sha256": "405708676066ee6ca9bd5dad76d826527e128cc2b315279e0f791ec019e1f9e4",
+   "text": "I told my teacher that we eat chicken feet, and she said wow. Then everyone at school wanted some. Can we bring some tomorrow? Please?",
+   "made_from": "af_bella，调高"
+  },
+  "leo-a": {
+   "file": "leo-a.wav",
+   "sha256": "1ae3f3aca7f19a776e248b6de42930bef557e82ab761de531f1acc59e1534575",
+   "text": "I told my teacher that we eat chicken feet, and she said wow. Then everyone at school wanted some. Can we bring some tomorrow? Please?",
+   "made_from": "af_heart，调高"
+  }
+ }
+}
