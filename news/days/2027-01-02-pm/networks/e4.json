@@ -1,0 +1,257 @@
+{
+ "id": "e4",
+ "events": [
+  {
+   "id": "n1",
+   "when": "2026-03",
+   "title": {
+    "en": "Saudis secretly hit Iran: report",
+    "zh": "据报沙特悄悄打伊朗"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "id": "n2",
+   "when": "2026-04",
+   "title": {
+    "en": "Fewer attacks on Saudis, briefly",
+    "zh": "沙特挨打一度减少"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "id": "n3",
+   "when": "2026-05-18",
+   "title": {
+    "en": "Trump puts off Iran strike",
+    "zh": "特朗普推迟打伊朗"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "id": "n4",
+   "when": "2026-08-02",
+   "title": {
+    "en": "Trump calls off massive attack",
+    "zh": "特朗普取消大规模打击"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "id": "n5",
+   "when": "2027-01-01",
+   "title": {
+    "en": "Saudis reportedly urge restraint",
+    "zh": "据报沙特王储劝特朗普"
+   },
+   "rests_on": [
+    "F4",
+    "E1"
+   ]
+  },
+  {
+   "id": "n6",
+   "when": "2027-01-01",
+   "title": {
+    "en": "US and Israel strike Iran again",
+    "zh": "美以又大规模轰炸伊朗"
+   },
+   "rests_on": [
+    "F2",
+    "F4",
+    "P4"
+   ]
+  },
+  {
+   "id": "n7",
+   "when": "2027-01-02",
+   "title": {
+    "en": "Iran fires missiles at the Gulf",
+    "zh": "伊朗导弹打向海湾多国"
+   },
+   "rests_on": [
+    "F1",
+    "F2"
+   ]
+  }
+ ],
+ "things": [
+  {
+   "id": "t1",
+   "kind": "organization",
+   "name": {
+    "en": "Gulf states",
+    "zh": "海湾国家"
+   }
+  },
+  {
+   "id": "t2",
+   "kind": "topic",
+   "name": {
+    "en": "A deal in sight",
+    "zh": "眼看能谈成"
+   }
+  },
+  {
+   "id": "t3",
+   "kind": "topic",
+   "name": {
+    "en": "Quiet talks with Iran",
+    "zh": "私下找伊朗谈"
+   }
+  }
+ ],
+ "links": [
+  {
+   "from": "n1",
+   "to": "t3",
+   "label": {
+    "en": "then talks",
+    "zh": "打完就谈"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "t3",
+   "to": "n2",
+   "label": {
+    "en": "days later",
+    "zh": "几天后"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n3",
+   "label": {
+    "en": "asked, he held",
+    "zh": "劝住了"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n3",
+   "label": {
+    "en": "reason to wait",
+    "zh": "愿意等"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n4",
+   "label": {
+    "en": "worked again",
+    "zh": "又劝住了"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n4",
+   "label": {
+    "en": "waits again",
+    "zh": "又愿意等"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n5",
+   "label": {
+    "en": "asks again",
+    "zh": "再去劝"
+   },
+   "rests_on": [
+    "F4",
+    "E1"
+   ]
+  },
+  {
+   "from": "n5",
+   "to": "n6",
+   "label": {
+    "en": "didn't stop it",
+    "zh": "没劝住"
+   },
+   "rests_on": [
+    "F4",
+    "E1"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n6",
+   "label": {
+    "en": "not this time",
+    "zh": "这次没有"
+   },
+   "rests_on": [
+    "P4",
+    "E1"
+   ]
+  },
+  {
+   "from": "n6",
+   "to": "n7",
+   "label": {
+    "en": "Iran hits back",
+    "zh": "说是还击"
+   },
+   "rests_on": [
+    "F2"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "t3",
+   "label": {
+    "en": "December too",
+    "zh": "12月又找"
+   },
+   "rests_on": [
+    "E4"
+   ]
+  }
+ ],
+ "next": {
+  "title": {
+   "en": "Gulf: likely no open war, maybe a deal",
+   "zh": "海湾多半不明着打，可能私下谈妥"
+  },
+  "from": [
+   "n2",
+   "n6",
+   "n7"
+  ],
+  "rests_on": [
+   "S4",
+   "S5"
+  ]
+ },
+ "reading": {
+  "en": "Look at May and August: Gulf leaders asked Trump to hold off, he said a deal was close, and he did hold off; this time there was no deal in sight, and asking didn't stop him.",
+  "zh": "看图上5月和8月这两次：海湾国家一劝，特朗普又说快谈成了，他就没动手；这一次，眼前没有快谈成的协议，再劝就没劝住。"
+ }
+}

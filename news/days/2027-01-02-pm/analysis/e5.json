@@ -1,0 +1,441 @@
+{
+ "id": "e5",
+ "facts": [
+  {
+   "en": "The 48-hour New Year truce, brokered by the US, ran out at 11:01 pm Kyiv time on Friday, January 1, 2027. Missile alerts went off in Kyiv and across the north and centre of Ukraine within minutes, and many were lifted within half an hour.",
+   "zh": "美国促成的48小时新年停火，在基辅时间2027年1月1日（周五）晚上11点01分到期。几分钟之内，基辅和乌克兰北部、中部就响起了导弹警报，不少地方半小时内又解除了。",
+   "sources": [
+    "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
+    "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends",
+    "https://tass.com/defense/2244141"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Ukraine's Air Force says Russia attacked overnight into January 2 with Kh-59/69 missiles and 107 drones, 46 of them jet-powered. It says 92 drones were stopped and nine places were hit. Its drone count starts at 6 pm on January 1, about five hours before the truce ended.",
+   "zh": "乌克兰空军说，1月2日凌晨，俄军用Kh-59/69导弹和107架无人机发动袭击，其中46架是喷气式的；92架被拦下，有9个地方被击中。这个无人机数字是从1月1日傍晚6点算起的，那时离停火到期还有五个小时左右。",
+   "sources": [
+    "https://en.lb.ua/news/2027/01/02/57232_russia_attacks_ukraine_overnight.html",
+    "https://sfg.media/en/a/russia-and-ukraine-resume-long-range-strikes-after-new-year-truce/"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "Ukraine's military now says 16 civilians were killed and 44 hurt during the two days of the truce, and it counts 9,775 Russian violations, 8,068 of them drone strikes. On the morning of January 1 it had said six killed and 15 hurt. Russia says it kept to the truce and that Ukraine broke it 4,007 times. None of these counts has been independently checked.",
+   "zh": "乌克兰军方最新的说法是：停火这两天里，有16名平民死亡、44人受伤，俄军违反停火9775次，其中8068次是无人机袭击。1月1日早上，它公布的还是6人死亡、15人受伤。俄罗斯说自己遵守了停火，是乌克兰违反了4007次。这些数字都没有经过独立核实。",
+   "sources": [
+    "https://www.ukrinform.net/rubric-ato/4201079-russia-violated-new-year-ceasefire-nearly-10000-times-general-staff.html",
+    "https://tass.com/defense/2244141",
+    "https://thedefensepost.com/2027/01/01/ukraine-reports-ballistic-missile-drones-as-new-year-truce-with-russia-expires/"
+   ],
+   "status": "disputed"
+  },
+  {
+   "en": "The big long-range strikes did stop during the truce. The US military's European Command said no major long-range strikes had been reported, and Ukraine's own General Staff said Russia fired no missiles and dropped no aerial bombs in those 48 hours. Ukraine says drone strikes and shelling went on, and fighting at the front kept going.",
+   "zh": "停火期间，大规模的远程袭击确实停了。美军欧洲司令部说，没有接到大规模远程袭击的报告；乌克兰总参谋部自己也说，这48小时里俄军没有发射导弹，也没有投航空炸弹。但乌方说，无人机袭击和炮击没有停，前线也一直在打。",
+   "sources": [
+    "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends",
+    "https://www.ukrinform.net/rubric-ato/4201079-russia-violated-new-year-ceasefire-nearly-10000-times-general-staff.html",
+    "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "About two hours after the truce ended, a nine-storey block of flats in the north-eastern city of Sumy was hit. Ukraine's emergency service said on the morning of January 2 that 11 people were hurt and 54 were brought out of the building. A later report puts the injured at 13.",
+   "zh": "停火结束大约两个小时后，乌克兰东北部城市苏梅的一栋九层居民楼被击中。乌克兰紧急情况部门1月2日早上说，有11人受伤，54人从楼里救了出来。后来的一篇报道说，受伤的有13人。",
+   "sources": [
+    "https://en.lb.ua/news/2027/01/02/57220_russian_strike_sumy_leaves_11.html",
+    "https://sfg.media/en/a/russia-and-ukraine-resume-long-range-strikes-after-new-year-truce/"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "Ukraine's drones went back to work the same night. Russia's Defence Ministry says it shot down 91 of them over nine regions, Krasnodar, Crimea and the Black Sea. The governor of Tula region says 24 were destroyed there, with no damage. Pro-Ukrainian military channels say one target there was the Azot chemical plant in Novomoskovsk, which was also reported as a target in late October. We found no official confirmation from either side that it was the target this time.",
+   "zh": "同一天夜里，乌克兰的无人机也重新出动了。俄罗斯国防部说，它在九个州、克拉斯诺达尔、克里米亚和黑海上空一共击落了91架。图拉州州长说，当地击落了24架，没有造成损失。亲乌克兰的军事频道说，当地的目标之一是新莫斯科夫斯克的Azot化工厂。去年10月底，也有报道说这家厂是袭击目标。这次打的是不是它，没有查到两国官方的证实。",
+   "sources": [
+    "https://www.vedomosti.ru/politics/news/2027/01/02/1425568-sili-pvo-za-noch-unichtozhili",
+    "https://sfg.media/en/a/russia-and-ukraine-resume-long-range-strikes-after-new-year-truce/",
+    "https://www.kyivpost.com/post/88382"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "A third 48-hour truce, for Orthodox Christmas, is set for January 6 and 7, Moscow time. In Kyiv that means from 11:01 pm on January 5 to 11:01 pm on January 7.",
+   "zh": "第三次48小时停火是为东正教圣诞节安排的，按莫斯科时间是1月6日和7日，按基辅时间是1月5日晚上11点01分到1月7日晚上11点01分。",
+   "sources": [
+    "https://tass.com/defense/2244141",
+    "https://thedefensepost.com/2027/01/01/ukraine-reports-ballistic-missile-drones-as-new-year-truce-with-russia-expires/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The two sides swapped 1,400 prisoners of war over December 30 and 31, 700 from each side. Ukrainian negotiator David Arakhamia says another swap, 500 from each side, will happen around January 7.",
+   "zh": "12月30日和31日，双方一共交换了1400名战俘，每边700人。乌克兰谈判代表阿拉哈米亚说，1月7日前后还会再换一次，每边500人。",
+   "sources": [
+    "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+    "https://www.euronews.com/2027/01/01/russia-made-almost-no-advances-in-ukraine-in-2026-analysis-of-isw-data-shows"
+   ],
+   "status": "confirmed"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "Who broke the truce. Ukraine counts 9,775 Russian violations over the 48 hours and says its own troops only fired back. Russia counts 4,007 Ukrainian violations as of January 1 and says it held its fire except to respond. The two counts cover different periods, and nobody independent has checked either one.",
+   "zh": "是谁违反了停火。乌克兰说，48小时里俄军违反了9775次，自己的部队只是还击。俄罗斯说，截至1月1日乌克兰违反了4007次，俄军只是作出回应。两边统计的时间段不一样，也都没有独立的第三方核实过。"
+  },
+  {
+   "en": "When the 16 civilians died. Ukraine's General Staff says they were killed during the truce. At least one website ran a headline saying they were killed after it expired, and that does not match the original statement.",
+   "zh": "16名平民是什么时候遇难的。乌克兰总参谋部说，是在停火期间。但至少有一家网站的标题写成了停火到期之后，和原始通报对不上。"
+  },
+  {
+   "en": "Whether Moscow was ever offered a longer truce. Zelensky proposed it in public, and CNBC reported that the Kremlin rebuffed the idea. But Putin said on television that Moscow had received no proposal to go beyond the three two-day periods, and Peskov said on December 21 that he was unaware of any such request from Kyiv.",
+   "zh": "到底有没有人向莫斯科提过延长停火。泽连斯基公开提出过，CNBC报道说，克里姆林宫回绝了。但普京在电视采访里说，除了这三次、每次两天的停火，莫斯科没有收到延长的提议；佩斯科夫12月21日也说，不知道基辅有这样的请求。"
+  },
+  {
+   "en": "Whether Moscow wants peace. After a call on December 30, Donald Trump said he got the strong feeling that Vladimir Putin would like to end the war. Hours later Volodymyr Zelensky pointed to the blackouts after Russia's strikes that day and said they showed the opposite.",
+   "zh": "莫斯科到底想不想和平。12月30日通完电话，特朗普说，他强烈感觉到普京想结束战争。几个小时后，泽连斯基指着当天俄军空袭造成的大停电说，事实正好相反。"
+  },
+  {
+   "en": "Who struck hardest before the truce. Russian officials say a Ukrainian attack on the town of Lgov in Kursk region killed 23 people. Ukraine says Russia's strike on its power grid just before the truce killed at least two and cut power to hundreds of thousands.",
+   "zh": "停火之前谁下的手更重。俄罗斯官员说，乌军袭击库尔斯克州的利戈夫，造成23人死亡。乌克兰说，俄军在停火前夕空袭电网，至少2人死亡，几十万人停电。"
+  }
+ ],
+ "background": {
+  "en": "Russia launched its full-scale invasion in February 2022, and the war turns five next month. On December 11, 2026, Putin and Trump agreed on the phone to three short holiday truces of 48 hours each, and Ukraine signed on. The first one ended late on December 25, and Kyiv was hit by ballistic missiles about an hour later. Zelensky asked to join the three into one long truce, but the Kremlin kept to the original dates.",
+  "zh": "俄罗斯2022年2月全面进攻乌克兰，到下个月，这场仗就满五年了。2026年12月11日，普京和特朗普在电话里谈妥，节日期间停火三次，每次48小时，乌克兰也同意了。第一次停火12月25日深夜结束，大约一个小时后，基辅就挨了弹道导弹。泽连斯基提出把三次连成一次长的，克里姆林宫没有接，还是按原来的日子来。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "The truce had a fixed end time and nothing in it to carry it further. When the clock ran out, both armies were free to go back to long-range strikes, and both did.",
+    "zh": "这次停火写死了结束时间，也没有任何自动延长的安排。时间一到，两边的军队都可以重新打远程，结果两边都打了。",
+    "sources": [
+     "https://tass.com/defense/2234743",
+     "https://sfg.media/en/a/russia-and-ukraine-resume-long-range-strikes-after-new-year-truce/"
+    ]
+   },
+   {
+    "en": "Zelensky publicly proposed keeping the truce going, and the Kremlin did not take it up. Its spokesman Dmitry Peskov said there had been no talk of an extension, and Putin said it was not part of what he agreed with Trump. Putin also told a TV interviewer that Moscow had received no proposal to go beyond the three two-day truces. CNBC, which carried that remark, also reported that the Kremlin had rebuffed Zelensky's proposal.",
+    "zh": "泽连斯基公开提议延长停火，克里姆林宫没有接。发言人佩斯科夫说，没有谈过延长；普京说，他和特朗普谈好的内容里没有这一条。普京还在电视采访里说，除了这三次、每次两天的停火，莫斯科没有收到延长的提议。不过，报道这句话的CNBC同时也说，克里姆林宫回绝了泽连斯基的提议。",
+    "sources": [
+     "https://www.koreatimes.co.kr/world/20261225/zelenskyy-backs-extending-ceasefire-as-both-sides-report-breaches",
+     "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+     "https://tass.com/politics/2238855"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "The two sides want things in a different order. Ukraine wants the shooting to stop first. Moscow says it wants a full settlement, not a short truce, and in May 2026 it was still demanding that Ukraine pull out of the whole Donbas first. Kyiv calls that surrender.",
+    "zh": "双方想要的先后顺序不一样。乌克兰要先停火。莫斯科说，它要的是全面解决，不是短期停火；2026年5月，它还在要求乌克兰先从整个顿巴斯撤军。基辅说，那等于投降。",
+    "sources": [
+     "https://thedefensepost.com/2026/12/31/kremlin-says-new-round-of-ukraine-talks-could-be-held-in-abu-dhabi-in-january/",
+     "https://www.france24.com/en/europe/20260514-russia-pounds-kyiv-and-cities-across-ukraine-in-massive-air-attack-drones-missiles"
+    ]
+   },
+   {
+    "en": "The front line has barely moved, which probably makes strikes on cities and power plants matter more to Moscow. Russia gained less than 70 square kilometres in 2026, after more than 4,800 the year before.",
+    "zh": "前线几乎不动了，这可能让空袭城市和电厂对莫斯科更重要。2026年，俄军只多占了不到70平方公里，而前一年是4800多平方公里。",
+    "sources": [
+     "https://www.euronews.com/2027/01/01/russia-made-almost-no-advances-in-ukraine-in-2026-analysis-of-isw-data-shows",
+     "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "security",
+   "en": "Long-range attacks are back on both sides: missiles, bombs and drones over Ukraine, and drones over Russia.",
+   "zh": "双方的远程袭击都恢复了：乌克兰上空又有导弹、炸弹和无人机，俄罗斯上空又有无人机。"
+  },
+  {
+   "field": "economy",
+   "en": "Homes and factories in parts of Ukraine are on planned power cuts. The grid operator announced cuts of roughly 6 to 16 hours for January 1, and somewhat shorter ones for January 2. New strikes will most likely undo some of the repairs.",
+   "zh": "乌克兰一部分地区的居民和工厂都在按计划停电。电网公司安排1月1日停大约6到16个小时，1月2日短一些。新的空袭很可能让一部分抢修白干。"
+  },
+  {
+   "field": "politics",
+   "en": "Talks are still alive but not locked in. The Kremlin says a new round could be held in Abu Dhabi in January, while a US official says nothing is confirmed.",
+   "zh": "谈判还没断，但也没定下来。克里姆林宫说，1月可能在阿布扎比再谈一轮；一名美国官员说，什么都还没确定。"
+  },
+  {
+   "field": "society",
+   "en": "The missiles stop for two days, but the drones and the shelling don't, and then the missile sirens are back. It is hard for anyone to plan, rest or trust the next truce.",
+   "zh": "导弹停了两天，无人机和炮击却没停，停火一到期，导弹警报又响了。日子没法安排，人也歇不下来，下一次停火也很难让人信得过。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "security",
+   "until": "2027-01-11",
+   "leaning": "strong",
+   "en": "The January 6 and 7 truce will very likely go the same way: few or no missiles for two days, drones, shelling and fighting at the front the whole time, and Russian missiles or long-range drones over Ukrainian cities within three days of it ending.",
+   "zh": "1月6日到7日的停火，很可能还是老样子：这两天导弹很少，甚至没有，但无人机、炮击和前线的仗都不会停；结束后三天之内，俄军的导弹或者远程无人机又会飞到乌克兰城市上空。",
+   "basis": {
+    "en": "It happened this way after the truce in May, after Christmas, and again last night. The rules haven't changed, and the third truce has an end time too.",
+    "zh": "5月那次是这样，圣诞节那次是这样，昨天夜里又是这样。规矩没变，第三次停火也写好了结束时间。"
+   },
+   "signals": {
+    "en": "Watch for a big Russian strike on January 4 or 5, and what Ukraine's Air Force reports in the hours after 11:01 pm on January 7.",
+    "zh": "看1月4日、5日俄军会不会先来一次大空袭，再看1月7日晚上11点01分以后的几个小时，乌克兰空军报告什么。"
+   },
+   "against": {
+    "en": "Moscow agrees to an extension before the night of January 7, or one side calls the third truce off.",
+    "zh": "莫斯科在1月7日夜里之前同意延长，或者有一方干脆取消第三次停火。"
+   },
+   "from": [
+    "S5"
+   ]
+  },
+  {
+   "field": "politics",
+   "until": "2027-02-28",
+   "leaning": "strong",
+   "en": "There will most likely be no ceasefire without an end date by the end of February, even if the two sides do sit down in Abu Dhabi.",
+   "zh": "到2月底，多半还不会有一个不设期限的停火，就算双方真的在阿布扎比坐下来谈。",
+   "basis": {
+    "en": "Moscow says it wants a full settlement, not a short truce. That runs straight into the Donbas: in May 2026 it was still demanding that Ukraine pull out of all of it, and Kyiv calls that surrender. In February 2026 talks were also due in Abu Dhabi, and a huge strike came the night before.",
+    "zh": "莫斯科说，它要的是全面解决，不是短期停火。可要全面解决，就绕不开顿巴斯：2026年5月，它还在要求乌克兰从那里全部撤走，基辅说那等于投降。2026年2月，双方也是要在阿布扎比谈，结果前一天夜里就来了一次大空袭。"
+   },
+   "signals": {
+    "en": "Whether Washington and Kyiv confirm a date for the talks, and whether the Kremlin stops saying “settlement first”.",
+    "zh": "看华盛顿和基辅会不会确认谈判日期，看克里姆林宫还说不说“先全面解决”。"
+   },
+   "against": {
+    "en": "Moscow drops its demand on the Donbas, or Trump puts real pressure on it to stop first and talk later.",
+    "zh": "莫斯科放下对顿巴斯的要求，或者特朗普真的对它施压，要它先停火再谈。"
+   },
+   "from": [
+    "S3"
+   ]
+  },
+  {
+   "field": "economy",
+   "until": "2027-02-28",
+   "leaning": "moderate",
+   "en": "Ukraine will most likely still be having planned power cuts for homes and factories in at least some regions at the end of February.",
+   "zh": "到2月底，乌克兰至少还有一部分地区，居民和工厂多半仍要按计划停电。",
+   "basis": {
+    "en": "Two days without missiles or big long-range strikes are enough to patch the grid, not to rebuild it, and the long-range strikes came back the same night. Warmer weather late in February could ease things, but it won't fix broken power plants.",
+    "zh": "导弹和大规模远程袭击停两天，只够给电网打补丁，不够重修，而且到期当天夜里，远程袭击就回来了。2月下旬天气要是转暖，用电会松一些，但打坏的电厂不会自己好起来。"
+   },
+   "signals": {
+    "en": "The daily cut schedules from the grid operator Ukrenergo, and whether nuclear plants have to lower their output again.",
+    "zh": "看乌克兰电网公司每天公布的停电安排，看核电站会不会再次被迫降低发电量。"
+   },
+   "against": {
+    "en": "A separate deal to leave power plants alone, or a mild winter with no big strike on the grid.",
+    "zh": "双方单独谈成不打电厂，或者冬天不冷，电网也没再挨大的空袭。"
+   },
+   "from": [
+    "S6"
+   ]
+  },
+  {
+   "field": "society",
+   "until": "2027-01-31",
+   "leaning": "moderate",
+   "en": "The next prisoner swap will most likely go ahead by the end of January, even with missiles flying again.",
+   "zh": "就算导弹又飞起来了，下一次换战俘多半还是会在1月底之前完成。",
+   "basis": {
+    "en": "Swaps went ahead on December 30 and 31, right after heavy strikes by both sides. They bring people home and cost neither army any ground.",
+    "zh": "12月30日和31日，双方刚刚互相狠打过，战俘还是照换。换战俘能让人回家，哪一边的军队都不用让出地盘。"
+   },
+   "signals": {
+    "en": "Word from either side about buses or lists around January 7.",
+    "zh": "看1月7日前后，双方有没有公布名单，或者接人的大巴有没有出发。"
+   },
+   "against": {
+    "en": "A row over the lists, or one very deadly strike that makes a side walk away.",
+    "zh": "名单谈崩了，或者一次死伤很重的袭击让其中一方翻脸。"
+   },
+   "from": [
+    "S4"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "geopolitics",
+  "claim": {
+   "en": "This truce didn't fall apart, it just ran out. Moscow showed it can switch the missiles off when it wants to, and it keeps the break short because missiles in winter are the strongest pressure it has left.",
+   "zh": "这次停火不是谈崩了，是到点了。莫斯科已经证明，它想停导弹就能停；它只肯停两天，是因为冬天的导弹，是它手里最有力的筹码。"
+  },
+  "evidence": [
+   {
+    "en": "Ukraine's General Staff, which has no reason to flatter Russia, says there were no Russian missiles and no aerial bombs for 48 hours. Ukraine then reported guided bombs in the air within an hour of the deadline. Ukraine says drone strikes and shelling never stopped. But missiles and bombs that stop and start by the clock are following orders, not slipping out of control.",
+    "zh": "乌克兰总参谋部没有理由替俄罗斯说好话，可它也说，48小时里俄军没打导弹，没投航空炸弹。时间一过，不到一个小时，乌方就报告俄军投下了制导炸弹。乌方说，无人机袭击和炮击一直没停。可导弹和炸弹能踩着钟点停、踩着钟点打，说明这是听命令办事，不是管不住。",
+    "sources": [
+     "https://www.ukrinform.net/rubric-ato/4201079-russia-violated-new-year-ceasefire-nearly-10000-times-general-staff.html",
+     "https://thedefensepost.com/2027/01/01/ukraine-reports-ballistic-missile-drones-as-new-year-truce-with-russia-expires/"
+    ]
+   },
+   {
+    "en": "On the ground Russia is nearly stuck: less than 70 square kilometres gained in all of 2026. From the air it still gets results. One strike on December 30 left parts of Ukraine facing power cuts of up to 16 hours a day. That is why the missiles are the thing Moscow won't give away for free.",
+    "zh": "在地面上，俄军几乎走不动：2026年一整年，多占的地方不到70平方公里。可从空中打，效果还很大。12月30日的一次空袭之后，乌克兰有的地方一天要停电最多16个小时。所以，导弹是莫斯科不肯白白放下的东西。",
+    "sources": [
+     "https://www.euronews.com/2027/01/01/russia-made-almost-no-advances-in-ukraine-in-2026-analysis-of-isw-data-shows",
+     "https://news.liga.net/en/war/news/up-to-16-hours-without-electricity-per-day-ukrenergo-spoke-about-outages-on-the-first-day-of-2027"
+    ]
+   },
+   {
+    "en": "Zelensky said in public that the truce should run on through January 7, and ideally that the fighting shouldn't restart after that. The Kremlin didn't take it up. Putin said an extension wasn't in his deal with Trump, and he also said Moscow had received no proposal to go beyond the three two-day truces. CNBC reported that remark, and also reported that the Kremlin had rebuffed Zelensky. Either way, Moscow kept to its three short breaks. Putin's aide Yuri Ushakov said Russia wants a full settlement, not a short truce, and in May 2026 its price was still a Ukrainian pull-out from the whole Donbas, which Kyiv calls surrender.",
+    "zh": "泽连斯基公开说过，停火应该一直延续到1月7日，最好以后也别再打。克里姆林宫没有接。普京说，他和特朗普谈的没有延长这一条；他还说，除了这三次、每次两天的停火，莫斯科没有收到延长的提议。CNBC报道了这句话，同时也说克里姆林宫回绝了泽连斯基。不管是哪种情况，莫斯科都只守着那三次短的。普京的助手乌沙科夫说，俄罗斯要的是全面解决，不是短期停火。而在2026年5月，它开的条件还是乌克兰从整个顿巴斯撤军，基辅说那等于投降。",
+    "sources": [
+     "https://www.koreatimes.co.kr/world/20261225/zelenskyy-backs-extending-ceasefire-as-both-sides-report-breaches",
+     "https://thedefensepost.com/2026/12/31/kremlin-says-new-round-of-ukraine-talks-could-be-held-in-abu-dhabi-in-january/",
+     "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+     "https://www.france24.com/en/europe/20260514-russia-pounds-kyiv-and-cities-across-ukraine-in-massive-air-attack-drones-missiles"
+    ]
+   },
+   {
+    "en": "Days without missiles can also be used to save up missiles. Britain's defence intelligence said a 30-day energy truce in spring 2025 let Russia refill its stocks before a big strike that April. Ukraine's Defence Ministry, citing the Institute for the Study of War, says Russia fired no cruise missiles from December 12 to 22, then launched 76 missiles in the day before the Christmas truce.",
+    "zh": "不打导弹的日子，也可以用来攒导弹。英国国防情报部门说，2025年春天有过30天的能源停火，俄军趁机补足了库存，4月就来了一次大空袭。乌克兰国防部引用美国战争研究所的分析说，去年12月12日到22日，俄军一枚巡航导弹都没打，接着在圣诞停火前一天，一口气打了76枚导弹。",
+    "sources": [
+     "https://www.yahoo.com/news/uk-intelligence-russia-stockpiled-missiles-160006341.html",
+     "https://mod.gov.ua/en/explainers/christmas-ceasefire-ukraine-russian-violations"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2026-02-03",
+    "en": "In late January 2026, at Trump's request, Russia said it would hold off on Kyiv's energy sites until February 1. On the night of February 2 to 3 it fired 71 missiles and about 450 drones, and power plants were hit in the deep cold, a day before talks in Abu Dhabi.",
+    "zh": "2026年1月底，应特朗普的要求，俄罗斯说暂时不打基辅的能源设施，到2月1日为止。2月2日到3日夜里，它打了71枚导弹和大约450架无人机，天寒地冻的时候，电厂被击中，第二天双方就要在阿布扎比谈判。",
+    "alike": {
+     "en": "A short pause agreed between Trump and Putin, with an end date, in the middle of winter.",
+     "zh": "也是特朗普和普京说好的，也是短期，也有结束日期，也在大冬天。"
+    },
+    "differs": {
+     "en": "That pause was narrow and never written down clearly, and the sides even argued over which day it ended. This one covered all weapons and had exact times, so there is no doubt that the return to strikes was on schedule.",
+     "zh": "那次范围小，也没写清楚，连哪天结束双方都在吵。这次说好了所有武器都停，时间精确到分钟，所以恢复空袭就是按点来的，没什么可争的。"
+    },
+    "sources": [
+     "https://abcnews.com/International/russia-hits-ukraine-energy-targets-hundreds-drones-missiles/story?id=129805309",
+     "https://www.osw.waw.pl/en/publikacje/analyses/2026-02-03/a-sham-energy-truce-day-1441-war"
+    ]
+   },
+   {
+    "when": "2026-05-14",
+    "en": "Trump brokered a three-day truce around Russia's Victory Day in May 2026. Both sides sent long-range drones as soon as it ended. Two nights later Ukraine's Air Force counted 675 drones and 56 missiles, aimed mainly at Kyiv.",
+    "zh": "2026年5月，俄罗斯胜利日前后，特朗普促成了三天停火。停火一结束，双方就都放出了远程无人机。两天后的夜里，乌克兰空军统计到675架无人机和56枚导弹，主要打的是基辅。",
+    "alike": {
+     "en": "A holiday truce brokered by the US, with a fixed end and no agreement on land.",
+     "zh": "也是美国促成的节日停火，也有固定的结束时间，领土问题也没谈成。"
+    },
+    "differs": {
+     "en": "It was spring, so the power grid mattered less. And this time there is another truce only four days away, which may hold back the biggest strike for a few days, but won't stop it.",
+     "zh": "那时候是春天，电网没有现在这么要命。这次再过四天又有一次停火，最大的那轮空袭也许会晚几天，但挡不住。"
+    },
+    "sources": [
+     "https://www.france24.com/en/europe/20260514-russia-pounds-kyiv-and-cities-across-ukraine-in-massive-air-attack-drones-missiles"
+    ]
+   },
+   {
+    "when": "2026-12-26",
+    "en": "The first of these three holiday truces ended at 11:01 pm on December 25. About an hour later Russia hit Kyiv. Zelensky said 11 ballistic missiles were used, and at least 3,000 blocks of flats lost heating. Ukrainian officials said at least five people were killed across the country that night.",
+    "zh": "这三次节日停火的第一次，在12月25日晚上11点01分结束。大约一个小时后，俄军就打了基辅。泽连斯基说，俄军用了11枚弹道导弹，至少3000栋居民楼没了暖气。乌克兰官员说，那天夜里全国至少有5人死亡。",
+    "alike": {
+     "en": "The same deal, the same rules, the same length, one week earlier.",
+     "zh": "同一份安排，同样的规矩，同样的时长，只早了一个星期。"
+    },
+    "differs": {
+     "en": "The first night this time looks smaller for Kyiv, and Sumy took the worst reported hit. So the timing repeats, but the size changes from one truce to the next.",
+     "zh": "这次头一天夜里，基辅受的打击看起来小一些，目前报道里最重的是苏梅。可见时间点会重复，规模每次不一样。"
+    },
+    "sources": [
+     "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+     "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
+    ]
+   },
+   {
+    "when": "2020-07",
+    "en": "This one went the other way. In July 2020 a stricter ceasefire began in the Donbas. Over the next seven months, civilians killed or hurt by live fire fell from 50 to 5, compared with the seven months before, according to the International Crisis Group. It wore away from late 2020 and through 2021.",
+    "zh": "也有结果相反的例子。2020年7月，顿巴斯开始了一次规矩更严的停火。国际危机组织统计，跟之前七个月比，之后七个月里被炮火打死打伤的平民从50人降到5人。从2020年底到2021年，它才慢慢垮掉。",
+    "alike": {
+     "en": "The same two countries, the same region, and deep distrust on both sides.",
+     "zh": "还是这两个国家，还是这片地方，双方也一样互不信任。"
+    },
+    "differs": {
+     "en": "That deal banned starting a firefight and tightly limited firing back, so small clashes didn't snowball. It wasn't a two-day holiday break. Today's truces say when to stop, but not how to keep going, so this good example doesn't carry over yet.",
+     "zh": "那次的规定是，不许先开火，还击也卡得很严，小冲突就滚不成大仗，而且它不是只停两天的节日休战。现在这几次只说了什么时候停，没说怎么停下去，所以那个好结果眼下还套不过来。"
+    },
+    "sources": [
+     "https://www.ecoi.net/en/document/2057542.html"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "Because the missiles stopped for 48 hours and bombs and missiles were back within hours of the deadline, the pause was a choice made at the top. So what's missing is not the ability to stop, but the wish to.",
+    "zh": "导弹停了48小时，时间一过，几个小时内炸弹和导弹就都回来了，说明停不停是上面决定的。所以缺的不是停火的本事，是停火的意愿。",
+    "rests_on": [
+     "F2",
+     "F4",
+     "E1"
+    ]
+   },
+   {
+    "en": "Because Russia hardly moved on the ground in 2026 but can still black out cities from the air, missiles are its best bargaining chip, and winter is when that chip is worth the most. So Moscow has a clear reason not to put it away in January.",
+    "zh": "2026年俄军在地面上几乎没进展，可从空中还能让城市断电，所以导弹是它最好的筹码，而冬天又是这个筹码最值钱的时候。所以在1月份，莫斯科没有理由把它收起来。",
+    "rests_on": [
+     "E2",
+     "S1"
+    ]
+   },
+   {
+    "en": "Zelensky publicly proposed a longer truce. The Kremlin didn't take it up, and it says no proposal ever reached it. What it does say is that it wants a full deal, and that deal is stuck on the Donbas: Moscow has demanded that Ukraine leave, and Kyiv won't. So Moscow has a reason to hold back an open-ended truce until it gets its terms, and to agree only to breaks that cost it little: short, with an end time. Three times in 2026 a break like that was followed by heavy strikes within days, so this looks like a plan, not bad luck. And with the Donbas still unsettled, a truce with no end date is most likely not coming this winter.",
+    "zh": "泽连斯基公开提出延长，克里姆林宫没有接，还说没收到提议。它明说的是，要的是全面解决，而这件事就卡在顿巴斯：莫斯科要乌克兰撤走，基辅不肯。所以，条件没谈成之前，莫斯科有理由压着长期停火不给，只答应代价小的那种：时间短，到点就结束。2026年有三次这样的停火，结束后几天之内都来了猛烈的空袭，看起来是有意安排的，不是运气不好。顿巴斯谈不拢，不设期限的停火，这个冬天多半等不来。",
+    "rests_on": [
+     "E3",
+     "P1",
+     "P2",
+     "P3",
+     "S2"
+    ]
+   },
+   {
+    "en": "Because swapping prisoners takes no chip away from either side, those deals keep working while the big ones don't. So good news about prisoners tells us little about peace.",
+    "zh": "换战俘不会让哪一边丢掉筹码，所以这种小协议能一直办下去，大协议却办不成。所以换战俘是好消息，但不能说明和平近了。",
+    "rests_on": [
+     "F8",
+     "S2"
+    ]
+   },
+   {
+    "en": "The one truce that lasted for months had rules on firing back and wasn't built to end in two days. The January 6 and 7 truce has neither of those things. So it will most likely go like the last one: two days with few or no missiles and no big long-range strikes, while drones, shelling and the fighting at the front carry on, and then the missiles again.",
+    "zh": "唯一撑了好几个月的那次停火，对还击有严格规定，也不是两天就到期的那种。1月6日到7日这次，这两样都没有。所以很可能和刚过去的这次一样：导弹和大规模远程袭击停两天，无人机、炮击和前线的仗照旧，然后导弹再来。",
+    "rests_on": [
+     "P4",
+     "F3",
+     "F4",
+     "F7",
+     "S3"
+    ]
+   },
+   {
+    "en": "Ukraine's drones were over Russia again the same night, and pro-Ukrainian channels named a chemical plant in Tula region as a target. If Moscow keeps its winter pressure on, Kyiv has little reason to hold back on its own, because strikes inside Russia are its way of making Moscow pay too. With both sides striking and two-day breaks too short to change that, the long-range war will most likely run through the winter, and Ukraine's power grid will stay under strain.",
+    "zh": "停火到期当天夜里，乌克兰的无人机就又飞到了俄罗斯上空，亲乌克兰的频道说，图拉州一家化工厂是目标之一。莫斯科不肯放下冬天的压力，基辅就没什么理由单方面收手，因为打到俄罗斯境内，是它让莫斯科也付出代价的办法。两边都在打，只停两天又改变不了什么，所以这场远程战多半会打过整个冬天，乌克兰的电网也会一直吃紧。",
+    "rests_on": [
+     "F6",
+     "E2",
+     "S3",
+     "S5"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "The best argument against me goes like this. There have now been two truces in ten days, the missiles really did stop, and thousands of prisoners are home. The US military calls it a confidence-building step. Peace usually starts with small breaks that get longer. And Ukraine hits Russia hard too: Russian officials say its strike on Lgov killed 23 people just before this truce.",
+   "zh": "最有力的反对意见是这样的：十天里已经停了两次，导弹真的停了，几千名战俘也回了家。美军说，这是在建立信任。和平往往就是从小的停火开始，一次比一次长。再说，乌克兰下手也不轻：俄罗斯官员说，就在这次停火之前，它对利戈夫的袭击造成23人死亡。"
+  },
+  "answer": {
+   "en": "I agree the missiles and the big long-range strikes really did stop, that this very likely saved lives, and that both sides hit hard. But it wasn't peace for people on the ground: Ukraine says 16 civilians were killed and 44 hurt during those same 48 hours, and that drones and shelling never stopped. And confidence grows when each break is longer than the last. These are all 48 hours. Zelensky publicly proposed going longer, and the Kremlin didn't take it up, said no proposal had reached it, and kept to the short version. Until that changes, this is a timetable, not a path to peace.",
+   "zh": "导弹和大规模远程袭击确实停了两天，很可能也救了人，双方下手也都不轻，这些我都承认。可老百姓并没有真的太平：乌克兰方面说，就在这48小时里，有16名平民死亡、44人受伤，无人机和炮击一直没停。再说，信任要一点点长起来，得一次比一次停得久。现在每次都是48小时。泽连斯基公开提出延长，克里姆林宫没有接，说没收到提议，还是按短的来。这一点不变，它就只是一张时间表，不是一条通往和平的路。"
+  },
+  "outlook": {
+   "en": "The third truce will very likely repeat the first two, and the long-range war will most likely go on through the winter. The turning point to watch is the night of January 7: if the missiles stay quiet past 11:01 pm, Moscow has changed its mind about something.",
+   "zh": "第三次停火很可能还是前两次的样子，远程战多半会打过这个冬天。要看的转折点是1月7日夜里：过了11点01分，导弹要是还没响，那就说明莫斯科的想法真的变了。"
+  },
+  "confidence": "high"
+ }
+}

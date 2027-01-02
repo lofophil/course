@@ -1,0 +1,389 @@
+{
+ "id": "e2",
+ "facts": [
+  {
+   "en": "Early on Saturday 2 January, Iran time, the first wave of US and Israeli strikes hit a compound in the city of Mashhad. Axios and the New York Times, both quoting unnamed sources, say Supreme Leader Mojtaba Khamenei was the target.",
+   "zh": "伊朗时间1月2日（星期六）凌晨，美国和以色列的第一轮空袭打中了马什哈德的一处院落。阿克西奥斯新闻网和《纽约时报》都引用不具名的消息人士说，目标是最高领袖穆杰塔巴·哈梅内伊。",
+   "sources": [
+    "https://bnonews.com/index.php/2027/01/israel-tells-u-s-it-believes-irans-supreme-leader-mojtaba-khamenei-was-killed-axios/",
+    "https://www.iranintl.com/en/202701028493",
+    "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Nobody has confirmed whether Khamenei is alive. Axios reports that Israel has told Washington it believes he was killed. Donald Trump told the New York Times the odds were \"50-50, maybe 70-30\" and that he expected to know within 24 to 48 hours.",
+   "zh": "哈梅内伊是死是活，目前没有人能证实。据阿克西奥斯新闻网报道，以色列告诉美国，它认为哈梅内伊已经死了。特朗普对《纽约时报》说，可能性是“五五开，也许七三开”，还说24到48小时内应该会有结果。",
+   "sources": [
+    "https://bnonews.com/index.php/2027/01/israel-tells-u-s-it-believes-irans-supreme-leader-mojtaba-khamenei-was-killed-axios/",
+    "https://clashreport.com/world/articles/trump-tells-nyt-khamenei-and-vahidi-may-have-been-killed-in-u-s-strike-rx59noze3lr",
+    "https://www.jpost.com/middle-east/iran-news/article-920072"
+   ],
+   "status": "disputed"
+  },
+  {
+   "en": "Iranian state media say Saeed Jalili and his son were killed in the strikes. Jalili was a senior adviser to the leader, sat on the Supreme National Security Council as his representative, and led nuclear talks from 2007 to 2013.",
+   "zh": "伊朗官方媒体说，贾利利和儿子在空袭中身亡。贾利利是最高领袖的高级顾问，也是领袖在最高国家安全委员会的代表，2007年到2013年负责核谈判。",
+   "sources": [
+    "https://tass.com/world/2244257",
+    "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports",
+    "https://www.jpost.com/middle-east/iran-news/article-920072",
+    "https://www.biobiochile.cl/noticias/internacional/eeuu/2027/01/02/said-yalili-alto-cargo-irani-muere-junto-a-su-hijo-en-bombardeos-de-eeuu-e-israel-contra-iran.shtml",
+    "https://www.diariolibre.com/mundo/medio-oriente/2027/01/01/said-yalili-y-su-hijo-mueren-en-ataques-aereos/3764060"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The Tasnim news agency, quoting people close to him, reports that Ali Bagheri Kani was also killed. He was deputy secretary of the Supreme National Security Council and a former chief nuclear negotiator. Israeli outlet Ynet said there was no official confirmation when it published.",
+   "zh": "据塔斯尼姆通讯社援引他身边的人报道，巴盖里也在空袭中身亡。他是最高国家安全委员会副秘书，以前当过核谈判首席代表。以色列新闻网站Ynet发稿时说，官方还没有证实。",
+   "sources": [
+    "https://www.ynetnews.com/article/dvtoy92s5",
+    "https://www.jpost.com/middle-east/iran-news/article-920072"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "The Supreme National Security Council's first statement on 2 January said nothing about reports that the leader had been targeted. It said arrangements for running the country had been approved earlier, with the leader's backing, and that there would be no disruption.",
+   "zh": "1月2日，伊朗最高国家安全委员会发出第一份声明，没有提领袖遇袭的报道。声明说，怎么管理国家，事先已经安排好，领袖也同意了，国家运转不会中断。",
+   "sources": [
+    "https://www.yahoo.com/news/world/articles/iran-vows-cross-border-war-010615875.html"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "Iran hit back on 2 January all the same. The Revolutionary Guards announced missile and drone attacks on Israeli and US targets, and Iran told the UN it would keep going until the attacks on it stop \"completely and unconditionally\".",
+   "zh": "不过，伊朗1月2日照样还了手。革命卫队宣布，用导弹和无人机打击以色列和美国的目标。伊朗还告诉联合国，对方不完全、无条件停手，它就不会停。",
+   "sources": [
+    "https://tass.com/world/2244257",
+    "https://thepaper.cn/newsDetail_forward_34838655",
+    "https://en.abna24.com/news/1908511/Iran-calls-for-emergency-UNSC-meeting-over-US-Israeli-attacks"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The New York Times, as relayed by Iran International, says Guards commander Ahmad Vahidi was with Khamenei in the bunker, and that the homes of four senior officials were also targeted, including the parliament speaker and the head of the judiciary. Whether they were hurt is not known.",
+   "zh": "伊朗国际电视台转述《纽约时报》的报道说，革命卫队总司令瓦希迪当时和哈梅内伊同在地堡里。议长、司法总监等四名高官的家也成了目标。他们有没有受伤，现在还不知道。",
+   "sources": [
+    "https://www.iranintl.com/en/202701028493"
+   ],
+   "status": "single"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "Is he dead? Axios says Israel believes so. The senior US official it quotes put a condition on it: \"if he was in that building, he's dead\". The New York Times, citing two defence officials, says Israel is still working it out. In the official statements we found, Tehran neither confirms nor denies it.",
+   "zh": "人到底死没死？据阿克西奥斯新闻网报道，以色列认为他死了。它引用的美国高级官员加了一个前提：“如果他当时在那栋楼里，他就死了。”《纽约时报》援引两名国防官员说，以色列还在核实。在我们查到的官方声明里，德黑兰既没有证实，也没有否认。"
+  },
+  {
+   "en": "Who dropped the bombs? Axios says it was an Israeli strike. In his call with the New York Times, Trump spoke of it as a US strike on a meeting between Khamenei and the Guards chief.",
+   "zh": "是谁炸的？阿克西奥斯新闻网说是以色列。特朗普和《纽约时报》通话时，却说成是美军打击了哈梅内伊和革命卫队总司令的一次会面。"
+  },
+  {
+   "en": "Did it work? Iran's Revolutionary Guards say the US and Israeli attack failed to reach its goals. The US official quoted by Axios says the building was completely flattened.",
+   "zh": "打成了没有？伊朗革命卫队说，美国和以色列没有达到目的。阿克西奥斯新闻网引用的美国官员则说，那栋楼已经完全被夷平。"
+  },
+  {
+   "en": "What happened to Jalili's wife? Tasnim first reported that she was killed. It later corrected that, quoting someone close to Jalili: she was injured and taken to a nearby hospital. Some outlets are still running the first version.",
+   "zh": "贾利利的妻子怎么样了？塔斯尼姆通讯社最初说她身亡，后来援引贾利利身边的人更正：她受了伤，送到了附近的医院。部分媒体现在用的还是最初的说法。"
+  }
+ ],
+ "background": {
+  "en": "Mojtaba Khamenei took over on 8 March 2026, after his father Ali Khamenei was killed on 28 February, the first day of the war. He has not been seen in public since, and has spoken only through written messages. A ceasefire came in April and a memorandum to end the war in June, but the truce fell apart in July. A US naval blockade and months of stalled diplomacy followed, and then these strikes.",
+  "zh": "2026年2月28日，战争第一天，老领袖阿里·哈梅内伊被炸死。3月8日，他的儿子穆杰塔巴接班。从那以后，他一直没有公开露面，只发书面讲话。双方4月停火，6月签了结束战争的备忘录，可7月停火又破裂了。后来美国在海上封锁伊朗，谈判几个月没有进展，接着就是这一轮空袭。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "Months of economic pressure and diplomacy had produced no deal. Trump now says he wants victory, not an agreement, and Israel's prime minister says Washington sees diplomacy as exhausted.",
+    "zh": "几个月的经济施压和外交都没有谈出结果。特朗普现在说，他要的是胜利，不是协议。以色列总理也说，美国认为外交这条路已经走到头了。",
+    "sources": [
+     "https://tass.com/world/2244257",
+     "https://clashreport.com/world/articles/trump-tells-nyt-khamenei-and-vahidi-may-have-been-killed-in-u-s-strike-rx59noze3lr"
+    ]
+   },
+   {
+    "en": "The attackers appear to have had a location. An Israeli official told Axios there were \"strong indications\" Khamenei was in the compound, and Trump said the target was a meeting between him and the Guards chief. That may explain why Mashhad was in the first wave.",
+    "zh": "美以很可能掌握了具体地点。以色列官员对阿克西奥斯新闻网说，有“很强的迹象”显示哈梅内伊就在那里。特朗普说，打的是他和革命卫队总司令的一次会面。第一轮就打马什哈德，原因可能就在这里。",
+    "sources": [
+     "https://bnonews.com/index.php/2027/01/israel-tells-u-s-it-believes-irans-supreme-leader-mojtaba-khamenei-was-killed-axios/"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "The June memorandum never settled the argument. It was meant to halt the war and open a 60-day window for nuclear talks, but the truce collapsed, the US tightened its blockade, and hardliners in Tehran attacked the deal from day one.",
+    "zh": "6月那份备忘录没有真正解决分歧。它本来要先停战，再用60天谈核问题。可是停火破裂，美国收紧封锁，德黑兰的强硬派也从第一天起就反对。",
+    "sources": [
+     "https://www.iranintl.com/en/202606180280",
+     "https://www.merip.org/2026/12/irans-old-guard-and-the-politics-of-wartime-succession/"
+    ]
+   },
+   {
+    "en": "Going after the top leader has become a repeat tactic. It was used on the first day of the war in February 2026 and again on the first night of this round.",
+    "zh": "直接打最高领袖，已经成了反复使用的打法。2026年2月开战第一天这样做，这一轮的第一个晚上又这样做。",
+    "sources": [
+     "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports",
+     "https://bnonews.com/index.php/2027/01/israel-tells-u-s-it-believes-irans-supreme-leader-mojtaba-khamenei-was-killed-axios/"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "politics",
+   "en": "Mediators don't know who can give them a firm yes. If the leader is dead or can't do the job, the constitution hands his powers to a council of three: the president, the judiciary chief and a senior cleric. The judiciary chief's home was reportedly among the targets.",
+   "zh": "调解的国家现在不知道谁能拍板。按照宪法，领袖死亡或者不能履职，就由三个人代行权力：总统、司法总监和一名高级教士。而据报道，司法总监的家也在这次的目标里。"
+  },
+  {
+   "field": "security",
+   "en": "Iran's missile and drone attacks carried on without any word from its leader, and Tehran is now promising a war beyond its borders.",
+   "zh": "领袖一点消息都没有，伊朗的导弹和无人机照样打出去。德黑兰还说，要把仗打到国境以外。"
+  },
+  {
+   "field": "economy",
+   "en": "Brent crude closed 2026 at US$90.33 a barrel, up about 7 per cent in a day, before the strikes began. Markets reopen on Monday, and analysts expect another jump.",
+   "zh": "空袭还没开始，布伦特原油在2026年最后一个交易日就涨了大约7%，收在每桶90.33美元。市场星期一重新开盘，分析人士认为还会再涨。"
+  },
+  {
+   "field": "society",
+   "en": "Iranians are close to cut off. A near-total internet blackout has been reported, so families have little way of checking on each other or finding out who is running the country.",
+   "zh": "伊朗人几乎和外面断了联系。据报道，全国网络差不多全断了。家人之间很难报平安，也很难弄清楚现在是谁在管这个国家。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "security",
+   "until": "2027-01-10",
+   "leaning": "moderate",
+   "en": "Whatever has happened to Khamenei, Iran will most likely still be firing missiles or drones at Israel, US bases or Gulf countries in the week to 10 January.",
+   "zh": "不管哈梅内伊是死是活，到1月10日为止的这一周里，伊朗很可能还会继续向以色列、美军基地或者海湾国家发射导弹或无人机。",
+   "basis": {
+    "en": "Last time the leader was killed on day one, and Iran kept fighting for more than five weeks. This time the return fire also started within hours, with no word from the leader. The difference is that Iran is poorer now and has been worn down by the blockade, so its fire may thin out.",
+    "zh": "上一次，开战第一天领袖就死了，伊朗还是打了五个多星期。这一次，领袖没有消息，还击也在几个小时内就开始了。不同的是，伊朗现在更穷，又被封锁了很久，打出去的导弹可能会越来越少。"
+   },
+   "signals": {
+    "en": "How many missiles and drones are fired each day, and whether the US and Israel stop after the three to seven days an Israeli source described to CNN.",
+    "zh": "看伊朗每天发射多少导弹和无人机，也看美以会不会像以色列消息人士对CNN说的那样，打三到七天就停。"
+   },
+   "against": {
+    "en": "Both sides announce a halt in the first few days and it holds.",
+    "zh": "双方在头几天就宣布停手，而且真的停住了。"
+   },
+   "from": [
+    "S1"
+   ]
+  },
+  {
+   "field": "politics",
+   "until": "2027-02-28",
+   "leaning": "strong",
+   "en": "The US and Iran will most likely not sign a new written deal to end the war by the end of February. A short pause in the shooting is possible before then.",
+   "zh": "到2月底，美国和伊朗多半签不出新的书面协议来结束战争。在那之前，短时间停火倒是有可能。",
+   "basis": {
+    "en": "In 2026 it took 38 days to get from the leader's death to a two-week ceasefire, and more than three months to get to a signed memorandum. This time Trump says he isn't after a deal, and two people who knew the nuclear file are reported dead. There are only a few cases to compare, but both of those things point to slower, not faster.",
+    "zh": "2026年，从老领袖死亡到两周停火，用了38天，到签备忘录用了三个多月。这一次，特朗普说他不想要协议，两名熟悉核谈判的人据报也死了。可以对照的往事不多，但这两点都说明，这次只会更慢，不会更快。"
+   },
+   "signals": {
+    "en": "Whether the five foreign ministers who planned to go to Tehran still turn up, and who meets them.",
+    "zh": "原本打算去德黑兰的五国外长还去不去，去了由谁来见他们。"
+   },
+   "against": {
+    "en": "A new leader is named fast and publicly backs talks, or Tehran puts out an approval in Khamenei's name and the hardliners accept it. Washington would also have to drop its demand for victory.",
+    "zh": "伊朗很快选出新领袖，新领袖公开支持谈判；或者德黑兰用哈梅内伊的名义点头，强硬派也认。同时，美国也不再坚持要“胜利”。"
+   },
+   "from": [
+    "S3",
+    "S5"
+   ]
+  },
+  {
+   "field": "economy",
+   "until": "2027-01-31",
+   "leaning": "moderate",
+   "en": "Oil moving through the Strait of Hormuz will probably drop below its late-December level of 10.9 million barrels a day at some point in January.",
+   "zh": "1月里，霍尔木兹海峡每天运出的石油，多半会有一段时间低于去年12月底的1090万桶。",
+   "basis": {
+    "en": "Iran's forces closed the strait under a standing plan when the last leader was killed. Attacks on ships were already rising before these strikes. What's different is that Saudi Arabia and the Emirates now send more oil by pipeline, so the damage may be smaller than last time.",
+    "zh": "上一位领袖被炸死时，伊朗军队按照事先定好的计划关了海峡。这次空袭以前，船只遇袭已经越来越多。不同的是，沙特和阿联酋现在用管道运走更多石油，所以影响可能比上次小。"
+   },
+   "signals": {
+    "en": "Weekly tanker counts from ship-tracking firms such as Kpler, and any warning to ships from the Revolutionary Guards.",
+    "zh": "看Kpler这类航运数据公司每周统计的油轮数量，也看革命卫队有没有向船只发出警告。"
+   },
+   "against": {
+    "en": "Tankers keep sailing at the same pace for the whole month, because Iran decides it needs its Gulf neighbours on side.",
+    "zh": "伊朗觉得不能得罪海湾邻国，油轮整个月都照常通行。"
+   },
+   "from": [
+    "S1"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "geopolitics",
+  "claim": {
+   "en": "Going after Iran's leader doesn't stop the missiles. It takes out the one person who could say yes to stopping, so this war just got harder to end.",
+   "zh": "打伊朗的最高领袖，打不停导弹，反而打掉了那个能点头停战的人。所以这场仗，现在更难收场了。"
+  },
+  "evidence": [
+   {
+    "en": "Pulling the trigger doesn't need him. A New York Times report, relayed by Seoul Economic Daily, says Iran set up command bases in all 31 provinces before the 2026 war, each allowed to carry out war plans on its own. There was also a plan to shut the Strait of Hormuz if the leader was killed. So losing the man at the top doesn't switch the weapons off.",
+    "zh": "开火不用等他。《首尔经济日报》转述《纽约时报》的报道说，2026年开战以前，伊朗就在全国31个省都设了指挥部，每一个都可以自己执行作战计划。另外还有一个计划：领袖一旦被杀，就关闭霍尔木兹海峡。所以，最上面的人没了，武器不会跟着停。",
+    "sources": [
+     "https://en.sedaily.com/world/2027/01/01/khamenei-approved-plan-110-to-close-hormuz-if-he-was-killed"
+    ]
+   },
+   {
+    "en": "Stopping went out under his name, both times. In April 2026 Iran's security council said it took the ceasefire with Mojtaba Khamenei's approval. In June a message in his name said he \"held a different view\" on the memorandum, then added: \"I granted my permission.\" That's Tehran's account, and there are reports against it. On 7 April, the day of the ceasefire, other media relayed a Times of London report on a diplomatic memo, said to draw on US and Israeli intelligence, that had him unconscious in Qom and unable to take part in decisions. It hasn't been independently verified, and Iranian officials insist he's still doing the job. Later that month Reuters cited three people familiar with the discussions who said his role was largely to \"legitimize\" what his generals had decided. Even on that version, others made the call but still wanted his name on it.",
+    "zh": "停火却要用他的名义，而且两次都是。2026年4月，伊朗最高国家安全委员会说，接受停火是经过穆杰塔巴批准的。6月签备忘录，以他的名义发出的讲话说，他原则上“有不同看法”，可最后还是说：“我准许了。”不过，这是伊朗官方的说法，也有相反的报道。4月7日，就是停火那一天，多家媒体转述英国《泰晤士报》的报道：有一份外交备忘录，据称依据美国和以色列的情报，说他在库姆昏迷不醒，没法参与决策。这个说法没有得到独立证实，伊朗官员一直坚持说他还在管事。4月下旬，路透社又援引三名了解内部讨论的人说，他的作用主要是给将领们的决定背书。就算真是这样，主意是别人拿的，也还是要用他的名字。",
+    "sources": [
+     "https://ici.radio-canada.ca/rci/en/news/2244417/u-s-iran-agree-to-2-week-ceasefire-as-tehran-agrees-to-reopen-strait-of-hormuz",
+     "https://en.apa.az/asia/irans-supreme-leader-says-he-accepts-deal-despite-holding-a-different-view-512109",
+     "https://www.iranintl.com/en/202604070416",
+     "https://www.newsweek.com/iran-supreme-leader-mojtaba-khamenei-unconscious-trump-deadline-nears-11792180",
+     "https://kelo.com/2026/04/28/analysis-irans-guards-seize-wartime-power-blunting-supreme-leaders-role/",
+     "https://gulfnews.com/world/mena/khameneis-fate-unknown-as-us-israel-target-irans-top-leadership-1.500802919"
+    ]
+   },
+   {
+    "en": "Even with his permission, the people who made the June deal were called traitors. Hardline groups chanted death threats at the chief negotiator and the foreign minister. Take away the leader's cover, and signing anything gets far more dangerous.",
+    "zh": "就算有他点头，6月谈成协议的人还是被骂成叛徒。强硬派的人群喊着要首席谈判代表和外长的命。要是连领袖这把保护伞都没了，谁还敢签字？",
+    "sources": [
+     "https://www.iranintl.com/en/202606180280",
+     "https://www.merip.org/2026/12/irans-old-guard-and-the-politics-of-wartime-succession/"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2026-02-28",
+    "en": "Ali Khamenei was killed on the first day of the war. His son took over on 8 March. Iran kept fighting, and a two-week ceasefire was only announced on 7 April, 38 days after the killing and 30 days after the new leader was in place.",
+    "zh": "战争第一天，老领袖阿里·哈梅内伊被炸死。3月8日，他的儿子接班。伊朗没有停手，一直打到4月7日才宣布停火两周。这时候离老领袖死亡已经38天，离新领袖上台也有30天。",
+    "alike": {
+     "en": "Same country, same attackers, same tactic on the first day, and the same legal system for picking a successor.",
+     "zh": "同一个国家，同样的对手，同样是第一天就打领袖，选接班人的制度也一样。"
+    },
+    "differs": {
+     "en": "Back then Tehran admitted the death quickly, so the job could be filled in eight days. This time it is saying nothing, and nobody can be replaced while his fate is unknown. That makes the gap at the top longer.",
+     "zh": "那一次，德黑兰很快就承认人死了，所以八天就能选出新领袖。这一次，它什么都不说。生死不明，就没法换人，最上面的空缺会拖得更久。"
+    },
+    "sources": [
+     "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports",
+     "https://www.axios.com/2026/04/07/iran-2-week-ceasfire-trump-pakistan",
+     "https://ici.radio-canada.ca/rci/en/news/2244417/u-s-iran-agree-to-2-week-ceasefire-as-tehran-agrees-to-reopen-strait-of-hormuz"
+    ]
+   },
+   {
+    "when": "2015-07",
+    "en": "The Afghan government and the Taliban held their first open talks on 7 July 2015. On 29 July Kabul revealed that Taliban leader Mullah Omar had died back in April 2013. The second round, due on 31 July, was put off at the Taliban's request, with Pakistan pointing to the \"uncertainty\".",
+    "zh": "2015年7月7日，阿富汗政府和塔利班第一次公开坐下来谈。7月29日，喀布尔公布消息：塔利班领袖奥马尔早在2013年4月就死了。原定7月31日的第二轮谈判，应塔利班的要求推迟。巴基斯坦说，原因是局势“不确定”。",
+    "alike": {
+     "en": "A leader nobody had seen, speaking only through written messages, while others negotiated in his name.",
+     "zh": "领袖也是谁都没见过，只发书面讲话，别人用他的名义去谈判。"
+    },
+    "differs": {
+     "en": "The Taliban were an armed movement. Iran is a state with a president, a security council and written rules for a handover, so it can fill the gap faster once it admits there is one.",
+     "zh": "塔利班当时是一支武装。伊朗是一个国家，有总统，有安全委员会，接班也有明文规定。只要它承认位子空了，就能补得更快。"
+    },
+    "sources": [
+     "https://www.rferl.org/a/27161515.html"
+    ]
+   },
+   {
+    "when": "2024-07-13",
+    "en": "Israel bombed Khan Younis in Gaza, aiming at Hamas military chief Mohammed Deif. On 1 August Israel said he was dead. Hamas only admitted it on 30 January 2025, about six months later and after a ceasefire had begun.",
+    "zh": "以色列轰炸加沙的汗尤尼斯，目标是哈马斯军事领导人德伊夫。8月1日，以色列说他死了。哈马斯一直到2025年1月30日才承认，过了大约半年，那时候停火已经开始了。",
+    "alike": {
+     "en": "The attacker says it got him, the other side stays quiet or denies it, and the public has no proof either way.",
+     "zh": "动手的一方说打死了，另一方不承认，外面的人两边的证据都看不到。"
+    },
+    "differs": {
+     "en": "Deif was a commander, so others could negotiate without him. Iran's ceasefire and its June memorandum both went out with Khamenei's name behind them. Iran also can't hide an empty chair for as long, because big state decisions need his sign-off.",
+     "zh": "德伊夫是军事指挥官，没有他，别人照样能谈。伊朗4月停火、6月签备忘录，用的都是哈梅内伊批准的名义。伊朗也瞒不了那么久，因为国家大事要有他的批准。"
+    },
+    "sources": [
+     "https://english.news.cn/20250131/57ab426bcf5746ed9975a688f982ccc8/c.html",
+     "https://www.aljazeera.com/news/2025/1/30/hamas-confirms-the-killing-of-military-commander-mohammed-deif"
+    ]
+   },
+   {
+    "when": "2024-09-27",
+    "en": "This one went the other way. Israel killed Hezbollah leader Hassan Nasrallah. His deputy Naim Qassem backed ceasefire efforts on television on 8 October, became leader on 29 October, and a truce with Israel began on 27 November. Hezbollah gave up its demand that Gaza had to come first.",
+    "zh": "这件事的结果正好相反。以色列炸死了真主党领导人纳斯鲁拉。副手卡西姆10月8日在电视上说支持停火，10月29日正式接班，11月27日就停火了。真主党还放弃了“加沙必须先停火”的条件。",
+    "alike": {
+     "en": "The top man was hit, other senior people went with him, and the group was under heavy military pressure.",
+     "zh": "也是最高领导人被打，一批高层跟着丧命，同时承受着很大的军事压力。"
+    },
+    "differs": {
+     "en": "Nasrallah's death was confirmed the next day, and his deputy went on TV and spoke for everyone. Iran has nobody doing that now. And in Lebanon the US was brokering a truce, while this time Trump says he doesn't want a deal.",
+     "zh": "纳斯鲁拉的死第二天就证实了，副手马上上电视，替大家表态。伊朗现在没有这样一个人。还有，当时美国在中间调停，这一次特朗普却说不要协议。"
+    },
+    "sources": [
+     "https://www.rte.ie/news/2024/1029/1477904-israel-lebanon/",
+     "https://en.wikipedia.org/wiki/2024_Israel-Lebanon_ceasefire_agreement"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "The provinces were given the power to fight on their own, and the Guards fired back within hours while the leader was silent. So hitting him doesn't stop the shooting.",
+    "zh": "各省早就有权自己打，领袖没有消息，革命卫队几个小时内还是还了手。所以打他，打不停这场仗。",
+    "rests_on": [
+     "F6",
+     "E1",
+     "P1"
+    ]
+   },
+   {
+    "en": "Stopping is different. By Tehran's own account, the April ceasefire and the June memorandum both had his approval. Whether he made the call or others made it for him, it was his name they held up to the hardliners. So if he's gone, or people stop believing he's alive, others can still decide to stop, but it gets harder to make everyone at home go along.",
+    "zh": "停火就不一样了。按伊朗官方的说法，4月停火和6月的备忘录，都经过他批准。不管是他自己拿的主意，还是别人替他拿的，对强硬派亮出来的都是他的名字。所以他要是没了，或者大家不再相信他还活着，别人还是可以决定停火，可要让国内都服气，就难多了。",
+    "rests_on": [
+     "E2",
+     "E3",
+     "S1"
+    ]
+   },
+   {
+    "en": "Negotiators got death threats even with his name on the deal. With no clear yes from above, the safe move for each of them is to talk tough and wait. That's what happened with the Taliban in 2015: once the leader's death came out, the talks were put off.",
+    "zh": "协议上有他的名义，谈判的人都还受到死亡威胁。现在上面没有人明确点头，对每个人来说，最安全的办法就是嘴上强硬，先等着。2015年塔利班就是这样：领袖的死讯一出来，谈判就推迟了。",
+    "rests_on": [
+     "E3",
+     "P2",
+     "S2"
+    ]
+   },
+   {
+    "en": "Tehran has its reasons to keep quiet. Admitting his death hands the other side a win, and proving he's alive could give away where he is. Its first statement skipped the question, and Hamas kept quiet about Deif for months. But while it stays quiet, it can't put a new person in the chair.",
+    "zh": "德黑兰不说，有它的道理。承认他死了，等于让对方赢一回；证明他活着，又可能暴露他在哪里。它的第一份声明就避开了这个问题，当年哈马斯也拖了好几个月才承认德伊夫的死。可是只要不说，就没法让新的人坐上那个位子。",
+    "rests_on": [
+     "F5",
+     "P3",
+     "S2"
+    ]
+   },
+   {
+    "en": "Lebanon shows the quick way out: a known stand-in who says yes in public, and a US that wants a truce. Right now both are missing. So the likely path is more fighting, maybe a short pause, and no signed deal until Iran shows who can say yes.",
+    "zh": "黎巴嫩的例子说明，想快点停，要有两个条件：有一个大家都认的人公开点头，美国也愿意停。现在两个都没有。所以接下来多半是继续打，中间也许停一阵，但在伊朗亮出谁能点头以前，签不成协议。",
+    "rests_on": [
+     "P4",
+     "F2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "People who back these strikes would say he was never really the one deciding. Reuters reports that Guards commanders and clerics largely ran the war, while he only put out written messages. If the memo reported by the Times is right, he was unconscious around the time the ceasefire was agreed. So others said yes in his name, and they can do it again without him. The Taliban went to talks in Mullah Omar's name two years after he died. And he was hardly making peace: the June message kept its distance from the deal, and Jalili's camp fought it from the start. Clear out the hardliners and the survivors get scared enough to compromise. Hezbollah did that two months after Nasrallah was killed, and Iran took a ceasefire 38 days after losing its last leader.",
+   "zh": "支持空袭的人会说，真正拍板的从来就不是他。据路透社报道，这场仗怎么打，主要是革命卫队将领和教士在定，他只发书面讲话。要是《泰晤士报》报道的那份备忘录属实，谈成停火的时候他还昏迷着。那就是别人用他的名义点的头，没有他，别人照样能再点一次。奥马尔死了两年，塔利班不也还用他的名义去谈吗？再说，他哪里是在求和？6月那份讲话就在跟协议撇清关系，贾利利那一派更是从一开始就反对。把强硬派打掉，剩下的人怕了，才会让步。纳斯鲁拉死后两个月，真主党就让步了。伊朗在上一位领袖死后38天，也接受了停火。"
+  },
+  "answer": {
+   "en": "That's a strong point, and it trims our claim in two ways. Harder to end doesn't mean it can't end, and he may have been more of a rubber stamp than the one deciding. But the stamp matters. Even with his name on the June deal, the people who made it were called traitors. Without it, they've got nothing to hold up to the hardliners. The Taliban case shows the limit too: using Omar's name worked while his death was a secret, and once it came out, the next round was put off. This time Israel is already telling Washington that Khamenei is dead, so a yes in his name would be doubted from day one. And both truces, in Iran and in Lebanon, came after a new leader was in the chair, not while it was in doubt. Fear may push people towards a deal, but it still needs a name on it that the hardliners will accept.",
+   "zh": "这话很有分量，我们的观点要打两个折扣：更难收场，不等于收不了场；他也许更像一枚公章，不一定是拿主意的人。可是这枚公章很要紧。6月的协议有他的名义，谈成协议的人还是被骂成叛徒。没有这个名义，他们拿什么去压住强硬派？塔利班的例子也说明，这个办法有限度：奥马尔的死还瞒着的时候，他的名字管用；死讯一出来，下一轮谈判就推迟了。这一次，以色列已经告诉美国哈梅内伊死了，再用他的名义点头，从第一天起就会有人不信。还有，伊朗和黎巴嫩那两次停火，都是新领袖上台以后才来的，不是在位子悬着的时候。害怕也许会逼人去谈，但协议上总得有一个强硬派也认的名字。"
+  },
+  "outlook": {
+   "en": "Expect the firing to go on and a signed deal to slip past February. The turning point is the day Iran shows who is in charge, either Khamenei himself or a named successor, and that person says in public whether they'll talk.",
+   "zh": "接下来很可能还会继续打，签协议多半要拖到2月以后。转折点是伊朗亮明谁在做主的那一天，不管是哈梅内伊本人，还是新的接班人。要看的是，这个人公开说谈，还是不谈。"
+  },
+  "confidence": "medium"
+ }
+}

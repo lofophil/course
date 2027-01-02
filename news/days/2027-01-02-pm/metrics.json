@@ -1,0 +1,5023 @@
+{
+ "end": "2027-01-02T07:00:02.428239+00:00",
+ "network": {
+  "nodes": [
+   {
+    "id": "e1",
+    "kind": "event",
+    "name": {
+     "en": "US and Israel bomb Iran again; Iran fires back",
+     "zh": "美国以色列再次空袭伊朗，伊朗发射导弹反击"
+    },
+    "what": null,
+    "influence": 2298,
+    "weight": 1.0,
+    "group": 0
+   },
+   {
+    "id": "a:iran",
+    "kind": "actor",
+    "name": {
+     "en": "Iran",
+     "zh": "伊朗"
+    },
+    "what": "place",
+    "influence": 866,
+    "weight": 0.376,
+    "group": 0
+   },
+   {
+    "id": "a:united states",
+    "kind": "actor",
+    "name": {
+     "en": "United States",
+     "zh": "美国"
+    },
+    "what": "place",
+    "influence": 670,
+    "weight": 0.291,
+    "group": 0
+   },
+   {
+    "id": "a:israel",
+    "kind": "actor",
+    "name": {
+     "en": "Israel",
+     "zh": "以色列"
+    },
+    "what": "place",
+    "influence": 530,
+    "weight": 0.23,
+    "group": 0
+   },
+   {
+    "id": "e7",
+    "kind": "event",
+    "name": {
+     "en": "US readies for possible second strike on Cuba, WSJ reports",
+     "zh": "据报美国调动军备，可能第二次空袭古巴"
+    },
+    "what": null,
+    "influence": 495,
+    "weight": 0.215,
+    "group": 1
+   },
+   {
+    "id": "a:donald trump",
+    "kind": "actor",
+    "name": {
+     "en": "Donald Trump",
+     "zh": "特朗普"
+    },
+    "what": "person",
+    "influence": 366,
+    "weight": 0.159,
+    "group": 1
+   },
+   {
+    "id": "e2",
+    "kind": "event",
+    "name": {
+     "en": "Strikes target Iran's top leaders; Khamenei's fate unclear",
+     "zh": "空袭瞄准伊朗高层，最高领袖生死不明"
+    },
+    "what": null,
+    "influence": 245,
+    "weight": 0.106,
+    "group": 2
+   },
+   {
+    "id": "a:cuba",
+    "kind": "actor",
+    "name": {
+     "en": "Cuba",
+     "zh": "古巴"
+    },
+    "what": "place",
+    "influence": 183,
+    "weight": 0.079,
+    "group": 1
+   },
+   {
+    "id": "e4",
+    "kind": "event",
+    "name": {
+     "en": "Iran fires at Gulf states and Jordan; one dead in Dubai",
+     "zh": "伊朗导弹打向海湾多国，迪拜一人死亡"
+    },
+    "what": null,
+    "influence": 174,
+    "weight": 0.075,
+    "group": 3
+   },
+   {
+    "id": "e5",
+    "kind": "event",
+    "name": {
+     "en": "Ukraine New Year truce ends; missile alerts return",
+     "zh": "俄乌新年停火到期，乌克兰又响导弹警报"
+    },
+    "what": null,
+    "influence": 127,
+    "weight": 0.054,
+    "group": 4
+   },
+   {
+    "id": "e8",
+    "kind": "event",
+    "name": {
+     "en": "Tougher US chip curbs on China set to become law on Jan 8",
+     "zh": "美国对华芯片新限制，预计1月8日成为法律"
+    },
+    "what": null,
+    "influence": 64,
+    "weight": 0.027,
+    "group": 5
+   },
+   {
+    "id": "a:mojtaba khamenei",
+    "kind": "actor",
+    "name": {
+     "en": "Mojtaba Khamenei",
+     "zh": "穆杰塔巴·哈梅内伊"
+    },
+    "what": "person",
+    "influence": 56,
+    "weight": 0.024,
+    "group": 2
+   },
+   {
+    "id": "a:ukraine",
+    "kind": "actor",
+    "name": {
+     "en": "Ukraine",
+     "zh": "乌克兰"
+    },
+    "what": "place",
+    "influence": 42,
+    "weight": 0.017,
+    "group": 4
+   },
+   {
+    "id": "e3",
+    "kind": "event",
+    "name": {
+     "en": "Iran bans oil tankers from Gulf ports, threatens to strike",
+     "zh": "伊朗禁止油轮停靠海湾油港，违者要打"
+    },
+    "what": null,
+    "influence": 35,
+    "weight": 0.014,
+    "group": 6
+   },
+   {
+    "id": "a:saeed jalili",
+    "kind": "actor",
+    "name": {
+     "en": "Saeed Jalili",
+     "zh": "赛义德·贾利利"
+    },
+    "what": "person",
+    "influence": 34,
+    "weight": 0.014,
+    "group": 2
+   },
+   {
+    "id": "a:russia",
+    "kind": "actor",
+    "name": {
+     "en": "Russia",
+     "zh": "俄罗斯"
+    },
+    "what": "place",
+    "influence": 33,
+    "weight": 0.014,
+    "group": 4
+   },
+   {
+    "id": "a:gadi eisenkot",
+    "kind": "actor",
+    "name": {
+     "en": "Gadi Eisenkot",
+     "zh": "艾森科特"
+    },
+    "what": "person",
+    "influence": 25,
+    "weight": 0.01,
+    "group": 0
+   },
+   {
+    "id": "a:united arab emirates",
+    "kind": "actor",
+    "name": {
+     "en": "United Arab Emirates",
+     "zh": "阿联酋"
+    },
+    "what": "place",
+    "influence": 23,
+    "weight": 0.009,
+    "group": 3
+   },
+   {
+    "id": "a:saudi arabia",
+    "kind": "actor",
+    "name": {
+     "en": "Saudi Arabia",
+     "zh": "沙特"
+    },
+    "what": "place",
+    "influence": 22,
+    "weight": 0.009,
+    "group": 3
+   },
+   {
+    "id": "a:china",
+    "kind": "actor",
+    "name": {
+     "en": "China",
+     "zh": "中国"
+    },
+    "what": "place",
+    "influence": 17,
+    "weight": 0.007,
+    "group": 5
+   },
+   {
+    "id": "a:iraq",
+    "kind": "actor",
+    "name": {
+     "en": "Iraq",
+     "zh": "伊拉克"
+    },
+    "what": "place",
+    "influence": 17,
+    "weight": 0.007,
+    "group": 3
+   },
+   {
+    "id": "a:ali bagheri kani",
+    "kind": "actor",
+    "name": {
+     "en": "Ali Bagheri Kani",
+     "zh": "阿里·巴盖里"
+    },
+    "what": "person",
+    "influence": 13,
+    "weight": 0.005,
+    "group": 2
+   },
+   {
+    "id": "e6",
+    "kind": "event",
+    "name": {
+     "en": "Ebola spreads in DR Congo as a one-month truce begins",
+     "zh": "刚果（金）埃博拉扩散，交战双方停火一个月"
+    },
+    "what": null,
+    "influence": 13,
+    "weight": 0.005,
+    "group": 7
+   },
+   {
+    "id": "a:ahmad vahidi",
+    "kind": "actor",
+    "name": {
+     "en": "Ahmad Vahidi",
+     "zh": "瓦希迪"
+    },
+    "what": "person",
+    "influence": 8,
+    "weight": 0.003,
+    "group": 2
+   },
+   {
+    "id": "a:masoud pezeshkian",
+    "kind": "actor",
+    "name": {
+     "en": "Masoud Pezeshkian",
+     "zh": "佩泽希齐扬"
+    },
+    "what": "person",
+    "influence": 8,
+    "weight": 0.003,
+    "group": 0
+   },
+   {
+    "id": "a:islamic revolutionary guard corps",
+    "kind": "actor",
+    "name": {
+     "en": "Islamic Revolutionary Guard Corps",
+     "zh": "伊朗伊斯兰革命卫队"
+    },
+    "what": "organization",
+    "influence": 7,
+    "weight": 0.002,
+    "group": 6
+   },
+   {
+    "id": "a:jordan",
+    "kind": "actor",
+    "name": {
+     "en": "Jordan",
+     "zh": "约旦"
+    },
+    "what": "place",
+    "influence": 6,
+    "weight": 0.002,
+    "group": 3
+   },
+   {
+    "id": "a:kuwait",
+    "kind": "actor",
+    "name": {
+     "en": "Kuwait",
+     "zh": "科威特"
+    },
+    "what": "place",
+    "influence": 6,
+    "weight": 0.002,
+    "group": 3
+   },
+   {
+    "id": "a:persian gulf",
+    "kind": "actor",
+    "name": {
+     "en": "Persian Gulf",
+     "zh": "波斯湾"
+    },
+    "what": "place",
+    "influence": 6,
+    "weight": 0.002,
+    "group": 6
+   },
+   {
+    "id": "a:miguel díaz-canel",
+    "kind": "actor",
+    "name": {
+     "en": "Miguel Díaz-Canel",
+     "zh": "迪亚斯-卡内尔"
+    },
+    "what": "person",
+    "influence": 5,
+    "weight": 0.001,
+    "group": 1
+   },
+   {
+    "id": "a:chinese ministry of commerce",
+    "kind": "actor",
+    "name": {
+     "en": "Chinese Ministry of Commerce",
+     "zh": "中国商务部"
+    },
+    "what": "organization",
+    "influence": 4,
+    "weight": 0.001,
+    "group": 5
+   },
+   {
+    "id": "a:delcy rodríguez",
+    "kind": "actor",
+    "name": {
+     "en": "Delcy Rodríguez",
+     "zh": "德尔西·罗德里格斯"
+    },
+    "what": "person",
+    "influence": 4,
+    "weight": 0.001,
+    "group": 1
+   },
+   {
+    "id": "a:democratic republic of the congo",
+    "kind": "actor",
+    "name": {
+     "en": "Democratic Republic of the Congo",
+     "zh": "刚果（金）"
+    },
+    "what": "place",
+    "influence": 4,
+    "weight": 0.001,
+    "group": 7
+   },
+   {
+    "id": "a:ebola",
+    "kind": "actor",
+    "name": {
+     "en": "Ebola",
+     "zh": "埃博拉"
+    },
+    "what": "organization",
+    "influence": 3,
+    "weight": 0.0,
+    "group": 7
+   },
+   {
+    "id": "a:united nations",
+    "kind": "actor",
+    "name": {
+     "en": "United Nations",
+     "zh": "联合国"
+    },
+    "what": "organization",
+    "influence": 3,
+    "weight": 0.0,
+    "group": 7
+   },
+   {
+    "id": "a:volodymyr zelensky",
+    "kind": "actor",
+    "name": {
+     "en": "Volodymyr Zelensky",
+     "zh": "泽连斯基"
+    },
+    "what": "person",
+    "influence": 3,
+    "weight": 0.0,
+    "group": 4
+   },
+   {
+    "id": "a:doctors without borders",
+    "kind": "actor",
+    "name": {
+     "en": "Doctors Without Borders",
+     "zh": "无国界医生"
+    },
+    "what": "organization",
+    "influence": 2,
+    "weight": 0.0,
+    "group": 7
+   },
+   {
+    "id": "a:front for the refoundation of the nation",
+    "kind": "actor",
+    "name": {
+     "en": "Front for the Refoundation of the Nation",
+     "zh": "民族重建阵线"
+    },
+    "what": "organization",
+    "influence": 2,
+    "weight": 0.0,
+    "group": 7
+   },
+   {
+    "id": "a:joseph kabila",
+    "kind": "actor",
+    "name": {
+     "en": "Joseph Kabila",
+     "zh": "约瑟夫·卡比拉"
+    },
+    "what": "person",
+    "influence": 2,
+    "weight": 0.0,
+    "group": 7
+   },
+   {
+    "id": "a:strait of hormuz",
+    "kind": "actor",
+    "name": {
+     "en": "Strait of Hormuz",
+     "zh": "霍尔木兹海峡"
+    },
+    "what": "place",
+    "influence": 2,
+    "weight": 0.0,
+    "group": 6
+   },
+   {
+    "id": "a:us congress",
+    "kind": "actor",
+    "name": {
+     "en": "US Congress",
+     "zh": "美国国会"
+    },
+    "what": "organization",
+    "influence": 2,
+    "weight": 0.0,
+    "group": 5
+   },
+   {
+    "id": "a:vladimir putin",
+    "kind": "actor",
+    "name": {
+     "en": "Vladimir Putin",
+     "zh": "普京"
+    },
+    "what": "person",
+    "influence": 2,
+    "weight": 0.0,
+    "group": 4
+   }
+  ],
+  "ties": [
+   {
+    "a": "e1",
+    "b": "a:donald trump",
+    "strength": 275
+   },
+   {
+    "a": "e1",
+    "b": "a:gadi eisenkot",
+    "strength": 24
+   },
+   {
+    "a": "e1",
+    "b": "a:iran",
+    "strength": 798
+   },
+   {
+    "a": "e1",
+    "b": "a:israel",
+    "strength": 457
+   },
+   {
+    "a": "e1",
+    "b": "a:masoud pezeshkian",
+    "strength": 7
+   },
+   {
+    "a": "e1",
+    "b": "a:united states",
+    "strength": 530
+   },
+   {
+    "a": "e2",
+    "b": "a:ahmad vahidi",
+    "strength": 7
+   },
+   {
+    "a": "e2",
+    "b": "a:ali bagheri kani",
+    "strength": 12
+   },
+   {
+    "a": "e2",
+    "b": "a:israel",
+    "strength": 71
+   },
+   {
+    "a": "e2",
+    "b": "a:mojtaba khamenei",
+    "strength": 55
+   },
+   {
+    "a": "e2",
+    "b": "a:saeed jalili",
+    "strength": 33
+   },
+   {
+    "a": "e3",
+    "b": "a:iran",
+    "strength": 11
+   },
+   {
+    "a": "e3",
+    "b": "a:islamic revolutionary guard corps",
+    "strength": 6
+   },
+   {
+    "a": "e3",
+    "b": "a:persian gulf",
+    "strength": 5
+   },
+   {
+    "a": "e3",
+    "b": "a:strait of hormuz",
+    "strength": 1
+   },
+   {
+    "a": "e4",
+    "b": "a:iran",
+    "strength": 54
+   },
+   {
+    "a": "e4",
+    "b": "a:iraq",
+    "strength": 16
+   },
+   {
+    "a": "e4",
+    "b": "a:jordan",
+    "strength": 5
+   },
+   {
+    "a": "e4",
+    "b": "a:kuwait",
+    "strength": 5
+   },
+   {
+    "a": "e4",
+    "b": "a:saudi arabia",
+    "strength": 21
+   },
+   {
+    "a": "e4",
+    "b": "a:united arab emirates",
+    "strength": 22
+   },
+   {
+    "a": "e5",
+    "b": "a:russia",
+    "strength": 32
+   },
+   {
+    "a": "e5",
+    "b": "a:ukraine",
+    "strength": 41
+   },
+   {
+    "a": "e5",
+    "b": "a:vladimir putin",
+    "strength": 1
+   },
+   {
+    "a": "e5",
+    "b": "a:volodymyr zelensky",
+    "strength": 2
+   },
+   {
+    "a": "e6",
+    "b": "a:democratic republic of the congo",
+    "strength": 3
+   },
+   {
+    "a": "e6",
+    "b": "a:doctors without borders",
+    "strength": 1
+   },
+   {
+    "a": "e6",
+    "b": "a:ebola",
+    "strength": 2
+   },
+   {
+    "a": "e6",
+    "b": "a:front for the refoundation of the nation",
+    "strength": 1
+   },
+   {
+    "a": "e6",
+    "b": "a:joseph kabila",
+    "strength": 1
+   },
+   {
+    "a": "e6",
+    "b": "a:united nations",
+    "strength": 2
+   },
+   {
+    "a": "e7",
+    "b": "a:cuba",
+    "strength": 182
+   },
+   {
+    "a": "e7",
+    "b": "a:delcy rodríguez",
+    "strength": 3
+   },
+   {
+    "a": "e7",
+    "b": "a:donald trump",
+    "strength": 78
+   },
+   {
+    "a": "e7",
+    "b": "a:miguel díaz-canel",
+    "strength": 4
+   },
+   {
+    "a": "e7",
+    "b": "a:united states",
+    "strength": 122
+   },
+   {
+    "a": "e8",
+    "b": "a:china",
+    "strength": 16
+   },
+   {
+    "a": "e8",
+    "b": "a:chinese ministry of commerce",
+    "strength": 3
+   },
+   {
+    "a": "e8",
+    "b": "a:donald trump",
+    "strength": 10
+   },
+   {
+    "a": "e8",
+    "b": "a:united states",
+    "strength": 15
+   },
+   {
+    "a": "e8",
+    "b": "a:us congress",
+    "strength": 1
+   }
+  ],
+  "groups": [
+   "a:iran",
+   "a:donald trump",
+   "a:mojtaba khamenei",
+   "a:united arab emirates",
+   "a:ukraine",
+   "a:china",
+   "a:islamic revolutionary guard corps",
+   "a:democratic republic of the congo"
+  ]
+ },
+ "events": [
+  {
+   "id": "e1",
+   "title": {
+    "en": "US and Israel bomb Iran again; Iran fires back",
+    "zh": "美国以色列再次空袭伊朗，伊朗发射导弹反击"
+   },
+   "actors": [
+    {
+     "en": "Iran",
+     "zh": "伊朗",
+     "kind": "place",
+     "also": [
+      "Irán",
+      "Irã",
+      "Иран",
+      "إيران",
+      "Tehran",
+      "德黑兰",
+      "IRGC",
+      "革命卫队"
+     ]
+    },
+    {
+     "en": "United States",
+     "zh": "美国",
+     "kind": "place",
+     "also": [
+      "US",
+      "U.S.",
+      "USA",
+      "EE.UU.",
+      "EUA",
+      "États-Unis",
+      "США",
+      "美軍",
+      "美军"
+     ]
+    },
+    {
+     "en": "Israel",
+     "zh": "以色列",
+     "kind": "place",
+     "also": [
+      "Israël",
+      "Израиль",
+      "إسرائيل",
+      "IDF",
+      "以军"
+     ]
+    },
+    {
+     "en": "Donald Trump",
+     "zh": "特朗普",
+     "kind": "person",
+     "also": [
+      "Trump",
+      "川普",
+      "Трамп",
+      "ترامب"
+     ]
+    },
+    {
+     "en": "Gadi Eisenkot",
+     "zh": "艾森科特",
+     "kind": "person",
+     "also": [
+      "Eisenkot",
+      "Eizenkot",
+      "Айзенкот",
+      "آيزنكوت"
+     ]
+    },
+    {
+     "en": "Masoud Pezeshkian",
+     "zh": "佩泽希齐扬",
+     "kind": "person",
+     "also": [
+      "Pezeshkian",
+      "Пезешкиан",
+      "بزشكيان"
+     ]
+    }
+   ],
+   "reports": 848,
+   "outlets": 207,
+   "countries": {
+    "US": 13,
+    "RU": 5,
+    "IN": 4,
+    "FR": 4,
+    "GB": 4,
+    "ES": 4,
+    "DE": 4,
+    "AE": 3,
+    "KR": 3,
+    "CN": 3,
+    "NO": 3,
+    "AT": 3,
+    "CA": 3,
+    "AU": 3,
+    "IT": 3,
+    "NG": 3,
+    "SG": 3,
+    "PH": 3,
+    "JP": 3,
+    "BR": 3,
+    "AZ": 3,
+    "RS": 3,
+    "PE": 3,
+    "IQ": 2,
+    "PL": 2,
+    "SV": 2,
+    "PT": 2,
+    "HR": 2,
+    "LU": 2,
+    "KW": 2,
+    "SI": 2,
+    "EC": 2,
+    "TR": 2,
+    "OM": 2,
+    "CY": 2,
+    "KG": 2,
+    "CZ": 2,
+    "IL": 2,
+    "CH": 2,
+    "HU": 2,
+    "TH": 2,
+    "MX": 2,
+    "RO": 2,
+    "SN": 2,
+    "PK": 2,
+    "NL": 2,
+    "GT": 2,
+    "HK": 2,
+    "SR": 2,
+    "QA": 2,
+    "DO": 2,
+    "AR": 2,
+    "MY": 2,
+    "IS": 2,
+    "CR": 2,
+    "ZA": 2,
+    "KZ": 1,
+    "UG": 1,
+    "MN": 1,
+    "BG": 1,
+    "RE": 1,
+    "AW": 1,
+    "SE": 1,
+    "SK": 1,
+    "MA": 1,
+    "UY": 1,
+    "ZM": 1,
+    "CU": 1,
+    "MT": 1,
+    "GH": 1,
+    "CO": 1,
+    "CL": 1,
+    "AF": 1,
+    "JO": 1,
+    "GW": 1,
+    "IE": 1,
+    "GR": 1,
+    "MR": 1,
+    "BO": 1,
+    "SO": 1,
+    "DZ": 1,
+    "LB": 1,
+    "TJ": 1,
+    "XK": 1,
+    "FJ": 1,
+    "HN": 1,
+    "PS": 1,
+    "FI": 1,
+    "BH": 1,
+    "MU": 1,
+    "JM": 1,
+    "VE": 1,
+    "BE": 1,
+    "BJ": 1,
+    "LK": 1,
+    "NZ": 1,
+    "EE": 1,
+    "TZ": 1,
+    "UA": 1,
+    "PY": 1,
+    "AM": 1,
+    "KE": 1,
+    "TW": 1,
+    "MK": 1,
+    "BD": 1,
+    "YE": 1,
+    "DK": 1,
+    "VN": 1,
+    "MD": 1,
+    "PR": 1,
+    "SM": 1
+   },
+   "continents": {
+    "EU": 72,
+    "AS": 61,
+    "NA": 31,
+    "AF": 20,
+    "SA": 18,
+    "OC": 5
+   },
+   "languages": {
+    "en": 99,
+    "es": 28,
+    "fr": 10,
+    "de": 9,
+    "pt": 6,
+    "zh": 5,
+    "ru": 4,
+    "nl": 4,
+    "it": 4,
+    "ar": 4,
+    "ro": 3,
+    "no": 3,
+    "sl": 2,
+    "pl": 2,
+    "hr": 2,
+    "ja": 2,
+    "hu": 2,
+    "is": 2,
+    "cs": 2,
+    "sr": 2,
+    "sq": 1,
+    "sv": 1,
+    "bg": 1,
+    "mn": 1,
+    "da": 1,
+    "sk": 1,
+    "fi": 1,
+    "mk": 1,
+    "el": 1,
+    "th": 1,
+    "et": 1,
+    "ko": 1
+   },
+   "trend": {
+    "hours": [
+     2,
+     1,
+     3,
+     0,
+     3,
+     3,
+     4,
+     1,
+     0,
+     0,
+     0,
+     1,
+     4,
+     9,
+     5,
+     24,
+     95,
+     108,
+     87,
+     97,
+     86,
+     90,
+     115,
+     108
+    ],
+    "peak": 22,
+    "last6": 583,
+    "before6": 245,
+    "state": "rising"
+   },
+   "first": [
+    {
+     "outlet": "Unimedia",
+     "country": "MD",
+     "time": "2027-01-01T07:15:00+00:00",
+     "title": "Donald Trump nu exclude noi atacuri asupra Iranului: „Se comportă necorespunzător”",
+     "url": "https://unimedia.info/ro/news/3ae7b92e6837fb10/donald-trump-nu-exclude-noi-atacuri-asupra-iranului-se-comporta-necorespunzator.html?utm_source=rss&utm_medium=rss&utm_campaign=rss"
+    },
+    {
+     "outlet": "The National",
+     "country": "AE",
+     "time": "2027-01-01T07:52:16+00:00",
+     "title": "'Nothing imminent': Trump coy about renewed strikes on 'misbehaving' Iran",
+     "url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
+    },
+    {
+     "outlet": "The Citizen",
+     "country": "TZ",
+     "time": "2027-01-01T08:40:46+00:00",
+     "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+     "url": "https://www.thecitizen.co.tz/tanzania/news/international/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks-11266304"
+    },
+    {
+     "outlet": "Коммерсантъ",
+     "country": "RU",
+     "time": "2027-01-01T09:02:07+00:00",
+     "title": "Военные США опровергли информацию о ночных ударах по Ирану",
+     "url": "https://www.kommersant.ru/doc/9227717"
+    },
+    {
+     "outlet": "Коммерсантъ",
+     "country": "RU",
+     "time": "2027-01-01T09:13:37+00:00",
+     "title": "Иран сообщил о планах принять глав МИД пяти стран региона",
+     "url": "https://www.kommersant.ru/doc/9227729"
+    }
+   ],
+   "social": {
+    "X": 146,
+    "YouTube": 117,
+    "微信公众号（搜狗）": 95,
+    "TikTok": 55,
+    "Threads": 50,
+    "小红书": 43,
+    "LinkedIn": 36,
+    "Telegram": 19,
+    "Google Trends": 15,
+    "Facebook": 14,
+    "Truth Social": 14,
+    "Bluesky": 11,
+    "Mastodon": 5,
+    "Instagram": 1
+   },
+   "voices": [
+    {
+     "voice": "Ilya Varlamov",
+     "who": "voice",
+     "platform": "Telegram",
+     "text": "США и Израль начали новую крупную серию авиаударов по Ирану. Название операции, по информации израильских СМИ: \"Истинный союз\". Взрывы прогремели в Тегеране и других городах. Иранское новостное агентство \"Фарс\": \"Реакция Ирана на американско-израильскую агрессию начнется в течение нескольких минут\". Пресс-служба ЦАХАЛа сообщила:\"В последние минуты по всей стране прозвучали сирены, а указания Коман",
+     "url": "https://t.me/varlamov_news/76669",
+     "time": "2027-01-01T23:10:19+00:00"
+    },
+    {
+     "voice": "Barak Ravid",
+     "who": "voice",
+     "platform": "X",
+     "text": "🚨U.S. and Israel launch major strikes against Iran, according to a U.S. official and an Israeli source. My story on @axios axios.com/2027/01/01/us-…",
+     "url": "https://x.com/barakravid",
+     "time": "2027-01-01T23:08:04+00:00"
+    },
+    {
+     "voice": "Yair Lapid",
+     "who": "politician",
+     "platform": "X",
+     "text": "The United States and Israel have launched strikes today in Iran in order to prevent the radical regime  of the Ayatollahs from acquiring nuclear and non-conventional weapons. Diplomatic efforts failed because of the Iranian regime’s absolute intransigence. The objective of Show more",
+     "url": "https://x.com/yairlapid",
+     "time": "2027-01-02T01:03:36+00:00"
+    },
+    {
+     "voice": "Dmitry Gordon",
+     "who": "voice",
+     "platform": "Telegram",
+     "text": "На Ближнем Востоке возобновилась война. Иран запустил баллистические ракеты по ИзраилюПосле возобновления американо-израильских ударов по Ирану Израиль закрыл свое воздушное пространство. По всему Израилю звучали сирены, предупреждающие о ракетной атаке, сообщает The Times of Israel.Израильские системы противоракетной обороны перехватывают ракеты. По данным Fox News, под ударом, в частности, наход",
+     "url": "https://t.me/dmytrogordon_official/169736",
+     "time": "2027-01-02T00:07:42+00:00"
+    },
+    {
+     "voice": "Ilya Varlamov",
+     "who": "voice",
+     "platform": "Telegram",
+     "text": "В Израиле раздаются сирены воздушной тревоги. Иран запустил баллистические ракеты по центру страны.",
+     "url": "https://t.me/varlamov_news/76674",
+     "time": "2027-01-01T23:32:13+00:00"
+    }
+   ],
+   "official": [
+    {
+     "body": "Ministry of Foreign Affairs of Iran",
+     "country": "IR",
+     "kind": "foreign",
+     "title": "بیانیه وزارت امور خارجه درباره تجاوز نظامی آمریکا و رژیم صهیونیستی علیه ایران",
+     "text": "",
+     "url": "https://mfa.gov.ir/portal/NewsView/800366",
+     "time": "2027-01-02T07:00:02.428239+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs of Iran",
+     "country": "IR",
+     "kind": "foreign",
+     "title": "بیانیه وزارت امور خارجه درباره تجاوز نظامی آمریکا و رژیم صهیونیستی علیه ایران",
+     "text": "",
+     "url": "https://mfa.gov.ir/portal/newsview/800366",
+     "time": "2027-01-02T07:00:02.428239+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs",
+     "country": "TW",
+     "kind": "foreign",
+     "title": "因應中東情勢發展，外交部啟動護僑機制並請國人注意旅外安全 2027/12 2027/01/02 第003號新聞稿 美國及以色列於台北時間今（2027）年1月2日清晨對伊朗發動新一波「真實聯盟行動」（Operation True Alliance）空襲，伊朗隨即向以色列發 ...更多",
+     "text": "",
+     "url": "https://www.mofa.gov.tw/News_Content.aspx?n=96&sms=74&s=123719",
+     "time": "2027-01-02T07:00:02.428239+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs",
+     "country": "TW",
+     "kind": "foreign",
+     "title": "因應中東情勢發展，外交部啟動護僑機制並請國人注意旅外安全 2027/12 2027/01/02 第003號新聞稿 美國及以色列於台北時間今（2027）年1月2日清晨對伊朗發動新一波「真實聯盟行動」（Operation True Alliance）空襲，伊朗隨即向以色列發 ...更多",
+     "text": "",
+     "url": "https://www.mofa.gov.tw/News_Content.aspx?n=95&sms=73&s=123719",
+     "time": "2027-01-02T07:00:02.428239+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs of Iran",
+     "country": "IR",
+     "kind": "foreign",
+     "title": "Iranian Foreign Ministry issues statement on US-Israeli military aggression against Iran",
+     "text": "",
+     "url": "https://en.mfa.ir/portal/NewsView/800368",
+     "time": "2027-01-02T07:00:02.428239+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs of the Republic of Turkey",
+     "country": "TR",
+     "kind": "foreign",
+     "title": "No: 264, 31 December 2026, Regarding Israel’s Attacks in Southern Syria",
+     "text": "We condemn in the strongest terms Israel’s recent attacks in the Daraa and Quneitra provinces of Syria and its continued violations against civilians. These attacks, which constitute flagrant violations of...",
+     "url": "http://www.mfa.gov.tr/no_-264_-israil-in-suriye-nin-guneyindeki-saldirilari-hk.en.mfa",
+     "time": "2027-01-01T20:12:44+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs of Iran",
+     "country": "IR",
+     "kind": "foreign",
+     "title": "Araghchi: Irans conditions for ending war clear path to agreement open",
+     "text": "",
+     "url": "https://en.mfa.ir/portal/NewsView/800345",
+     "time": "2027-01-01T19:00:02.583521+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs of Iran",
+     "country": "IR",
+     "kind": "foreign",
+     "title": "Araghchi: Irans conditions for ending war clear path to agreement open",
+     "text": "",
+     "url": "https://en.mfa.ir/portal/newsview/800345",
+     "time": "2027-01-01T19:00:02.583521+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs of Iran",
+     "country": "IR",
+     "kind": "foreign",
+     "title": "Iran continues diplomatic initiatives to advance endogenous regional security",
+     "text": "",
+     "url": "https://en.mfa.ir/portal/NewsView/800347",
+     "time": "2027-01-01T19:00:02.583521+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs of Iran",
+     "country": "IR",
+     "kind": "foreign",
+     "title": "Iran continues diplomatic initiatives to advance endogenous regional security",
+     "text": "",
+     "url": "https://en.mfa.ir/portal/newsview/800347",
+     "time": "2027-01-01T19:00:02.583521+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs",
+     "country": "TR",
+     "kind": "foreign",
+     "title": "No: 1, 1 January 2027, Regarding Israel’s Attacks on Gaza",
+     "text": "",
+     "url": "https://www.mfa.gov.tr/no_-1_-israil-in-gazze-ye-yonelik-saldirilari-hk.en.mfa",
+     "time": "2027-01-02T07:00:02.428239+00:00"
+    },
+    {
+     "body": "President of Iran",
+     "country": "IR",
+     "kind": "government",
+     "title": "سرمایه‌ها و توانمندی‌هایی که در گیلان وجود دارد، واقعاً استثنایی است/ با اتکا به ظرفیت‌های داخلی و پشتوانه مردم، مسیر حل مشکلات کشور را ادامه می‌دهیم",
+     "text": "رئیس جمهور با اشاره به ضرورت خودباوری و اتکا به توان داخلی برای حل مسائل کشور گفت‌: باید با همراهی مردم نشان دهیم که ایران با همدلی و مشارکت ملی در ...",
+     "url": "https://president.ir/fa/167349",
+     "time": "2026-12-31T20:12:34+00:00"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "NPR",
+     "country": "US",
+     "lang": "en",
+     "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+     "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+     "time": "2027-01-01T12:23:19+00:00"
+    },
+    {
+     "outlet": "CNA",
+     "country": "SG",
+     "lang": "en",
+     "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+     "url": "https://www.channelnewsasia.com/world/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks-6746091",
+     "time": "2027-01-01T19:54:00+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+     "time": "2027-01-01T20:11:27+00:00"
+    },
+    {
+     "outlet": "ABC News",
+     "country": "US",
+     "lang": "en",
+     "title": "Here's where things stand as US-Iran tensions rise again",
+     "url": "https://abcnews.com/International/wireStory/things-stand-us-iran-tensions-rise-139301163",
+     "time": "2027-01-01T20:51:20+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Iran arrests dozens over alleged links to 2026 anti-government protests",
+     "url": "https://www.straitstimes.com/world/middle-east/iran-arrests-dozens-over-alleged-links-to-anti-government-protests",
+     "time": "2027-01-01T20:57:22+00:00"
+    },
+    {
+     "outlet": "Der Spiegel",
+     "country": "DE",
+     "lang": "de",
+     "title": "Nahost: Donald Trump will wohl erneut mit Sicherheitsteam zu Iran beraten",
+     "url": "https://www.spiegel.de/ausland/nahost-donald-trump-will-wohl-erneut-mit-sicherheitsteam-zu-iran-beraten-a-867a5e41-7b66-4d28-8be9-5fa14605ceca#ref=rss",
+     "time": "2027-01-01T22:00:00+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Iran renews threats to hit global economy if US strikes again",
+     "url": "https://www.straitstimes.com/world/middle-east/iran-renews-threats-to-hit-global-economy-if-us-strikes-again",
+     "time": "2027-01-01T22:30:42+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Explosions heard in Iranian city of Mashhad — agency",
+     "url": "https://tass.com/world/2244151",
+     "time": "2027-01-01T22:37:22+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Trump decides on new airstrikes against Iran — New York Post",
+     "url": "https://tass.com/world/2244153",
+     "time": "2027-01-01T22:47:41+00:00"
+    },
+    {
+     "outlet": "CNA",
+     "country": "SG",
+     "lang": "en",
+     "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+     "url": "https://www.channelnewsasia.com/world/us-israel-new-military-strikes-against-iran-6746186",
+     "time": "2027-01-01T22:48:00+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Explosion hits Tehran — TV",
+     "url": "https://tass.com/world/2244155",
+     "time": "2027-01-01T22:56:06+00:00"
+    },
+    {
+     "outlet": "Fox News",
+     "country": "US",
+     "lang": "en",
+     "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
+     "url": "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran",
+     "time": "2027-01-01T22:59:50+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies anew",
+     "url": "https://www.straitstimes.com/world/middle-east/trump-says-us-and-israel-have-launched-joint-campaign-against-iran",
+     "time": "2027-01-01T22:59:52+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "country": "CN",
+     "lang": "en",
+     "title": "US and Israel launch new strikes on Iran",
+     "url": "https://news.cgtn.com/news/2027-01-02/news-1TmMHESnrCU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "time": "2027-01-01T23:00:07+00:00"
+    },
+    {
+     "outlet": "Financial Times",
+     "country": "GB",
+     "lang": "en",
+     "title": "Explosions rock Tehran and other Iranian cities",
+     "url": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
+     "time": "2027-01-01T23:02:04+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "US and Israel strike several targets in Iran — Axios",
+     "url": "https://tass.com/world/2244159",
+     "time": "2027-01-01T23:05:05+00:00"
+    },
+    {
+     "outlet": "ABC News",
+     "country": "AU",
+     "lang": "en",
+     "title": "Live: Trump says Iran strikes 'not over', Eisenkot warns of lengthy operation",
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+     "time": "2027-01-01T23:08:27+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "Estados Unidos e Israel retomam guerra e atacam Irã, que retalia",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-lancam-ataques-contra-ira.shtml",
+     "time": "2027-01-01T23:13:00+00:00"
+    },
+    {
+     "outlet": "The Times of India",
+     "country": "IN",
+     "lang": "en",
+     "title": "'Supreme Leader and IRGC squandered chances': Trump after fresh US strikes on Iran",
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/fresh-blasts-reported-across-iran-after-trump-warns-tehran-against-misbehaving/articleshow/137236088.cms",
+     "time": "2027-01-01T23:13:13+00:00"
+    },
+    {
+     "outlet": "Financial Times",
+     "country": "GB",
+     "lang": "en",
+     "title": "US and Israel launch strikes on Iran as Middle East war reignites",
+     "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+     "time": "2027-01-01T23:14:46+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "country": "QA",
+     "lang": "en",
+     "title": "Iran fires missiles after new joint US-Israeli attack",
+     "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+     "time": "2027-01-01T23:14:56+00:00"
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "country": "US",
+     "lang": "en",
+     "title": "U.S. and Israel Launch Airstrikes Against Iran",
+     "url": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews",
+     "time": "2027-01-01T23:17:00+00:00"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "country": "HK",
+     "lang": "en",
+     "title": "US and Israel strike Iran, targeting nuclear site and supreme leader",
+     "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
+     "time": "2027-01-01T23:20:58+00:00"
+    },
+    {
+     "outlet": "CBS News",
+     "country": "US",
+     "lang": "en",
+     "title": "1/1: CBS Evening News",
+     "url": "https://www.cbsnews.com/video/010127-cbs-evening-news/",
+     "time": "2027-01-01T23:30:00+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Explosions hit several Iranian cities",
+     "url": "https://tass.com/world/2244165",
+     "time": "2027-01-01T23:33:47+00:00"
+    },
+    {
+     "outlet": "NBC News",
+     "country": "US",
+     "lang": "en",
+     "title": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
+     "url": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520",
+     "time": "2027-01-01T23:35:16+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "country": "CN",
+     "lang": "en",
+     "title": "Trump announces new US military strikes against Iran",
+     "url": "https://news.cgtn.com/news/2027-01-02/Trump-announces-new-US-military-strikes-against-Iran-1TmPtpSOsCI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "time": "2027-01-01T23:38:53+00:00"
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "country": "IL",
+     "lang": "en",
+     "title": "US-Israeli strikes on Iran planned during Trump-Eisenkot Mar-a-Lago meeting, sources say",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-920069",
+     "time": "2027-01-01T23:39:41+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "country": "CN",
+     "lang": "en",
+     "title": "CGTN correspondent reports on explosions in Tehran and Mashhad",
+     "url": "https://news.cgtn.com/news/2027-01-02/CGTN-correspondent-reports-on-explosions-in-Iran-s-Mashhad-1TmPGXJCmzK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "time": "2027-01-01T23:42:39+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "country": "QA",
+     "lang": "en",
+     "title": "Trump says US and Israel have resumed strikes on Iran",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+     "time": "2027-01-01T23:42:40+00:00"
+    },
+    {
+     "outlet": "NPR",
+     "country": "US",
+     "lang": "en",
+     "title": "The U.S. and Israel have launched new strikes against Iran",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+     "time": "2027-01-01T23:48:46+00:00"
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "country": "IL",
+     "lang": "en",
+     "title": "IDF targets Iran’s chemical weapons program, weighs strikes on energy sites",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-920070",
+     "time": "2027-01-01T23:49:47+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Trump officials wrote to Iran in December seeking direct talks.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-officials-iran-letter-direct-talks",
+     "time": "2027-01-01T23:50:27+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Iran launches missile strikes on US military bases in Persian Gulf region — portal",
+     "url": "https://tass.com/world/2244173",
+     "time": "2027-01-01T23:55:43+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "U.S. targets include Iran’s nuclear sites and military facilities.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-targets-include-irans-nuclear-sites-and-military-facilities",
+     "time": "2027-01-01T23:56:29+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Israel registers new salvo of missiles from Iran",
+     "url": "https://tass.com/emergencies/2244175",
+     "time": "2027-01-01T23:58:33+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html",
+     "time": "2027-01-01T23:59:17+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "country": "QA",
+     "lang": "en",
+     "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+     "time": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Iran starts retaliatory strikes — TV",
+     "url": "https://tass.com/world/2244177",
+     "time": "2027-01-02T00:03:09+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Early strikes appear to have targeted Iran’s supreme leader.",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html",
+     "time": "2027-01-02T00:04:17+00:00"
+    }
+   ],
+   "influence": 2298,
+   "group": 0
+  },
+  {
+   "id": "e2",
+   "title": {
+    "en": "Strikes target Iran's top leaders; Khamenei's fate unclear",
+    "zh": "空袭瞄准伊朗高层，最高领袖生死不明"
+   },
+   "actors": [
+    {
+     "en": "Mojtaba Khamenei",
+     "zh": "穆杰塔巴·哈梅内伊",
+     "kind": "person",
+     "also": [
+      "Khamenei",
+      "哈梅内伊",
+      "哈梅內伊",
+      "Хаменеи",
+      "خامنئي",
+      "supreme leader",
+      "最高领袖"
+     ]
+    },
+    {
+     "en": "Saeed Jalili",
+     "zh": "赛义德·贾利利",
+     "kind": "person",
+     "also": [
+      "Jalili",
+      "贾利利",
+      "Джалили",
+      "جليلي"
+     ]
+    },
+    {
+     "en": "Ali Bagheri Kani",
+     "zh": "阿里·巴盖里",
+     "kind": "person",
+     "also": [
+      "Bagheri",
+      "Bagheri Kani",
+      "巴盖里",
+      "Багери",
+      "باقري"
+     ]
+    },
+    {
+     "en": "Ahmad Vahidi",
+     "zh": "瓦希迪",
+     "kind": "person",
+     "also": [
+      "Vahidi",
+      "Вахиди",
+      "وحيدي"
+     ]
+    },
+    {
+     "en": "Israel",
+     "zh": "以色列",
+     "kind": "place",
+     "also": [
+      "Israël",
+      "Израиль",
+      "إسرائيل",
+      "IDF",
+      "以军"
+     ]
+    }
+   ],
+   "reports": 106,
+   "outlets": 67,
+   "countries": {
+    "IN": 4,
+    "RU": 4,
+    "AZ": 3,
+    "IQ": 2,
+    "AE": 2,
+    "US": 2,
+    "BR": 2,
+    "AR": 2,
+    "GT": 2,
+    "PE": 2,
+    "CN": 2,
+    "RO": 2,
+    "NO": 2,
+    "KG": 1,
+    "PK": 1,
+    "DO": 1,
+    "HN": 1,
+    "AM": 1,
+    "PY": 1,
+    "IL": 1,
+    "AU": 1,
+    "MY": 1,
+    "BG": 1,
+    "DE": 1,
+    "BD": 1,
+    "CL": 1,
+    "IT": 1,
+    "PT": 1,
+    "GB": 1,
+    "YE": 1,
+    "HR": 1,
+    "KW": 1,
+    "HK": 1,
+    "AF": 1,
+    "JO": 1,
+    "QA": 1,
+    "ES": 1,
+    "SE": 1,
+    "SG": 1,
+    "BJ": 1,
+    "GR": 1,
+    "FR": 1,
+    "MX": 1,
+    "PH": 1,
+    "OM": 1,
+    "NG": 1,
+    "ZM": 1,
+    "CY": 1,
+    "JP": 1
+   },
+   "continents": {
+    "AS": 29,
+    "EU": 19,
+    "SA": 8,
+    "NA": 7,
+    "AF": 3,
+    "OC": 1
+   },
+   "languages": {
+    "en": 32,
+    "es": 12,
+    "ru": 3,
+    "zh": 3,
+    "pt": 3,
+    "fr": 2,
+    "ar": 2,
+    "no": 2,
+    "ro": 2,
+    "de": 1,
+    "hr": 1,
+    "sv": 1,
+    "el": 1,
+    "it": 1,
+    "bg": 1
+   },
+   "trend": {
+    "hours": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     9,
+     10,
+     13,
+     15,
+     24,
+     16,
+     8
+    ],
+    "peak": 21,
+    "last6": 86,
+    "before6": 18,
+    "state": "rising"
+   },
+   "first": [
+    {
+     "outlet": "The Indian Express",
+     "country": "IN",
+     "time": "2027-01-01T08:32:41+00:00",
+     "title": "How Iran survived Ali Khamenei’s killing: Inside secret Plan 110 and Strait of Hormuz order",
+     "url": "https://indianexpress.com/article/world/iran-secret-plan-110-operation-madman-strait-of-hormuz-khamenei-assassination-security-failure-11029140/"
+    },
+    {
+     "outlet": "La Nouvelle Tribune",
+     "country": "BJ",
+     "time": "2027-01-01T23:05:49+00:00",
+     "title": "Le Guide suprême Mojtaba Khamenei aurait été visé à Mashhad, Téhéran riposte contre Israël",
+     "url": "https://lanouvelletribune.info/2027/01/iran-des-explosions-a-teheran-et-plusieurs-autres-villes/"
+    },
+    {
+     "outlet": "Diario Libre",
+     "country": "DO",
+     "time": "2027-01-01T23:11:00+00:00",
+     "title": "Said Yalili y su hijo mueren en ataques aéreos",
+     "url": "https://www.diariolibre.com/mundo/medio-oriente/2027/01/01/said-yalili-y-su-hijo-mueren-en-ataques-aereos/3764060"
+    },
+    {
+     "outlet": "Index",
+     "country": "HR",
+     "time": "2027-01-01T23:20:00+00:00",
+     "title": "Izrael pokušao ubiti novog vrhovnog vođu Irana",
+     "url": "https://www.index.hr/vijesti/clanak/izrael-pokusao-ubiti-novog-vrhovnog-vodju-irana/2875118.aspx"
+    },
+    {
+     "outlet": "Коммерсантъ",
+     "country": "RU",
+     "time": "2027-01-01T23:23:36+00:00",
+     "title": "Axios: верховный лидер Ирана Хаменеи был целью одного из ударов Израиля",
+     "url": "https://www.kommersant.ru/doc/9227853"
+    }
+   ],
+   "social": {
+    "YouTube": 92,
+    "微信公众号（搜狗）": 77,
+    "X": 77,
+    "TikTok": 35,
+    "Threads": 30,
+    "小红书": 26,
+    "Telegram": 15,
+    "LinkedIn": 12,
+    "Facebook": 9,
+    "Google Trends": 6,
+    "Truth Social": 6,
+    "Bluesky": 4,
+    "Mastodon": 2,
+    "Instagram": 1
+   },
+   "voices": [
+    {
+     "voice": "Joaquín López-Dóriga",
+     "who": "voice",
+     "platform": "X",
+     "text": "Israel attempted to assassinate Iran’s supreme leader, Ayatollah Mojtaba Khamenei, in the city of Mashhad, in the northeast of the country, Axios reported. Israel trató de matar al líder supremo de Irán, Mojtaba Jameneí, según Axios From lopezdoriga.com",
+     "url": "https://x.com/lopezdoriga",
+     "time": "2027-01-02T05:08:04+00:00"
+    },
+    {
+     "voice": "Dmitry Gordon",
+     "who": "voice",
+     "platform": "Telegram",
+     "text": "❗️В результате удара погиб бывший иранский переговорщик по ядерной программе и его семья. Информация о возможной гибели Хаменеи проверяетсяО гибели Саида Джалили (на фото), его жены и сына сообщило радикальное иранское издание Raja News. В 2007-2013 годах Джалили был главным иранским переговорщиком по ядерной программе, в это же время он был секретарем Высшего совета национальной безопасности. В п",
+     "url": "https://t.me/dmytrogordon_official/169745",
+     "time": "2027-01-02T02:28:58+00:00"
+    },
+    {
+     "voice": "Dmitry Gordon",
+     "who": "voice",
+     "platform": "Telegram",
+     "text": "В Мешхеде Израиль попытался убить нового верховного лидера Ирана Моджтабу Хаменеи — The Times of IsraelПока нет информации, насколько успешной была атака. СМИ писали, что Моджтаба Хаменеи получил серьезные ранения вследствие американо-израильских ударов 28 февраля 2026 года, когда погибли многие члены его семьи, включая отца Али Хаменеи (предыдущего верховного лидера страны), жену и сына. По некот",
+     "url": "https://t.me/dmytrogordon_official/169737",
+     "time": "2027-01-02T00:18:31+00:00"
+    },
+    {
+     "voice": "Masih Alinejad",
+     "who": "voice",
+     "platform": "X",
+     "text": "Breaking: Saeed Jalili, a member of Islamic Republic’s Supreme National Security Council and former chief nuclear negotiator, has been killed. Jalili was one of the Islamic Republic’s most fanatical and anti-Western figures. A man with a visible prayer mark on his forehead, he Show more",
+     "url": "https://x.com/alinejadmasih",
+     "time": "2027-01-02T03:08:23+00:00"
+    },
+    {
+     "voice": "Barak Ravid",
+     "who": "voice",
+     "platform": "X",
+     "text": "🚨 An Israeli official said that after the opening strike, Israel informed the US that it had \"strong indications\" that Supreme Leader Mojtaba Khamenei was in the compound that was attacked. The Israeli official noted that Israel is still trying to determine whether Khamenei was",
+     "url": "https://x.com/barakravid",
+     "time": "2027-01-02T03:08:04+00:00"
+    },
+    {
+     "voice": "Barak Ravid",
+     "who": "voice",
+     "platform": "X",
+     "text": "🚨 A senior American official told me that Israel has informed the U.S. that it believes Khamenei was killed in the strike, but there is still no final confirmation. \"But if he was in that building, he's dead. The building has been completely flattened,\" the senior American Show more",
+     "url": "https://x.com/barakravid",
+     "time": "2027-01-02T04:08:04+00:00"
+    }
+   ],
+   "official": [
+    {
+     "body": "Ministry of Foreign Affairs of Iran",
+     "country": "IR",
+     "kind": "foreign",
+     "title": "بیانیه وزارت امور خارجه درباره تجاوز نظامی آمریکا و رژیم صهیونیستی علیه ایران",
+     "text": "",
+     "url": "https://mfa.gov.ir/portal/newsview/800366",
+     "time": "2027-01-02T07:00:02.428239+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs of Iran",
+     "country": "IR",
+     "kind": "foreign",
+     "title": "بیانیه وزارت امور خارجه درباره تجاوز نظامی آمریکا و رژیم صهیونیستی علیه ایران",
+     "text": "",
+     "url": "https://mfa.gov.ir/portal/NewsView/800366",
+     "time": "2027-01-02T07:00:02.428239+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs of the Republic of Turkey",
+     "country": "TR",
+     "kind": "foreign",
+     "title": "No: 264, 31 December 2026, Regarding Israel’s Attacks in Southern Syria",
+     "text": "We condemn in the strongest terms Israel’s recent attacks in the Daraa and Quneitra provinces of Syria and its continued violations against civilians. These attacks, which constitute flagrant violations of...",
+     "url": "http://www.mfa.gov.tr/no_-264_-israil-in-suriye-nin-guneyindeki-saldirilari-hk.en.mfa",
+     "time": "2027-01-01T20:12:44+00:00"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Israel tried to assassinate Iran’s supreme leader — Axios",
+     "url": "https://tass.com/world/2244169",
+     "time": "2027-01-01T23:38:44+00:00"
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "country": "IL",
+     "lang": "en",
+     "title": "Israel, US target Iran's leader Mojtaba Khamenei in Mashhad, US official believes he was killed",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-920072",
+     "time": "2027-01-01T23:54:11+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Fresh US-Israel attacks raise question over fate of Iran’s new Supreme Leader",
+     "url": "https://www.straitstimes.com/world/middle-east/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader",
+     "time": "2027-01-02T01:06:52+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+     "time": "2027-01-02T01:10:45+00:00"
+    },
+    {
+     "outlet": "Fox News",
+     "country": "US",
+     "lang": "en",
+     "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
+     "url": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
+     "time": "2027-01-02T01:11:40+00:00"
+    },
+    {
+     "outlet": "中国新闻网 国际",
+     "country": "CN",
+     "lang": "zh",
+     "title": "外媒：美以袭击已致伊朗至少两人死亡，另有20人受伤",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758826.shtml",
+     "time": "2027-01-02T01:17:05+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "country": "QA",
+     "lang": "en",
+     "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+     "time": "2027-01-02T01:30:16+00:00"
+    },
+    {
+     "outlet": "The Japan Times",
+     "country": "JP",
+     "lang": "en",
+     "title": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
+     "url": "https://www.japantimes.co.jp/news/2027/01/02/world/us-israel-attacks-iran-supreme-leader/",
+     "time": "2027-01-02T01:40:00+00:00"
+    },
+    {
+     "outlet": "The Times of India",
+     "country": "IN",
+     "lang": "en",
+     "title": "Israel tried to assassinate Iran's Mojtaba Khamenei during fresh strikes: Report",
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/israel-tries-to-assassinate-mojtaba-khamenei-as-us-iran-war-intensifies-report/articleshow/137237121.cms",
+     "time": "2027-01-02T01:45:39+00:00"
+    },
+    {
+     "outlet": "中国新闻网 国际",
+     "country": "CN",
+     "lang": "zh",
+     "title": "伊朗前最高国家安全委员会秘书赛义德·贾利利在美以空袭中死亡",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758861.shtml",
+     "time": "2027-01-02T02:04:46+00:00"
+    },
+    {
+     "outlet": "中国新闻网 国际",
+     "country": "CN",
+     "lang": "zh",
+     "title": "伊朗媒体：伊斯兰革命领袖高级顾问赛义德·贾利利在美以袭击中死亡",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758867.shtml",
+     "time": "2027-01-02T02:12:34+00:00"
+    },
+    {
+     "outlet": "中国新闻网 国际",
+     "country": "CN",
+     "lang": "zh",
+     "title": "以官员称以方正在评估伊朗最高领袖是否在袭击中死亡",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758870.shtml",
+     "time": "2027-01-02T02:16:51+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "Saeed Jalili, ex-negociador nuclear do Irã, é morto em ataque de EUA e Israel, diz TV estatal",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/saeed-jalili-ex-negociador-nuclear-do-ira-e-morto-em-ataque-de-eua-e-israel-diz-tv-estatal.shtml",
+     "time": "2027-01-02T02:48:00+00:00"
+    },
+    {
+     "outlet": "中国新闻网 国际",
+     "country": "CN",
+     "lang": "zh",
+     "title": "美媒称以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758882.shtml",
+     "time": "2027-01-02T03:07:30+00:00"
+    },
+    {
+     "outlet": "中国新闻网 国际",
+     "country": "CN",
+     "lang": "zh",
+     "title": "亲属证实伊斯兰革命领袖高级顾问贾利利及家人遭袭身亡",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758889.shtml",
+     "time": "2027-01-02T03:25:37+00:00"
+    },
+    {
+     "outlet": "中国新闻网 国际",
+     "country": "CN",
+     "lang": "zh",
+     "title": "伊朗最高国家安全委员会副秘书阿里·巴盖里身亡",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758898.shtml",
+     "time": "2027-01-02T04:09:06+00:00"
+    },
+    {
+     "outlet": "中国新闻网 国际",
+     "country": "CN",
+     "lang": "zh",
+     "title": "外媒：伊朗最高国家安全委员会副秘书阿里·巴盖里身亡",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758899.shtml",
+     "time": "2027-01-02T04:11:56+00:00"
+    },
+    {
+     "outlet": "Fox News",
+     "country": "US",
+     "lang": "en",
+     "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+     "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+     "time": "2027-01-02T04:16:13+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Israel believes Iran’s supreme leader killed by strike — Axios",
+     "url": "https://tass.com/world/2244243",
+     "time": "2027-01-02T04:20:42+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Iranian supreme leader’s representative killed in renewed US-Israeli strikes — TV",
+     "url": "https://tass.com/world/2244257",
+     "time": "2027-01-02T05:32:40+00:00"
+    },
+    {
+     "outlet": "中国新闻网",
+     "country": "CN",
+     "lang": "zh",
+     "title": "伊斯兰革命领袖高级顾问赛义德·贾利利在美以袭击中死亡",
+     "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215466.shtml",
+     "time": "2027-01-02T05:48:44+00:00"
+    },
+    {
+     "outlet": "The Indian Express",
+     "country": "IN",
+     "lang": "en",
+     "title": "How Iran survived Ali Khamenei’s killing: Inside secret Plan 110 and Strait of Hormuz order",
+     "url": "https://indianexpress.com/article/world/iran-secret-plan-110-operation-madman-strait-of-hormuz-khamenei-assassination-security-failure-11029140/",
+     "time": "2027-01-01T08:32:41+00:00"
+    },
+    {
+     "outlet": "La Nouvelle Tribune",
+     "country": "BJ",
+     "lang": "fr",
+     "title": "Le Guide suprême Mojtaba Khamenei aurait été visé à Mashhad, Téhéran riposte contre Israël",
+     "url": "https://lanouvelletribune.info/2027/01/iran-des-explosions-a-teheran-et-plusieurs-autres-villes/",
+     "time": "2027-01-01T23:05:49+00:00"
+    },
+    {
+     "outlet": "Diario Libre",
+     "country": "DO",
+     "lang": "es",
+     "title": "Said Yalili y su hijo mueren en ataques aéreos",
+     "url": "https://www.diariolibre.com/mundo/medio-oriente/2027/01/01/said-yalili-y-su-hijo-mueren-en-ataques-aereos/3764060",
+     "time": "2027-01-01T23:11:00+00:00"
+    },
+    {
+     "outlet": "Index",
+     "country": "HR",
+     "lang": "hr",
+     "title": "Izrael pokušao ubiti novog vrhovnog vođu Irana",
+     "url": "https://www.index.hr/vijesti/clanak/izrael-pokusao-ubiti-novog-vrhovnog-vodju-irana/2875118.aspx",
+     "time": "2027-01-01T23:20:00+00:00"
+    },
+    {
+     "outlet": "Коммерсантъ",
+     "country": "RU",
+     "lang": "ru",
+     "title": "Axios: верховный лидер Ирана Хаменеи был целью одного из ударов Израиля",
+     "url": "https://www.kommersant.ru/doc/9227853",
+     "time": "2027-01-01T23:23:36+00:00"
+    },
+    {
+     "outlet": "Roya News",
+     "country": "JO",
+     "lang": "en",
+     "title": "إعلام عبري: محاولة اغتيال مجتبى خامنئي ضمن الهجوم المشترك على إيران",
+     "url": "https://royanews.tv/news/405173",
+     "time": "2027-01-01T23:25:06+00:00"
+    },
+    {
+     "outlet": "Australian Financial Review",
+     "country": "AU",
+     "lang": "en",
+     "title": "50-50 chance Iran’s Supreme Leader killed, says Trump; US drops ‘mother of all bombs’ on IRGC base",
+     "url": "https://www.afr.com/politics/federal/iran-news-live-updates-us-israel-launch-strikes-20270102-p61pp9?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "time": "2027-01-01T23:49:55+00:00"
+    },
+    {
+     "outlet": "La Repubblica",
+     "country": "IT",
+     "lang": "it",
+     "title": "Chi è Mojtaba Khamenei, l’ispiratore di brogli e repressione cresciuto nelle stanze del potere",
+     "url": "https://www.repubblica.it/esteri/2027/01/02/news/mojtaba_khamenei_ritratto_della_guida_suprema_iraniana_operazione_usa_israele_iran-425840670/",
+     "time": "2027-01-01T23:53:00+00:00"
+    },
+    {
+     "outlet": "ABC Color",
+     "country": "PY",
+     "lang": "es",
+     "title": "Israel intentó asesinar al líder supremo de Irán, Mojtaba Jameneí, según Axios",
+     "url": "https://www.abc.com.py/internacionales/2027/01/01/israel-intento-asesinar-al-lider-supremo-de-iran-mojtaba-jamenei-segun-axios/",
+     "time": "2027-01-02T00:05:09+00:00"
+    },
+    {
+     "outlet": "Proceso Digital",
+     "country": "HN",
+     "lang": "es",
+     "title": "Israel intentó asesinar al líder supremo de Irán, Mojtaba Jameneí, según Axios",
+     "url": "https://proceso.hn/israel-intento-asesinar-al-lider-supremo-de-iran-mojtaba-jamenei-segun-axios/",
+     "time": "2027-01-02T00:08:43+00:00"
+    },
+    {
+     "outlet": "AzerNews",
+     "country": "AZ",
+     "lang": "en",
+     "title": "Israel reportedly attempts to assassinate Iran's Supreme Leader Mojtaba Khamenei",
+     "url": "https://www.azernews.az/region/270273.html",
+     "time": "2027-01-02T00:09:06+00:00"
+    },
+    {
+     "outlet": "News.am",
+     "country": "AM",
+     "lang": "en",
+     "title": "Axios reports attempted assassination of Iran’s Supreme Leader Khamenei",
+     "url": "https://news.am/en/news/1084817",
+     "time": "2027-01-02T00:13:48+00:00"
+    },
+    {
+     "outlet": "24.kg",
+     "country": "KG",
+     "lang": "en",
+     "title": "Израиль предпринял попытку покушения на лидера Ирана Моджтабу Хаменеи",
+     "url": "https://24.kg/article/izrail-predprinyal-popytku-pokusheniya-na-lidera-irana-modzhtabu-hamenei",
+     "time": "2027-01-02T00:22:41+00:00"
+    },
+    {
+     "outlet": "Prensa Libre",
+     "country": "GT",
+     "lang": "es",
+     "title": "Israel habría intentado matar al líder supremo de Irán, Mojtaba Jameneí, según Axios",
+     "url": "https://www.prensalibre.com/internacional/israel-habria-intentado-matar-al-lider-supremo-de-iran-mojtaba-jamenei-segun-axios/",
+     "time": "2027-01-02T00:36:48+00:00"
+    },
+    {
+     "outlet": "The Independent",
+     "country": "GB",
+     "lang": "en",
+     "title": "Israel tried to kill Iran’s supreme leader in major new wave of strikes: report",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-iran-war-supreme-leader-trump-b3111223.html",
+     "time": "2027-01-02T00:45:55+00:00"
+    },
+    {
+     "outlet": "Gulf News",
+     "country": "AE",
+     "lang": "en",
+     "title": "Mojtaba Khamenei’s fate unknown as US, Israel target Iran’s top leadership",
+     "url": "https://gulfnews.com/world/mena/khameneis-fate-unknown-as-us-israel-target-irans-top-leadership-1.500802919",
+     "time": "2027-01-02T00:48:19+00:00"
+    },
+    {
+     "outlet": "The Express Tribune",
+     "country": "PK",
+     "lang": "en",
+     "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
+     "url": "https://tribune.com.pk/story/2648540/israel-tried-to-assassinate-iran-supreme-leader-mojtaba-khamenei-axios-reports",
+     "time": "2027-01-02T00:56:39+00:00"
+    },
+    {
+     "outlet": "La Tercera",
+     "country": "CL",
+     "lang": "es",
+     "title": "Reportan que Israel habría intentado matar al líder supremo iraní Mojtaba Khamenei tras ataque en Mashhad",
+     "url": "https://www.latercera.com/mundo/noticia/reportan-que-israel-habria-intentado-matar-al-lider-supremo-irani-mojtaba-khamenei-tras-ataque-en-mashhad/",
+     "time": "2027-01-02T01:22:35+00:00"
+    },
+    {
+     "outlet": "News.am",
+     "country": "AM",
+     "lang": "en",
+     "title": "NYT: Mojtaba Khamenei’s bunker in Mashhad struck while IRGC commander was inside",
+     "url": "https://news.am/en/news/1084831",
+     "time": "2027-01-02T01:23:20+00:00"
+    }
+   ],
+   "influence": 245,
+   "group": 2
+  },
+  {
+   "id": "e3",
+   "title": {
+    "en": "Iran bans oil tankers from Gulf ports, threatens to strike",
+    "zh": "伊朗禁止油轮停靠海湾油港，违者要打"
+   },
+   "actors": [
+    {
+     "en": "Islamic Revolutionary Guard Corps",
+     "zh": "伊朗伊斯兰革命卫队",
+     "kind": "organization",
+     "also": [
+      "IRGC",
+      "Revolutionary Guards",
+      "Guardia Revolucionaria",
+      "Guarda Revolucionária",
+      "КСИР",
+      "革命卫队",
+      "الحرس الثوري"
+     ]
+    },
+    {
+     "en": "Iran",
+     "zh": "伊朗",
+     "kind": "place",
+     "also": [
+      "Irán",
+      "Irã",
+      "Irão",
+      "Иран",
+      "إيران",
+      "Tehran",
+      "德黑兰"
+     ]
+    },
+    {
+     "en": "Strait of Hormuz",
+     "zh": "霍尔木兹海峡",
+     "kind": "place",
+     "also": [
+      "Hormuz",
+      "Ormuz",
+      "霍尔木兹",
+      "Ормузский пролив",
+      "هرمز"
+     ]
+    },
+    {
+     "en": "Persian Gulf",
+     "zh": "波斯湾",
+     "kind": "place",
+     "also": [
+      "Gulf",
+      "Golfo Pérsico",
+      "Персидский залив",
+      "海湾",
+      "الخليج"
+     ]
+    }
+   ],
+   "reports": 12,
+   "outlets": 12,
+   "countries": {
+    "RU": 2,
+    "CN": 2,
+    "AZ": 1,
+    "BG": 1,
+    "IQ": 1,
+    "US": 1,
+    "PT": 1,
+    "BR": 1,
+    "PY": 1,
+    "TH": 1
+   },
+   "continents": {
+    "AS": 5,
+    "EU": 4,
+    "SA": 2,
+    "NA": 1
+   },
+   "languages": {
+    "en": 3,
+    "ru": 2,
+    "zh": 2,
+    "pt": 2,
+    "es": 1,
+    "th": 1,
+    "bg": 1
+   },
+   "trend": {
+    "hours": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     6
+    ],
+    "peak": 22,
+    "last6": 12,
+    "before6": 0,
+    "state": "rising"
+   },
+   "first": [
+    {
+     "outlet": "Bloomberg",
+     "country": "US",
+     "time": "2027-01-02T05:25:12+00:00",
+     "title": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm"
+    },
+    {
+     "outlet": "Интерфакс",
+     "country": "RU",
+     "time": "2027-01-02T05:30:00+00:00",
+     "title": "Тегеран угрожает открывать огонь по танкерам в случае их швартовки в нефтяных терминалах Персидского залива",
+     "url": "https://www.interfax.ru/world/1140118"
+    },
+    {
+     "outlet": "Дневник",
+     "country": "BG",
+     "time": "2027-01-02T05:35:00+00:00",
+     "title": "Техеран нареди на танкерите в Персийския и Оманския залив да останат в открито море",
+     "url": "https://www.dnevnik.bg/sviat/2027/01/02/4997101_teheran_naredi_na_tankerite_v_persiiskiia_i_omanskiia/?ref=rss"
+    },
+    {
+     "outlet": "InfoMoney",
+     "country": "BR",
+     "time": "2027-01-02T05:44:41+00:00",
+     "title": "Irã ameaça destruir terminais que receberem petroleiros no Golfo, diz mídia estatal",
+     "url": "https://www.infomoney.com.br/mundo/ira-veta-petroleiros-golfo-ameaca-israel/"
+    },
+    {
+     "outlet": "中国新闻网 国际",
+     "country": "CN",
+     "time": "2027-01-02T05:50:26+00:00",
+     "title": "伊朗称将直接打击违规油轮及装载点",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758936.shtml"
+    }
+   ],
+   "social": {
+    "YouTube": 48,
+    "微信公众号（搜狗）": 36,
+    "TikTok": 26,
+    "X": 26,
+    "LinkedIn": 22,
+    "小红书": 6,
+    "Truth Social": 5,
+    "Facebook": 3,
+    "Threads": 3,
+    "Google Trends": 1,
+    "Instagram": 1
+   },
+   "voices": [],
+   "official": [],
+   "links": [
+    {
+     "outlet": "Bloomberg",
+     "country": "US",
+     "lang": "en",
+     "title": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
+     "time": "2027-01-02T05:25:12+00:00"
+    },
+    {
+     "outlet": "中国新闻网 国际",
+     "country": "CN",
+     "lang": "zh",
+     "title": "伊朗称将直接打击违规油轮及装载点",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758936.shtml",
+     "time": "2027-01-02T05:50:26+00:00"
+    },
+    {
+     "outlet": "中国新闻网",
+     "country": "CN",
+     "lang": "zh",
+     "title": "伊朗称将直接打击违规油轮及装载点",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758936.shtml",
+     "time": "2027-01-02T05:50:26+00:00"
+    },
+    {
+     "outlet": "Интерфакс",
+     "country": "RU",
+     "lang": "ru",
+     "title": "Тегеран угрожает открывать огонь по танкерам в случае их швартовки в нефтяных терминалах Персидского залива",
+     "url": "https://www.interfax.ru/world/1140118",
+     "time": "2027-01-02T05:30:00+00:00"
+    },
+    {
+     "outlet": "Дневник",
+     "country": "BG",
+     "lang": "bg",
+     "title": "Техеран нареди на танкерите в Персийския и Оманския залив да останат в открито море",
+     "url": "https://www.dnevnik.bg/sviat/2027/01/02/4997101_teheran_naredi_na_tankerite_v_persiiskiia_i_omanskiia/?ref=rss",
+     "time": "2027-01-02T05:35:00+00:00"
+    },
+    {
+     "outlet": "InfoMoney",
+     "country": "BR",
+     "lang": "pt",
+     "title": "Irã ameaça destruir terminais que receberem petroleiros no Golfo, diz mídia estatal",
+     "url": "https://www.infomoney.com.br/mundo/ira-veta-petroleiros-golfo-ameaca-israel/",
+     "time": "2027-01-02T05:44:41+00:00"
+    },
+    {
+     "outlet": "Iraqi News",
+     "country": "IQ",
+     "lang": "en",
+     "title": "Iran announces ban on oil tankers docking at Gulf oil terminals",
+     "url": "https://www.iraqinews.com/business/iran-announces-ban-on-oil-tankers-docking-at-gulf-oil-terminals/",
+     "time": "2027-01-02T06:01:51+00:00"
+    },
+    {
+     "outlet": "Ведомости",
+     "country": "RU",
+     "lang": "ru",
+     "title": "Иран запретил танкерам швартоваться в Персидском заливе и Оманском заливе",
+     "url": "https://www.vedomosti.ru/politics/news/2027/01/02/1425564-iran-zapretil-tankeram",
+     "time": "2027-01-02T06:17:43+00:00"
+    },
+    {
+     "outlet": "Observador",
+     "country": "PT",
+     "lang": "pt",
+     "title": "6h. Irão anuncia bloqueio ao Golfo Pérsico e de Omã",
+     "url": "https://observador.pt/programas/noticiario/6h-irao-anuncia-bloqueio-ao-golfo-persico-e-de-oma/",
+     "time": "2027-01-02T06:20:16+00:00"
+    },
+    {
+     "outlet": "AzerNews",
+     "country": "AZ",
+     "lang": "en",
+     "title": "Iran's IRGC bans oil tankers from stopping at Gulf terminals",
+     "url": "https://www.azernews.az/region/270280.html",
+     "time": "2027-01-02T06:25:00+00:00"
+    },
+    {
+     "outlet": "Thairath",
+     "country": "TH",
+     "lang": "th",
+     "title": "อิหร่านขู่โจมตีเรือบรรทุกน้ำมันทุกลำที่เข้าเทียบท่าในอ่าวเปอร์เซีย-อ่าวโอมาน",
+     "url": "https://www.thairath.co.th/news/foreign/2981522",
+     "time": "2027-01-02T06:28:49+00:00"
+    },
+    {
+     "outlet": "ABC Color",
+     "country": "PY",
+     "lang": "es",
+     "title": "La Guardia iraní prohíbe a buques petroleros el atraque en el Golfo Pérsico y de Omán",
+     "url": "https://www.abc.com.py/internacionales/2027/01/02/la-guardia-irani-prohibe-a-buques-petroleros-el-atraque-en-el-golfo-persico-y-de-oman/",
+     "time": "2027-01-02T06:35:11+00:00"
+    }
+   ],
+   "influence": 35,
+   "group": 6
+  },
+  {
+   "id": "e4",
+   "title": {
+    "en": "Iran fires at Gulf states and Jordan; one dead in Dubai",
+    "zh": "伊朗导弹打向海湾多国，迪拜一人死亡"
+   },
+   "actors": [
+    {
+     "en": "United Arab Emirates",
+     "zh": "阿联酋",
+     "kind": "place",
+     "also": [
+      "UAE",
+      "Emirates",
+      "Emiratos",
+      "Émirats",
+      "ОАЭ",
+      "الإمارات",
+      "Dubai",
+      "迪拜"
+     ]
+    },
+    {
+     "en": "Saudi Arabia",
+     "zh": "沙特",
+     "kind": "place",
+     "also": [
+      "Saudi",
+      "Arabia Saudita",
+      "Arabie saoudite",
+      "沙特阿拉伯",
+      "Саудовская Аравия",
+      "السعودية"
+     ]
+    },
+    {
+     "en": "Kuwait",
+     "zh": "科威特",
+     "kind": "place",
+     "also": [
+      "Koweït",
+      "Кувейт",
+      "الكويت"
+     ]
+    },
+    {
+     "en": "Jordan",
+     "zh": "约旦",
+     "kind": "place",
+     "also": [
+      "Jordania",
+      "Jordanie",
+      "Иордания",
+      "الأردن"
+     ]
+    },
+    {
+     "en": "Iraq",
+     "zh": "伊拉克",
+     "kind": "place",
+     "also": [
+      "Irak",
+      "Ирак",
+      "العراق",
+      "PMF",
+      "الحشد"
+     ]
+    },
+    {
+     "en": "Iran",
+     "zh": "伊朗",
+     "kind": "place",
+     "also": [
+      "Irán",
+      "Irã",
+      "Иран",
+      "إيران",
+      "Tehran",
+      "德黑兰"
+     ]
+    }
+   ],
+   "reports": 100,
+   "outlets": 51,
+   "countries": {
+    "IN": 5,
+    "RU": 4,
+    "AZ": 3,
+    "IQ": 2,
+    "US": 2,
+    "AE": 2,
+    "BR": 2,
+    "RS": 2,
+    "KW": 2,
+    "SG": 2,
+    "OM": 2,
+    "KG": 1,
+    "CZ": 1,
+    "AT": 1,
+    "AM": 1,
+    "IL": 1,
+    "PY": 1,
+    "KE": 1,
+    "BH": 1,
+    "MK": 1,
+    "MY": 1,
+    "MU": 1,
+    "BG": 1,
+    "YE": 1,
+    "PE": 1,
+    "HK": 1,
+    "JO": 1,
+    "QA": 1,
+    "LK": 1,
+    "RO": 1,
+    "SN": 1,
+    "NO": 1,
+    "PH": 1,
+    "ME": 1
+   },
+   "continents": {
+    "AS": 29,
+    "EU": 13,
+    "SA": 4,
+    "AF": 3,
+    "NA": 2
+   },
+   "languages": {
+    "en": 32,
+    "ru": 3,
+    "es": 2,
+    "sr": 2,
+    "ar": 2,
+    "pt": 2,
+    "de": 1,
+    "fr": 1,
+    "cs": 1,
+    "mk": 1,
+    "ro": 1,
+    "no": 1,
+    "zh": 1,
+    "bg": 1
+   },
+   "trend": {
+    "hours": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     2,
+     0,
+     2,
+     5,
+     9,
+     8,
+     11,
+     13,
+     20,
+     22
+    ],
+    "peak": 23,
+    "last6": 83,
+    "before6": 11,
+    "state": "rising"
+   },
+   "first": [
+    {
+     "outlet": "Aftenposten",
+     "country": "NO",
+     "time": "2027-01-01T09:12:50+00:00",
+     "title": "Houthi-TV: Flere drept i angrep mot boliger i Jemen",
+     "url": "https://www.aftenposten.no/verden/i/g30grk/houthi-tv-flere-drept-i-angrep-mot-boliger-i-jemen?utm_medium=rss"
+    },
+    {
+     "outlet": "Коммерсантъ",
+     "country": "RU",
+     "time": "2027-01-01T11:43:30+00:00",
+     "title": "Йемен сообщил о гибели 11 человек при атаке со стороны Саудовской Аравии",
+     "url": "https://www.kommersant.ru/doc/9227774"
+    },
+    {
+     "outlet": "الرؤية",
+     "country": "OM",
+     "time": "2027-01-01T12:49:00+00:00",
+     "title": "قناة المسيرة: مقتل 11 شخصا في غارة جوية سعودية شمالي صنعاء",
+     "url": "https://alroya.om/post/401127/%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%85%D9%82%D8%AA%D9%84-11-%D8%B4%D8%AE%D8%B5%D8%A7-%D9%81%D9%8A-%D8%BA%D8%A7%D8%B1%D8%A9-%D8%AC%D9%88%D9%8A%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%B4%D9%85%D8%A7%D9%84%D9%8A-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1"
+    },
+    {
+     "outlet": "МИА",
+     "country": "MK",
+     "time": "2027-01-01T14:09:29+00:00",
+     "title": "Хутите тврдат дека има 10 загинати и 15 повредени во воздушен напад врз станбен објект за фабрички персонал во Јемен",
+     "url": "https://mia.mk/story/%D1%85%D1%83%D1%82%D0%B8%D1%82%D0%B5-%D1%82%D0%B2%D1%80%D0%B4%D0%B0%D1%82-%D0%B4%D0%B5%D0%BA%D0%B0-%D0%B8%D0%BC%D0%B0-10-%D0%B7%D0%B0%D0%B3%D0%B8%D0%BD%D0%B0%D1%82%D0%B8-%D0%B8-15-%D0%BF%D0%BE%D0%B2%D1%80%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8-%D0%B2%D0%BE-%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%88%D0%B5%D0%BD-%D0%BD%D0%B0%D0%BF%D0%B0%D0%B4-%D0%B2%D1%80%D0%B7-%D1%81%D1%82%D0%B0%D0%BD%D0%B1%D0%B5%D0%BD-%D0%BE%D0%B1%D1%98%D0%B5%D0%BA%D1%82-%D0%B7%D0%B0-%D1%84%D0%B0%D0%B1%D1%80%D0%B8%D1%87%D0%BA%D0%B8-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB-%D0%B2%D0%BE-%D1%98%D0%B5%D0%BC%D0%B5%D0%BD"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "time": "2027-01-01T16:07:53+00:00",
+     "title": "Houthis report 11 fatalities in Saudi airstrike on Yemen",
+     "url": "https://tass.com/world/2244115"
+    }
+   ],
+   "social": {
+    "YouTube": 81,
+    "微信公众号（搜狗）": 72,
+    "X": 63,
+    "TikTok": 30,
+    "小红书": 27,
+    "Threads": 18,
+    "LinkedIn": 17,
+    "Google Trends": 13,
+    "Telegram": 11,
+    "Facebook": 8,
+    "Truth Social": 7,
+    "Bluesky": 2,
+    "Mastodon": 2,
+    "Instagram": 1
+   },
+   "voices": [
+    {
+     "voice": "Joaquín López-Dóriga",
+     "who": "voice",
+     "platform": "X",
+     "text": "Qatar, Saudi Arabia, the United Arab Emirates and Kuwait reported that they intercepted and responded to missiles launched from Iran. Qatar, Arabia Saudita, Emiratos y Kuwait responden a misiles lanzados por Irán From lopezdoriga.com",
+     "url": "https://x.com/lopezdoriga",
+     "time": "2027-01-02T06:08:04+00:00"
+    },
+    {
+     "voice": "OSINTtechnical",
+     "who": "voice",
+     "platform": "X",
+     "text": "Airline giant Emirates has suspended all check-ins for flights from Dubai, as Iranian attacks disrupt Gulf air travel. Passengers are being told not to travel to Dubai International Airport.",
+     "url": "https://x.com/osinttechnical",
+     "time": "2027-01-02T04:08:04+00:00"
+    },
+    {
+     "voice": "Ilya Varlamov",
+     "who": "voice",
+     "platform": "Telegram",
+     "text": "Воздушное пространство Израиля закрыто для гражданской авиации.",
+     "url": "https://t.me/varlamov_news/76671",
+     "time": "2027-01-01T23:15:30+00:00"
+    },
+    {
+     "voice": "Dmitry Gordon",
+     "who": "voice",
+     "platform": "Telegram",
+     "text": "На Ближнем Востоке возобновилась война. Иран запустил баллистические ракеты по ИзраилюПосле возобновления американо-израильских ударов по Ирану Израиль закрыл свое воздушное пространство. По всему Израилю звучали сирены, предупреждающие о ракетной атаке, сообщает The Times of Israel.Израильские системы противоракетной обороны перехватывают ракеты. По данным Fox News, под ударом, в частности, наход",
+     "url": "https://t.me/dmytrogordon_official/169736",
+     "time": "2027-01-02T00:07:42+00:00"
+    },
+    {
+     "voice": "Trita Parsi",
+     "who": "voice",
+     "platform": "X",
+     "text": "Jordan shot down Iranian drones heading for Israel in earlier wars, insisting it was defending its airspace. The defense apparently only goes in one direction. I suspect Tehran will show little restraint vis-à-vis Jordan as this new round of war unfolds.",
+     "url": "https://x.com/tparsi",
+     "time": "2027-01-01T23:02:18+00:00"
+    },
+    {
+     "voice": "Ilya Varlamov",
+     "who": "voice",
+     "platform": "Telegram",
+     "text": "В Израиле раздаются сирены воздушной тревоги. Иран запустил баллистические ракеты по центру страны.",
+     "url": "https://t.me/varlamov_news/76674",
+     "time": "2027-01-01T23:32:13+00:00"
+    },
+    {
+     "voice": "Sanae Takaichi",
+     "who": "politician",
+     "platform": "X",
+     "text": "This morning, Japan time (January 2), the United States and Israel announced that they had launched a large-scale military operation against Iran. In response, Iran carried out retaliatory attacks against Israel and neighboring countries. In light of these developments, I Show more",
+     "url": "https://x.com/takaichi_sanae",
+     "time": "2027-01-02T05:03:17+00:00"
+    },
+    {
+     "voice": "Yair Lapid",
+     "who": "politician",
+     "platform": "X",
+     "text": "The U.S. and Israel attacked Iran today to prevent the radical ayatollah regime from acquiring nuclear and unconventional weapons. Diplomatic efforts failed because of the Iranian regime’s intransigence, and the operation has a focused, clearly defined objective. A nuclear Iran is a threat to the entire world, and we will not let that happen. Israel has no interest in expanding the operation to additional theaters, but it will respond forcefully to any provocation or regional threat.",
+     "url": "https://x.com/yairlapid",
+     "time": "2027-01-02T02:03:36+00:00"
+    }
+   ],
+   "official": [
+    {
+     "body": "Ministry of Foreign Affairs of Iran",
+     "country": "IR",
+     "kind": "foreign",
+     "title": "بیانیه وزارت امور خارجه درباره تجاوز نظامی آمریکا و رژیم صهیونیستی علیه ایران",
+     "text": "",
+     "url": "https://mfa.gov.ir/portal/NewsView/800366",
+     "time": "2027-01-02T07:00:02.428239+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs of Iran",
+     "country": "IR",
+     "kind": "foreign",
+     "title": "بیانیه وزارت امور خارجه درباره تجاوز نظامی آمریکا و رژیم صهیونیستی علیه ایران",
+     "text": "",
+     "url": "https://mfa.gov.ir/portal/newsview/800366",
+     "time": "2027-01-02T07:00:02.428239+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs",
+     "country": "TW",
+     "kind": "foreign",
+     "title": "因應中東情勢發展，外交部啟動護僑機制並請國人注意旅外安全 2027/12 2027/01/02 第003號新聞稿 美國及以色列於台北時間今（2027）年1月2日清晨對伊朗發動新一波「真實聯盟行動」（Operation True Alliance）空襲，伊朗隨即向以色列發 ...更多",
+     "text": "",
+     "url": "https://www.mofa.gov.tw/News_Content.aspx?n=96&sms=74&s=123719",
+     "time": "2027-01-02T07:00:02.428239+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs",
+     "country": "TW",
+     "kind": "foreign",
+     "title": "因應中東情勢發展，外交部啟動護僑機制並請國人注意旅外安全 2027/12 2027/01/02 第003號新聞稿 美國及以色列於台北時間今（2027）年1月2日清晨對伊朗發動新一波「真實聯盟行動」（Operation True Alliance）空襲，伊朗隨即向以色列發 ...更多",
+     "text": "",
+     "url": "https://www.mofa.gov.tw/News_Content.aspx?n=95&sms=73&s=123719",
+     "time": "2027-01-02T07:00:02.428239+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs of Iran",
+     "country": "IR",
+     "kind": "foreign",
+     "title": "Iranian Foreign Ministry issues statement on US-Israeli military aggression against Iran",
+     "text": "",
+     "url": "https://en.mfa.ir/portal/NewsView/800368",
+     "time": "2027-01-02T07:00:02.428239+00:00"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Houthis report 11 fatalities in Saudi airstrike on Yemen",
+     "url": "https://tass.com/world/2244115",
+     "time": "2027-01-01T16:07:53+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
+     "url": "https://www.straitstimes.com/world/middle-east/yemens-houthi-run-al-masirah-tv-says-11-killed-in-saudi-airstrike-north-of-sanaa",
+     "time": "2027-01-01T18:44:56+00:00"
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "country": "IL",
+     "lang": "en",
+     "title": "Israel closes airspace, suspends flights as sirens sound nationwide amid Iran strikes",
+     "url": "https://www.jpost.com/israel-news/article-920068",
+     "time": "2027-01-01T23:19:02+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Israel closes its airspace to civilian flights.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/israel-closes-its-airspace-to-civilian-flights",
+     "time": "2027-01-01T23:37:23+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "Israel fecha espaço aéreo após ataques ao Irã e suspende voos no país",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/israel-fecha-espaco-aereo-apos-ataques-ao-ira-e-suspende-voos-no-pais.shtml",
+     "time": "2027-01-02T00:47:00+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Iran has closed its airspace.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/flights-are-suspended-at-tehrans-main-international-airport",
+     "time": "2027-01-02T01:01:31+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Jordan says it is facing a missile attack.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
+     "time": "2027-01-02T01:49:29+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Saudi Arabia urges de-escalation.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
+     "time": "2027-01-02T01:50:24+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Kuwait says it is intercepting missile attacks from Iran.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+     "time": "2027-01-02T01:52:20+00:00"
+    },
+    {
+     "outlet": "The Times of India",
+     "country": "IN",
+     "lang": "en",
+     "title": "Air India, IndiGo issues travel advisory amid fresh escalations in Middle East",
+     "url": "https://timesofindia.indiatimes.com/india/air-india-issues-travel-advisory-amid-fresh-escalations-in-middle-east-warns-of-delays-cancellations/articleshow/137237473.cms",
+     "time": "2027-01-02T02:30:27+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
+     "url": "https://www.straitstimes.com/world/middle-east/at-least-five-killed-in-strikes-on-iraqs-popular-mobilisation-forces",
+     "time": "2027-01-02T02:34:14+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond",
+     "url": "https://www.straitstimes.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-from-iran-reserves-right-to-respond",
+     "time": "2027-01-02T03:04:57+00:00"
+    },
+    {
+     "outlet": "Bloomberg",
+     "country": "US",
+     "lang": "en",
+     "title": "Indian Airlines Face Disruptions as Iran Conflict Flares Up",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-02/indian-airlines-face-disruptions-as-iran-conflict-flares-up",
+     "time": "2027-01-02T03:45:19+00:00"
+    },
+    {
+     "outlet": "Bloomberg",
+     "country": "US",
+     "lang": "en",
+     "title": "UAE Partially Closes Airspace After Iran Conflict Flares Up",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-02/uae-partially-closes-airspace-as-fresh-iran-conflict-breaks-out",
+     "time": "2027-01-02T05:41:13+00:00"
+    },
+    {
+     "outlet": "The Hindu",
+     "country": "IN",
+     "lang": "en",
+     "title": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
+     "url": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece",
+     "time": "2027-01-02T06:27:45+00:00"
+    },
+    {
+     "outlet": "CNA",
+     "country": "SG",
+     "lang": "en",
+     "title": "Dubai Airport says some flights are delayed or cancelled",
+     "url": "https://www.channelnewsasia.com/world/dubai-airport-says-some-flights-are-delayed-or-cancelled-6746561",
+     "time": "2027-01-02T06:30:00+00:00"
+    },
+    {
+     "outlet": "Aftenposten",
+     "country": "NO",
+     "lang": "no",
+     "title": "Houthi-TV: Flere drept i angrep mot boliger i Jemen",
+     "url": "https://www.aftenposten.no/verden/i/g30grk/houthi-tv-flere-drept-i-angrep-mot-boliger-i-jemen?utm_medium=rss",
+     "time": "2027-01-01T09:12:50+00:00"
+    },
+    {
+     "outlet": "Коммерсантъ",
+     "country": "RU",
+     "lang": "ru",
+     "title": "Йемен сообщил о гибели 11 человек при атаке со стороны Саудовской Аравии",
+     "url": "https://www.kommersant.ru/doc/9227774",
+     "time": "2027-01-01T11:43:30+00:00"
+    },
+    {
+     "outlet": "الرؤية",
+     "country": "OM",
+     "lang": "ar",
+     "title": "قناة المسيرة: مقتل 11 شخصا في غارة جوية سعودية شمالي صنعاء",
+     "url": "https://alroya.om/post/401127/%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%85%D9%82%D8%AA%D9%84-11-%D8%B4%D8%AE%D8%B5%D8%A7-%D9%81%D9%8A-%D8%BA%D8%A7%D8%B1%D8%A9-%D8%AC%D9%88%D9%8A%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%B4%D9%85%D8%A7%D9%84%D9%8A-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1",
+     "time": "2027-01-01T12:49:00+00:00"
+    },
+    {
+     "outlet": "МИА",
+     "country": "MK",
+     "lang": "mk",
+     "title": "Хутите тврдат дека има 10 загинати и 15 повредени во воздушен напад врз станбен објект за фабрички персонал во Јемен",
+     "url": "https://mia.mk/story/%D1%85%D1%83%D1%82%D0%B8%D1%82%D0%B5-%D1%82%D0%B2%D1%80%D0%B4%D0%B0%D1%82-%D0%B4%D0%B5%D0%BA%D0%B0-%D0%B8%D0%BC%D0%B0-10-%D0%B7%D0%B0%D0%B3%D0%B8%D0%BD%D0%B0%D1%82%D0%B8-%D0%B8-15-%D0%BF%D0%BE%D0%B2%D1%80%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8-%D0%B2%D0%BE-%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%88%D0%B5%D0%BD-%D0%BD%D0%B0%D0%BF%D0%B0%D0%B4-%D0%B2%D1%80%D0%B7-%D1%81%D1%82%D0%B0%D0%BD%D0%B1%D0%B5%D0%BD-%D0%BE%D0%B1%D1%98%D0%B5%D0%BA%D1%82-%D0%B7%D0%B0-%D1%84%D0%B0%D0%B1%D1%80%D0%B8%D1%87%D0%BA%D0%B8-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB-%D0%B2%D0%BE-%D1%98%D0%B5%D0%BC%D0%B5%D0%BD",
+     "time": "2027-01-01T14:09:29+00:00"
+    },
+    {
+     "outlet": "Vijesti",
+     "country": "ME",
+     "lang": "sr",
+     "title": "Televizija pod kontrolom Huta: U saudijskom vazdušnom napadu...",
+     "url": "https://www.vijesti.me/vijesti/politika/844194/televizija-pod-kontrolom-huta-u-saudijskom-vazdusnom-napadu-sjeverno-od-sane-poginulo-11-ljudi",
+     "time": "2027-01-01T19:18:00+00:00"
+    },
+    {
+     "outlet": "N1 Serbia",
+     "country": "RS",
+     "lang": "en",
+     "title": "Najmanje 11 ljudi ubijeno u napadu Saudijske Arabije na Jemen",
+     "url": "https://n1info.rs/svet/najmanje-11-ljudi-ubijeno-u-napadu-saudijske-arabije-na-jemen/",
+     "time": "2027-01-01T19:49:27+00:00"
+    },
+    {
+     "outlet": "HotNews",
+     "country": "RO",
+     "lang": "ro",
+     "title": "Trei „lideri periculoși” ai ISIS, capturați de Irak. Cine sunt",
+     "url": "https://hotnews.ro/trei-lideri-periculosi-ai-isis-capturati-de-irak-cine-sunt-acestia-2447326",
+     "time": "2027-01-01T21:20:34+00:00"
+    },
+    {
+     "outlet": "B92",
+     "country": "RS",
+     "lang": "sr",
+     "title": "Velika akcija obaveštajaca; Trojica visokih pripadnika Islamske države vraćena u Irak",
+     "url": "https://www.b92.net/info/svet/298555/irak-uhapsio-trojicu-visokih-lidera-islamske-drzave-nakon-visegodisnje-potrage/vest",
+     "time": "2027-01-01T21:45:00+00:00"
+    },
+    {
+     "outlet": "Shafaq News",
+     "country": "IQ",
+     "lang": "en",
+     "title": "Syria suspends Damascus flights for 24 hours",
+     "url": "https://shafaq.com/en/Middle-East/Syria-suspends-Damascus-flights-for-24-hours",
+     "time": "2027-01-02T00:04:28+00:00"
+    },
+    {
+     "outlet": "Trend",
+     "country": "AZ",
+     "lang": "en",
+     "title": "Iran closes airspace amid US and Israeli strikes",
+     "url": "https://www.trend.az/iran/4263435.html",
+     "time": "2027-01-02T00:08:00+00:00"
+    },
+    {
+     "outlet": "Trend",
+     "country": "AZ",
+     "lang": "en",
+     "title": "Israel closes airspace to civil aviation",
+     "url": "https://www.trend.az/world/4263438.html",
+     "time": "2027-01-02T00:13:27+00:00"
+    },
+    {
+     "outlet": "Коммерсантъ",
+     "country": "RU",
+     "lang": "ru",
+     "title": "Саудовская Аравия призвала возобновить посреднические усилия по Ирану",
+     "url": "https://www.kommersant.ru/doc/9227858",
+     "time": "2027-01-02T00:31:13+00:00"
+    },
+    {
+     "outlet": "ORF",
+     "country": "AT",
+     "lang": "de",
+     "title": "Saudi-Arabien besorgt über neue Angriffe auf Iran",
+     "url": "https://orf.at/stories/3452596/",
+     "time": "2027-01-02T01:09:20+00:00"
+    },
+    {
+     "outlet": "El Comercio",
+     "country": "PE",
+     "lang": "es",
+     "title": "Israel cancela actividades no esenciales el sábado por los lanzamientos de misiles iraníes",
+     "url": "https://elcomercio.pe/mundo/oriente-medio/israel-cancela-actividades-no-esenciales-el-sabado-por-los-lanzamientos-de-misiles-iranies-donald-trump-gadi-eisenkot-ultimas-noticia/",
+     "time": "2027-01-02T01:13:51+00:00"
+    },
+    {
+     "outlet": "Times Kuwait",
+     "country": "KW",
+     "lang": "en",
+     "title": "Kuwait’s air defences respond to hostile Iranian missile attacks",
+     "url": "https://timeskuwait.com/kuwaits-air-defences-respond-to-hostile-iranian-missile-attacks/",
+     "time": "2027-01-02T01:38:19+00:00"
+    },
+    {
+     "outlet": "News of Bahrain",
+     "country": "BH",
+     "lang": "en",
+     "title": "Saudi Arabia urges return to diplomacy as US, Israel strike Iran",
+     "url": "https://www.newsofbahrain.com/en/article/saudi-arabia-urges-return-to-diplomacy-as-us-israel-strike-iran",
+     "time": "2027-01-02T01:40:19+00:00"
+    },
+    {
+     "outlet": "News.am",
+     "country": "AM",
+     "lang": "en",
+     "title": "Iran extends airspace closure",
+     "url": "https://news.am/en/news/1084835",
+     "time": "2027-01-02T01:54:39+00:00"
+    },
+    {
+     "outlet": "Shafaq News",
+     "country": "IQ",
+     "lang": "en",
+     "title": "Strikes kill three PMF fighters in Iraq's Wasit and Al-Anbar",
+     "url": "https://shafaq.com/en/Security/Strikes-kill-three-PMF-fighters-in-Iraq-s-Wasit-and-Al-Anbar",
+     "time": "2027-01-02T02:07:52+00:00"
+    },
+    {
+     "outlet": "Интерфакс",
+     "country": "RU",
+     "lang": "ru",
+     "title": "Саудовские военные сообщили о перехвате пяти иранских баллистических ракет",
+     "url": "https://www.interfax.ru/world/1140107",
+     "time": "2027-01-02T02:39:00+00:00"
+    },
+    {
+     "outlet": "Roya News",
+     "country": "JO",
+     "lang": "en",
+     "title": "المالكي عقب استهداف السعودية بالصواريخ الإيرانية: نحتفظ بحق الرد في الوقت والمكان المناسبين",
+     "url": "https://royanews.tv/news/405181",
+     "time": "2027-01-02T02:44:55+00:00"
+    },
+    {
+     "outlet": "Коммерсантъ",
+     "country": "RU",
+     "lang": "ru",
+     "title": "WSJ: страны Ближнего Востока пытаются возобновить переговоры с Ираном",
+     "url": "https://www.kommersant.ru/doc/9227867",
+     "time": "2027-01-02T02:49:17+00:00"
+    },
+    {
+     "outlet": "Dakaractu",
+     "country": "SN",
+     "lang": "fr",
+     "title": "Frappes contre l’Iran : l’Arabie saoudite appelle à la désescalade",
+     "url": "https://www.dakaractu.com/Frappes-contre-l-Iran-l-Arabie-saoudite-appelle-a-la-desescalade_a280012.html",
+     "time": "2027-01-02T02:59:00+00:00"
+    },
+    {
+     "outlet": "Gulf News",
+     "country": "AE",
+     "lang": "en",
+     "title": "Emirates temporarily suspends check-in for all flights departing Dubai",
+     "url": "https://gulfnews.com/business/aviation/emirates-temporarily-suspends-check-in-for-all-flights-departing-dubai-1.500802983",
+     "time": "2027-01-02T02:59:39+00:00"
+    },
+    {
+     "outlet": "Интерфакс",
+     "country": "RU",
+     "lang": "ru",
+     "title": "Силы ПВО Катара отражают воздушные атаки",
+     "url": "https://www.interfax.ru/world/1140110",
+     "time": "2027-01-02T03:09:00+00:00"
+    }
+   ],
+   "influence": 174,
+   "group": 3
+  },
+  {
+   "id": "e5",
+   "title": {
+    "en": "Ukraine New Year truce ends; missile alerts return",
+    "zh": "俄乌新年停火到期，乌克兰又响导弹警报"
+   },
+   "actors": [
+    {
+     "en": "Ukraine",
+     "zh": "乌克兰",
+     "kind": "place",
+     "also": [
+      "Ucrania",
+      "Ucrânia",
+      "Украина",
+      "Україна",
+      "أوكرانيا",
+      "Kyiv",
+      "基辅"
+     ]
+    },
+    {
+     "en": "Russia",
+     "zh": "俄罗斯",
+     "kind": "place",
+     "also": [
+      "Rusia",
+      "Rússia",
+      "Russie",
+      "Россия",
+      "روسيا",
+      "Moscow",
+      "莫斯科"
+     ]
+    },
+    {
+     "en": "Volodymyr Zelensky",
+     "zh": "泽连斯基",
+     "kind": "person",
+     "also": [
+      "Zelensky",
+      "Zelenskyy",
+      "Zelenski",
+      "Зеленский"
+     ]
+    },
+    {
+     "en": "Vladimir Putin",
+     "zh": "普京",
+     "kind": "person",
+     "also": [
+      "Putin",
+      "Poutine",
+      "Путин",
+      "بوتين"
+     ]
+    }
+   ],
+   "reports": 64,
+   "outlets": 51,
+   "countries": {
+    "US": 3,
+    "RU": 3,
+    "DE": 3,
+    "NO": 3,
+    "AT": 2,
+    "UA": 2,
+    "NL": 2,
+    "RS": 2,
+    "GB": 2,
+    "SG": 2,
+    "FR": 2,
+    "NG": 2,
+    "KG": 1,
+    "LV": 1,
+    "CZ": 1,
+    "PL": 1,
+    "FI": 1,
+    "MK": 1,
+    "PT": 1,
+    "IT": 1,
+    "LU": 1,
+    "CH": 1,
+    "HK": 1,
+    "BY": 1,
+    "SI": 1,
+    "QA": 1,
+    "BE": 1,
+    "IE": 1,
+    "GR": 1,
+    "EC": 1,
+    "RO": 1,
+    "MX": 1,
+    "EE": 1,
+    "TR": 1,
+    "TZ": 1
+   },
+   "continents": {
+    "EU": 37,
+    "AS": 6,
+    "NA": 4,
+    "AF": 3,
+    "SA": 1
+   },
+   "languages": {
+    "en": 20,
+    "de": 6,
+    "no": 3,
+    "ru": 2,
+    "fr": 2,
+    "nl": 2,
+    "es": 2,
+    "sr": 2,
+    "sl": 1,
+    "pl": 1,
+    "zh": 1,
+    "ro": 1,
+    "pt": 1,
+    "it": 1,
+    "fi": 1,
+    "mk": 1,
+    "lv": 1,
+    "el": 1,
+    "cs": 1,
+    "et": 1
+   },
+   "trend": {
+    "hours": [
+     2,
+     6,
+     2,
+     1,
+     5,
+     3,
+     1,
+     2,
+     2,
+     4,
+     2,
+     3,
+     1,
+     1,
+     15,
+     2,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     3,
+     5
+    ],
+    "peak": 14,
+    "last6": 10,
+    "before6": 21,
+    "state": "falling"
+   },
+   "first": [
+    {
+     "outlet": "Зеркало",
+     "country": "BY",
+     "time": "2027-01-01T07:12:00+00:00",
+     "title": "Новый год на фоне перемирия. В Украине сообщили о российских атаках и гибели мирных жителей",
+     "url": "https://news.zerkalo.io/world/143899.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news"
+    },
+    {
+     "outlet": "NRK",
+     "country": "NO",
+     "time": "2027-01-01T07:55:44+00:00",
+     "title": "Ukrainske myndigheter: Seks drept under nyttårsvåpenhvilen",
+     "url": "https://www.nrk.no/nyheter/ukrainske-myndigheter_-seks-drept-under-nyttarsvapenhvilen-1.18099197"
+    },
+    {
+     "outlet": "Der Standard",
+     "country": "AT",
+     "time": "2027-01-01T08:00:52+00:00",
+     "title": "Neujahrswaffenruhe zwischen Russland und der Ukraine offiziell beendet",
+     "url": "https://www.derstandard.at/jetzt/livebericht/3000000356505/selenskyj-erste-gripen-kampfjets-aus-schweden-im-februar?ref=rss"
+    },
+    {
+     "outlet": "VG",
+     "country": "NO",
+     "time": "2027-01-01T08:31:27+00:00",
+     "title": "Flere brudd på skjør våpenhvile i Ukraina",
+     "url": "https://www.vg.no/nyheter/i/oM6jwW/ukraina-seks-drept-under-nyttaarsvaapenhvilen?utm_medium=rss"
+    },
+    {
+     "outlet": "Aftenposten",
+     "country": "NO",
+     "time": "2027-01-01T08:31:43+00:00",
+     "title": "Ukraina: Seks drept under nyttårsvåpenhvilen",
+     "url": "https://www.aftenposten.no/okonomi/i/aGW5KO/ukraina-seks-drept-under-nyttaarsvaapenhvilen?utm_medium=rss"
+    }
+   ],
+   "social": {
+    "X": 18,
+    "Telegram": 8,
+    "Bluesky": 1,
+    "Threads": 1
+   },
+   "voices": [
+    {
+     "voice": "Illia Ponomarenko",
+     "who": "voice",
+     "platform": "X",
+     "text": "And of course, at precisely 11 p.m. Kyiv time on January 1, the very minute yet another sham “ceasefire” expired, Russia once again unleashed a barrage of ballistic missiles and drones on Ukrainian cities. Not a single minute to waste in keeping the endless bloodbath going in our homes!",
+     "url": "https://x.com/iaponomarenko",
+     "time": "2027-01-01T22:07:44+00:00"
+    },
+    {
+     "voice": "Julian Röpcke",
+     "who": "voice",
+     "platform": "X",
+     "text": "Russia attacks and destroys Ukrainian ambulances during its self-declared ceasefire … what a disgusting bunch ...",
+     "url": "https://x.com/julianroepcke",
+     "time": "2027-01-01T21:07:44+00:00"
+    },
+    {
+     "voice": "Volodymyr Zelenskyy",
+     "who": "politician",
+     "platform": "Telegram",
+     "text": "Минулий рік був непростий, було багато жахливих російських атак на цивільних. Але на полі бою ми бачимо, як Росія втрачає: зараз вони щомісяця втрачають на тисячі людей більше, ніж мобілізують. Росіяни втрачають понад 50 тисяч людей на місяць, а мобілізують понад 40 тисяч. Вони в мінусі – армія не збільшується. Вони хочуть її збільшити, але бояться реакції російського суспільства. 🛑 Путін особисто",
+     "url": "https://t.me/V_Zelenskiy_official/22511",
+     "time": "2027-01-01T10:40:18+00:00"
+    },
+    {
+     "voice": "Volodymyr Zelenskyy",
+     "who": "politician",
+     "platform": "X",
+     "text": "This past year was not simple, with many terrible Russian attacks on civilians. But on the battlefield, you can see Russian losses: they are now losing thousands more people a month than they mobilize. The Russians are losing more than 50,000 people a month while they mobilize Show more",
+     "url": "https://x.com/zelenskyyua",
+     "time": "2027-01-01T11:24:14+00:00"
+    },
+    {
+     "voice": "Steve Rosenberg",
+     "who": "voice",
+     "platform": "X",
+     "text": "This is the fifth New Year holiday since Russia’s full-scale invasion of Ukraine. On the streets of Moscow I ask Russians about their hopes for 2027. 00:01 / 08:52 1x",
+     "url": "https://x.com/bbcstever",
+     "time": "2027-01-01T10:06:28+00:00"
+    },
+    {
+     "voice": "Dmitry Gordon",
+     "who": "voice",
+     "platform": "Telegram",
+     "text": "Российские оккупанты после окончания перемирия возобновили удары по Украине с помощью дронов, ракет и КАБПо данным Воздушных сил ВСУ, после 23.00 оккупанты сбросили КАБ на Сумскую, Запорожскую, Днепропетровскую и Донецкую области. В сторону Сум летели баллистические ракеты, в сторону Николаевской области — крылатые и управляемые авиационные ракеты.Дроны, в том числе реактивные, фиксируются над Зап",
+     "url": "https://t.me/dmytrogordon_official/169738",
+     "time": "2027-01-02T00:30:50+00:00"
+    },
+    {
+     "voice": "Julia Davis",
+     "who": "voice",
+     "platform": "X",
+     "text": "Meanwhile in Russia: New Year's Eve cringefest special on state TV blamed the U.S. for starting the war in Ukraine and assured the viewers that all will be well. youtube.com/watch?v=cp8Tkx…",
+     "url": "https://x.com/juliadavisnews",
+     "time": "2027-01-01T19:01:20+00:00"
+    },
+    {
+     "voice": "Steve Rosenberg",
+     "who": "voice",
+     "platform": "X",
+     "text": "This is the fifth New Year holiday since Russia’s full-scale invasion of Ukraine. On the streets of Moscow I ask Russians about their hopes for 2027.",
+     "url": "https://x.com/bbcstever",
+     "time": "2027-01-01T10:06:28+00:00"
+    },
+    {
+     "voice": "Steve Rosenberg",
+     "who": "voice",
+     "platform": "Bluesky",
+     "text": "This is the fifth New Year holiday since Russia’s full-scale invasion of Ukraine. On the streets of Moscow I ask Russians about their hopes for 2027.",
+     "url": "https://bsky.app/profile/bbcstever.bsky.social/post/3n6242jg2y22o",
+     "time": "2027-01-01T11:33:06.648000+00:00"
+    },
+    {
+     "voice": "Volodymyr Zelenskyy",
+     "who": "politician",
+     "platform": "X",
+     "text": "Happy New Year, Ukraine! 🇺🇦🇺🇦🇺🇦 00:01 / 26:53 1x",
+     "url": "https://x.com/zelenskyyua",
+     "time": "2027-01-01T12:00:00+00:00"
+    },
+    {
+     "voice": "Volodymyr Zelenskyy",
+     "who": "politician",
+     "platform": "X",
+     "text": "How much Putin would like to end the war is best understood by looking at the darkness across Ukraine’s northern, eastern, and central regions, where yet another blackout occurred this afternoon following Russian strikes on the power grid. This very darkness and the ordeal of Show more",
+     "url": "https://x.com/zelenskyyua",
+     "time": "2026-12-31T12:00:00+00:00"
+    },
+    {
+     "voice": "Volodymyr Zelenskyy",
+     "who": "politician",
+     "platform": "X",
+     "text": "The Ukrainian New Year is, above all, about people. Those who, despite everything, keep life going. Our Defenders. Our rescuers, medics, energy, transport, postal, and logistics workers, volunteers. All our people. The Ukrainian New Year doesn't call on us to leave everything in Show more",
+     "url": "https://x.com/zelenskyyua",
+     "time": "2027-01-01T12:00:00+00:00"
+    }
+   ],
+   "official": [
+    {
+     "body": "Ministry of Defence of Ukraine",
+     "country": "UA",
+     "kind": "defence",
+     "title": "Бойові втрати ворога на 1 січня 2027 року",
+     "text": "Втрати ворога за 31 грудня 2026 року: знищено 759 російських військових, 816 БПЛА, 9 артилерійських систем.",
+     "url": "https://mod.gov.ua/news/bojovi-vtrati-voroga-na-1-sichnya-2027-roku",
+     "time": "2027-01-01T04:55:00+00:00"
+    },
+    {
+     "body": "Ministry of Defence of Ukraine",
+     "country": "UA",
+     "kind": "defence",
+     "title": "Бойові втрати ворога на 2 січня 2027 року",
+     "text": "Втрати ворога за 1 січня 2027 року: знищено 693 російських військових, 1 217 БПЛА, 16 артилерійських систем.",
+     "url": "https://mod.gov.ua/news/bojovi-vtrati-voroga-na-2-sichnya-2027-roku",
+     "time": "2027-01-02T05:11:21+00:00"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "France 24",
+     "country": "FR",
+     "lang": "en",
+     "title": "Six civilians killed in Ukraine truce",
+     "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+     "time": "2027-01-01T11:44:04+00:00"
+    },
+    {
+     "outlet": "RFI 法国国际广播电台",
+     "country": "FR",
+     "lang": "zh",
+     "title": "俄乌新年停火第二天 双方互控违反协议",
+     "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20270101-%E4%BF%84%E4%B9%8C%E4%BA%92%E6%8C%87%E8%BF%9D%E5%8F%8D%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE",
+     "time": "2027-01-01T11:44:31+00:00"
+    },
+    {
+     "outlet": "CBS News",
+     "country": "US",
+     "lang": "en",
+     "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
+     "time": "2027-01-01T12:26:21+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "country": "FR",
+     "lang": "en",
+     "title": "Russia, Ukraine accuse each other of ceasefire violations",
+     "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+     "time": "2027-01-01T16:50:24+00:00"
+    },
+    {
+     "outlet": "ABC News",
+     "country": "US",
+     "lang": "en",
+     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+     "url": "https://abcnews.com/International/wireStory/ukraine-russian-attacks-kill-6-sides-trade-accusations-139296576",
+     "time": "2027-01-01T17:20:55+00:00"
+    },
+    {
+     "outlet": "ANSA",
+     "country": "IT",
+     "lang": "it",
+     "title": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
+     "time": "2027-01-01T18:39:30+00:00"
+    },
+    {
+     "outlet": "Der Spiegel",
+     "country": "DE",
+     "lang": "de",
+     "title": "Ukraine-Krieg: Mindestens sechs Tote trotz Silvesterwaffenruhe",
+     "url": "https://www.spiegel.de/ausland/ukraine-krieg-mindestens-sechs-tote-trotz-silvesterwaffenruhe-a-c37793bb-ecd6-4c32-a588-b45df14fc9df#ref=rss",
+     "time": "2027-01-01T18:41:00+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Fragile New Year truce between Ukraine and Russia appears to hold",
+     "url": "https://www.straitstimes.com/world/europe/fragile-new-year-truce-between-ukraine-and-russia-appears-to-hold",
+     "time": "2027-01-01T19:38:36+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "New Year ceasefire ends",
+     "url": "https://tass.com/defense/2244141",
+     "time": "2027-01-01T21:25:26+00:00"
+    },
+    {
+     "outlet": "NBC News",
+     "country": "US",
+     "lang": "en",
+     "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
+     "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
+     "time": "2027-01-01T21:27:18+00:00"
+    },
+    {
+     "outlet": "CNA",
+     "country": "SG",
+     "lang": "en",
+     "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
+     "url": "https://www.channelnewsasia.com/world/russia-ukraine-accuse-each-other-thousands-new-year-truce-violations-6745686",
+     "time": "2027-01-01T21:54:32+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "country": "FR",
+     "lang": "en",
+     "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+     "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+     "time": "2027-01-01T21:59:01+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "country": "QA",
+     "lang": "en",
+     "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+     "time": "2027-01-01T23:37:25+00:00"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "country": "HK",
+     "lang": "en",
+     "title": "Ukraine-Russia New Year truce ends amid fears of renewed missile strikes",
+     "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+     "time": "2027-01-02T05:53:52+00:00"
+    },
+    {
+     "outlet": "Зеркало",
+     "country": "BY",
+     "lang": "ru",
+     "title": "Новый год на фоне перемирия. В Украине сообщили о российских атаках и гибели мирных жителей",
+     "url": "https://news.zerkalo.io/world/143899.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+     "time": "2027-01-01T07:12:00+00:00"
+    },
+    {
+     "outlet": "NRK",
+     "country": "NO",
+     "lang": "no",
+     "title": "Ukrainske myndigheter: Seks drept under nyttårsvåpenhvilen",
+     "url": "https://www.nrk.no/nyheter/ukrainske-myndigheter_-seks-drept-under-nyttarsvapenhvilen-1.18099197",
+     "time": "2027-01-01T07:55:44+00:00"
+    },
+    {
+     "outlet": "Der Standard",
+     "country": "AT",
+     "lang": "de",
+     "title": "Neujahrswaffenruhe zwischen Russland und der Ukraine offiziell beendet",
+     "url": "https://www.derstandard.at/jetzt/livebericht/3000000356505/selenskyj-erste-gripen-kampfjets-aus-schweden-im-februar?ref=rss",
+     "time": "2027-01-01T08:00:52+00:00"
+    },
+    {
+     "outlet": "VG",
+     "country": "NO",
+     "lang": "no",
+     "title": "Flere brudd på skjør våpenhvile i Ukraina",
+     "url": "https://www.vg.no/nyheter/i/oM6jwW/ukraina-seks-drept-under-nyttaarsvaapenhvilen?utm_medium=rss",
+     "time": "2027-01-01T08:31:27+00:00"
+    },
+    {
+     "outlet": "Aftenposten",
+     "country": "NO",
+     "lang": "no",
+     "title": "Ukraina: Seks drept under nyttårsvåpenhvilen",
+     "url": "https://www.aftenposten.no/okonomi/i/aGW5KO/ukraina-seks-drept-under-nyttaarsvaapenhvilen?utm_medium=rss",
+     "time": "2027-01-01T08:31:43+00:00"
+    },
+    {
+     "outlet": "The Citizen",
+     "country": "TZ",
+     "lang": "en",
+     "title": "Russia kills six in violation of ceasefire",
+     "url": "https://www.thecitizen.co.tz/tanzania/news/international/russia-kills-six-in-violation-of-ceasefire-11266294",
+     "time": "2027-01-01T08:32:19+00:00"
+    },
+    {
+     "outlet": "NRK",
+     "country": "NO",
+     "lang": "no",
+     "title": "Ukraina: Seks sivile drept under nyttårsvåpenhvilen",
+     "url": "https://www.nrk.no/artikkel/ukraina-seks-sivile-drept-under-nyttarsvapenhvilen-1537361",
+     "time": "2027-01-01T08:39:05+00:00"
+    },
+    {
+     "outlet": "RTÉ",
+     "country": "IE",
+     "lang": "en",
+     "title": "Russia-Ukraine New Year truce appears to hold",
+     "url": "https://www.rte.ie/news/2027/0101/1604451-ukraine-russia/",
+     "time": "2027-01-01T08:49:25+00:00"
+    },
+    {
+     "outlet": "Delo",
+     "country": "SI",
+     "lang": "sl",
+     "title": "V Ukrajini ob ruskih kršitvah premirja žrtve med civilisti",
+     "url": "https://www.delo.si/novice/svet/v-ukrajini-ob-ruskih-krsitvah-premirja-zrtve-med-civilisti",
+     "time": "2027-01-01T09:03:32+00:00"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "country": "UA",
+     "lang": "en",
+     "title": "Moscow violates New Year ceasefire over 5,000 times as Russian attacks kill at least 6, injure 15 across Ukraine over past day",
+     "url": "https://kyivindependent.com/moscow-violates-new-year-ceasefire-over-5-000-times-as-russian-attacks-kill-at-least-6-injure-15-across-ukraine-over-past-day/",
+     "time": "2027-01-01T09:48:54+00:00"
+    },
+    {
+     "outlet": "Delfi",
+     "country": "LV",
+     "lang": "lv",
+     "title": "Krievija pamiera laikā nogalinājusi sešus civiliedzīvotājus, ziņo Ukrainas puse",
+     "url": "https://www.delfi.lv/46713439/arzemes/120148384/krievija-pamiera-laika-nogalinajusi-sesus-civiliedzivotajus-zino-ukrainas-puse",
+     "time": "2027-01-01T10:10:24+00:00"
+    },
+    {
+     "outlet": "Digi24",
+     "country": "RO",
+     "lang": "ro",
+     "title": "Kievul acuză Rusia că a încălcat de peste 5.700 de ori armistițiul de Anul Nou. Șase civili au fost uciși",
+     "url": "https://www.digi24.ro/stiri/externe/kievul-acuza-rusia-ca-a-incalcat-de-peste-5-700-de-ori-armistitiul-de-anul-nou-sase-civili-au-fost-ucisi-4102175",
+     "time": "2027-01-01T11:01:46+00:00"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "country": "UA",
+     "lang": "en",
+     "title": "General Staff: Russia has lost 1,715,836 troops in Ukraine since Feb. 24, 2022",
+     "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-715-836-troops-in-ukraine-since-feb-24-2022/",
+     "time": "2027-01-01T11:29:26+00:00"
+    },
+    {
+     "outlet": "RMF24",
+     "country": "PL",
+     "lang": "pl",
+     "title": "Nowy Rok bez pokoju. Kijów i Moskwa oskarżają się o łamanie rozejmu",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-nowy-rok-bez-pokoju-kijow-i-moskwa-oskarzaja-sie-o-lamanie-r,nIdn,1032429",
+     "time": "2027-01-01T11:40:00+00:00"
+    },
+    {
+     "outlet": "tagesschau",
+     "country": "DE",
+     "lang": "de",
+     "title": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
+     "time": "2027-01-01T12:15:57+00:00"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "country": "TR",
+     "lang": "en",
+     "title": "6 civilians killed as Russia-Ukraine New Year truce breaks down",
+     "url": "https://www.dailysabah.com/world/europe/6-civilians-killed-as-russia-ukraine-new-year-truce-breaks-down",
+     "time": "2027-01-01T12:19:00+00:00"
+    },
+    {
+     "outlet": "RTP Notícias",
+     "country": "PT",
+     "lang": "pt",
+     "title": "Rússia e Ucrânia trocam acusações de violação de cessar-fogo",
+     "url": "https://www.rtp.pt/noticias/mundo/russia-e-ucrania-trocam-acusacoes-de-violacao-de-cessar-fogo_v1788909",
+     "time": "2027-01-01T13:54:49+00:00"
+    },
+    {
+     "outlet": "El Universo",
+     "country": "EC",
+     "lang": "es",
+     "title": "Rusia acusa a Ucrania de violar la tregua de Año Nuevo en más de 4.000 ocasiones",
+     "url": "https://eluniverso.com/internacional/europa/rusia-acusa-a-ucrania-de-violar-la-tregua-de-ano-nuevo-en-mas-de-4000-ocasiones-nota/",
+     "time": "2027-01-01T14:06:00+00:00"
+    },
+    {
+     "outlet": "Helsingin Sanomat",
+     "country": "FI",
+     "lang": "fi",
+     "title": "Ukrainan sota | Ukraina ja Venäjä syyttävät toisiaan uuden­vuoden tuli­tauon rikkomisesta",
+     "url": "https://www.hs.fi/maailma/art-2000012513828.html",
+     "time": "2027-01-01T15:00:00+00:00"
+    },
+    {
+     "outlet": "Aftenposten",
+     "country": "NO",
+     "lang": "no",
+     "title": "Flere brudd på skjør våpenhvile i Ukraina",
+     "url": "https://www.aftenposten.no/verden/i/Oy3GOq/flere-brudd-paa-skjoer-vaapenhvile-i-ukraina?utm_medium=rss",
+     "time": "2027-01-01T15:06:36+00:00"
+    },
+    {
+     "outlet": "Sky News",
+     "country": "GB",
+     "lang": "en",
+     "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
+     "url": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101",
+     "time": "2027-01-01T15:20:00+00:00"
+    },
+    {
+     "outlet": "The Independent",
+     "country": "GB",
+     "lang": "en",
+     "title": "Ukraine-Russia war latest: Kyiv and Moscow accuse each other of thousands of ceasefire violations over New Year",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-frontline-gains-ceasefire-b3110927.html",
+     "time": "2027-01-01T16:01:23+00:00"
+    },
+    {
+     "outlet": "Meduza",
+     "country": "RU",
+     "lang": "en",
+     "title": "The U.S. military has recorded no long-range strikes during Russia and Ukraine’s New Year’s truce, but Kyiv says Russian attacks have still killed six civilians",
+     "url": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians",
+     "time": "2027-01-01T16:07:02+00:00"
+    },
+    {
+     "outlet": "Meduza",
+     "country": "RU",
+     "lang": "en",
+     "title": "Russians and Ukrainians tell Meduza what they’ll do on the first day after the war",
+     "url": "https://meduza.io/en/feature/2027/01/01/russians-and-ukrainians-tell-meduza-what-they-ll-do-on-the-first-day-after-the-war",
+     "time": "2027-01-01T16:54:31+00:00"
+    },
+    {
+     "outlet": "МИА",
+     "country": "MK",
+     "lang": "mk",
+     "title": "МИА Најави-свет",
+     "url": "https://mia.mk/story/%D0%BC%D0%B8%D0%B0-%D0%BD%D0%B0%D1%98%D0%B0%D0%B2%D0%B8%D1%81%D0%B2%D0%B5%D1%82AYj",
+     "time": "2027-01-01T17:00:18+00:00"
+    },
+    {
+     "outlet": "NU.nl",
+     "country": "NL",
+     "lang": "nl",
+     "title": "Rusland en Oekraïne beschuldigen elkaar van schenden nieuwjaarbestand",
+     "url": "https://www.nu.nl/spanningen-oekraine/6421560/rusland-en-oekraine-beschuldigen-elkaar-van-schenden-nieuwjaarbestand.html",
+     "time": "2027-01-01T18:01:29+00:00"
+    }
+   ],
+   "influence": 127,
+   "group": 4
+  },
+  {
+   "id": "e6",
+   "title": {
+    "en": "Ebola spreads in DR Congo as a one-month truce begins",
+    "zh": "刚果（金）埃博拉扩散，交战双方停火一个月"
+   },
+   "actors": [
+    {
+     "en": "Democratic Republic of the Congo",
+     "zh": "刚果（金）",
+     "kind": "place",
+     "also": [
+      "DR Congo",
+      "DRC",
+      "RDC",
+      "Congo",
+      "刚果民主共和国",
+      "ДР Конго"
+     ]
+    },
+    {
+     "en": "Ebola",
+     "zh": "埃博拉",
+     "kind": "organization",
+     "also": [
+      "Ebola virus",
+      "Ébola",
+      "伊波拉",
+      "Эбола",
+      "إيبولا"
+     ]
+    },
+    {
+     "en": "Front for the Refoundation of the Nation",
+     "zh": "民族重建阵线",
+     "kind": "organization",
+     "also": [
+      "FRN",
+      "AFC/M23",
+      "M23",
+      "Front pour la refondation de la nation"
+     ]
+    },
+    {
+     "en": "Joseph Kabila",
+     "zh": "约瑟夫·卡比拉",
+     "kind": "person",
+     "also": [
+      "Kabila",
+      "卡比拉",
+      "Кабила"
+     ]
+    },
+    {
+     "en": "Doctors Without Borders",
+     "zh": "无国界医生",
+     "kind": "organization",
+     "also": [
+      "MSF",
+      "Médecins Sans Frontières",
+      "Médicos Sin Fronteras"
+     ]
+    },
+    {
+     "en": "United Nations",
+     "zh": "联合国",
+     "kind": "organization",
+     "also": [
+      "UN",
+      "ONU",
+      "ООН",
+      "聯合國",
+      "الأمم المتحدة"
+     ]
+    }
+   ],
+   "reports": 3,
+   "outlets": 3,
+   "countries": {
+    "SN": 2,
+    "US": 1
+   },
+   "continents": {
+    "AF": 2,
+    "NA": 1
+   },
+   "languages": {
+    "fr": 2,
+    "en": 1
+   },
+   "trend": {
+    "hours": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "peak": 13,
+    "last6": 1,
+    "before6": 2,
+    "state": "steady"
+   },
+   "first": [
+    {
+     "outlet": "Leral.net",
+     "country": "SN",
+     "time": "2027-01-01T20:23:00+00:00",
+     "title": "RDC : Ebola poursuit sa propagation vers des zones sanitaires peu préparées",
+     "url": "https://www.leral.net/RDC-Ebola-poursuit-sa-propagation-vers-des-zones-sanitaires-peu-preparees_a414472.html"
+    },
+    {
+     "outlet": "Senego",
+     "country": "SN",
+     "time": "2027-01-01T20:33:16+00:00",
+     "title": "Ebola en RDC : MSF rapporte une propagation vers des zones peu préparées",
+     "url": "https://senego.com/ebola-en-rdc-msf-rapporte-une-propagation-vers-des-zones-peu-preparees_2041397.html"
+    },
+    {
+     "outlet": "Eurasia Review",
+     "country": "US",
+     "time": "2027-01-02T01:11:00+00:00",
+     "title": "DR Congo: UN Chief Urges All Sides To Honor One-Month 'Humanitarian Pause'",
+     "url": "https://www.eurasiareview.com/02012027-dr-congo-un-chief-urges-all-sides-to-honor-one-month-humanitarian-pause/"
+    }
+   ],
+   "social": {
+    "X": 4,
+    "Threads": 1
+   },
+   "voices": [
+    {
+     "voice": "Aden Bare Duale",
+     "who": "politician",
+     "platform": "X",
+     "text": "Kenya's approach to Ebola Virus Disease (EVD) has primarily focused on preparedness, prevention, early detection and rapid response, particularly during outbreaks in neighbouring countries such as Uganda and the Democratic Republic of Congo (DRC). The Ministry of Health, in Show more 00:01 / 05:37 1x",
+     "url": "https://x.com/honadenduale",
+     "time": "2026-12-31T12:00:00+00:00"
+    },
+    {
+     "voice": "Aden Bare Duale",
+     "who": "politician",
+     "platform": "X",
+     "text": "Kenya's approach to Ebola Virus Disease (EVD) has primarily focused on preparedness, prevention, early detection and rapid response, particularly during outbreaks in neighbouring countries such as Uganda and the Democratic Republic of Congo (DRC). The Ministry of Health, in Show more",
+     "url": "https://x.com/honadenduale",
+     "time": "2026-12-31T12:00:00+00:00"
+    },
+    {
+     "voice": "Tedros Adhanom Ghebreyesus",
+     "who": "politician",
+     "platform": "X",
+     "text": "I welcome the humanitarian pause in eastern #DRC. In Bunia and Beni, I saw why peace is essential to stop #Ebola. I thank the parties and mediators, and urge them to honour the pause, extend it to at least six months and include Ituri. Health workers and communities need safety. Peace is best medicine! Search filters People From anyone People you follow Location Anywhere Near you Advanced search Today’s News Tesla's Optimus Gen 3 Robots Play Autonomous Soccer in New Videos 1d ago · News · 214.3K posts Grok 5 Beta Launches with Top Coding and Engineering Benchmarks 1d ago · News · 371.7K posts ",
+     "url": "https://x.com/drtedros",
+     "time": "2027-01-01T18:07:06+00:00"
+    },
+    {
+     "voice": "Tedros Adhanom Ghebreyesus",
+     "who": "politician",
+     "platform": "X",
+     "text": "I welcome the humanitarian pause in eastern #DRC. In Bunia and Beni, I saw why peace is essential to stop #Ebola. I thank the parties and mediators, and urge them to honour the pause, extend it to at least six months and include Ituri. Health workers and communities need safety. Peace is best medicine!",
+     "url": "https://x.com/drtedros",
+     "time": "2027-01-01T18:07:06+00:00"
+    }
+   ],
+   "official": [],
+   "links": [
+    {
+     "outlet": "Leral.net",
+     "country": "SN",
+     "lang": "fr",
+     "title": "RDC : Ebola poursuit sa propagation vers des zones sanitaires peu préparées",
+     "url": "https://www.leral.net/RDC-Ebola-poursuit-sa-propagation-vers-des-zones-sanitaires-peu-preparees_a414472.html",
+     "time": "2027-01-01T20:23:00+00:00"
+    },
+    {
+     "outlet": "Senego",
+     "country": "SN",
+     "lang": "fr",
+     "title": "Ebola en RDC : MSF rapporte une propagation vers des zones peu préparées",
+     "url": "https://senego.com/ebola-en-rdc-msf-rapporte-une-propagation-vers-des-zones-peu-preparees_2041397.html",
+     "time": "2027-01-01T20:33:16+00:00"
+    },
+    {
+     "outlet": "Eurasia Review",
+     "country": "US",
+     "lang": "en",
+     "title": "DR Congo: UN Chief Urges All Sides To Honor One-Month 'Humanitarian Pause'",
+     "url": "https://www.eurasiareview.com/02012027-dr-congo-un-chief-urges-all-sides-to-honor-one-month-humanitarian-pause/",
+     "time": "2027-01-02T01:11:00+00:00"
+    }
+   ],
+   "influence": 13,
+   "group": 7
+  },
+  {
+   "id": "e7",
+   "title": {
+    "en": "US readies for possible second strike on Cuba, WSJ reports",
+    "zh": "据报美国调动军备，可能第二次空袭古巴"
+   },
+   "actors": [
+    {
+     "en": "Cuba",
+     "zh": "古巴",
+     "kind": "place",
+     "also": [
+      "Kuba",
+      "Куба",
+      "كوبا",
+      "Havana",
+      "La Habana",
+      "哈瓦那"
+     ]
+    },
+    {
+     "en": "United States",
+     "zh": "美国",
+     "kind": "place",
+     "also": [
+      "US",
+      "U.S.",
+      "USA",
+      "EE.UU.",
+      "EUA",
+      "États-Unis",
+      "США"
+     ]
+    },
+    {
+     "en": "Donald Trump",
+     "zh": "特朗普",
+     "kind": "person",
+     "also": [
+      "Trump",
+      "川普",
+      "Трамп",
+      "ترامب"
+     ]
+    },
+    {
+     "en": "Miguel Díaz-Canel",
+     "zh": "迪亚斯-卡内尔",
+     "kind": "person",
+     "also": [
+      "Díaz-Canel",
+      "Diaz-Canel",
+      "Диас-Канель"
+     ]
+    },
+    {
+     "en": "Delcy Rodríguez",
+     "zh": "德尔西·罗德里格斯",
+     "kind": "person",
+     "also": [
+      "Delcy Rodriguez",
+      "Delcy",
+      "罗德里格斯",
+      "Делси Родригес"
+     ]
+    }
+   ],
+   "reports": 198,
+   "outlets": 106,
+   "countries": {
+    "US": 7,
+    "DE": 4,
+    "IT": 4,
+    "GB": 4,
+    "FR": 4,
+    "AT": 3,
+    "RU": 3,
+    "RS": 3,
+    "ES": 3,
+    "DO": 2,
+    "CA": 2,
+    "CU": 2,
+    "NL": 2,
+    "PT": 2,
+    "CH": 2,
+    "PE": 2,
+    "HU": 2,
+    "IE": 2,
+    "EC": 2,
+    "RO": 2,
+    "MX": 2,
+    "KZ": 1,
+    "PK": 1,
+    "UG": 1,
+    "HN": 1,
+    "NI": 1,
+    "MT": 1,
+    "FI": 1,
+    "IN": 1,
+    "BR": 1,
+    "PY": 1,
+    "PL": 1,
+    "BH": 1,
+    "MK": 1,
+    "AR": 1,
+    "BG": 1,
+    "XK": 1,
+    "BD": 1,
+    "SV": 1,
+    "CL": 1,
+    "CO": 1,
+    "IS": 1,
+    "RE": 1,
+    "CR": 1,
+    "EG": 1,
+    "HR": 1,
+    "LU": 1,
+    "ZA": 1,
+    "GT": 1,
+    "HK": 1,
+    "BY": 1,
+    "VE": 1,
+    "SI": 1,
+    "QA": 1,
+    "SR": 1,
+    "BE": 1,
+    "SG": 1,
+    "BJ": 1,
+    "GR": 1,
+    "PR": 1,
+    "UY": 1,
+    "SN": 1,
+    "EE": 1,
+    "PH": 1,
+    "TR": 1,
+    "ZM": 1,
+    "ME": 1,
+    "TZ": 1
+   },
+   "continents": {
+    "EU": 55,
+    "NA": 21,
+    "SA": 12,
+    "AS": 10,
+    "AF": 8
+   },
+   "languages": {
+    "en": 34,
+    "es": 23,
+    "fr": 9,
+    "de": 7,
+    "ru": 4,
+    "it": 4,
+    "nl": 3,
+    "pt": 3,
+    "sr": 3,
+    "zh": 2,
+    "ro": 2,
+    "hu": 2,
+    "sl": 1,
+    "pl": 1,
+    "hr": 1,
+    "sq": 1,
+    "bg": 1,
+    "is": 1,
+    "fi": 1,
+    "mk": 1,
+    "el": 1,
+    "et": 1
+   },
+   "trend": {
+    "hours": [
+     1,
+     5,
+     4,
+     4,
+     5,
+     8,
+     14,
+     8,
+     13,
+     16,
+     17,
+     24,
+     8,
+     8,
+     12,
+     11,
+     10,
+     4,
+     3,
+     2,
+     5,
+     8,
+     6,
+     2
+    ],
+    "peak": 11,
+    "last6": 26,
+    "before6": 53,
+    "state": "falling"
+   },
+   "first": [
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "time": "2027-01-01T07:28:48+00:00",
+     "title": "In New Year address, Raul Castro says Cuba to overcome all obstacles",
+     "url": "https://tass.com/world/2244023"
+    },
+    {
+     "outlet": "Коммерсантъ",
+     "country": "RU",
+     "time": "2027-01-01T08:12:31+00:00",
+     "title": "Кастро впервые после ударов США обратился к народу Кубы",
+     "url": "https://www.kommersant.ru/doc/9227703"
+    },
+    {
+     "outlet": "Il Sole 24 Ore",
+     "country": "IT",
+     "time": "2027-01-01T08:36:02+00:00",
+     "title": "Raul Castro: «Cuba supererà ogni ostacolo». Trump non esclude truppe sull’isola",
+     "url": "https://www.ilsole24ore.com/art/raul-castro-cuba-superera-ogni-ostacolo-trump-non-esclude-truppe-sull-isola-AJqsF91C"
+    },
+    {
+     "outlet": "The Citizen",
+     "country": "TZ",
+     "time": "2027-01-01T08:36:32+00:00",
+     "title": "Trump's Cuba strikes open new chapter with no clear endgame",
+     "url": "https://www.thecitizen.co.tz/tanzania/news/international/trump-s-cuba-strikes-open-new-chapter-with-no-clear-endgame-11266300"
+    },
+    {
+     "outlet": "Ведомости",
+     "country": "RU",
+     "time": "2027-01-01T08:45:23+00:00",
+     "title": "Рауль Кастро призвал кубинцев к единству после ударов США",
+     "url": "https://www.vedomosti.ru/politics/news/2027/01/01/1425493-raul-kastro-prizval"
+    }
+   ],
+   "social": {
+    "X": 51,
+    "微信公众号（搜狗）": 7,
+    "YouTube": 7,
+    "小红书": 6,
+    "Mastodon": 5,
+    "Google Trends": 4,
+    "Bluesky": 3,
+    "Telegram": 3,
+    "Threads": 2,
+    "Truth Social": 2
+   },
+   "voices": [
+    {
+     "voice": "Ignacio Escolar",
+     "who": "voice",
+     "platform": "X",
+     "text": "Cuba acknowledges it was manufacturing \"defensive\" drones at the military facility attacked by the US Cuba reconoce que fabricaba drones \"defensivos\" en la instalación militar atacada por EEUU From eldiario.es",
+     "url": "https://x.com/iescolar",
+     "time": "2027-01-01T20:07:44+00:00"
+    },
+    {
+     "voice": "Natasha Bertrand",
+     "who": "voice",
+     "platform": "X",
+     "text": "New:  A recent CIA assessment found that Cuba’s homemade drones could not reach the continental US and that some within the Cuban government were wary of trying to develop long-range drone capability, three people familiar with the intelligence told CNN. with @kylieatwood @ZcohenCNN Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for... From cnn.com",
+     "url": "https://x.com/natashabertrand",
+     "time": "2026-12-31T12:00:00+00:00"
+    },
+    {
+     "voice": "Shashank Joshi",
+     "who": "voice",
+     "platform": "X",
+     "text": "\"A recent CIA assessment found that Cuba’s homemade drones could not reach the continental US\"",
+     "url": "https://x.com/shashj",
+     "time": "2026-12-31T12:00:00+00:00"
+    },
+    {
+     "voice": "Carlos Loret de Mola",
+     "who": "voice",
+     "platform": "X",
+     "text": "Trump warns that “all options are on the table” regarding Cuba and predicts the Castros’ departure from the island. Trump advierte que “todas las opciones están abiertas” sobre Cuba y augura la salida de los Castro... From latinus.us",
+     "url": "https://x.com/carlosloret",
+     "time": "2027-01-01T13:07:06+00:00"
+    },
+    {
+     "voice": "Manuel Marrero Cruz",
+     "who": "politician",
+     "platform": "X",
+     "text": "Solidarity with and support for the Cuban people are growing around the world. Rejection of and condemnation of the illegal and unjustified U.S. aggression against #Cuba are multiplying. The international community knows that #CubaNoEsUnaAmenaza and deserves to live in peace.",
+     "url": "https://x.com/mmarrerocruz",
+     "time": "2027-01-02T00:07:44+00:00"
+    },
+    {
+     "voice": "Carlos Loret de Mola",
+     "who": "voice",
+     "platform": "X",
+     "text": "Capture of Nicolás Maduro led Cuba to acquire drones, U.S. intelligence says. Captura de Nicolás Maduro llevó a Cuba a adquirir drones, afirma inteligencia de EU From latinus.us",
+     "url": "https://x.com/carlosloret",
+     "time": "2027-01-01T21:07:06+00:00"
+    },
+    {
+     "voice": "Edwy Plenel",
+     "who": "voice",
+     "platform": "X",
+     "text": "Alina López Hernández, of the Cuban Academy of History: “I would like to ask the world to look at Cuba beyond Trump and the Cuban state, to turn toward its people and the tragedy they are living through, toward political prisoners, poor and abandoned people. May it stop viewing Cuba as a myth. May it demystify Cuba and help us.”",
+     "url": "https://x.com/edwyplenel",
+     "time": "2026-12-31T12:00:00+00:00"
+    },
+    {
+     "voice": "David Pakman",
+     "who": "voice",
+     "platform": "X",
+     "text": "Trump says he wants to liberate Cubans from communism. His border czar now says he’ll deport Cubans to Africa if Cuba won’t take them back. Our concern for Cubans escaping communism ends when they actually escape. Search filters People From anyone People you follow Location Anywhere Near you Advanced search Today’s News Tesla's Optimus Gen 3 Robots Play Autonomous Soccer in New Videos 1d ago · News · 214.1K posts Grok 5 Beta Launches with Top Engineering Benchmarks 1d ago · News · 371.1K posts Poll Shows Majority Back Trump's Cuba Drone Strikes 5h ago · News · 171.8K posts",
+     "url": "https://x.com/dpakman",
+     "time": "2026-12-31T12:00:00+00:00"
+    },
+    {
+     "voice": "Carlos Loret de Mola",
+     "who": "voice",
+     "platform": "X",
+     "text": "Trump warns that “all options are on the table” regarding Cuba and predicts the Castros’ departure from the island. Trump advierte que “todas las opciones están abiertas” sobre Cuba y augura la salida de los Castro... From latinus.us Search filters People From anyone People you follow Location Anywhere Near you Advanced search Today’s News Tesla's Optimus Gen 3 Robots Play Autonomous Soccer in New Videos 1d ago · News · 214.3K posts Grok 5 Beta Launches with Top Coding and Engineering Benchmarks 1d ago · News · 371.7K posts U.S. and Israel Launch Joint Strikes on Iran Targeting Nuclear Sites 8",
+     "url": "https://x.com/carlosloret",
+     "time": "2027-01-01T13:07:06+00:00"
+    },
+    {
+     "voice": "David Pakman",
+     "who": "voice",
+     "platform": "X",
+     "text": "Trump says he wants to liberate Cubans from communism. His border czar now says he’ll deport Cubans to Africa if Cuba won’t take them back. Our concern for Cubans escaping communism ends when they actually escape.",
+     "url": "https://x.com/dpakman",
+     "time": "2026-12-31T12:00:00+00:00"
+    },
+    {
+     "voice": "Daniel Matamala",
+     "who": "voice",
+     "platform": "X",
+     "text": "ESTRENO La farsa de Trump en Cuba - Lo que importa - T03E42 From open.spotify.com",
+     "url": "https://x.com/dmatamala",
+     "time": "2026-12-31T12:00:00+00:00"
+    },
+    {
+     "voice": "Carlos Loret de Mola",
+     "who": "voice",
+     "platform": "X",
+     "text": "U.S. military prepares for a second attack on Cuba if Trump orders it: WSJ Ejército de EU se prepara para un segundo ataque a Cuba si Trump lo ordena: WSJ From latinus.us",
+     "url": "https://x.com/carlosloret",
+     "time": "2027-01-01T23:07:06+00:00"
+    }
+   ],
+   "official": [
+    {
+     "body": "White House",
+     "country": "US",
+     "kind": "government",
+     "title": "ICYMI: New Poll Shows Overwhelming Support for President Trump’s Strike to Stop Communist Cuba’s Weapons Threat",
+     "text": "A new national poll finds broad bipartisan support for President Donald J. Trump’s efforts to stop the communist Cuban regime from developing offensive weapons that threaten the American homeland. The poll found: The findings underscore the importance of President Trump’s decisive leadership in conf",
+     "url": "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/",
+     "time": "2027-01-01T17:47:47+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs",
+     "country": "BS",
+     "kind": "foreign",
+     "title": "Press Statement From the Ministry of Foreign Affairs and Immigration on Cuba Flights",
+     "text": "For Immediate Release 31 December 2026 In the wake of the hostility circumstances highlighted […] The post Press Statement From the Ministry of Foreign Affairs and Immigration on Cuba Flights appeared first on Ministry of Foreign Affairs The Commonwealth of The Bahamas .",
+     "url": "https://mofa.gov.bs/press-statement-from-the-ministry-of-foreign-affairs-and-immigration-on-cuba-flights/",
+     "time": "2027-01-01T03:01:47+00:00"
+    },
+    {
+     "body": "Ministry of Foreign Affairs",
+     "country": "BS",
+     "kind": "foreign",
+     "title": "THE MINISTRY OF FOREIGN AFFAIRS AND IMMIGRATION TRAVEL ADVISORY",
+     "text": "31 December 2026 Updates include: military strikes in Havana; advice to persons in Cuba […] The post THE MINISTRY OF FOREIGN AFFAIRS AND IMMIGRATION TRAVEL ADVISORY appeared first on Ministry of Foreign Affairs The Commonwealth of The Bahamas .",
+     "url": "https://mofa.gov.bs/the-ministry-of-foreign-affairs-and-immigration-travel-advisory/",
+     "time": "2027-01-01T02:02:05+00:00"
+    },
+    {
+     "body": "White House",
+     "country": "US",
+     "kind": "government",
+     "title": "Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime",
+     "text": "MEMORANDUM FOR THE ATTORNEY GENERAL THE SECRETARY OF STATE THE DIRECTOR OF NATIONAL INTELLIGENCE THE ASSISTANT TO THE PRESIDENT FOR NATIONAL SECURITY AFFAIRS THE DIRECTOR OF THE CENTRAL INTELLIGENCE AGENCY SUBJECT: Investigation and Enforcement of the Communist Control Act Against Persons and Organi",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/",
+     "time": "2026-12-31T22:00:24+00:00"
+    }
+   ],
+   "links": [
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "In New Year address, Raul Castro says Cuba to overcome all obstacles",
+     "url": "https://tass.com/world/2244023",
+     "time": "2027-01-01T07:28:48+00:00"
+    },
+    {
+     "outlet": "CBC News",
+     "country": "CA",
+     "lang": "en",
+     "title": "Why Trump can't use the Venezuela model for regime change in Cuba",
+     "url": "https://www.cbc.ca/news/world/cuba-venezuela-change-trump-9.7477921?cmp=rss",
+     "time": "2027-01-01T09:00:00+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "country": "FR",
+     "lang": "en",
+     "title": "A geopolitical outlook for 2027",
+     "url": "https://www.france24.com/en/video/20270101-a-geopolitical-outlook-for-2027",
+     "time": "2027-01-01T09:29:27+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+     "url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+     "time": "2027-01-01T10:02:06+00:00"
+    },
+    {
+     "outlet": "德国之声中文",
+     "country": "DE",
+     "lang": "zh",
+     "title": "美情报未证实古巴研发威胁美国的导弹，特朗普空袭理由再遭质疑",
+     "url": "https://www.dw.com/zh/美情报未证实古巴研发威胁美国的导弹，特朗普空袭理由再遭质疑/a-80325259?maca=chi-rss-chi-all-1127-rdf",
+     "time": "2027-01-01T12:26:00+00:00"
+    },
+    {
+     "outlet": "CBS News",
+     "country": "US",
+     "lang": "en",
+     "title": "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
+     "url": "https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/",
+     "time": "2027-01-01T12:30:23+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Iran denies sending weapons to Cuba following US claim",
+     "url": "https://www.straitstimes.com/world/middle-east/iran-denies-sending-weapons-to-cuba-following-us-claim",
+     "time": "2027-01-01T12:38:00+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "country": "FR",
+     "lang": "en",
+     "title": "Trump raises Castro family on Cuba",
+     "url": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
+     "time": "2027-01-01T13:03:19+00:00"
+    },
+    {
+     "outlet": "Financial Times",
+     "country": "GB",
+     "lang": "en",
+     "title": "Trump, Cuba and a recipe for global conflict",
+     "url": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
+     "time": "2027-01-01T14:19:19+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "Estudo aponta revolução de 1959, e não embargo, como principal causa da queda do PIB de Cuba",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/estudo-aponta-revolucao-de-1959-e-nao-embargo-como-principal-causa-da-queda-do-pib-de-cuba.shtml",
+     "time": "2027-01-01T15:00:00+00:00"
+    },
+    {
+     "outlet": "Fox News",
+     "country": "US",
+     "lang": "en",
+     "title": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
+     "url": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
+     "time": "2027-01-01T15:53:18+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Cuba, Nicaragua depending on China for drone systems, says US intelligence",
+     "url": "https://www.straitstimes.com/world/united-states/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says",
+     "time": "2027-01-01T15:53:40+00:00"
+    },
+    {
+     "outlet": "The Straits Times",
+     "country": "SG",
+     "lang": "en",
+     "title": "Drones built at bombed military site were strictly for defence, says Cuba",
+     "url": "https://www.straitstimes.com/world/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense",
+     "time": "2027-01-01T16:20:02+00:00"
+    },
+    {
+     "outlet": "Le Monde",
+     "country": "FR",
+     "lang": "fr",
+     "title": "Cuba indique que plusieurs dizaines de drones « défensifs » étaient fabriqués dans les installations bombardées par les Etats-Unis à La Havane",
+     "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html",
+     "time": "2027-01-01T16:53:05+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "Cubanos começam 2027 com apreensão após ataque dos EUA; regime reforça presença militar",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/cubanos-comecam-2027-com-apreensao-apos-ataque-dos-eua-regime-reforca-presenca-militar.shtml",
+     "time": "2027-01-01T17:42:00+00:00"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "country": "HK",
+     "lang": "en",
+     "title": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
+     "url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
+     "time": "2027-01-01T17:57:19+00:00"
+    },
+    {
+     "outlet": "CBS News",
+     "country": "US",
+     "lang": "en",
+     "title": "Cuba says drones at military site bombed by U.S. were defensive",
+     "url": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/",
+     "time": "2027-01-01T18:11:32+00:00"
+    },
+    {
+     "outlet": "BBC News",
+     "country": "GB",
+     "lang": "en",
+     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+     "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T18:18:02+00:00"
+    },
+    {
+     "outlet": "ANSA",
+     "country": "IT",
+     "lang": "it",
+     "title": "Raul Castro: 'Supereremo gli ostacoli. I droni colpiti dagli Usa erano solo difensivi'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/raul-castro-supereremo-gli-ostacoli.-i-droni-colpiti-dagli-usa-erano_92f8f330-7641-4aa9-ad71-838449ef4c40.html",
+     "time": "2027-01-01T18:32:49+00:00"
+    },
+    {
+     "outlet": "RFI 法国国际广播电台",
+     "country": "FR",
+     "lang": "zh",
+     "title": "古巴承认在遭美军轰炸设施内制造“防御性”无人机",
+     "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20270101-%E5%8F%A4%E5%B7%B4%E6%89%BF%E8%AE%A4%E5%9C%A8%E9%81%AD%E7%BE%8E%E5%86%9B%E8%BD%B0%E7%82%B8%E8%AE%BE%E6%96%BD%E5%86%85%E5%88%B6%E9%80%A0-%E9%98%B2%E5%BE%A1%E6%80%A7-%E6%97%A0%E4%BA%BA%E6%9C%BA",
+     "time": "2027-01-01T18:40:53+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "US dropped 16 bombs on Havana port facility, destroying two buildings — director",
+     "url": "https://tass.com/world/2244125",
+     "time": "2027-01-01T18:48:50+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "Cuba reconhece programa de drones para defesa, mas nega ameaça aos EUA",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/cuba-reconhece-programa-de-drones-para-defesa-mas-nega-ameaca-aos-eua.shtml",
+     "time": "2027-01-01T19:24:00+00:00"
+    },
+    {
+     "outlet": "Der Spiegel",
+     "country": "DE",
+     "lang": "de",
+     "title": "Kuba: US-Geheimdienste sehen chinesische Hilfe beim Bau von Drohnen",
+     "url": "https://www.spiegel.de/ausland/kuba-us-geheimdienste-sehen-chinesische-hilfe-beim-bau-von-drohnen-a-b6f8ea2c-453a-4798-a05e-3f22ef9948b4#ref=rss",
+     "time": "2027-01-01T20:08:00+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Cuba never had drones meant for attacks — head of Port of Havana",
+     "url": "https://tass.com/world/2244139",
+     "time": "2027-01-01T21:07:11+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "Cuba, ilha de símbolos",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/demetriomagnoli/2027/01/cuba-ilha-de-simbolos.shtml",
+     "time": "2027-01-01T21:14:00+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "EUA deslocam equipamentos militares para possível novo ataque a Cuba, diz jornal",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/eua-deslocam-equipamentos-militares-para-possivel-novo-ataque-a-cuba-diz-jornal.shtml",
+     "time": "2027-01-01T21:56:00+00:00"
+    },
+    {
+     "outlet": "Financial Times",
+     "country": "GB",
+     "lang": "en",
+     "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+     "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+     "time": "2027-01-01T21:57:45+00:00"
+    },
+    {
+     "outlet": "RFI 法国国际广播电台",
+     "country": "FR",
+     "lang": "zh",
+     "title": "美国情报部门：古巴和尼加拉瓜依赖中国提供无人机技术",
+     "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20270101-%E7%BE%8E%E5%9B%BD%E6%83%85%E6%8A%A5%E9%83%A8%E9%97%A8-%E5%8F%A4%E5%B7%B4%E5%92%8C%E5%B0%BC%E5%8A%A0%E6%8B%89%E7%93%9C%E4%BE%9D%E8%B5%96%E4%B8%AD%E5%9B%BD%E6%8F%90%E4%BE%9B%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%80%E6%9C%AF",
+     "time": "2027-01-01T22:31:50+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "country": "QA",
+     "lang": "en",
+     "title": "Did Iran supply Cuba with drones? What we know about US claims",
+     "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+     "time": "2027-01-01T22:32:50+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "country": "RU",
+     "lang": "en",
+     "title": "Head of Institute for Latin American Studies sees three key scenarios for Cuba",
+     "url": "https://tass.com/society/2244149",
+     "time": "2027-01-01T22:33:39+00:00"
+    },
+    {
+     "outlet": "Der Spiegel",
+     "country": "DE",
+     "lang": "de",
+     "title": "Kuba: USA bereiten sich wohl auf möglichen zweiten Militärschlag gegen Kuba vor",
+     "url": "https://www.spiegel.de/ausland/kuba-usa-bereiten-offenbar-weiteren-militaerschlag-gegen-inselstaat-vor-a-2846db2f-532c-438e-af30-f5108e5538a5#ref=rss",
+     "time": "2027-01-01T22:37:00+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "country": "QA",
+     "lang": "en",
+     "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+     "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+     "time": "2027-01-01T23:32:57+00:00"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "country": "BR",
+     "lang": "pt",
+     "title": "EUA querem Delcy Rodríguez como mediadora em diálogo com Cuba",
+     "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/eua-querem-delcy-rodriguez-como-mediadora-em-dialogo-com-cuba.shtml",
+     "time": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "country": "US",
+     "lang": "en",
+     "title": "Why Trump’s Show of Force Won’t Rebuild America’s Global Dominance",
+     "url": "https://www.wsj.com/world/trump-cuba-iran-83d862f6?mod=rss_worldnews",
+     "time": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "country": "US",
+     "lang": "en",
+     "title": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset",
+     "url": "https://www.wsj.com/world/americas/cubas-drone-program-reflects-its-rulers-evolving-guerrilla-mindset-ce17f209?mod=rss_worldnews",
+     "time": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "outlet": "NPR",
+     "country": "US",
+     "lang": "en",
+     "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+     "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+     "time": "2027-01-02T03:38:24+00:00"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "country": "HK",
+     "lang": "en",
+     "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones",
+     "time": "2027-01-02T03:55:26+00:00"
+    },
+    {
+     "outlet": "El País",
+     "country": "ES",
+     "lang": "es",
+     "title": "Qué es la doctrina ‘Donroe’ que Trump invoca tras atacar Cuba",
+     "url": "https://elpais.com/internacional/2027-01-02/que-es-la-doctrina-donroe-que-trump-invoca-tras-atacar-cuba.html",
+     "time": "2027-01-02T04:15:00+00:00"
+    },
+    {
+     "outlet": "The New York Times",
+     "country": "US",
+     "lang": "en",
+     "title": "What I Saw at the Cuban Site Bombed by the U.S.",
+     "url": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html",
+     "time": "2027-01-02T04:18:09+00:00"
+    },
+    {
+     "outlet": "Коммерсантъ",
+     "country": "RU",
+     "lang": "ru",
+     "title": "Кастро впервые после ударов США обратился к народу Кубы",
+     "url": "https://www.kommersant.ru/doc/9227703",
+     "time": "2027-01-01T08:12:31+00:00"
+    }
+   ],
+   "influence": 495,
+   "group": 1
+  },
+  {
+   "id": "e8",
+   "title": {
+    "en": "Tougher US chip curbs on China set to become law on Jan 8",
+    "zh": "美国对华芯片新限制，预计1月8日成为法律"
+   },
+   "actors": [
+    {
+     "en": "United States",
+     "zh": "美国",
+     "kind": "place",
+     "also": [
+      "US",
+      "U.S.",
+      "USA",
+      "EE.UU.",
+      "EUA",
+      "États-Unis",
+      "США"
+     ]
+    },
+    {
+     "en": "China",
+     "zh": "中国",
+     "kind": "place",
+     "also": [
+      "Chine",
+      "中國",
+      "Китай",
+      "الصين",
+      "Beijing",
+      "北京",
+      "Pékin",
+      "Pekín"
+     ]
+    },
+    {
+     "en": "Donald Trump",
+     "zh": "特朗普",
+     "kind": "person",
+     "also": [
+      "Trump",
+      "川普",
+      "Трамп",
+      "ترامب"
+     ]
+    },
+    {
+     "en": "US Congress",
+     "zh": "美国国会",
+     "kind": "organization",
+     "also": [
+      "Congress",
+      "Congreso",
+      "Congresso",
+      "Конгресс",
+      "国会"
+     ]
+    },
+    {
+     "en": "Chinese Ministry of Commerce",
+     "zh": "中国商务部",
+     "kind": "organization",
+     "also": [
+      "Commerce Ministry",
+      "MOFCOM",
+      "商务部",
+      "Минкоммерции"
+     ]
+    }
+   ],
+   "reports": 20,
+   "outlets": 19,
+   "countries": {
+    "FR": 2,
+    "US": 2,
+    "CN": 2,
+    "AW": 1,
+    "TN": 1,
+    "MN": 1,
+    "DE": 1,
+    "ES": 1,
+    "GB": 1,
+    "PL": 1,
+    "IT": 1,
+    "FI": 1,
+    "KP": 1,
+    "CR": 1,
+    "TW": 1,
+    "PY": 1
+   },
+   "continents": {
+    "EU": 8,
+    "AS": 5,
+    "NA": 4,
+    "AF": 1,
+    "SA": 1
+   },
+   "languages": {
+    "en": 8,
+    "es": 3,
+    "fr": 2,
+    "zh": 2,
+    "mn": 1,
+    "pl": 1,
+    "fi": 1,
+    "it": 1
+   },
+   "trend": {
+    "hours": [
+     2,
+     0,
+     0,
+     0,
+     1,
+     3,
+     1,
+     3,
+     2,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "peak": 5,
+    "last6": 2,
+    "before6": 3,
+    "state": "steady"
+   },
+   "first": [
+    {
+     "outlet": "NK News",
+     "country": "KP",
+     "time": "2027-01-01T07:38:34+00:00",
+     "title": "US bans imports of North Korean vehicles under law targeting China",
+     "url": "https://www.nknews.org/2027/01/us-bans-imports-of-north-korean-vehicles-under-law-targeting-china/"
+    },
+    {
+     "outlet": "El País",
+     "country": "ES",
+     "time": "2027-01-01T07:40:57+00:00",
+     "title": "China responderá con “contramedidas” al cierre del mercado estadounidense a sus coches",
+     "url": "https://elpais.com/economia/2027-01-01/china-respondera-con-contramedidas-al-cierre-del-mercado-estadounidense-a-sus-coches.html"
+    },
+    {
+     "outlet": "Helsingin Sanomat",
+     "country": "FI",
+     "time": "2027-01-01T11:11:00+00:00",
+     "title": "Kauppasota | Trump kielsi kiinalais­autot, Kiina uhkaa vasta­toimilla",
+     "url": "https://www.hs.fi/maailma/art-2000012513376.html"
+    },
+    {
+     "outlet": "德国之声中文",
+     "country": "DE",
+     "time": "2027-01-01T12:26:00+00:00",
+     "title": "特朗普签署法案 中国汽车至少15年进不了美国",
+     "url": "https://www.dw.com/zh/特朗普签署法案-中国汽车至少15年进不了美国/a-80324777?maca=chi-rss-chi-all-1127-rdf"
+    },
+    {
+     "outlet": "CGTN",
+     "country": "CN",
+     "time": "2027-01-01T12:35:44+00:00",
+     "title": "China auto association voices opposition to US ban on Chinese vehicles",
+     "url": "https://news.cgtn.com/news/2027-01-01/China-auto-association-voices-opposition-to-US-ban-on-Chinese-vehicles-1TlYxyH8c2A/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+    }
+   ],
+   "social": {
+    "TikTok": 1,
+    "小红书": 1
+   },
+   "voices": [],
+   "official": [],
+   "links": [
+    {
+     "outlet": "El País",
+     "country": "ES",
+     "lang": "es",
+     "title": "China responderá con “contramedidas” al cierre del mercado estadounidense a sus coches",
+     "url": "https://elpais.com/economia/2027-01-01/china-respondera-con-contramedidas-al-cierre-del-mercado-estadounidense-a-sus-coches.html",
+     "time": "2027-01-01T07:40:57+00:00"
+    },
+    {
+     "outlet": "德国之声中文",
+     "country": "DE",
+     "lang": "zh",
+     "title": "特朗普签署法案 中国汽车至少15年进不了美国",
+     "url": "https://www.dw.com/zh/特朗普签署法案-中国汽车至少15年进不了美国/a-80324777?maca=chi-rss-chi-all-1127-rdf",
+     "time": "2027-01-01T12:26:00+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "country": "CN",
+     "lang": "en",
+     "title": "China auto association voices opposition to US ban on Chinese vehicles",
+     "url": "https://news.cgtn.com/news/2027-01-01/China-auto-association-voices-opposition-to-US-ban-on-Chinese-vehicles-1TlYxyH8c2A/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "time": "2027-01-01T12:35:44+00:00"
+    },
+    {
+     "outlet": "中国新闻网 财经",
+     "country": "CN",
+     "lang": "zh",
+     "title": "美《2026年网联汽车安全法案》成法 中国机电商会：严重关切、坚决反对",
+     "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758732.shtml",
+     "time": "2027-01-01T12:43:31+00:00"
+    },
+    {
+     "outlet": "德国之声中文",
+     "country": "DE",
+     "lang": "zh",
+     "title": "中国称将反制美国汽车禁令 措施“适时公布”",
+     "url": "https://www.dw.com/zh/中国称将反制美国汽车禁令-措施-适时公布/a-80331844?maca=chi-rss-chi-all-1127-rdf",
+     "time": "2027-01-01T14:55:00+00:00"
+    },
+    {
+     "outlet": "ANSA",
+     "country": "IT",
+     "lang": "it",
+     "title": "Nuovo affondo di Trump, blocca le auto cinesi e porta al 35% i dazi al Canada",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/nuovo-affondo-di-trump-blocca-le-auto-cinesi-e-porta-al-35-i-dazi-al-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
+     "time": "2027-01-01T18:35:57+00:00"
+    },
+    {
+     "outlet": "CBS News",
+     "country": "US",
+     "lang": "en",
+     "title": "China vows to retaliate after U.S. bans Chinese cars until 2042",
+     "url": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
+     "time": "2027-01-01T22:01:18+00:00"
+    },
+    {
+     "outlet": "NK News",
+     "country": "KP",
+     "lang": "en",
+     "title": "US bans imports of North Korean vehicles under law targeting China",
+     "url": "https://www.nknews.org/2027/01/us-bans-imports-of-north-korean-vehicles-under-law-targeting-china/",
+     "time": "2027-01-01T07:38:34+00:00"
+    },
+    {
+     "outlet": "Helsingin Sanomat",
+     "country": "FI",
+     "lang": "fi",
+     "title": "Kauppasota | Trump kielsi kiinalais­autot, Kiina uhkaa vasta­toimilla",
+     "url": "https://www.hs.fi/maailma/art-2000012513376.html",
+     "time": "2027-01-01T11:11:00+00:00"
+    },
+    {
+     "outlet": "La Tribune",
+     "country": "FR",
+     "lang": "fr",
+     "title": "Pékin prévoit « une riposte » après l'interdiction de la vente de voitures chinoises aux États-Unis pendant quinze ans",
+     "url": "https://www.latribune.fr/article/transports/automobile/2745737168042714/pekin-prevoit-une-riposte-apres-linterdiction-de-la-vente-de-voitures-chinoises-aux-etats-unis-pendant-quinze-ans",
+     "time": "2027-01-01T13:41:58+00:00"
+    },
+    {
+     "outlet": "La Nación",
+     "country": "CR",
+     "lang": "es",
+     "title": "China anuncia represalias contra Estados Unidos por la decisión de Trump de prohibir la venta de carros chinos",
+     "url": "https://www.nacion.com/el-mundo/china-anuncia-represalias-contra-estados-unidos/THKMHXVJQJCHJARTULXEVHUFNQ/story/",
+     "time": "2027-01-01T14:39:37+00:00"
+    },
+    {
+     "outlet": "The Independent",
+     "country": "GB",
+     "lang": "en",
+     "title": "China vows to retaliate for US law banning Chinese cars from roads",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/cars-made-in-china-retaliation-trump-us-law-b3111074.html",
+     "time": "2027-01-01T14:55:34+00:00"
+    },
+    {
+     "outlet": "Business News",
+     "country": "TN",
+     "lang": "fr",
+     "title": "Pékin promet une riposte après l’interdiction des voitures chinoises aux États-Unis",
+     "url": "https://businessnews.com.tn/2027/01/01/pekin-promet-une-riposte-apres-linterdiction-des-voitures-chinoises-aux-etats-unis/1436179/",
+     "time": "2027-01-01T15:58:47+00:00"
+    },
+    {
+     "outlet": "RFI English",
+     "country": "FR",
+     "lang": "en",
+     "title": "China vows retaliation over US car ban as Europe weighs security risks",
+     "url": "https://www.rfi.fr/en/international/20270101-china-vows-retaliation-over-us-car-ban-as-europe-weighs-security-risks",
+     "time": "2027-01-01T15:59:59+00:00"
+    },
+    {
+     "outlet": "RMF24",
+     "country": "PL",
+     "lang": "pl",
+     "title": "USA blokują chińskie samochody. Pekin grozi odwetem",
+     "url": "https://www.rmf24.pl/fakty/swiat/news-usa-blokuja-chinskie-samochody-pekin-grozi-odwetem,nIdn,1032449",
+     "time": "2027-01-01T17:01:00+00:00"
+    },
+    {
+     "outlet": "24ora",
+     "country": "AW",
+     "lang": "en",
+     "title": "Trump a firma un ley cu ta prohibi e vehiculonan Chines na Merca pa 15 aña",
+     "url": "https://24ora.com/trump-a-firma-un-ley-cu-ta-prohibi-e-vehiculonan-chines-na-merca-pa-15-ana/",
+     "time": "2027-01-01T18:17:38+00:00"
+    },
+    {
+     "outlet": "The Hill",
+     "country": "US",
+     "lang": "en",
+     "title": "China threatens countermeasures after Trump signs car import ban",
+     "url": "https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/",
+     "time": "2027-01-01T20:08:26+00:00"
+    },
+    {
+     "outlet": "Taipei Times",
+     "country": "TW",
+     "lang": "en",
+     "title": "China slams US’ car ban as ‘vile,’ vows retaliation",
+     "url": "https://www.taipeitimes.com/News/front/archives/2027/01/02/2003870488",
+     "time": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "outlet": "iKon",
+     "country": "MN",
+     "lang": "mn",
+     "title": "Хятадын автомашиныг АНУ-д импортлохыг 15 жилийн турш хориглох тухай хуульд Трамп гарын үсэг зуржээ",
+     "url": "https://ikon.mn/n/3soz",
+     "time": "2027-01-02T02:45:00+00:00"
+    },
+    {
+     "outlet": "La Nación",
+     "country": "PY",
+     "lang": "es",
+     "title": "Autos: China actuará ante prohibición de EE. UU.",
+     "url": "http://www.lanacion.com.py/mundo_edicion_impresa/2027/01/02/autos-china-actuara-ante-prohibicion-de-ee-uu/",
+     "time": "2027-01-02T03:45:47+00:00"
+    }
+   ],
+   "influence": 64,
+   "group": 5
+  }
+ ]
+}

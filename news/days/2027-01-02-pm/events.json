@@ -1,0 +1,919 @@
+[
+ {
+  "id": "e1",
+  "candidates": [
+   "c01",
+   "c02",
+   "c04",
+   "c03",
+   "c05",
+   "c06",
+   "c12",
+   "c14",
+   "c16"
+  ],
+  "title": {
+   "en": "US and Israel bomb Iran again; Iran fires back",
+   "zh": "美国以色列再次空袭伊朗，伊朗发射导弹反击"
+  },
+  "summary": {
+   "en": "In our last edition Trump was saying there was \"nothing imminent\" on Iran; hours later the US and Israel launched a big new wave of air strikes, and Iran answered with missiles and drones at Israel and US bases in the region. Iran's Red Crescent says at least 27 of 31 provinces were hit, Iran says the Fordow nuclear site was struck with no radiation risk to people nearby, and the US confirms it dropped its largest non-nuclear bomb on an Iranian island near the Strait of Hormuz.",
+   "zh": "上一期特朗普还说眼下没有马上打伊朗的计划，几个小时后，美国和以色列就对伊朗发动了新一轮大规模空袭，伊朗随即用导弹和无人机还击以色列和美军在中东的基地。伊朗红新月会说，31个省里至少27个挨了炸；伊朗说福尔多核设施遇袭，附近居民没有辐射危险；美军证实，在霍尔木兹海峡附近的一座伊朗岛屿上投下了美国最大的非核炸弹。"
+  },
+  "why": {
+   "en": "The main war in the Middle East is back after months of calm, Trump says it will go on a long time, and nuclear sites are among the targets.",
+   "zh": "平静了几个月的中东战争重新打响，特朗普说要打很久，核设施也成了目标，牵动整个地区的安全和全世界的能源供应。"
+  },
+  "category": "security",
+  "impact": {
+   "scope": 5,
+   "duration": 5,
+   "irreversible": 5
+  },
+  "place": {
+   "en": "Tehran, Iran",
+   "zh": "伊朗德黑兰",
+   "lat": 35.689,
+   "lon": 51.389,
+   "countries": [
+    "IR",
+    "US",
+    "IL"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Iran",
+    "zh": "伊朗",
+    "kind": "place",
+    "also": [
+     "Irán",
+     "Irã",
+     "Иран",
+     "إيران",
+     "Tehran",
+     "德黑兰",
+     "IRGC",
+     "革命卫队"
+    ]
+   },
+   {
+    "en": "United States",
+    "zh": "美国",
+    "kind": "place",
+    "also": [
+     "US",
+     "U.S.",
+     "USA",
+     "EE.UU.",
+     "EUA",
+     "États-Unis",
+     "США",
+     "美軍",
+     "美军"
+    ]
+   },
+   {
+    "en": "Israel",
+    "zh": "以色列",
+    "kind": "place",
+    "also": [
+     "Israël",
+     "Израиль",
+     "إسرائيل",
+     "IDF",
+     "以军"
+    ]
+   },
+   {
+    "en": "Donald Trump",
+    "zh": "特朗普",
+    "kind": "person",
+    "also": [
+     "Trump",
+     "川普",
+     "Трамп",
+     "ترامب"
+    ]
+   },
+   {
+    "en": "Gadi Eisenkot",
+    "zh": "艾森科特",
+    "kind": "person",
+    "also": [
+     "Eisenkot",
+     "Eizenkot",
+     "Айзенкот",
+     "آيزنكوت"
+    ]
+   },
+   {
+    "en": "Masoud Pezeshkian",
+    "zh": "佩泽希齐扬",
+    "kind": "person",
+    "also": [
+     "Pezeshkian",
+     "Пезешкиан",
+     "بزشكيان"
+    ]
+   }
+  ],
+  "footage": [
+   "Tehran skyline",
+   "Donald Trump",
+   "Fordow",
+   "fighter jet",
+   "Iran missile",
+   "Iron Dome"
+  ],
+  "search": {
+   "en": "US Israel strikes Iran",
+   "zh": "美以 空袭 伊朗"
+  }
+ },
+ {
+  "id": "e2",
+  "candidates": [
+   "c07",
+   "c13"
+  ],
+  "title": {
+   "en": "Strikes target Iran's top leaders; Khamenei's fate unclear",
+   "zh": "空袭瞄准伊朗高层，最高领袖生死不明"
+  },
+  "summary": {
+   "en": "New since our last edition: US and Israeli reports say the first strikes hit a building in Mashhad where Supreme Leader Mojtaba Khamenei was believed to be; Axios says Israel believes he was killed, Trump says he does not know yet, and no confirmation has come. Iranian state TV confirms the death of senior adviser Saeed Jalili, while the Tasnim news agency reports that Ali Bagheri Kani, a former chief nuclear negotiator, was also killed.",
+   "zh": "上一期之后的新情况：美国和以色列方面的消息说，第一轮空袭打中了马什哈德的一座建筑，最高领袖穆杰塔巴·哈梅内伊当时可能在里面；据阿克西奥斯新闻网报道，以色列认为他已经死亡，特朗普说现在还不知道，目前没有得到证实。伊朗官方电视台证实高级顾问贾利利身亡，塔斯尼姆通讯社报道，前核谈判首席代表巴盖里也在空袭中死亡。"
+  },
+  "why": {
+   "en": "Who is in charge in Tehran decides whether anyone can order a stop or sit down for talks, and how Iran's weapons are controlled.",
+   "zh": "德黑兰现在由谁做主，关系到有没有人能下令停火、坐下来谈，也关系到伊朗的武器由谁控制。"
+  },
+  "category": "politics",
+  "impact": {
+   "scope": 5,
+   "duration": 5,
+   "irreversible": 5
+  },
+  "place": {
+   "en": "Mashhad, Iran",
+   "zh": "伊朗马什哈德",
+   "lat": 36.297,
+   "lon": 59.606,
+   "countries": [
+    "IR",
+    "IL",
+    "US"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Mojtaba Khamenei",
+    "zh": "穆杰塔巴·哈梅内伊",
+    "kind": "person",
+    "also": [
+     "Khamenei",
+     "哈梅内伊",
+     "哈梅內伊",
+     "Хаменеи",
+     "خامنئي",
+     "supreme leader",
+     "最高领袖"
+    ]
+   },
+   {
+    "en": "Saeed Jalili",
+    "zh": "赛义德·贾利利",
+    "kind": "person",
+    "also": [
+     "Jalili",
+     "贾利利",
+     "Джалили",
+     "جليلي"
+    ]
+   },
+   {
+    "en": "Ali Bagheri Kani",
+    "zh": "阿里·巴盖里",
+    "kind": "person",
+    "also": [
+     "Bagheri",
+     "Bagheri Kani",
+     "巴盖里",
+     "Багери",
+     "باقري"
+    ]
+   },
+   {
+    "en": "Ahmad Vahidi",
+    "zh": "瓦希迪",
+    "kind": "person",
+    "also": [
+     "Vahidi",
+     "Вахиди",
+     "وحيدي"
+    ]
+   },
+   {
+    "en": "Israel",
+    "zh": "以色列",
+    "kind": "place",
+    "also": [
+     "Israël",
+     "Израиль",
+     "إسرائيل",
+     "IDF",
+     "以军"
+    ]
+   }
+  ],
+  "footage": [
+   "Mojtaba Khamenei",
+   "Saeed Jalili",
+   "Ali Bagheri Kani",
+   "Mashhad",
+   "Ahmad Vahidi",
+   "Iranian parliament"
+  ],
+  "search": {
+   "en": "Mojtaba Khamenei Mashhad strike",
+   "zh": "哈梅内伊 马什哈德 空袭"
+  }
+ },
+ {
+  "id": "e3",
+  "candidates": [
+   "c25"
+  ],
+  "title": {
+   "en": "Iran bans oil tankers from Gulf ports, threatens to strike",
+   "zh": "伊朗禁止油轮停靠海湾油港，违者要打"
+  },
+  "summary": {
+   "en": "Iran's Revolutionary Guards say oil tankers may no longer dock at terminals in the Persian Gulf and the Gulf of Oman, and that they will hit ships and ports that ignore the order; several outlets say it starts at 5 p.m. Tehran time on Saturday, while China News Service says it applies at once. US crude oil jumped nearly 8% in weekend trading after the new strikes.",
+   "zh": "伊朗革命卫队宣布，油轮不准再停靠波斯湾和阿曼湾的油港，违反的船和油港都会挨打；多家媒体说从德黑兰时间周六下午5点开始，中新网说是即刻起。新一轮空袭后，美国原油在周末交易中涨了将近8%。"
+  },
+  "why": {
+   "en": "Much of the world's oil is loaded in the Gulf, so a real stop would push up fuel, transport and food costs in most countries.",
+   "zh": "全世界很大一部分石油在海湾装船，真要停下来，多数国家的油价、运费和饭菜价格都会跟着涨。"
+  },
+  "category": "economy",
+  "impact": {
+   "scope": 5,
+   "duration": 4,
+   "irreversible": 3
+  },
+  "place": {
+   "en": "Strait of Hormuz",
+   "zh": "霍尔木兹海峡",
+   "lat": 26.57,
+   "lon": 56.25,
+   "countries": [
+    "IR",
+    "OM",
+    "AE",
+    "SA",
+    "KW",
+    "QA",
+    "IQ",
+    "BH"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Islamic Revolutionary Guard Corps",
+    "zh": "伊朗伊斯兰革命卫队",
+    "kind": "organization",
+    "also": [
+     "IRGC",
+     "Revolutionary Guards",
+     "Guardia Revolucionaria",
+     "Guarda Revolucionária",
+     "КСИР",
+     "革命卫队",
+     "الحرس الثوري"
+    ]
+   },
+   {
+    "en": "Iran",
+    "zh": "伊朗",
+    "kind": "place",
+    "also": [
+     "Irán",
+     "Irã",
+     "Irão",
+     "Иран",
+     "إيران",
+     "Tehran",
+     "德黑兰"
+    ]
+   },
+   {
+    "en": "Strait of Hormuz",
+    "zh": "霍尔木兹海峡",
+    "kind": "place",
+    "also": [
+     "Hormuz",
+     "Ormuz",
+     "霍尔木兹",
+     "Ормузский пролив",
+     "هرمز"
+    ]
+   },
+   {
+    "en": "Persian Gulf",
+    "zh": "波斯湾",
+    "kind": "place",
+    "also": [
+     "Gulf",
+     "Golfo Pérsico",
+     "Персидский залив",
+     "海湾",
+     "الخليج"
+    ]
+   }
+  ],
+  "footage": [
+   "oil tanker",
+   "Strait of Hormuz",
+   "oil terminal",
+   "Ras Tanura",
+   "petrol station",
+   "Iranian speedboats"
+  ],
+  "search": {
+   "en": "Iran bans oil tankers Gulf",
+   "zh": "伊朗 油轮 波斯湾 禁令"
+  }
+ },
+ {
+  "id": "e4",
+  "candidates": [
+   "c18",
+   "c17",
+   "c33"
+  ],
+  "title": {
+   "en": "Iran fires at Gulf states and Jordan; one dead in Dubai",
+   "zh": "伊朗导弹打向海湾多国，迪拜一人死亡"
+  },
+  "summary": {
+   "en": "New since our last edition: Saudi Arabia, Kuwait, Qatar, Bahrain, Jordan and the UAE all report shooting at missiles or other aerial attacks, and falling debris killed one person and injured two in Dubai. Israel closed its airspace and the UAE closed part of its own, disrupting flights through Dubai, while Iraq says strikes on army and militia sites there killed more than ten people.",
+   "zh": "上一期之后的新情况：沙特、科威特、卡塔尔、巴林、约旦和阿联酋都说在拦截导弹或者别的空中袭击，迪拜有人被拦截后掉下的碎片砸中，一死两伤。以色列关闭领空，阿联酋关闭部分领空，迪拜的航班受到影响；伊拉克说，境内的军队和民兵驻地也遭到空袭，死了十多人。"
+  },
+  "why": {
+   "en": "Countries that did not start this war are now under fire, and Saudi Arabia says it keeps the right to respond even as it calls for calm.",
+   "zh": "没有参战的国家也挨了打，沙特一边呼吁降温，一边说保留还手的权利，战火有可能继续扩大。"
+  },
+  "category": "security",
+  "impact": {
+   "scope": 5,
+   "duration": 4,
+   "irreversible": 4
+  },
+  "place": {
+   "en": "Dubai, United Arab Emirates",
+   "zh": "阿联酋迪拜",
+   "lat": 25.204,
+   "lon": 55.271,
+   "countries": [
+    "AE",
+    "SA",
+    "KW",
+    "QA",
+    "BH",
+    "JO",
+    "IQ",
+    "IR",
+    "IL"
+   ]
+  },
+  "actors": [
+   {
+    "en": "United Arab Emirates",
+    "zh": "阿联酋",
+    "kind": "place",
+    "also": [
+     "UAE",
+     "Emirates",
+     "Emiratos",
+     "Émirats",
+     "ОАЭ",
+     "الإمارات",
+     "Dubai",
+     "迪拜"
+    ]
+   },
+   {
+    "en": "Saudi Arabia",
+    "zh": "沙特",
+    "kind": "place",
+    "also": [
+     "Saudi",
+     "Arabia Saudita",
+     "Arabie saoudite",
+     "沙特阿拉伯",
+     "Саудовская Аравия",
+     "السعودية"
+    ]
+   },
+   {
+    "en": "Kuwait",
+    "zh": "科威特",
+    "kind": "place",
+    "also": [
+     "Koweït",
+     "Кувейт",
+     "الكويت"
+    ]
+   },
+   {
+    "en": "Jordan",
+    "zh": "约旦",
+    "kind": "place",
+    "also": [
+     "Jordania",
+     "Jordanie",
+     "Иордания",
+     "الأردن"
+    ]
+   },
+   {
+    "en": "Iraq",
+    "zh": "伊拉克",
+    "kind": "place",
+    "also": [
+     "Irak",
+     "Ирак",
+     "العراق",
+     "PMF",
+     "الحشد"
+    ]
+   },
+   {
+    "en": "Iran",
+    "zh": "伊朗",
+    "kind": "place",
+    "also": [
+     "Irán",
+     "Irã",
+     "Иран",
+     "إيران",
+     "Tehran",
+     "德黑兰"
+    ]
+   }
+  ],
+  "footage": [
+   "Dubai skyline",
+   "Dubai airport",
+   "Emirates aircraft",
+   "Patriot missile",
+   "Riyadh",
+   "Baghdad Green Zone"
+  ],
+  "search": {
+   "en": "Gulf states intercept Iranian missiles",
+   "zh": "海湾国家 拦截 伊朗导弹"
+  }
+ },
+ {
+  "id": "e5",
+  "candidates": [
+   "c22",
+   "c26",
+   "c30"
+  ],
+  "title": {
+   "en": "Ukraine New Year truce ends; missile alerts return",
+   "zh": "俄乌新年停火到期，乌克兰又响导弹警报"
+  },
+  "summary": {
+   "en": "The 48-hour truce we reported on last time has now run out: it ended late on January 1, and missile alerts sounded across Ukraine within minutes. Ukraine's military now says 16 civilians were killed, up from the six it reported earlier, and each side accuses the other of thousands of violations; another short truce is expected on January 6 and 7.",
+   "zh": "上一期讲到的48小时停火已经到期：1月1日深夜停火结束，几分钟后乌克兰各地就响起了导弹警报。乌克兰军方说有16名平民死亡，比早先说的六人多，双方都指责对方违反停火几千次；下一次短暂停火预计在1月6日到7日。"
+  },
+  "why": {
+   "en": "The pause in Europe's biggest war since 1945 is over, just as the US, which brokered it, turns its attention to Iran.",
+   "zh": "二战后欧洲最大的战争没能停下来，而促成这次停火的美国，正把精力转向伊朗。"
+  },
+  "category": "security",
+  "impact": {
+   "scope": 4,
+   "duration": 4,
+   "irreversible": 3
+  },
+  "place": {
+   "en": "Kyiv, Ukraine",
+   "zh": "乌克兰基辅",
+   "lat": 50.45,
+   "lon": 30.523,
+   "countries": [
+    "UA",
+    "RU",
+    "US"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Ukraine",
+    "zh": "乌克兰",
+    "kind": "place",
+    "also": [
+     "Ucrania",
+     "Ucrânia",
+     "Украина",
+     "Україна",
+     "أوكرانيا",
+     "Kyiv",
+     "基辅"
+    ]
+   },
+   {
+    "en": "Russia",
+    "zh": "俄罗斯",
+    "kind": "place",
+    "also": [
+     "Rusia",
+     "Rússia",
+     "Russie",
+     "Россия",
+     "روسيا",
+     "Moscow",
+     "莫斯科"
+    ]
+   },
+   {
+    "en": "Volodymyr Zelensky",
+    "zh": "泽连斯基",
+    "kind": "person",
+    "also": [
+     "Zelensky",
+     "Zelenskyy",
+     "Zelenski",
+     "Зеленский"
+    ]
+   },
+   {
+    "en": "Vladimir Putin",
+    "zh": "普京",
+    "kind": "person",
+    "also": [
+     "Putin",
+     "Poutine",
+     "Путин",
+     "بوتين"
+    ]
+   }
+  ],
+  "footage": [
+   "Kyiv skyline",
+   "Volodymyr Zelensky",
+   "Kyiv metro shelter",
+   "Ukrainian air defence",
+   "Vladimir Putin",
+   "Ukrainian soldiers"
+  ],
+  "search": {
+   "en": "Ukraine truce ends missile alert",
+   "zh": "俄乌 停火结束 导弹警报"
+  }
+ },
+ {
+  "id": "e6",
+  "candidates": [
+   "c47"
+  ],
+  "title": {
+   "en": "Ebola spreads in DR Congo as a one-month truce begins",
+   "zh": "刚果（金）埃博拉扩散，交战双方停火一个月"
+  },
+  "summary": {
+   "en": "The aid group Doctors Without Borders says Ebola in the Democratic Republic of the Congo is reaching health districts that are poorly prepared, and The Independent reports that the outbreak is already the second deadliest in history. In the east, the government and the FRN rebels, formerly known as AFC/M23, have begun a one-month humanitarian truce, and the UN is urging both sides to keep to it so that aid can get through.",
+   "zh": "无国界医生组织说，刚果（金）的埃博拉疫情正在传到准备不足的地区；据英国《独立报》报道，这已经是历史上死亡人数第二多的一次埃博拉疫情。在东部，政府军和反对派武装FRN（原来叫AFC/M23）开始了为期一个月的人道停火，联合国呼吁双方遵守，好让救援进得去。"
+  },
+  "why": {
+   "en": "Ebola is far harder to stop in a war zone, and it can cross borders, so this truce matters to the whole region.",
+   "zh": "在打仗的地方很难控制埃博拉，病毒还可能传到邻国，所以停火守不守得住，关系到整个地区。"
+  },
+  "category": "health",
+  "impact": {
+   "scope": 4,
+   "duration": 4,
+   "irreversible": 4
+  },
+  "place": {
+   "en": "Bunia, Ituri, DR Congo",
+   "zh": "刚果（金）伊图里省布尼亚",
+   "lat": 1.559,
+   "lon": 30.252,
+   "countries": [
+    "CD",
+    "UG",
+    "RW",
+    "BI"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Democratic Republic of the Congo",
+    "zh": "刚果（金）",
+    "kind": "place",
+    "also": [
+     "DR Congo",
+     "DRC",
+     "RDC",
+     "Congo",
+     "刚果民主共和国",
+     "ДР Конго"
+    ]
+   },
+   {
+    "en": "Ebola",
+    "zh": "埃博拉",
+    "kind": "organization",
+    "also": [
+     "Ebola virus",
+     "Ébola",
+     "伊波拉",
+     "Эбола",
+     "إيبولا"
+    ]
+   },
+   {
+    "en": "Front for the Refoundation of the Nation",
+    "zh": "民族重建阵线",
+    "kind": "organization",
+    "also": [
+     "FRN",
+     "AFC/M23",
+     "M23",
+     "Front pour la refondation de la nation"
+    ]
+   },
+   {
+    "en": "Joseph Kabila",
+    "zh": "约瑟夫·卡比拉",
+    "kind": "person",
+    "also": [
+     "Kabila",
+     "卡比拉",
+     "Кабила"
+    ]
+   },
+   {
+    "en": "Doctors Without Borders",
+    "zh": "无国界医生",
+    "kind": "organization",
+    "also": [
+     "MSF",
+     "Médecins Sans Frontières",
+     "Médicos Sin Fronteras"
+    ]
+   },
+   {
+    "en": "United Nations",
+    "zh": "联合国",
+    "kind": "organization",
+    "also": [
+     "UN",
+     "ONU",
+     "ООН",
+     "聯合國",
+     "الأمم المتحدة"
+    ]
+   }
+  ],
+  "footage": [
+   "Ebola treatment centre",
+   "Ebola health workers",
+   "Bunia",
+   "Goma",
+   "Joseph Kabila",
+   "displaced people Congo"
+  ],
+  "search": {
+   "en": "DR Congo Ebola truce",
+   "zh": "刚果 埃博拉 停火"
+  }
+ },
+ {
+  "id": "e7",
+  "candidates": [
+   "c08",
+   "c10"
+  ],
+  "title": {
+   "en": "US readies for possible second strike on Cuba, WSJ reports",
+   "zh": "据报美国调动军备，可能第二次空袭古巴"
+  },
+  "summary": {
+   "en": "Not in our last edition: The Wall Street Journal reports that the US is moving attack equipment into place in case Trump orders a second round of strikes on Cuba, and is making wider demands on Havana, though he has not decided. At the same time, Brazil's Folha de S.Paulo says Washington wants Venezuela's leader Delcy Rodríguez to act as go-between for possible talks.",
+   "zh": "上一期没有讲到的新情况：据《华尔街日报》报道，美国正在把进攻用的军事装备部署到位，以备特朗普下令第二次空袭古巴，还向古巴提出了更多要求，不过特朗普还没有决定。同时，据巴西《圣保罗页报》报道，美国想请委内瑞拉领导人德尔西·罗德里格斯在可能的对话里当中间人。"
+  },
+  "why": {
+   "en": "The US would be striking two countries at once, and a second attack would turn a single raid into a push to change Cuba's government.",
+   "zh": "这样一来，美国就同时在打两个国家；再打一次，单次空袭就很可能变成逼古巴换政府的长期行动。"
+  },
+  "category": "security",
+  "impact": {
+   "scope": 4,
+   "duration": 4,
+   "irreversible": 4
+  },
+  "place": {
+   "en": "Havana, Cuba",
+   "zh": "古巴哈瓦那",
+   "lat": 23.136,
+   "lon": -82.359,
+   "countries": [
+    "CU",
+    "US",
+    "VE"
+   ]
+  },
+  "actors": [
+   {
+    "en": "Cuba",
+    "zh": "古巴",
+    "kind": "place",
+    "also": [
+     "Kuba",
+     "Куба",
+     "كوبا",
+     "Havana",
+     "La Habana",
+     "哈瓦那"
+    ]
+   },
+   {
+    "en": "United States",
+    "zh": "美国",
+    "kind": "place",
+    "also": [
+     "US",
+     "U.S.",
+     "USA",
+     "EE.UU.",
+     "EUA",
+     "États-Unis",
+     "США"
+    ]
+   },
+   {
+    "en": "Donald Trump",
+    "zh": "特朗普",
+    "kind": "person",
+    "also": [
+     "Trump",
+     "川普",
+     "Трамп",
+     "ترامب"
+    ]
+   },
+   {
+    "en": "Miguel Díaz-Canel",
+    "zh": "迪亚斯-卡内尔",
+    "kind": "person",
+    "also": [
+     "Díaz-Canel",
+     "Diaz-Canel",
+     "Диас-Канель"
+    ]
+   },
+   {
+    "en": "Delcy Rodríguez",
+    "zh": "德尔西·罗德里格斯",
+    "kind": "person",
+    "also": [
+     "Delcy Rodriguez",
+     "Delcy",
+     "罗德里格斯",
+     "Делси Родригес"
+    ]
+   }
+  ],
+  "footage": [
+   "Havana skyline",
+   "Miguel Díaz-Canel",
+   "Delcy Rodríguez",
+   "US Navy ship",
+   "Havana harbor",
+   "Marco Rubio"
+  ],
+  "search": {
+   "en": "Cuba second strike US military",
+   "zh": "古巴 第二次空袭 美军"
+  }
+ },
+ {
+  "id": "e8",
+  "candidates": [
+   "c28"
+  ],
+  "title": {
+   "en": "Tougher US chip curbs on China set to become law on Jan 8",
+   "zh": "美国对华芯片新限制，预计1月8日成为法律"
+  },
+  "summary": {
+   "en": "A US bill that tightens exports of advanced chips and chipmaking machines to China can become law on January 8, because Trump says he will neither sign it nor veto it; it would also make companies track chips to stop smuggling and tighten limits on equipment sold by US allies. China has separately promised to hit back at the new US ban on Chinese cars, but has not said how.",
+   "zh": "美国国会通过的一项法案，进一步限制向中国出口先进芯片和造芯片的设备，特朗普说他不签字也不否决，这样法案1月8日就可能自动成为法律；它还要求企业追踪芯片去向、防止走私，并收紧美国盟友对华出口设备。另外，中国说要反制美国的中国汽车禁令，但没有说具体怎么做。"
+  },
+  "why": {
+   "en": "It reaches chip and equipment makers in many countries, and puts the US-China trade truce under new strain.",
+   "zh": "它影响到许多国家的芯片和设备企业，也让中美贸易休战面临新的考验。"
+  },
+  "category": "technology",
+  "impact": {
+   "scope": 4,
+   "duration": 5,
+   "irreversible": 3
+  },
+  "place": {
+   "en": "US Capitol, Washington, United States",
+   "zh": "美国华盛顿国会大厦",
+   "lat": 38.8899,
+   "lon": -77.009,
+   "countries": [
+    "US",
+    "CN"
+   ]
+  },
+  "actors": [
+   {
+    "en": "United States",
+    "zh": "美国",
+    "kind": "place",
+    "also": [
+     "US",
+     "U.S.",
+     "USA",
+     "EE.UU.",
+     "EUA",
+     "États-Unis",
+     "США"
+    ]
+   },
+   {
+    "en": "China",
+    "zh": "中国",
+    "kind": "place",
+    "also": [
+     "Chine",
+     "中國",
+     "Китай",
+     "الصين",
+     "Beijing",
+     "北京",
+     "Pékin",
+     "Pekín"
+    ]
+   },
+   {
+    "en": "Donald Trump",
+    "zh": "特朗普",
+    "kind": "person",
+    "also": [
+     "Trump",
+     "川普",
+     "Трамп",
+     "ترامب"
+    ]
+   },
+   {
+    "en": "US Congress",
+    "zh": "美国国会",
+    "kind": "organization",
+    "also": [
+     "Congress",
+     "Congreso",
+     "Congresso",
+     "Конгресс",
+     "国会"
+    ]
+   },
+   {
+    "en": "Chinese Ministry of Commerce",
+    "zh": "中国商务部",
+    "kind": "organization",
+    "also": [
+     "Commerce Ministry",
+     "MOFCOM",
+     "商务部",
+     "Минкоммерции"
+    ]
+   }
+  ],
+  "footage": [
+   "US Capitol",
+   "semiconductor factory",
+   "silicon wafer",
+   "ASML",
+   "Donald Trump",
+   "Chinese cars"
+  ],
+  "search": {
+   "en": "US chip curbs China law",
+   "zh": "对华芯片 出口管制 法案"
+  }
+ }
+]

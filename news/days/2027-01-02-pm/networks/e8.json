@@ -1,0 +1,256 @@
+{
+ "id": "e8",
+ "events": [
+  {
+   "id": "n1",
+   "when": "2022-10-07",
+   "title": {
+    "en": "US limits chips for China",
+    "zh": "美国大范围限制芯片"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n2",
+   "when": "2023-07-03",
+   "title": {
+    "en": "China curbs gallium, germanium",
+    "zh": "中国管制镓和锗"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n3",
+   "when": "2024-12",
+   "title": {
+    "en": "US puts limits on 140 companies",
+    "zh": "美国限制140家公司"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n4",
+   "when": "2024-12-03",
+   "title": {
+    "en": "China bans gallium sales to US",
+    "zh": "中国禁止向美国卖镓"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n5",
+   "when": "2025-09-29",
+   "title": {
+    "en": "US widens its blacklist",
+    "zh": "美国扩大黑名单"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "id": "n6",
+   "when": "2025-10-09",
+   "title": {
+    "en": "China curbs rare earths",
+    "zh": "中国大范围管制稀土"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "id": "n7",
+   "when": "2025-11-10",
+   "title": {
+    "en": "Both sides pause their rules",
+    "zh": "中美各自暂停规定"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "id": "n8",
+   "when": "2027-01-01",
+   "title": {
+    "en": "Chip limits become US law",
+    "zh": "芯片限制成了美国法律"
+   },
+   "rests_on": [
+    "F1",
+    "F3"
+   ]
+  }
+ ],
+ "things": [
+  {
+   "id": "t1",
+   "kind": "topic",
+   "name": {
+    "en": "Chips for China",
+    "zh": "卖给中国的芯片"
+   }
+  },
+  {
+   "id": "t2",
+   "kind": "topic",
+   "name": {
+    "en": "Metals the US needs",
+    "zh": "美国要用的金属"
+   }
+  }
+ ],
+ "links": [
+  {
+   "from": "n1",
+   "to": "n2",
+   "label": {
+    "en": "9 months later",
+    "zh": "快九个月后"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n3",
+   "to": "n4",
+   "label": {
+    "en": "almost at once",
+    "zh": "紧接着"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n5",
+   "to": "n6",
+   "label": {
+    "en": "10 days later",
+    "zh": "十天后"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "n6",
+   "to": "n7",
+   "label": {
+    "en": "a month later",
+    "zh": "一个月后"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "n7",
+   "to": "n8",
+   "label": {
+    "en": "over a year on",
+    "zh": "一年多后"
+   },
+   "rests_on": [
+    "P2",
+    "F1"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n1",
+   "label": {
+    "en": "broad limits",
+    "zh": "大范围收紧"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n3",
+   "label": {
+    "en": "tighter again",
+    "zh": "再次收紧"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n8",
+   "label": {
+    "en": "top ones shut",
+    "zh": "最强的不批"
+   },
+   "rests_on": [
+    "F3",
+    "E1"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n2",
+   "label": {
+    "en": "licence needed",
+    "zh": "出口要许可"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n4",
+   "label": {
+    "en": "used again",
+    "zh": "又用上了"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n6",
+   "label": {
+    "en": "now a big one",
+    "zh": "这次更大"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  }
+ ],
+ "next": {
+  "title": {
+   "en": "China probably hits back, but small",
+   "zh": "中国多半会反制，但先出小招"
+  },
+  "from": [
+   "n4",
+   "n7",
+   "n8"
+  ],
+  "rests_on": [
+   "S3",
+   "S6"
+  ]
+ },
+ "reading": {
+  "en": "Follow the pairs: three times the US tightened its limits, and three times China answered with metals, slowly at first and then fast. In 2025 both sides could just pause their rules, but this time the US limit on top chips is a law.",
+  "zh": "一对一对地看：美国三次收紧，中国三次都拿金属来回应，头一次慢，后两次快。2025年两边各停一条规定就降温了，可这一次，美国对最强芯片的限制成了法律，不是说停就能停。"
+ }
+}

@@ -1,0 +1,247 @@
+{
+ "id": "e3",
+ "events": [
+  {
+   "id": "n1",
+   "when": "2022-10",
+   "title": {
+    "en": "Houthis hit Yemen's oil ports",
+    "zh": "胡塞武装袭击也门油港"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "id": "n2",
+   "when": "2026-03-02",
+   "title": {
+    "en": "Guards declare Hormuz shut",
+    "zh": "革命卫队宣布海峡关闭"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n3",
+   "when": "2026-03-14",
+   "title": {
+    "en": "Drones hit Fujairah oil zone",
+    "zh": "无人机袭击富查伊拉"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "id": "n4",
+   "when": "2026-03-15",
+   "title": {
+    "en": "Fujairah starts loading again",
+    "zh": "富查伊拉恢复装油"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "id": "n5",
+   "when": "2026-09",
+   "title": {
+    "en": "Hormuz oil flows pick up",
+    "zh": "海峡油量回升"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n6",
+   "when": "2026-12-20",
+   "title": {
+    "en": "Basra pauses oil pumping",
+    "zh": "巴士拉暂停输油"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "id": "n7",
+   "when": "2027-01-01",
+   "title": {
+    "en": "US and Israel strike Iran again",
+    "zh": "美以再次空袭伊朗"
+   },
+   "rests_on": [
+    "F4"
+   ]
+  },
+  {
+   "id": "n8",
+   "when": "2027-01-02",
+   "title": {
+    "en": "Iran bans tankers from docking",
+    "zh": "伊朗禁止油轮靠港"
+   },
+   "rests_on": [
+    "F1"
+   ]
+  }
+ ],
+ "things": [
+  {
+   "id": "t1",
+   "kind": "topic",
+   "name": {
+    "en": "Fear of being hit",
+    "zh": "怕挨打"
+   }
+  },
+  {
+   "id": "t2",
+   "kind": "topic",
+   "name": {
+    "en": "Attacks on tankers",
+    "zh": "袭击油轮"
+   }
+  }
+ ],
+ "links": [
+  {
+   "from": "n1",
+   "to": "t1",
+   "label": {
+    "en": "ship left dry",
+    "zh": "空船开走"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "from": "n2",
+   "to": "t1",
+   "label": {
+    "en": "insurers quit",
+    "zh": "保险撤走"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n2",
+   "to": "t2",
+   "label": {
+    "en": "tankers hit",
+    "zh": "油轮受损"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n2",
+   "to": "n5",
+   "label": {
+    "en": "6 months later",
+    "zh": "半年后"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n3",
+   "to": "n4",
+   "label": {
+    "en": "next day",
+    "zh": "隔天"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n6",
+   "label": {
+    "en": "hit at port",
+    "zh": "港口边挨打"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "from": "n3",
+   "to": "n8",
+   "label": {
+    "en": "ports targeted",
+    "zh": "都瞄准油港"
+   },
+   "rests_on": [
+    "P2",
+    "F1"
+   ]
+  },
+  {
+   "from": "n5",
+   "to": "n8",
+   "label": {
+    "en": "oil kept going",
+    "zh": "油还在运"
+   },
+   "rests_on": [
+    "F5",
+    "E1"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n8",
+   "label": {
+    "en": "now the ports",
+    "zh": "改打码头"
+   },
+   "rests_on": [
+    "F2",
+    "F6",
+    "E1"
+   ]
+  },
+  {
+   "from": "n7",
+   "to": "n8",
+   "label": {
+    "en": "hours later",
+    "zh": "几小时后"
+   },
+   "rests_on": [
+    "F1",
+    "F4"
+   ]
+  }
+ ],
+ "next": {
+  "title": {
+   "en": "Gulf oil likely stop-start, not shut off",
+   "zh": "海湾的油多半走走停停，断不了"
+  },
+  "from": [
+   "n4",
+   "n6",
+   "n8"
+  ],
+  "rests_on": [
+   "S4",
+   "S5"
+  ]
+ },
+ "reading": {
+  "en": "Follow it left to right: Hormuz was shut, Fujairah was hit, and both times the oil got moving again. Yemen is the one that stayed stuck, so this time the Gulf will most likely stop and start, not shut down.",
+  "zh": "从左往右看：海峡关过，富查伊拉也挨过打，后来油都又动起来了，只有也门一停就是好几年，所以这回海湾的油多半是走走停停，断不了。"
+ }
+}

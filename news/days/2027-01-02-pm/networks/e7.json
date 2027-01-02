@@ -1,0 +1,257 @@
+{
+ "id": "e7",
+ "events": [
+  {
+   "id": "n1",
+   "when": "2003-03-18",
+   "title": {
+    "en": "Iraq's leaders refuse to leave",
+    "zh": "伊拉克领导层拒绝流亡"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "id": "n2",
+   "when": "2025-06-22",
+   "title": {
+    "en": "US bombs Iran's nuclear sites",
+    "zh": "美国轰炸伊朗核设施"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "id": "n3",
+   "when": "2026",
+   "title": {
+    "en": "US-Iran talks fail",
+    "zh": "美伊没有谈成"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "id": "n4",
+   "when": "2026-02-28",
+   "title": {
+    "en": "US, Israel open war on Iran",
+    "zh": "美以对伊朗开战"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "id": "n5",
+   "when": "2026-12-28",
+   "title": {
+    "en": "US bombs Cuba",
+    "zh": "美国空袭古巴"
+   },
+   "rests_on": [
+    "F3",
+    "E2"
+   ]
+  },
+  {
+   "id": "n6",
+   "when": "2026-12-28",
+   "title": {
+    "en": "Cuba cuts ties with the US",
+    "zh": "古巴同美国断交"
+   },
+   "rests_on": [
+    "F4",
+    "E2"
+   ]
+  },
+  {
+   "id": "n7",
+   "when": "2027-01-01",
+   "title": {
+    "en": "US reportedly moves strike gear",
+    "zh": "据报美国调动进攻装备"
+   },
+   "rests_on": [
+    "F1"
+   ]
+  }
+ ],
+ "things": [
+  {
+   "id": "t1",
+   "kind": "topic",
+   "name": {
+    "en": "US demands",
+    "zh": "美国的要求"
+   }
+  },
+  {
+   "id": "t2",
+   "kind": "topic",
+   "name": {
+    "en": "Exile for the leaders",
+    "zh": "让领导人流亡"
+   }
+  },
+  {
+   "id": "t3",
+   "kind": "person",
+   "name": {
+    "en": "Donald Trump",
+    "zh": "特朗普"
+   }
+  }
+ ],
+ "links": [
+  {
+   "from": "n2",
+   "to": "n3",
+   "label": {
+    "en": "months later",
+    "zh": "几个月后"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "from": "n3",
+   "to": "n4",
+   "label": {
+    "en": "after that",
+    "zh": "随后"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "from": "n4",
+   "to": "n5",
+   "label": {
+    "en": "10 months on",
+    "zh": "十个月后"
+   },
+   "rests_on": [
+    "P4",
+    "F3"
+   ]
+  },
+  {
+   "from": "n5",
+   "to": "n6",
+   "label": {
+    "en": "same day",
+    "zh": "当天"
+   },
+   "rests_on": [
+    "F4",
+    "E2"
+   ]
+  },
+  {
+   "from": "n6",
+   "to": "n7",
+   "label": {
+    "en": "talks stuck",
+    "zh": "谈判卡住"
+   },
+   "rests_on": [
+    "F4",
+    "F1"
+   ]
+  },
+  {
+   "from": "n2",
+   "to": "t3",
+   "label": {
+    "en": "warns of more",
+    "zh": "警告再打"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "from": "t3",
+   "to": "n5",
+   "label": {
+    "en": "warns again",
+    "zh": "再次警告"
+   },
+   "rests_on": [
+    "F3"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n3",
+   "label": {
+    "en": "missiles too",
+    "zh": "还管导弹"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n7",
+   "label": {
+    "en": "change at home",
+    "zh": "要改内政"
+   },
+   "rests_on": [
+    "F2",
+    "E1"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n1",
+   "label": {
+    "en": "48 hours to go",
+    "zh": "限48小时"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n7",
+   "label": {
+    "en": "offered again",
+    "zh": "又提出来"
+   },
+   "rests_on": [
+    "F2"
+   ]
+  }
+ ],
+ "next": {
+  "title": {
+   "en": "Likely another small strike, same party",
+   "zh": "多半再小打一次，执政党不变"
+  },
+  "from": [
+   "n1",
+   "n4",
+   "n7"
+  ],
+  "rests_on": [
+   "S2",
+   "S3",
+   "S6"
+  ]
+ },
+ "reading": {
+  "en": "Look at Iran first: one strike, then the talks failed, then the bombs came back. Cuba has had its strike, and talks are stuck. But go back to 2003, and telling leaders to get out didn't make them go.",
+  "zh": "先看伊朗：打了一次，没谈成，又打了。再看古巴：已经打了一次，谈判也卡住了。可是看看2003年的伊拉克，叫领导人走，他们并没有走。"
+ }
+}

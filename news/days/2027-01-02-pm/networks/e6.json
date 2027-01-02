@@ -1,0 +1,277 @@
+{
+ "id": "e6",
+ "events": [
+  {
+   "id": "n1",
+   "when": "2024-07-05",
+   "title": {
+    "en": "North Kivu truce starts",
+    "zh": "北基伍开始人道停火"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n2",
+   "when": "2025-01",
+   "title": {
+    "en": "M23 takes Goma",
+    "zh": "M23拿下戈马"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n3",
+   "when": "2025-07-19",
+   "title": {
+    "en": "M23 signs ceasefire in Doha",
+    "zh": "M23在多哈签停火宣言"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "id": "n4",
+   "when": "2025-12-10",
+   "title": {
+    "en": "M23 enters Uvira",
+    "zh": "M23进入乌维拉"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "id": "n5",
+   "when": "2026-11",
+   "title": {
+    "en": "Attack at Cantine, near Beni",
+    "zh": "贝尼附近坎廷遇袭"
+   },
+   "rests_on": [
+    "E2"
+   ]
+  },
+  {
+   "id": "n6",
+   "when": "2026-12-27",
+   "title": {
+    "en": "FRN takes Katabona, near Uvira",
+    "zh": "FRN打到乌维拉附近"
+   },
+   "rests_on": [
+    "E4"
+   ]
+  },
+  {
+   "id": "n7",
+   "when": "2026-12-28",
+   "title": {
+    "en": "Ebola grows in N Kivu and Ituri",
+    "zh": "北基伍伊图里新增埃博拉"
+   },
+   "rests_on": [
+    "F4"
+   ]
+  },
+  {
+   "id": "n8",
+   "when": "2026-12-31",
+   "title": {
+    "en": "One-month truce starts",
+    "zh": "双方开始停火一个月"
+   },
+   "rests_on": [
+    "F1"
+   ]
+  }
+ ],
+ "things": [
+  {
+   "id": "t1",
+   "kind": "organization",
+   "name": {
+    "en": "M23, now the FRN",
+    "zh": "M23/FRN"
+   }
+  },
+  {
+   "id": "t2",
+   "kind": "organization",
+   "name": {
+    "en": "ADF armed group",
+    "zh": "ADF武装"
+   }
+  },
+  {
+   "id": "t3",
+   "kind": "place",
+   "name": {
+    "en": "Ituri province",
+    "zh": "伊图里省"
+   }
+  }
+ ],
+ "links": [
+  {
+   "from": "n1",
+   "to": "n2",
+   "label": {
+    "en": "6 months later",
+    "zh": "半年后"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n3",
+   "to": "n4",
+   "label": {
+    "en": "Months later",
+    "zh": "几个月后"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "from": "n4",
+   "to": "n6",
+   "label": {
+    "en": "A year later",
+    "zh": "一年后"
+   },
+   "rests_on": [
+    "P4",
+    "E4"
+   ]
+  },
+  {
+   "from": "n6",
+   "to": "n8",
+   "label": {
+    "en": "4 days later",
+    "zh": "四天后"
+   },
+   "rests_on": [
+    "E4",
+    "F1"
+   ]
+  },
+  {
+   "from": "n5",
+   "to": "n7",
+   "label": {
+    "en": "Next month",
+    "zh": "下个月"
+   },
+   "rests_on": [
+    "E2",
+    "F4"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n2",
+   "label": {
+    "en": "Takes the city",
+    "zh": "拿下城市"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n4",
+   "label": {
+    "en": "Moves in",
+    "zh": "进城"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n8",
+   "label": {
+    "en": "Agrees to it",
+    "zh": "答应停火"
+   },
+   "rests_on": [
+    "F1"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n5",
+   "label": {
+    "en": "Gets the blame",
+    "zh": "被指动手"
+   },
+   "rests_on": [
+    "E2"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n8",
+   "label": {
+    "en": "Didn't sign",
+    "zh": "没签字"
+   },
+   "rests_on": [
+    "F7",
+    "E2"
+   ]
+  },
+  {
+   "from": "t3",
+   "to": "n7",
+   "label": {
+    "en": "18 new cases",
+    "zh": "新增18例"
+   },
+   "rests_on": [
+    "F4"
+   ]
+  },
+  {
+   "from": "t3",
+   "to": "n8",
+   "label": {
+    "en": "Not covered",
+    "zh": "不在范围"
+   },
+   "rests_on": [
+    "F2",
+    "E2"
+   ]
+  }
+ ],
+ "next": {
+  "title": {
+   "en": "Ebola spreads, fighting likely resumes",
+   "zh": "埃博拉还在传，两边多半又打起来"
+  },
+  "from": [
+   "n4",
+   "n7",
+   "n8"
+  ],
+  "rests_on": [
+   "S3",
+   "S4"
+  ]
+ },
+ "reading": {
+  "en": "Look at 2024 and 2025: each time there was a truce, and within months M23 took a big city. Now there's a new truce, and it leaves out Ituri, where Ebola has hit hardest.",
+  "zh": "你看2024年和2025年，两次都是先说好停火，过了几个月，M23又拿下一座大城市。现在又停火了，可是埃博拉最严重的伊图里不在范围里。"
+ }
+}

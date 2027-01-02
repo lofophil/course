@@ -1,0 +1,453 @@
+{
+ "id": "e6",
+ "facts": [
+  {
+   "en": "A one-month humanitarian pause between the Congolese government and the FRN rebels, the group that took over from AFC/M23, started at 10pm local time on 31 December 2026. It runs to 31 January 2027 and can be renewed if both sides agree.",
+   "zh": "刚果（金）政府和反对派武装FRN（前身是AFC/M23）约定人道停火一个月，当地时间2026年12月31日晚上10点开始，到2027年1月31日结束。双方都同意的话，可以再延长。",
+   "sources": [
+    "https://news.un.org/en/story/2027/01/1169099",
+    "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting",
+    "https://www.radiookapi.net/2026/12/31/actualite/securite/guerre-dans-lest-de-la-rdc-le-gouvernement-et-le-frn-conviennent-dune"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The truce puts four areas in South Kivu first: Minembwe, the Hauts Plateaux, Kabunambo and the Ruzizi Plain. It also names a few other routes, including Masisi to Walikale in North Kivu. Ituri, the province with the most Ebola cases and deaths, is not covered.",
+   "zh": "停火协议最优先的是南基伍省的四个地方：米嫩布韦、高原地区、卡布南博和鲁济济平原。另外还点了几条路线，比如北基伍省的马西西到瓦利卡莱。埃博拉病例和死亡最多的伊图里省，不在停火范围里。",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting",
+    "https://www.arabnews.com/world/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-aid-delivery-3018514",
+    "https://allafrica.com/stories/202701020001.html",
+    "https://www.radiookapi.net/2026/12/31/actualite/securite/guerre-dans-lest-de-la-rdc-le-gouvernement-et-le-frn-conviennent-dune"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Congolese health authorities have counted more than 14,000 confirmed Ebola cases and 7,184 deaths in eight provinces, in the report for 28 December. Only the 2014–2016 West African epidemic, with more than 11,000 deaths, killed more people.",
+   "zh": "刚果（金）卫生部门12月28日的报告说，八个省一共确诊了14000多例埃博拉，7184人死亡。历史上只有2014到2016年西非那一次死的人更多，有11000多人。",
+   "sources": [
+    "https://news.un.org/en/story/2026/12/1169090",
+    "https://notreafrik.com/ebola-rdc-nord-kivu-provinces/",
+    "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "UN News, citing the 28 December report, says all 55 new cases that day were in two provinces: 37 in North Kivu and 18 in Ituri. Kamango, in North Kivu, was added to the list of affected health zones. A Doctors Without Borders coordinator in Butembo told RFI the virus is still moving into areas with poorly prepared clinics, Leral reports.",
+   "zh": "据联合国新闻引用的12月28日疫情报告，当天新增55例，全在两个省：北基伍37例，伊图里18例。北基伍的卡曼戈也第一次列入疫区。据塞内加尔媒体Leral报道，无国界医生在布滕博的负责人对法国国际广播电台说，病毒还在往准备不足的地方传。",
+   "sources": [
+    "https://news.un.org/en/story/2026/12/1169090",
+    "https://www.leral.net/RDC-Ebola-poursuit-sa-propagation-vers-des-zones-sanitaires-peu-preparees_a414472.html"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "South Kivu, where the truce puts most of its weight, has had 3 confirmed Ebola cases in the whole outbreak. The WHO says it is one of four provinces that have gone at least 42 days without a new one.",
+   "zh": "停火最看重的南基伍省，整场疫情里只确诊过3例埃博拉。世卫组织说，有四个省已经至少42天没有新病例，南基伍就是其中一个。",
+   "sources": [
+    "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23",
+    "https://news.un.org/en/story/2026/12/1169090",
+    "https://notreafrik.com/ebola-rdc-nord-kivu-provinces/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The FRN says government forces attacked civilians at Bitare in South Kivu with heavy artillery and combat drones at about 11am on 1 January, hours after the truce began. Nobody has independently verified this, and reports said Kinshasa had not yet replied. Local sources said Uvira and Goma were calm.",
+   "zh": "FRN说，1月1日上午11点左右，也就是停火刚开始十几个小时，政府军在南基伍的比塔雷用重炮和无人机打了平民。这个说法还没有得到独立证实，报道发出时政府也没有回应。当地消息人士说，乌维拉和戈马都比较平静。",
+   "sources": [
+    "https://fr.madar.mr/actualites/international/dr-congo-humanitarian-pause-first-day-frn-accuses-army-bitare-african-union-urges-parties-20270102",
+    "https://afreeque.com/fr/news/treve-en-rdc-le-frn-denonce-des-attaques-des-le-premier-jour"
+   ],
+   "status": "disputed"
+  },
+  {
+   "en": "Radio Moto, citing a local rights group, reports that suspected ADF fighters killed 10 civilians in two villages in Mambasa territory, Ituri, on the night of 30–31 December. The ADF is a separate armed group linked to Islamic State, and it did not sign the truce.",
+   "zh": "据当地电台Radio Moto引述一个人权组织的消息，12月30日夜里到31日，疑似ADF的武装人员在伊图里省曼巴萨地区的两个村子杀害了10名平民。ADF是另一支武装，和“伊斯兰国”有联系，没有签这份停火协议。",
+   "sources": [
+    "https://www.radiomoto.net/2026/12/31/ituri-10-civils-tues-par-des-adf-a-tepe-et-47-km/",
+    "https://www.yahoo.com/news/world/articles/armed-men-kill-least-33-190706831.html"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "Radio Okapi reports that several Ebola checkpoints around Beni in North Kivu were sitting empty on 28 December because the staff were on strike over six to seven months of unpaid bonuses. Travellers were going through without a temperature check.",
+   "zh": "据奥卡皮电台12月28日报道，北基伍省贝尼周边有好几个埃博拉检查站没人上班。工作人员被拖欠了六七个月的补贴，正在罢工。来往的人不量体温就过去了。",
+   "sources": [
+    "https://www.radiookapi.net/2026/12/28/actualite/sante/ebola-beni-plusieurs-points-de-controle-sanitaire-abandonnes-faute-de"
+   ],
+   "status": "single"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "What the truce covers. The joint statement says the two sides and their allies will stop fighting on all active fronts. Al Jazeera and the report carried by Arab News say it applies to parts of North and South Kivu and leaves out Ituri.",
+   "zh": "停火到底管哪些地方。联合声明写的是，双方和各自的盟友在“所有正在交火的前线”停火。半岛电视台和《阿拉伯新闻》的报道则说，只管北基伍和南基伍的部分地区，不包括伊图里。"
+  },
+  {
+   "en": "How long it should last. The two sides agreed on one month. WHO chief Tedros had asked for at least six, and on 1 January he again asked them to extend it and include Ituri.",
+   "zh": "停多久才够。双方定的是一个月。世卫组织总干事谭德塞之前要求至少六个月，1月1日他又呼吁延长，还要把伊图里算进去。"
+  },
+  {
+   "en": "Who broke it first. The FRN accuses the army of an attack on the first day. Reports from 1 and 2 January carried no reply from Kinshasa, and the joint monitoring team has not published a finding that we could find.",
+   "zh": "谁先破坏停火。FRN指责政府军第一天就动手。1月1日和2日的报道里都没有政府的回应，也没有查到联合监督机构的结论。"
+  },
+  {
+   "en": "How big the outbreak is. Europe's disease agency, the ECDC, says the real outbreak is probably larger than the official count, because there are gaps in the information about cases and not enough contacts are being followed.",
+   "zh": "疫情到底有多大。欧洲疾控中心说，实际疫情很可能比官方统计的更大，因为病例方面的信息有缺口，接触过病人的人也没有都跟踪到。"
+  },
+  {
+   "en": "Who backs the rebels. The United States and the UN say Rwanda supports M23. Rwanda denies it.",
+   "zh": "谁在支持反对派武装。美国和联合国说卢旺达支持M23，卢旺达否认。"
+  }
+ ],
+ "background": {
+  "en": "This Ebola outbreak was declared in Ituri on 15 May 2026. It is caused by the Bundibugyo virus, a less common type with no approved vaccine or treatment. Eastern Congo has been at war on and off for about 30 years, and M23 took the big cities of Goma and Bukavu in early 2025. In October 2026 its alliance became the FRN, led by former president Joseph Kabila, and by late December it was closing in on Uvira again.",
+  "zh": "这场埃博拉疫情是2026年5月15日在伊图里省宣布的。病毒是比较少见的本迪布焦型，到现在没有获批的疫苗，也没有特效药。刚果（金）东部断断续续打了大约三十年仗，2025年初，M23拿下了戈马和布卡武两座大城市。2026年10月，它所在的联盟改叫FRN，由前总统卡比拉领导，到12月底又逼近了乌维拉。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "The FRN was advancing on Uvira. It took Katabona, in the hills of Uvira territory, on 27 December, four days before the truce. That may be why both sides were ready to talk about a pause there, but neither has said so.",
+    "zh": "FRN正在逼近乌维拉。12月27日，也就是停火前四天，它拿下了乌维拉山区的卡塔博纳。双方愿意在这一带停一停，可能和这个有关，不过两边都没有这样说过。",
+    "sources": [
+     "https://thedefensepost.com/2026/12/30/burundi-kabila-rebels-talks/",
+     "https://allafrica.com/stories/202701020001.html"
+    ]
+   },
+   {
+    "en": "The WHO pushed hard for a truce in December. Tedros asked the Security Council for at least six months, then went to Bunia and Beni to make the case. This came before the deal, but we can't show that it caused it.",
+    "zh": "世卫组织12月一直在推动停火。谭德塞先向安理会要求至少停六个月，又亲自去了布尼亚和贝尼。这件事发生在停火之前，但是没有证据说明停火就是它促成的。",
+    "sources": [
+     "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+     "https://news.un.org/en/story/2027/01/1169099"
+    ]
+   },
+   {
+    "en": "Attacks and people fleeing helped the virus get around. After the Cantine attacks near Beni in November, 34,000 people fled. The WHO says that hit five confirmed patients and more than 1,000 people who'd been in close contact with the virus.",
+    "zh": "袭击和逃难让病毒更容易扩散。11月贝尼附近的坎廷遭到袭击，34000人逃走。世卫组织说，受影响的有5名确诊病人，还有1000多名高风险接触者。",
+    "sources": [
+     "https://news.un.org/en/story/2026/12/1168941",
+     "https://www.yahoo.com/news/world/articles/armed-men-kill-least-33-190706831.html"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "Eastern Congo isn't one war with two sides. The ADF, CODECO and other groups fight in Ituri and around Beni, so a deal between Kinshasa and the FRN doesn't stop them.",
+    "zh": "刚果（金）东部不是只有两方在打。伊图里和贝尼一带还有ADF、CODECO等好几支武装，政府和FRN谈好了，也管不到他们。",
+    "sources": [
+     "https://www.prismonitor.eu/issues/reports/dr-congo-2026",
+     "https://www.radiomoto.net/2026/12/31/ituri-10-civils-tues-par-des-adf-a-tepe-et-47-km/"
+    ]
+   },
+   {
+    "en": "There is still no approved vaccine or treatment for this type of Ebola. That leaves the slow way: find each case, follow every contact and bury people safely. In mid-December only 74.4% of contacts were being followed, and the target is 95%.",
+    "zh": "这种埃博拉还没有获批的疫苗和特效药，只能用慢办法：找到每一个病人，盯住每一个接触过的人，安全下葬。12月中旬，只有74.4%的接触者有人跟踪，目标是95%。",
+    "sources": [
+     "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+    ]
+   },
+   {
+    "en": "People don't trust the response, and the money isn't reaching the front line. Doctors Without Borders says nearly two-thirds of Ebola deaths around Butembo happen outside treatment centres, even though its centres there have room.",
+    "zh": "老百姓不信任救援队，钱也到不了一线。无国界医生说，布滕博一带将近三分之二的埃博拉死者没有死在治疗中心，可是他们在那里的治疗中心并没有住满。",
+    "sources": [
+     "https://www.msf.org/ebola-drc-butembo-health-promotion-efforts-are-hampered-shortcomings-international-response"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "society",
+   "en": "If the truce holds, food and medicine will most likely get to people around Uvira and in the hills faster. Al Jazeera reports more than 665,000 people have fled fighting in South Kivu since November.",
+   "zh": "停火要是守得住，粮食和药品很可能会更快送到乌维拉周边和山区。据半岛电视台报道，11月以来，南基伍有66万5千多人因为打仗逃离了家。"
+  },
+  {
+   "field": "health",
+   "en": "Ebola teams in Ituri and around Beni will probably see little change in January, because the groups attacking there haven't signed anything.",
+   "zh": "伊图里和贝尼一带的埃博拉防疫队，1月份多半感觉不到什么变化，因为在那里发动袭击的武装什么也没签。"
+  },
+  {
+   "field": "security",
+   "en": "The pause stops the push on Uvira for now. It also gives both sides time to rest and bring in supplies.",
+   "zh": "停火让FRN暂时停下了向乌维拉推进的脚步，也让两边都有时间休整、补充物资。"
+  },
+  {
+   "field": "politics",
+   "en": "The truce could help restart the peace talks led by Qatar, which have been stuck since August 2026.",
+   "zh": "卡塔尔主持的和谈从2026年8月起就卡住了，这次停火也有可能让双方重新坐下来谈。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "health",
+   "until": "2027-02-07",
+   "leaning": "strong",
+   "en": "When this month's truce is over, both Ituri and North Kivu will very likely still be finding new Ebola cases, and the national count will be above 15,000.",
+   "zh": "这一个月停火过完，伊图里和北基伍很可能还在出现新病例，全国累计确诊会超过15000例。",
+   "basis": {
+    "en": "In December the country was adding about 60 confirmed cases a day, and that had barely slowed. The places with most of the new cases are outside the truce or far from its priority routes. In 2018–2020 it took nearly two years and a working vaccine to end an outbreak in the same area.",
+    "zh": "12月全国每天大约多60例确诊，几乎没有慢下来。新病例最多的地方，要么不在停火范围里，要么离优先路线很远。2018到2020年，同一个地区的疫情用了将近两年，还靠着有效的疫苗，才压下去。"
+   },
+   "signals": {
+    "en": "The daily count in Beni and Bunia, how many contacts are being followed, and how many people die outside treatment centres.",
+    "zh": "看贝尼和布尼亚每天新增多少，有多少接触者被跟踪，有多少人死在治疗中心外面。"
+   },
+   "against": {
+    "en": "New cases halve within a few weeks, or one of the two provinces goes several weeks with none.",
+    "zh": "几个星期里新增病例减少一半，或者其中一个省连续几周没有新病例。"
+   },
+   "from": [
+    "S3"
+   ]
+  },
+  {
+   "field": "security",
+   "until": "2027-03-31",
+   "leaning": "moderate",
+   "en": "Whether or not the truce is renewed, the army and the FRN will probably be in heavy fighting again somewhere in North or South Kivu before the end of March.",
+   "zh": "不管停火延不延长，3月底以前，政府军和FRN多半又会在北基伍或者南基伍的某个地方大打起来。",
+   "basis": {
+    "en": "The July 2024 truce was extended too, and six months later M23 took Goma. In 2025 M23 signed a ceasefire declaration, a monitoring deal and a peace framework in Doha, and less than a month after the last one it was in Uvira. So a rebel signature and joint monitors aren't new, and they haven't stopped the fighting before. What is new is a fixed one-month window with named priority areas, and monitors who've had working rules since February 2026. That may keep January quieter. But the monitors had already been out twice, in August and September, and the rebels still pushed towards Uvira in December.",
+    "zh": "2024年7月那次停火也延长过，半年后M23还是拿下了戈马。2025年，M23在多哈先后签了停火宣言、监督协议和和平框架，最后一份签完不到一个月，它就进了乌维拉。所以，反对派武装自己签字、有联合监督，都不是新东西，以前也没能拦住打仗。这次真正不同的，是说好了从哪天停到哪天，点明了优先地区，监督机构也从2026年2月起有了工作细则。1月份也有可能因此平静一些。可是监督人员8月和9月已经下去过两次，12月反对派武装照样往乌维拉推进。"
+   },
+   "signals": {
+    "en": "Whether the monitors look into the Bitare claim in public, whether the two sides renew by 31 January, and whether troops move in the Ruzizi Plain.",
+    "zh": "看监督机构会不会公开调查比塔雷的事，双方1月31日之前会不会续约，鲁济济平原上有没有调兵。"
+   },
+   "against": {
+    "en": "The Qatar-led talks restart and both sides pull back from around Uvira.",
+    "zh": "卡塔尔主持的和谈重新开始，双方都从乌维拉周边后撤。"
+   },
+   "from": [
+    "S4"
+   ]
+  },
+  {
+   "field": "politics",
+   "until": "2027-03-31",
+   "leaning": "strong",
+   "en": "By the end of March there will very likely be no signed truce that covers Ituri and includes the ADF.",
+   "zh": "到3月底，很可能还是不会有一份既包括伊图里、ADF也签了字的停火协议。",
+   "basis": {
+    "en": "The ADF is linked to Islamic State and isn't part of this truce. The countries brokering it have pull with Kinshasa and the FRN, not with the ADF. We found no sign of talks with it.",
+    "zh": "ADF和“伊斯兰国”有联系，不在这次停火里。出面调停的国家，能影响的是政府和FRN，影响不了ADF。目前也没有查到有人在和它谈。"
+   },
+   "signals": {
+    "en": "Whether the WHO or the UN starts talking about safe corridors in Ituri, and whether any local group there agrees to let health teams through.",
+    "zh": "看世卫组织或者联合国会不会开始谈伊图里的安全通道，当地有没有武装答应放医疗队过去。"
+   },
+   "against": {
+    "en": "The main armed groups in Ituri, the ADF among them, sign on to a health truce.",
+    "zh": "包括ADF在内，伊图里的主要武装都签了一份为防疫停火的协议。"
+   },
+   "from": [
+    "S2"
+   ]
+  },
+  {
+   "field": "economy",
+   "until": "2027-02-28",
+   "leaning": "strong",
+   "en": "Before the end of February, Ebola workers in North Kivu or Ituri will very likely walk off the job again, or stay off it, over unpaid bonuses.",
+   "zh": "2月底以前，北基伍或者伊图里的埃博拉防疫人员，很可能还会因为拿不到补贴再次罢工，或者继续罢工。",
+   "basis": {
+    "en": "Workers in Beni went on strike in September, again in December, and were still out on 28 December, even after the health minister and the WHO chief promised a fix. The response plan had only 56.3% of its money in December.",
+    "zh": "贝尼的工作人员9月罢过工，12月又罢工，卫生部长和世卫组织总干事答应解决以后，12月28日还是没人上班。到12月，整个防疫计划只筹到了56.3%的钱。"
+   },
+   "signals": {
+    "en": "Whether the back pay actually lands, and whether the checkpoints around Beni are staffed again.",
+    "zh": "看拖欠的钱有没有真的发下去，贝尼周边的检查站有没有人回来上班。"
+   },
+   "against": {
+    "en": "The back pay is cleared in January and wages come on time after that.",
+    "zh": "1月份把欠的钱都补齐，以后也按时发。"
+   },
+   "from": [
+    "S3"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "doubt",
+  "claim": {
+   "en": "This truce follows the front line near Uvira, not the virus, so it may get food to hungry people but it won't turn the Ebola outbreak around.",
+   "zh": "这次停火是跟着乌维拉的战线走的，不是跟着病毒走的。它也许能把粮食送到挨饿的人手里，但是扭转不了埃博拉疫情。"
+  },
+  "evidence": [
+   {
+    "en": "Put the two maps side by side. Ituri and North Kivu have 94% of all the cases. South Kivu, which gets most of the truce's priority areas, has had 3. And the joint statement, as Radio Okapi reports it, doesn't mention Ebola. If this deal had been built around the virus, it would have started with Bunia and Beni.",
+    "zh": "把两张地图放在一起看就明白了。全部病例里，94%在伊图里和北基伍。停火优先的地方大多在南基伍，那里一共只有3例。从奥卡皮电台报道的内容看，联合声明里没有提到埃博拉。要是真为了病毒停火，应该先从布尼亚和贝尼开始。",
+    "sources": [
+     "https://news.un.org/en/story/2026/12/1169090",
+     "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23",
+     "https://www.radiookapi.net/2026/12/31/actualite/securite/guerre-dans-lest-de-la-rdc-le-gouvernement-et-le-frn-conviennent-dune"
+    ]
+   },
+   {
+    "en": "The people attacking the worst-hit areas didn't sign. Local officials blamed the ADF for the November attack at Cantine, near Beni, where patients ran from the hospital. In early December the WHO moved 31 staff who had been cut off from seven health zones in Ituri. The ADF hasn't signed, and Ituri isn't covered, so this truce doesn't fix either problem.",
+    "zh": "在疫情最重的地方动手的人，并没有签字。11月贝尼附近的坎廷遇袭，医院里的病人都跑了，当地官员说是ADF干的。12月初，世卫组织有31名工作人员在伊图里七个卫生区和外界断了联系，只好撤走或者换地方。ADF没签字，伊图里又不在范围里，所以这两个麻烦，这次停火都解决不了。",
+    "sources": [
+     "https://www.yahoo.com/news/world/articles/armed-men-kill-least-33-190706831.html",
+     "https://news.un.org/en/story/2026/12/1168941"
+    ]
+   },
+   {
+    "en": "Even where teams can get in, the work stops when nobody is paid. Beni's workers say they're owed seven months of bonuses. Doctors Without Borders says the response plan had 56.3% of its money in December, and that cash is struggling to reach the front line. A truce doesn't fix a payroll.",
+    "zh": "就算路通了，没人发钱，活也干不下去。贝尼的工作人员说，被欠了七个月的补贴。无国界医生说，到12月防疫计划只筹到56.3%的钱，而且很难送到一线。停火解决不了发工资的问题。",
+    "sources": [
+     "https://fr.allafrica.com/stories/202612150570.html",
+     "https://www.msf.org/ebola-drc-butembo-health-promotion-efforts-are-hampered-shortcomings-international-response"
+    ]
+   },
+   {
+    "en": "Look at the timing as well. The FRN took Katabona, above Uvira, on 27 December, and the deal came four days later with the Ruzizi Plain and the hills around Uvira at the top of the list. Kinshasa gets time to save the city. The FRN gets to keep what it has just taken and look reasonable.",
+    "zh": "再看时间。FRN 12月27日拿下乌维拉附近的卡塔博纳，四天后就有了这份协议，排在最前面的正是鲁济济平原和乌维拉周边的山区。政府得到了保住这座城市的时间，FRN守住了刚拿下的地盘，还显得讲道理。",
+    "sources": [
+     "https://thedefensepost.com/2026/12/30/burundi-kabila-rebels-talks/",
+     "https://allafrica.com/stories/202701020001.html"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2024-07",
+    "en": "A two-week humanitarian truce began in North Kivu on 5 July 2024 and was extended to 3 August. Shelling dropped for a while, but there were clashes in Masisi in the first week, and people in Mugunga camp said no aid had come. M23 took Masisi on 4 January 2025 and Goma later that month.",
+    "zh": "2024年7月5日，北基伍开始了两个星期的人道停火，后来延长到8月3日。炮击少了一阵，可是第一个星期马西西就有交火，穆贡加营地的难民说没有收到救援。2025年1月4日，M23拿下马西西，同一个月又拿下了戈马。",
+    "alike": {
+     "en": "Same war, same aim of getting aid in, and a short truce with each side accusing the other early on.",
+     "zh": "同一场战争，同样是为了让救援进去，时间也短，一开始就有人指责对方违约。"
+    },
+    "differs": {
+     "en": "This time the FRN agreed to the deal itself and there is a joint monitoring body. But M23 had already agreed to both a ceasefire and joint monitoring in 2025, and it still took Uvira. So that alone doesn't mean this truce will last longer.",
+     "zh": "这次是FRN自己答应的，还有联合监督机构。可是2025年M23已经签过停火，也答应过联合监督，后来还是拿下了乌维拉。所以光凭这两点，说明不了这次能撑得更久。"
+    },
+    "sources": [
+     "https://english.news.cn/africa/20240723/3daa952e745441d5af7a9c4c4672f3cb/c.html",
+     "https://www.africanews.com/2024/07/12/eastern-drc-rwanda-and-m23-accused-of-violating-truce/",
+     "https://acleddata.com/expert-comment/qa-what-happening-and-around-goma"
+    ]
+   },
+   {
+    "when": "2018-08",
+    "en": "Ebola was declared in the same area on 1 August 2018. Experts found cases rose after unrest, including the killings in Beni and the burning of treatment centres in February 2019. It was declared over on 25 June 2020, after 3,470 cases and 2,287 deaths, with more than 300,000 people vaccinated. The armed groups were still there.",
+    "zh": "2018年8月1日，同一个地区宣布出现埃博拉。专家发现，每次出乱子以后病例就会多起来，比如贝尼的屠杀，还有2019年2月治疗中心被烧。2020年6月25日疫情宣布结束，一共3470例，2287人死亡，30多万人打了疫苗。那时候，武装组织还在。",
+    "alike": {
+     "en": "Same towns, such as Beni and Butembo, the same kind of attacks and the same lack of trust.",
+     "zh": "同样是贝尼、布滕博这些地方，同样有人袭击，老百姓同样不信任救援队。"
+    },
+    "differs": {
+     "en": "Back then there was a vaccine that worked. This type of Ebola has no approved one, only trials, so health teams depend much more on being able to get in safely.",
+     "zh": "那时候有管用的疫苗。这次的病毒还没有获批的疫苗，只有试验，所以防疫队能不能安全进村就更要紧。"
+    },
+    "sources": [
+     "https://www.who.int/emergencies/disease-outbreak-news/item/2020-DON284",
+     "https://cidrap.umn.edu/news-perspective/2019/05/experts-drc-ebola-outbreak-fueled-attacks"
+    ]
+   },
+   {
+    "when": "2024-09",
+    "en": "This one went the other way. In Gaza, fighting paused for nine hours a day, one area at a time, so children could get polio vaccines. From 1 to 12 September 2024, about 560,000 were vaccinated. In October the pause area in the north was cut back to Gaza City, and the northern round had to be put off.",
+    "zh": "这是一个成功的例子。在加沙，为了给孩子打脊髓灰质炎疫苗，一个区一个区地停火，每天停九个小时。2024年9月1日到12日，大约56万孩子打上了疫苗。到了10月，北部的停火范围缩小到只剩加沙城，北部那一轮只好推迟。",
+    "alike": {
+     "en": "A short pause in a war, asked for by the WHO, to deal with a disease.",
+     "zh": "也是打仗的时候短暂停火，也是世卫组织提出来的，也是为了对付一种病。"
+    },
+    "differs": {
+     "en": "In Gaza the pause was drawn around the children who needed the vaccine. In Congo it is drawn around the fighting, and there is no approved vaccine to hand out.",
+     "zh": "加沙的停火是围着要打疫苗的孩子画的。刚果（金）的停火是围着战线画的，而且还没有获批的疫苗可以打。"
+    },
+    "sources": [
+     "https://www.who.int/news/item/13-09-2024-around-560-000-children-vaccinated-in-first-round-of-polio-campaign-in-gaza",
+     "https://www.who.int/news/item/23-10-2024-intense-bombardments--mass-displacements-and-lack-of-access-in-northern-gaza-force-the-postponement-of-polio-vaccination-campaign"
+    ]
+   },
+   {
+    "when": "2025-12",
+    "en": "M23 signed a ceasefire declaration with the government in Doha on 19 July 2025. On 14 October the two sides signed a deal to set up a joint monitoring body, the COVM, and on 15 November a framework peace deal. On 4 December the presidents of Congo and Rwanda signed their own deal in Washington. By 10 December M23 was in Uvira. Under US pressure it said it would leave, and it was out in January 2026. By December 2026 the rebels were back near the city.",
+    "zh": "2025年7月19日，M23和政府在多哈签了停火宣言。10月14日，双方又签协议，设立联合监督机构COVM。11月15日，再签了一份和平框架协议。12月4日，刚果（金）和卢旺达的总统也在华盛顿签了和平协议。可是到12月10日，M23就进了乌维拉。美国施压以后，它答应撤走，2026年1月撤了出去。到2026年12月，反对派武装又逼近了这座城市。",
+    "alike": {
+     "en": "Same city, same rebels under another name, and big outside powers behind the deal. Back then the rebels had signed for themselves too, and the monitoring body is the same one, the COVM.",
+     "zh": "同一座城市，同一支武装换了名字，背后也都有大国出面。那时候反对派武装也是自己签了字，负责监督的也是同一个机构，COVM。"
+    },
+    "differs": {
+     "en": "When Uvira fell, the monitoring body's working rules hadn't been signed yet. That happened on 2 February 2026, and teams went to Minembwe in August and Masisi in September. This truce also has a start date, an end date and named priority areas. That makes breaches easier to spot and may keep January quieter. But the reasons to fight are still there: after both of those visits, the rebels kept advancing on Uvira.",
+     "zh": "乌维拉失守的时候，监督机构的工作细则还没有签。细则是2026年2月2日才签的，8月和9月，监督人员先后去了米嫩布韦和马西西。这次停火还写明了起止时间和优先地区。这样一来，谁违约更容易看出来，1月份也有可能平静一些。可是打仗的理由还在：那两次检查以后，反对派武装照样往乌维拉推进。"
+    },
+    "sources": [
+     "https://allafrica.com/stories/202701010196.html",
+     "https://au.int/en/pressreleases/20251014/au-welcomes-signing-ceasefire-verification-mechanism-drc",
+     "https://thedefensepost.com/2025/11/16/m23-dr-congo-peace-roadmap/",
+     "https://www.aljazeera.com/news/2025/12/23/peace-prospects-dire-more-tensions-as-m23-fights-on-in-drc-despite-deal",
+     "https://www.radiookapi.net/2025/12/10/actualite/securite/le-m23-entre-uvira-sans-combats-peu-avant-midi-ce-mercredi",
+     "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting",
+     "https://news.un.org/en/story/2026/02/1166899",
+     "https://transcripts.un.org/en/sc/10232",
+     "https://actualite.cd/2026/12/25/est-de-la-rdc-felix-tshisekedi-depeche-une-mission-doha-pour-echanger-notamment-sur-le"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "Because the rebels were closing in on Uvira just before the deal, and the deal puts the land around Uvira first, both sides most likely signed for reasons to do with that battle. A truce made that way goes where the soldiers are, not where the patients are.",
+    "zh": "因为停火之前反对派武装正逼近乌维拉，协议又把乌维拉周边排在最前面，所以双方签字，很可能主要是为了这场仗。这样谈出来的停火，管的是有兵的地方，不是有病人的地方。",
+    "rests_on": [
+     "F2",
+     "E4"
+    ]
+   },
+   {
+    "en": "Because the new cases are in North Kivu and Ituri, and groups like the ADF that attack there haven't signed, health teams there face the same danger as last month. So the truce does little for them, and the ADF has no reason to join in.",
+    "zh": "因为新病例都在北基伍和伊图里，而在那里动手的ADF这些武装没有签字，所以防疫队碰到的危险和上个月一样。停火帮不上他们多少忙，ADF也没有理由加入。",
+    "rests_on": [
+     "F2",
+     "F4",
+     "F7",
+     "E2"
+    ]
+   },
+   {
+    "en": "Because teams still can't get in safely, many workers aren't paid, and there's no approved vaccine like the one that helped last time, patients get found late and contacts get lost. So the virus keeps going in those two provinces through January.",
+    "zh": "因为防疫队还是不能安全地进去，很多人又拿不到钱，也没有上次那种管用的疫苗，所以病人发现得晚，接触过的人也跟丢了。这样一来，1月份这两个省的病毒还会接着传。",
+    "rests_on": [
+     "S2",
+     "F8",
+     "E3",
+     "P2"
+    ]
+   },
+   {
+    "en": "Because both sides use the quiet to rest and hold their ground, and nothing about who keeps Uvira or Goma has been settled, the reason to fight is still there. Signatures and monitors don't take it away: M23 agreed to both in 2025 and still took Uvira, and after the 2024 truce it took Goma. So this truce may well be extended, but it probably won't last.",
+    "zh": "因为双方都趁停火休整、守住地盘，乌维拉和戈马归谁管又没有谈妥，打仗的理由还在。签了字、有人监督，也去不掉这个理由：2025年M23这两样都答应过，还是拿下了乌维拉；2024年那次停火以后，它拿下了戈马。所以这次停火也有可能延长，但是多半长不了。",
+    "rests_on": [
+     "P1",
+     "P4",
+     "F6",
+     "S1"
+    ]
+   },
+   {
+    "en": "Because Gaza showed a health pause works when it's drawn around the patients, and this one isn't, January will most likely bring more food and medicine to South Kivu while Ebola keeps spreading further north. That only changes if Ituri and Beni get their own safe access and the workers get paid.",
+    "zh": "因为加沙的例子说明，为防病停火，要围着病人来画范围才管用，而这次不是，所以1月份很可能是这样：南基伍收到的粮食和药多了，北边的埃博拉照样在传。只有伊图里和贝尼也有了安全通道，工作人员也拿到了钱，情况才会变。",
+    "rests_on": [
+     "P3",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "You could say this is too harsh. The statement says all active fronts, and that includes North Kivu, where most of the new cases are. Doctors Without Borders says there is still fighting near Butembo, so quiet there would help. Fewer people running from battles means fewer carrying the virus to new towns. And you have to start somewhere: get one month to hold, then push it into Ituri, which is just what the WHO chief is asking for.",
+   "zh": "也有人会说，这样讲太苛刻了。声明写的是所有前线都停火，这就包括北基伍，而新病例大多就在那里。无国界医生说布滕博附近还在打仗，那边能安静下来，当然有好处。逃难的人少了，把病毒带到新地方的人也就少了。再说，总得先走第一步：先守住一个月，再推到伊图里，世卫组织总干事要的正是这个。"
+  },
+  "answer": {
+   "en": "That's fair, and a quiet month near Butembo would be a real gain. But Beni, one of the worst-hit places, has a different problem: the ADF and unpaid workers. Neither gets fixed by this deal. So the truce is worth having. Just don't call it an Ebola truce.",
+   "zh": "这话有道理，布滕博附近能安静一个月，确实是好事。可是贝尼是疫情最重的地方之一，麻烦却不一样，那里的问题是ADF，还有发不出去的补贴，这份协议一样也解决不了。所以这次停火值得要，只是别把它当成一份抗击埃博拉的停火协议。"
+  },
+  "outlook": {
+   "en": "Most likely, more aid reaches South Kivu in January, Ebola keeps spreading in North Kivu and Ituri, and the army and the FRN are fighting again by the end of March. The turning point is 31 January: if the truce is renewed, look at whether Ituri and Beni are written into it.",
+   "zh": "很可能会这样发展：1月份送进南基伍的救援多了，北基伍和伊图里的埃博拉还在传，到3月底以前，两边多半又打起来。最关键的是1月31日：要是续约，就看伊图里和贝尼有没有写进去。"
+  },
+  "confidence": "medium"
+ }
+}

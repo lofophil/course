@@ -1,0 +1,472 @@
+{
+ "id": "e1",
+ "facts": [
+  {
+   "en": "Late on 1 January US time, early on 2 January in Tehran, the US and Israel started a new wave of heavy air strikes on Iran. Blasts were reported in Tehran, Mashhad, Isfahan, Tabriz and other cities. Trump announced it himself. Israel calls its part True Alliance, and the US says it has restarted Operation Epic Fury. Less than a day earlier Trump had said nothing was imminent.",
+   "zh": "美国时间1月1日晚上，也就是德黑兰1月2日凌晨，美国和以色列对伊朗发动新一轮大规模空袭。德黑兰、马什哈德、伊斯法罕、大不里士等城市都传出爆炸声。特朗普自己宣布了这件事。以色列把行动叫作“真实联盟”，美军说这是重新启动“史诗怒火”行动。不到一天前，特朗普还说眼下没有要动手。",
+   "sources": [
+    "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+    "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+    "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+    "https://x.com/CENTCOM/status/2139218137598095801"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Iran fired back with missiles and drones at Israel and at Gulf countries that host US forces. Saudi Arabia says it shot down five ballistic missiles. In Dubai, falling debris from an interception killed one person and hurt two. Israel's ambulance service says 108 people were lightly hurt while running to shelters.",
+   "zh": "伊朗随即用导弹和无人机还击，目标是以色列，还有驻着美军的海湾国家。沙特说拦下了五枚弹道导弹。在迪拜，拦截时掉下来的碎片砸中一栋楼，一人死亡，两人受伤。以色列急救部门说，有108人在跑向防空洞时受了轻伤。",
+   "sources": [
+    "https://bnonews.com/index.php/2027/01/1-killed-2-injured-as-debris-hits-building-in-dubai-during-iranian-missile-attack/",
+    "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+    "https://www.jpost.com/israel-news/2027-01-01/live-updates-920026"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Iran's side is the only source for the damage so far. The Iranian Red Crescent says at least 27 of 31 provinces were hit, including homes. Officials in Fars province say at least 13 people were killed there, and state media report four deaths in Bandar Abbas. No full national death toll has been published, and the internet in Iran is almost completely cut off.",
+   "zh": "目前的伤亡和损失只有伊朗方面的说法。伊朗红新月会说，31个省里至少27个遭到袭击，居民区也被炸了。法尔斯省官员说当地至少13人死亡，官方媒体说阿巴斯港有四人死亡。伊朗还没有公布完整的全国死亡人数，国内的互联网也几乎全断了。",
+   "sources": [
+    "https://www.rte.ie/news/world/2027/0101/1604484-us-iran-israel/",
+    "https://businessupturn.com/asia/middle-east-asia/iran/13-killed-over-20-injured-in-us-israeli-strikes-on-irans-fars-province-deputy-governor-confirms/",
+    "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "The opening strikes went after Iran's top leaders. AP sources say Israel targeted Supreme Leader Mojtaba Khamenei. Trump says he may be dead, but there's no confirmation either way. Iranian state TV says senior security figure Saeed Jalili was killed.",
+   "zh": "第一波空袭瞄准了伊朗的最高层。美联社的消息人士说，以色列的目标包括最高领袖穆杰塔巴·哈梅内伊。特朗普说他可能已经死了，但到现在没有任何一方能证实。伊朗国家电视台说，高级安全官员贾利利被炸死。",
+   "sources": [
+    "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+    "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+    "https://www.thenationalnews.com/news/mena/2027/01/02/what-we-know-so-far-about-the-renewed-iran-war/"
+   ],
+   "status": "disputed"
+  },
+  {
+   "en": "Iran's atomic energy agency says the Fordow nuclear site was hit again and that people nearby face no radiation risk. The UN's nuclear watchdog, the IAEA, has asked Iran for details and had not heard back when this was reported. The US already bombed Fordow in June 2025.",
+   "zh": "伊朗原子能组织说，福尔多核设施又遭到袭击，附近居民没有辐射危险。国际原子能机构已经向伊朗要详细情况，报道发出时还没有收到答复。2025年6月，美国就炸过一次福尔多。",
+   "sources": [
+    "https://bnonews.com/index.php/2027/01/iaea-seeks-information-from-iran-after-reported-strike-on-fordow-nuclear-facility/",
+    "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "US Central Command says it dropped a GBU-43, its biggest non-nuclear bomb, on an Iranian island. It says the Revolutionary Guards used the island to threaten ships in the Strait of Hormuz. This type of bomb was last used in Afghanistan in 2017.",
+   "zh": "美军中央司令部说，美军在一座伊朗岛屿上投下了GBU-43，这是美国最大的非核炸弹。美军称，革命卫队利用这座岛威胁霍尔木兹海峡的船只。这种炸弹上一次使用，是2017年在阿富汗。",
+   "sources": [
+    "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+    "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran",
+    "https://www.thenationalnews.com/news/mena/2027/01/02/what-we-know-so-far-about-the-renewed-iran-war/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Trump told The New York Times he isn't looking for a deal and there's no time limit on the strikes. He also said the naval blockade and sanctions were taking too long to work.",
+   "zh": "特朗普对《纽约时报》说，他现在不找伊朗谈协议，空袭也没有时间限制。他还说，靠海上封锁和制裁，见效太慢。",
+   "sources": [
+    "https://fortune.com/2027/01/02/iran-economy-us-naval-blockade-sanctions-take-too-long-oil-revenue-trump-talks",
+    "https://www.yahoo.com/news/politics/articles/trump-ny-times-iran-strikes-031648364.html",
+    "https://tass.com/world/2244239"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Democrats take control of both houses of the US Congress on 3 January, with 260 House seats and 56 Senate votes. They plan an early vote to end the war. If Trump vetoes it, they'd need 290 votes in the House and 67 in the Senate when everyone votes.",
+   "zh": "1月3日，民主党接管美国国会两院，众议院有260席，参议院有56票。他们打算尽快表决，要求结束战争。如果特朗普否决，在全体议员都投票的情况下，要众议院290票、参议院67票才能推翻。",
+   "sources": [
+    "https://openthemagazine.com/world/explained-trump-reignites-iran-war-two-days-before-democrats-take-control-of-congress-can-they-cut-off-his-war-funding",
+    "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+    "https://www.news4jax.com/news/politics/2027/01/02/democrats-preparing-war-powers-resolutions-to-halt-trump-in-iran-cuba/"
+   ],
+   "status": "confirmed"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "Why now? Trump says Iran was rapidly developing chemical weapons and plotting to kill US officials. On 1 January the White House released intelligence pages to back that up. One says Iran “will likely have enough material to arm at least one missile” within weeks. But the page is heavily blacked out, doesn't explain how that was worked out, and doesn't show Iran was ready or able to use such a weapon. CNN's sources say US agencies hadn't found an imminent threat. Democratic congressman Jim Himes says he's seen nothing to suggest one either. Iran has repeatedly denied developing chemical weapons.",
+   "zh": "为什么现在动手？特朗普说，伊朗在加紧搞化学武器，还策划暗杀美国官员。1月1日，白宫公布了几页情报来支持这个说法，其中一页说，未来几周，伊朗手里的材料很可能就够装备至少一枚导弹。不过这页纸大段涂黑，没说结论是怎么来的，也没有表明伊朗已经准备好或者有能力使用。美国有线电视新闻网的消息人士说，情报部门没有发现迫在眉睫的威胁。民主党众议员海姆斯也说，他没看到这样的迹象。伊朗多次否认研制化学武器。"
+  },
+  {
+   "en": "Is Mojtaba Khamenei alive? Trump says the strikes may have killed him. Iran hasn't confirmed or clearly denied it in the reports we found.",
+   "zh": "穆杰塔巴·哈梅内伊是死是活？特朗普说他可能被炸死了。在我们查到的报道里，伊朗既没有证实，也没有明确否认。"
+  },
+  {
+   "en": "How open is the Strait of Hormuz? Al Jazeera says it remains closed. Shipping data firm Kpler, quoted by The National, says about 10.9 million barrels a day still got through in the week to 29 December, compared with 17.1 million before the war.",
+   "zh": "霍尔木兹海峡到底通不通？半岛电视台说海峡仍然关闭。阿联酋《国民报》引用航运数据公司克普勒的数字说，到12月29日的那一周，平均每天还有大约1090万桶油通过，战前是1710万桶。"
+  },
+  {
+   "en": "What did Iran hit? The Revolutionary Guards say they destroyed Israel's Defence Ministry and struck fuel depots and bases in the Gulf. Those claims haven't been independently verified, and the Gulf countries mostly talk about interceptions.",
+   "zh": "伊朗打中了什么？革命卫队说，他们摧毁了以色列国防部，还打中了海湾国家的油库和基地。这些说法没有得到独立证实，海湾国家说的大多是拦截成功。"
+  },
+  {
+   "en": "Did Iran answer the US letter in December? A senior Iranian source told Reuters it hadn't been answered. Iran's Foreign Ministry spokesman says Tehran replied straight away through go-betweens.",
+   "zh": "去年12月美国的那封信，伊朗回了没有？一名伊朗高级消息人士对路透社说没有回。伊朗外交部发言人却说，伊朗当时就通过中间人答复了。"
+  }
+ ],
+ "background": {
+  "en": "The war began on 28 February 2026, when the US and Israel struck Iran and killed Supreme Leader Ali Khamenei. His son Mojtaba took over, and Iran choked off the Strait of Hormuz. There was a truce in April and a memorandum in June, but the US bombed Iran again in late June, in July and in September. After that it was fairly quiet for months, with the US blockading Iranian ports, Iran harassing ships, and talks going nowhere.",
+  "zh": "这场战争从2026年2月28日开始，美国和以色列空袭伊朗，炸死了当时的最高领袖阿里·哈梅内伊。他的儿子穆杰塔巴接了班，伊朗随后卡住了霍尔木兹海峡。4月双方停火，6月签了备忘录，可是6月底、7月和9月，美国又几次动手。之后几个月相对平静：美国封着伊朗的港口，伊朗骚扰过往船只，谈判一直没有进展。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "Trump gave his own reasons: he says Iran was rapidly developing chemical weapons, plotting to kill US officials, and attacking more ships in the Strait of Hormuz. That's his account. The White House has released some intelligence on the chemical claim, but it's heavily blacked out and doesn't show that an attack was close.",
+    "zh": "特朗普自己给出了几条理由：他说伊朗在加紧搞化学武器，在策划暗杀美国官员，还在霍尔木兹海峡更多地袭击船只。这是他的说法。关于化学武器，白宫公布了一些情报，但大段涂黑，也没有表明伊朗马上就要动手。",
+    "sources": [
+     "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+     "https://www.iranintl.com/en/202701026769",
+     "https://www.kptv.com/2027/01/02/trump-cites-threat-aerosolized-fentanyl-chemical-weapons-justifying-new-iran-strikes/"
+    ]
+   },
+   {
+    "en": "Talks were stuck, and Trump decided squeezing Iran's economy was too slow. In a letter dated 5 December, Vice President Vance and Treasury Secretary Bessent asked Iran for direct contact within days, but offered no early relief from sanctions or the blockade. Iran wanted its seven conditions accepted in writing first. Trump has since told The New York Times that waiting for the blockade and sanctions to work would take a long time.",
+    "zh": "谈判卡死了，特朗普又嫌经济施压太慢。美国副总统万斯和财政部长贝森特在12月5日写信，要求伊朗几天之内直接联系，但说明不会先放松制裁和封锁。伊朗则要求美国先书面接受它的七个条件。特朗普后来对《纽约时报》说，等封锁和制裁起作用，要拖很久。",
+    "sources": [
+     "https://www.iranintl.com/en/202612285828",
+     "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+     "https://fortune.com/2027/01/02/iran-economy-us-naval-blockade-sanctions-take-too-long-oil-revenue-trump-talks"
+    ]
+   },
+   {
+    "en": "Timing may have mattered too. The strikes came two days before a Congress that wants to end the war takes over. An ABC Australia analysis says Trump looked to be acting before that happened. That's a reading of events, not something the White House has said.",
+    "zh": "时间点可能也有关系。空袭两天后，想结束战争的新一届国会就要上任。澳大利亚广播公司的一篇分析认为，特朗普像是要赶在这之前动手。这是分析者的看法，白宫没有这样说过。",
+    "sources": [
+     "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "Nobody outside Iran can check its most sensitive uranium. Iran had about 440 kilos enriched to 60 per cent in June 2025. Since the bombing that month, the IAEA says it has lost track of the material and can't get into the sites it needs to see.",
+    "zh": "伊朗最敏感的那批铀，外面没人能查。2025年6月，伊朗有大约440公斤丰度60%的浓缩铀。那个月挨炸以后，国际原子能机构说，它已经没法连续掌握这批铀的情况，该去的地方也进不去。",
+    "sources": [
+     "https://www.wwbl.com/2026/12/09/radioactive-material-in-iran-poses-troubling-mystery-as-trump-seeks-deal-un-nuclear-chief-warns/"
+    ]
+   },
+   {
+    "en": "Each side is choking the other at sea and wants the other to let go first. The US blocks Iran's ports. Iran makes the Strait of Hormuz unsafe and says it won't ease up until the blockade ends.",
+    "zh": "两边在海上互相掐着脖子，都要对方先松手。美国封住伊朗的港口，伊朗让霍尔木兹海峡不安全，还说封锁不解除，海峡就不放开。",
+    "sources": [
+     "https://abcnews.com/International/wireStory/things-stand-us-iran-tensions-rise-139301163",
+     "https://en.wikipedia.org/wiki/2026_Iran_war"
+    ]
+   },
+   {
+    "en": "Israel sees a nuclear-armed Iran as a threat to its survival, and a change of prime minister hasn't changed that. Gadi Eisenkot says diplomacy has run its course for now and the campaign could be a long one.",
+    "zh": "以色列认为，伊朗一旦有了核武器，自己的生存就有危险。换了总理，这个看法也没有变。新总理艾森科特说，外交这条路目前已经走到头，这次行动可能会拖得很长。",
+    "sources": [
+     "https://abcnews.com/International/wireStory/things-stand-us-iran-tensions-rise-139301163",
+     "https://www.rte.ie/news/world/2027/0101/1604484-us-iran-israel/"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "security",
+   "en": "The fighting has already spread past Iran and Israel. Saudi Arabia, Kuwait, Qatar, the UAE and Jordan have all reported missile threats or interceptions, and Iraq says four sites on its soil were hit.",
+   "zh": "战火已经不只在伊朗和以色列之间。沙特、科威特、卡塔尔、阿联酋和约旦都报告有导弹威胁或者进行了拦截，伊拉克说境内有四处地点被炸。"
+  },
+  {
+   "field": "economy",
+   "en": "The Revolutionary Guards have told tankers not to dock at Gulf oil terminals from 5 pm Tehran time on 2 January. Brent oil had already jumped about 7 per cent to 90.33 US dollars a barrel on 31 December, before the bombs fell. Fuel and shipping will most likely cost more.",
+   "zh": "革命卫队宣布，从德黑兰时间1月2日下午5点起，不许油轮停靠海湾的石油码头。空袭之前，布伦特原油在12月31日就已经涨了大约7%，到每桶90.33美元。油费和运费很可能还要往上走。"
+  },
+  {
+   "field": "politics",
+   "en": "The war will be the first big fight of the new US Congress. Democrats plan a House vote within its first 100 hours, and some of them want to impeach Trump.",
+   "zh": "这场战争会成为美国新国会的头一场大仗。民主党打算在众议院开张的头100个小时里就表决，还有议员要弹劾特朗普。"
+  },
+  {
+   "field": "society",
+   "en": "Ordinary Iranians are being bombed and cut off at the same time. NetBlocks says internet access in Iran dropped to about 8 per cent of normal overnight, so families can't easily find out who's safe.",
+   "zh": "普通伊朗人一边挨炸，一边断了联系。网络监测机构NetBlocks说，伊朗的网络一夜之间掉到平时的大约8%，家里人想互相报个平安都很难。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "security",
+   "until": "2027-03-31",
+   "leaning": "moderate",
+   "en": "By the end of March, the US will most likely have stopped or paused its daily heavy bombing of Iran, without a final peace deal signed.",
+   "zh": "到3月底，美国多半已经停下或者暂停对伊朗的每日大规模轰炸，但双方还没有签下最后的和平协议。",
+   "basis": {
+    "en": "The earlier rounds ended in a halt, not a lasting settlement: 12 days in June 2025, a bit over five weeks last spring, and about two weeks of daily strikes in July. One halt did lead to a signed paper, last June. They were shooting again nine days later, and after three weeks it had fallen apart for good. This time Trump says there's no time limit, so it could run longer. But he hasn't said what victory means, which makes it easy to stop.",
+    "zh": "前几轮都是先停下来，没有真正谈妥：2025年6月打了12天，去年春天打了五个多星期，7月每天轰炸了大约两周。只有去年6月那次停手后签了一份文件，可签字九天后就又交火，三个星期后彻底破裂。这次特朗普说没有时间限制，所以可能比前几次长。但他没说清什么才算胜利，这就让他随时都能收手。"
+   },
+   "signals": {
+    "en": "Watch whether Trump starts saying the job's done, whether Qatar and Pakistan get messages moving again, and whether Washington offers to ease the blockade in return for something.",
+    "zh": "看特朗普会不会开始说“任务完成了”，看卡塔尔和巴基斯坦能不能重新传上话，再看美国会不会又拿解除封锁来做交换。"
+   },
+   "against": {
+    "en": "A strike that kills many US troops, or a hit on a big Gulf oil plant, could keep the bombing going well past March. A signed peace deal would prove it wrong the other way.",
+    "zh": "如果大批美军被打死，或者海湾的大型石油设施被打中，轰炸就可能一直拖过3月。反过来，如果双方真的签了和平协议，这个判断也不成立。"
+   },
+   "from": [
+    "S5"
+   ]
+  },
+  {
+   "field": "politics",
+   "until": "2027-03-15",
+   "leaning": "strong",
+   "en": "The House will very likely vote to end the war, but by mid-March no law forcing Trump to stop will be in force.",
+   "zh": "众议院很可能会投票要求结束战争，但到3月中旬，不会有一部能逼特朗普停手的法律生效。",
+   "basis": {
+    "en": "The House passed measures like this several times in 2026, even under Republican control. But a binding one needs Trump's signature or a two-thirds vote. Democrats are 30 House votes and 11 Senate votes short of that. In 2020 the Senate tried to override him on Iran and failed, 49 to 44.",
+    "zh": "2026年共和党还控制众议院的时候，类似的决议就通过了好几次。可是真正有约束力的，要么特朗普签字，要么三分之二的人同意。民主党在众议院还差30票，在参议院还差11票。2020年参议院也想在伊朗问题上推翻他的否决，结果是49比44，没成。"
+   },
+   "signals": {
+    "en": "Count how many Republicans cross over in the first votes, and watch the 19 March deadline for government funding.",
+    "zh": "看头几次表决有多少共和党人倒过来，再看3月19日政府拨款到期时怎么谈。"
+   },
+   "against": {
+    "en": "Heavy US losses could push dozens of Republicans to switch sides.",
+    "zh": "如果美军伤亡很大，几十名共和党议员可能会转过来支持停战。"
+   },
+   "from": [
+    "S4"
+   ]
+  },
+  {
+   "field": "economy",
+   "until": "2027-03-31",
+   "leaning": "strong",
+   "en": "At the end of March, oil moving through the Strait of Hormuz will very likely still be below the pre-war 17.1 million barrels a day on Kpler's count.",
+   "zh": "到3月底，按克普勒的统计，通过霍尔木兹海峡的石油很可能还回不到战前每天1710万桶的水平。",
+   "basis": {
+    "en": "Even after months without big strikes, the flow was only about two-thirds of normal in late December. Now there's a new threat against tankers and terminals. Iran doesn't need to win a sea battle. It only has to make shipowners and insurers nervous.",
+    "zh": "几个月没有大规模空袭，到去年12月底，流量也只有平时的三分之二左右。现在又多了对油轮和码头的新威胁。伊朗不用打赢海战，只要让船东和保险公司害怕就够了。"
+   },
+   "signals": {
+    "en": "Watch whether tankers keep docking after the Guards' deadline, and whether any Gulf terminal gets hit.",
+    "zh": "看革命卫队的期限过后，油轮还敢不敢靠岸，再看有没有海湾码头被打中。"
+   },
+   "against": {
+    "en": "If both sides eased off at sea at the same time, like they agreed to last June, and this time it held for months, ships could come back much faster.",
+    "zh": "如果双方像去年6月说好的那样，在海上同时松手，而且这次能撑住几个月，船就可能回来得快得多。"
+   },
+   "from": [
+    "S6"
+   ]
+  },
+  {
+   "field": "technology",
+   "until": "2027-06-30",
+   "leaning": "moderate",
+   "en": "By the end of June, UN nuclear inspectors will most likely still not have been able to do a full check of Iran's 60 per cent enriched uranium.",
+   "zh": "到6月底，国际原子能机构的检查员多半还是没能把伊朗那批丰度60%的浓缩铀完整查一遍。",
+   "basis": {
+    "en": "Inspectors haven't seen that uranium since June 2025, about a year and a half ago. Bombing didn't open the door, and neither did a signed paper. The June 2026 memorandum said the IAEA would supervise the dilution, yet Iran's deputy foreign minister said that same month that access to the bombed sites and the material would have to wait for a final deal and real steps on sanctions. There's no final deal, and now there are more bombs.",
+    "zh": "从2025年6月到现在，大约一年半了，检查员一直没见到这批铀。挨了炸，门没开；签了字，门也没开。2026年6月的备忘录写明，稀释要由国际原子能机构监督，可伊朗副外长当月就说，被炸的设施和核材料，要等最后协议谈成、制裁有了实际松动，才谈得上让人去看。现在最后协议没有，炸弹倒又来了。"
+   },
+   "signals": {
+    "en": "Watch whether Iran answers the IAEA's questions about Fordow, and whether any new talks put inspectors first.",
+    "zh": "看伊朗会不会答复国际原子能机构关于福尔多的问题，再看新的谈判会不会把检查放在第一位。"
+   },
+   "against": {
+    "en": "A new leadership in Tehran that badly needs sanctions lifted could let inspectors in as its first offer.",
+    "zh": "如果德黑兰换了一批领导人，又急着解除制裁，就可能先拿放检查员进来当见面礼。"
+   },
+   "from": [
+    "S3"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "history",
+  "claim": {
+   "en": "Our view: bombing on its own won't get Washington the two things it has been pressing Iran for, control of the uranium and a free Strait of Hormuz. It'll most likely end when Trump calls a halt, not when Iran gives in.",
+   "zh": "我们的观点是：美国一直逼伊朗在两件事上让步，一是管住那批铀，二是让霍尔木兹海峡畅通。光靠轰炸，两样都拿不到。最后多半是特朗普自己喊停，而不是伊朗认输。"
+  },
+  "evidence": [
+   {
+    "en": "Trump has stopped before, over and over. AP's list has him agreeing to a truce on 7 April, holding off a big strike on 18 May, calling one off on 11 June, pausing on 27 July and stopping again on 1 August. It also has one real agreement, the memorandum he signed on 17 June. But US forces struck Iran nine days after that, both sides stood down at the end of the month, and on 7 July the US bombed Iran yet again. So a halt is his usual way out. Even with a signature on it, a halt hasn't settled what the fight's about.",
+    "zh": "特朗普喊停，不是一次两次了。美联社列过：4月7日同意停火，5月18日压下一次大规模空袭，6月11日又取消一次，7月27日暂停，8月1日再次叫停。这张单子上也有一次是真签了字的，就是6月17日的备忘录。可签完才九天，美军就空袭了伊朗，月底双方停了手，7月7日美军又再次空袭。这说明，喊停是他常用的收场办法，但就算签了字，问题也没有解决。",
+    "sources": [
+     "https://www.pbs.org/newshour/politics/trump-frequently-announces-hes-halting-strikes-in-iran-but-they-keep-happening",
+     "https://www.newarab.com/news/us-and-iran-exchange-strikes-lull-fighting-ends",
+     "https://theaviationist.com/2026/06/29/us-and-iran-halt-attacks-after-new-airstrikes/",
+     "https://www.aljazeera.com/news/2026/7/9/strait-of-hormuz-what-has-happened-since-the-us-iran-mou-on-june-17",
+     "https://www.iranintl.com/en/202606177192"
+    ]
+   },
+   {
+    "en": "Trump is already lowering the bar. He told The New York Times the nuclear material is buried, and that Iran might not need to hand it over or water it down. He says he wants victory but hasn't said what that is. Getting that uranium was a main aim of the war. If it's no longer a must, he can stop any day he likes, and the uranium stays in Iran.",
+    "zh": "特朗普已经在降低要求了。他对《纽约时报》说，核材料埋在地下，伊朗也许不用交出来，也不用稀释。他说要的是胜利，却没说什么算胜利。拿到这批铀，本来是打这场仗的主要目的之一。现在如果不是非拿不可，他哪天都能收手，而铀还留在伊朗。",
+    "sources": [
+     "https://www.yahoo.com/news/politics/articles/trump-ny-times-iran-strikes-031648364.html",
+     "https://thereader.ai/news/world/massive-strikes-and-an-unclear-end-game-6b387cdcd8cf9d939fb70ea6"
+    ]
+   },
+   {
+    "en": "Ten months of war haven't freed the strait. In late December about 10.9 million barrels a day were getting through, against 17.1 million before the war. Trump himself listed attacks on ships among his reasons for striking this time. Within hours, the Guards threatened every terminal that lets a tanker dock. Threats are cheap, and they still work.",
+    "zh": "打了十个月，海峡还是没有真正畅通。去年12月底，每天大约有1090万桶油通过，战前是1710万桶。特朗普这次动手，自己列的理由里就有伊朗袭击船只。空袭才过几个小时，革命卫队又放话，哪个码头让油轮靠岸，就打哪个。放句狠话花不了多少钱，可是照样管用。",
+    "sources": [
+     "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
+     "https://www.yahoo.com/news/world/articles/iran-warns-tankers-against-docking-063351930.html",
+     "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
+    ]
+   },
+   {
+    "en": "The US can't keep this up cheaply. The think tank CSIS estimated last July that about 65 per cent of America's pre-war Patriot interceptors were gone, leaving fewer than 1,000, and that refilling would take years. The Pentagon hasn't confirmed those numbers. Every Iranian missile fired at the Gulf eats into what's left.",
+    "zh": "美国这样打下去，代价不小。美国智库战略与国际研究中心去年7月估计，战前的爱国者拦截弹已经用掉大约65%，剩下不到1000枚，要补回来得好几年。五角大楼没有证实这些数字。伊朗每往海湾打一枚导弹，都在消耗剩下的库存。",
+    "sources": [
+     "https://www.militarytimes.com/news/your-military/2026/07/30/iran-war-depleted-us-patriot-missile-stockpiles-creating-readiness-challenges-experts-say/"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2025-06",
+    "en": "The US bombed Fordow, Natanz and Isfahan. Trump said the sites were completely and totally obliterated, and a ceasefire followed within days. But inspectors lost track of the uranium. Eight months later it was full war, and now Iran says Fordow has been hit again.",
+    "zh": "美国轰炸了福尔多、纳坦兹和伊斯法罕。特朗普说这些设施被“彻底摧毁”，几天后就停火了。可是检查员从此查不清那批铀。八个月后，全面战争爆发。现在伊朗说，福尔多又挨炸了。",
+    "alike": {
+     "en": "Same sites, same aim, and again there's nobody on the ground who can check what's left.",
+     "zh": "炸的是同样的地方，目的也一样，炸完同样没人能到现场查还剩什么。"
+    },
+    "differs": {
+     "en": "That round lasted 12 days and Iran's top leader wasn't killed. This one is bigger and goes after the leadership, so Iran has less reason to stop early.",
+     "zh": "那次只打了12天，最高领袖也没有被炸死。这次规模更大，还冲着领导人去，伊朗更没有理由早早收手。"
+    },
+    "sources": [
+     "https://www.aljazeera.com/news/2025/6/22/us-joins-israel-in-attacks-against-iran-strikes-key-nuclear-sites",
+     "https://www.wwbl.com/2026/12/09/radioactive-material-in-iran-poses-troubling-mystery-as-trump-seeks-deal-un-nuclear-chief-warns/",
+     "https://bnonews.com/index.php/2027/01/iaea-seeks-information-from-iran-after-reported-strike-on-fordow-nuclear-facility/"
+    ]
+   },
+   {
+    "when": "2026-02-28",
+    "en": "The US and Israel killed Supreme Leader Ali Khamenei on the first day of the war and bombed for more than five weeks. Iran didn't fold. His son took over and Iran squeezed the Strait of Hormuz. The April truce left the uranium and the strait unsettled.",
+    "zh": "开战第一天，美国和以色列就炸死了最高领袖阿里·哈梅内伊，接着轰炸了五个多星期。伊朗没有垮，他的儿子接了班，伊朗还卡住了霍尔木兹海峡。4月停火时，铀和海峡两个问题都没有解决。",
+    "alike": {
+     "en": "Same attackers, same plan: hit the leaders first, then the missiles and the nuclear sites.",
+     "zh": "动手的是同样两个国家，打法也一样：先打领导人，再打导弹和核设施。"
+    },
+    "differs": {
+     "en": "Iran is poorer now, because the blockade has cut off its oil exports. That hurts the country, but it also means Iran has less left to lose by fighting on.",
+     "zh": "伊朗现在更穷了，封锁断了它的石油出口。这让国家更难，但也意味着继续打下去，它能失去的东西更少了。"
+    },
+    "sources": [
+     "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+     "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire"
+    ]
+   },
+   {
+    "when": "2026-06-17",
+    "en": "This is the closest match, and the hardest one for our view. After more than three months of war, blockade and on-and-off strikes, Iran signed a memorandum with the US. In the text the US released, Iran agreed to do its best to let commercial ships through safely, free of charge for 60 days. It also agreed its enriched uranium would be dealt with, at the very least by diluting it on site under IAEA supervision, with the method still to be worked out. In return the US would end its blockade within 30 days and let Iran sell oil. Just nine days after the signing, they were shooting again. The US said an Iranian drone hit a cargo ship on 25 June, and it struck Iran's southern coast the next day. Another ship was hit on 27 June, and a bigger round of US strikes followed. Iran hit back, and Kuwait said it shot down missiles. At the end of June both sides agreed to stand down again. That didn't last either. About 28 ships a day were getting through, against roughly 100 before the war. The US said Iran attacked three more ships, and on 7 July it bombed Iran again. Iran said the US broke the deal by bringing back oil sanctions and making threats. On 8 July Trump said the truce was over, and the blockade was back on 14 July.",
+    "zh": "这是和这次最像的一次，也是对我们的观点最不利的一次。打了三个多月，又是封锁，又是断断续续的空袭，伊朗和美国签了一份备忘录。按美方公布的文本，伊朗答应尽力让商船安全通过，60天内不收费。那批浓缩铀也答应处理，最低限度是在国际原子能机构监督下就地稀释，具体怎么做以后再商量。美国则答应30天内完全解除封锁，还让伊朗卖油。可签字才九天，两边就又交火了。美国说，6月25日伊朗的无人机打中一艘货船，第二天美军就空袭了伊朗南部沿海。27日又有一艘船被打中，美军接着打了更大的一轮。伊朗也还了手，科威特说拦下了导弹。到6月底，双方再次说好停手，但还是没撑住。这段时间每天大约有28艘船通过，战前是100艘左右。美国说伊朗又袭击了三艘船，7月7日再次空袭伊朗。伊朗说，是美国恢复石油制裁、不断威胁，先坏了协议。7月8日，特朗普说停火已经结束。7月14日，封锁也恢复了。",
+    "alike": {
+     "en": "Same two sides, same two questions, and Iran was under attack and under blockade in the lead-up to that one too.",
+     "zh": "还是这两个对手，还是铀和海峡这两个问题。签字之前，伊朗同样在挨炸，港口同样被封着。"
+    },
+    "differs": {
+     "en": "In June there was a trade on the table: ships and uranium for an end to the blockade and oil money. Now Trump says he's not looking for a deal, and the December letter offered no early relief. Iran has also seen the last trade collapse in three weeks, so it'll most likely want more up front next time. That makes a repeat under fire harder.",
+     "zh": "6月那次是有来有往：伊朗在船和铀上让步，美国解除封锁、放它卖油。这次特朗普说不找协议，12月那封信也说不会先松制裁。伊朗又亲眼看到上一笔交易三个星期就散了，下回多半会要求先拿到好处。所以挨着炸再签一次，比上次更难。"
+    },
+    "sources": [
+     "https://www.iranintl.com/en/202606177192",
+     "https://www.aljazeera.com/news/2026/6/26/us-strikes-iran-in-response-to-drone-strike-on-commercial-ship",
+     "https://theaviationist.com/2026/06/29/us-and-iran-halt-attacks-after-new-airstrikes/",
+     "https://www.aljazeera.com/news/2026/7/9/strait-of-hormuz-what-has-happened-since-the-us-iran-mou-on-june-17",
+     "https://www.aljazeera.com/news/2026/7/8/us-says-conducting-new-wave-of-strikes-on-iran-as-ceasefire-falters-2",
+     "https://time.com/article/2026/07/08/us-iran-ceasefire-over-trump-strikes-strait-of-hormuz/",
+     "https://www.lloydslist.com/LL1157822/US-to-reimpose-blockade-on-Iran",
+     "https://www.timesofisrael.com/us-iran-deal-grants-un-inspectors-access-to-nuclear-sites-iaea-chief-says/"
+    ]
+   },
+   {
+    "when": "1999-06",
+    "en": "This one goes the other way. NATO bombed Yugoslavia for 78 days, and its leader Milosevic accepted the terms and pulled his forces out of Kosovo. NATO didn't have to invade.",
+    "zh": "这个例子的结果正好相反。北约轰炸南斯拉夫78天，领导人米洛舍维奇接受了条件，把军队撤出科索沃。北约没有派地面部队打进去。",
+    "alike": {
+     "en": "A long air campaign against a government that had said it wouldn't bend.",
+     "zh": "同样是长时间空袭，对手也是一个说过绝不低头的政府。"
+    },
+    "differs": {
+     "en": "Milosevic faced talk of a ground invasion and lost Russia's backing, and he was told to leave one province. Here the campaign is from the air and sea, and Trump says he isn't after a deal, so Iran hasn't been given terms it could say yes to.",
+     "zh": "当时北约放出了地面进攻的风声，俄罗斯也不再撑他，要求只是撤出一个省。这次美国是从空中和海上打，特朗普又说不找协议，伊朗连可以点头的条件都没有。"
+    },
+    "sources": [
+     "https://www.pbs.org/wgbh/pages/frontline/shows/kosovo/fighting/giveup.html",
+     "https://www.rand.org/content/dam/rand/pubs/research_briefs/2001/RB71.pdf"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "Trump says the blockade is too slow, and a Congress that wants the war over takes its seats on 3 January. So he has good reason to want a big result fast, and bombing is the quickest tool he has.",
+    "zh": "特朗普嫌封锁太慢，想结束战争的新国会1月3日又要上任。所以他有理由想尽快拿出一个大成果，而轰炸是他手里最快的办法。",
+    "rests_on": [
+     "F7",
+     "F8"
+    ]
+   },
+   {
+    "en": "Iran's rulers have already lost a supreme leader and stayed in power. The uranium and the strait are the best cards they've got. In June they did put both on the table, but as a trade: the US had to lift the blockade and let them sell oil, and the details on the uranium were left for later. That trade fell apart in three weeks, and this time Trump says he isn't after a deal. Giving up the cards now would mean getting nothing back. So they're more likely to hang on and hit the Gulf, where it hurts America's friends.",
+    "zh": "伊朗这套班子已经失去过一位最高领袖，政权还在。铀和海峡是他们手里最大的两张牌。6月他们确实把这两张牌摆上过桌，可那是做交换：美国要解除封锁、让他们卖油，铀具体怎么处理还留到以后再谈。那笔交易三个星期就散了，这次特朗普又说不找协议。现在交牌，什么也换不回来。所以他们更可能咬牙撑住，转头去打海湾，让美国的朋友也疼。",
+    "rests_on": [
+     "P2",
+     "P3",
+     "F2",
+     "F7"
+    ]
+   },
+   {
+    "en": "Bombs can wreck a building, but they can't count uranium or carry it away. For that you need people on site, and that needs Iran to say yes. After the 2025 bombing, inspectors lost sight of the uranium. Even after Iran signed in June 2026, it said they'd have to wait for a final deal. So if a signed paper didn't open the door, hitting Fordow again won't either.",
+    "zh": "炸弹能把楼炸塌，但数不清有多少铀，也没法把铀运走。这些事得有人到现场，也就得伊朗点头。2025年炸完以后，检查员就再也没见到那批铀。2026年6月伊朗签了字，还是说要等最后协议谈成才能让人看。签了字门都没开，再炸一次福尔多，门也不会开。",
+    "rests_on": [
+     "P1",
+     "P3",
+     "F5"
+    ]
+   },
+   {
+    "en": "Meanwhile the bill grows for Washington: fewer interceptors, dearer oil, angry Gulf partners and a hostile Congress. Congress probably can't force him to stop, because it doesn't have the votes to beat a veto. But it can make every week of war cost him more.",
+    "zh": "与此同时，美国的账单越来越长：拦截弹越打越少，油价往上走，海湾伙伴不满，国会也跟他作对。国会多半没法逼他停，因为推翻否决的票数不够。但它能让战争每多打一周，他付的代价都更大。",
+    "rests_on": [
+     "E4",
+     "E3",
+     "F8"
+    ]
+   },
+   {
+    "en": "So one side won't give in and the other side's costs keep rising. Trump has left himself an easy way out, because he hasn't defined victory and says the buried uranium may not matter. He's used that door many times. Kosovo shows bombing can work, but what broke Milosevic is missing here. So it most likely ends with Washington calling a halt.",
+    "zh": "一边不肯低头，另一边代价越来越高。特朗普又给自己留了后门：没说什么算胜利，还说埋着的铀也许不用管。这扇门他走过很多次了。科索沃说明轰炸有时管用，但当年压垮米洛舍维奇的那些条件，这次没有。所以最后多半是华盛顿自己喊停。",
+    "rests_on": [
+     "S2",
+     "S3",
+     "S4",
+     "E1",
+     "E2",
+     "P4"
+    ]
+   },
+   {
+    "en": "If it stops that way, both problems are still there. The uranium was a problem before the war began. The trouble in the strait came out of the war itself, and it has already helped break one truce: the US bombed Iran after attacks on ships in late June, and did it again in July. With the uranium unchecked and ships still at risk, either one can set things off again. So the halt will most likely be a break between rounds, not the end of the war.",
+    "zh": "如果这样停下来，两个问题都还在。铀的问题，开战以前就有。海峡的问题，是这场仗打出来的，而且已经搅黄过一次停火：去年6月底有船遇袭，美国就空袭了伊朗，7月又有船遇袭，美国再次空袭。铀没人查得清，船也还不安全，哪一个都可能再把火点起来。所以停下来多半只是两轮之间的休息，不是战争的结束。",
+    "rests_on": [
+     "S5",
+     "P1",
+     "P2",
+     "P3",
+     "E3"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "The strongest case against us is that pressure has already worked once. Last June, after bombing and a blockade, Iran signed up to safe passage for ships and to diluting its uranium under IAEA supervision. Those are the very two things we say bombing can't get. And Iran is weaker now: its economy probably shrank about 6 per cent in 2026, prices roughly doubled, its oil exports are gone and its leaders are being hunted. Hezbollah bent too. Two months after Israel killed its leader Hassan Nasrallah in 2024, it took a truce without the Gaza ceasefire it had always demanded. Hit Iran harder, and it could sign again, on worse terms.",
+   "zh": "最有力的反对意见是：施压已经成功过一次。去年6月，伊朗挨了炸、被封了港口，就签字答应让商船安全通过，还答应在国际原子能机构监督下稀释浓缩铀。我们说轰炸拿不到的，正是这两样。何况伊朗现在更弱了：2026年经济估计缩了大约6%，物价差不多翻了一倍，石油卖不出去，领导人还在被追杀。真主党也松过口，2024年领导人纳斯鲁拉被以色列炸死，两个月后它就接受了停火，连一直坚持的加沙先停火都不提了。打得再狠一点，伊朗也可能再签一次，条件还更差。"
+  },
+  "answer": {
+   "en": "June is a fair point, and it does narrow our view. Iran will bend on these two things, at least on paper. But look at what it bent for. It was a trade, with the blockade lifted and oil sales allowed, and even then most of it stayed on paper. Ships came back to less than a third of normal, Iran kept inspectors waiting, and it was over in three weeks. This time there's no trade on offer. Hezbollah's truce didn't last either; it fell apart in March 2026. So we stand by it: bombs can set back Iran's missiles and nuclear work and buy time, but only a deal that both sides keep can settle the uranium and the strait. If Trump puts that kind of trade back on the table, things could move, and it'd be the trade that moved them.",
+   "zh": "6月这件事说得对，我们的观点也要因此收窄一点：在这两件事上，伊朗不是绝对不让步，至少在纸面上让过。但要看它是为什么让的。那是一笔交换，美国解除封锁、放它卖油。就算这样，大部分也只停在纸上：船只恢复到平时的三成都不到，检查员还得等着，三个星期就散了。这次，美国连交换都没有摆出来。真主党那次停火也没撑住，2026年3月就破了。所以我们还是这样看：轰炸能拖慢伊朗的导弹和核项目，争取一些时间，但铀和海峡要真正解决，得靠一份双方都守得住的协议。如果特朗普重新拿出这样的交换，事情就可能松动，而让它松动的是交换，不是炸弹。"
+  },
+  "outlook": {
+   "en": "Expect more heavy strikes, for days and quite possibly weeks, then most likely a halt announced by Washington, with the uranium and the strait still unsettled. The turning point to watch is the day Trump spells out what victory means. If he says flat out that the uranium can stay buried, the end of this round is close.",
+   "zh": "接下来还会有猛烈空袭，短的话几天，也有可能打上几个星期，然后多半由华盛顿宣布停手，铀和海峡两个问题都还挂着。最该盯住的转折点，是特朗普哪天说清楚什么算胜利。如果他明确说铀埋在那儿就行，这一轮也就快结束了。"
+  },
+  "confidence": "medium"
+ }
+}

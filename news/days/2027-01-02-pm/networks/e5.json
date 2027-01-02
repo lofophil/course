@@ -1,0 +1,255 @@
+{
+ "id": "e5",
+ "events": [
+  {
+   "id": "n1",
+   "when": "2026-02-01",
+   "title": {
+    "en": "Kyiv energy truce runs out",
+    "zh": "基辅能源停火到期"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n2",
+   "when": "2026-02-03",
+   "title": {
+    "en": "Russia hits power plants",
+    "zh": "俄军空袭电厂"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n3",
+   "when": "2026-05",
+   "title": {
+    "en": "Victory Day truce runs out",
+    "zh": "胜利日停火到期"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "id": "n4",
+   "when": "2026-05-14",
+   "title": {
+    "en": "Big air attack, mainly on Kyiv",
+    "zh": "俄军大规模空袭基辅"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "id": "n5",
+   "when": "2026-12-25",
+   "title": {
+    "en": "Christmas truce runs out",
+    "zh": "圣诞停火到期"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "id": "n6",
+   "when": "2026-12-26",
+   "title": {
+    "en": "Russian missiles hit Kyiv",
+    "zh": "俄军导弹打中基辅"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "id": "n7",
+   "when": "2027-01-01",
+   "title": {
+    "en": "New Year truce runs out",
+    "zh": "新年停火到期"
+   },
+   "rests_on": [
+    "F1"
+   ]
+  },
+  {
+   "id": "n8",
+   "when": "2027-01-02",
+   "title": {
+    "en": "Russia strikes Ukraine again",
+    "zh": "俄军又空袭乌克兰"
+   },
+   "rests_on": [
+    "F2",
+    "F5"
+   ]
+  }
+ ],
+ "things": [
+  {
+   "id": "t1",
+   "kind": "topic",
+   "name": {
+    "en": "A fixed end date",
+    "zh": "写死的期限"
+   }
+  },
+  {
+   "id": "t2",
+   "kind": "topic",
+   "name": {
+    "en": "Winter power and heat",
+    "zh": "冬天的电和暖气"
+   }
+  }
+ ],
+ "links": [
+  {
+   "from": "n1",
+   "to": "n2",
+   "label": {
+    "en": "within days",
+    "zh": "几天之内"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n3",
+   "to": "n4",
+   "label": {
+    "en": "2 nights later",
+    "zh": "两天后"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "n5",
+   "to": "n6",
+   "label": {
+    "en": "an hour later",
+    "zh": "一小时后"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "from": "n7",
+   "to": "n8",
+   "label": {
+    "en": "within hours",
+    "zh": "几小时内"
+   },
+   "rests_on": [
+    "F5",
+    "E1"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n1",
+   "label": {
+    "en": "to February 1",
+    "zh": "到2月1日"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n3",
+   "label": {
+    "en": "three days",
+    "zh": "只停三天"
+   },
+   "rests_on": [
+    "P2"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n5",
+   "label": {
+    "en": "two days",
+    "zh": "只停两天"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n7",
+   "label": {
+    "en": "two days",
+    "zh": "只停两天"
+   },
+   "rests_on": [
+    "F1"
+   ]
+  },
+  {
+   "from": "n5",
+   "to": "n7",
+   "label": {
+    "en": "same deal",
+    "zh": "同一份安排"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  },
+  {
+   "from": "n2",
+   "to": "t2",
+   "label": {
+    "en": "in deep cold",
+    "zh": "天寒地冻"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n6",
+   "to": "t2",
+   "label": {
+    "en": "heating lost",
+    "zh": "暖气停了"
+   },
+   "rests_on": [
+    "P3"
+   ]
+  }
+ ],
+ "next": {
+  "title": {
+   "en": "Third truce will likely go the same way",
+   "zh": "第三次停火很可能还是老样子"
+  },
+  "from": [
+   "n4",
+   "n6",
+   "n8"
+  ],
+  "rests_on": [
+   "S3",
+   "S5"
+  ]
+ },
+ "reading": {
+  "en": "Go from left to right: four times a truce hit its end date, and four times the strikes came back, sometimes in hours, sometimes in days.",
+  "zh": "从左往右看：四次停火，四次都是到了期限，空袭就回来了，快的一个小时，慢的也就几天。"
+ }
+}

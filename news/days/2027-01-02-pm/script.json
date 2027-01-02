@@ -1,0 +1,2407 @@
+{
+ "full": [
+  {
+   "head": {
+    "en": "US and Israel bomb Iran again; Iran hits back",
+    "zh": "美国以色列又炸伊朗，伊朗还手了"
+   },
+   "id": "open",
+   "event": null,
+   "part": "open",
+   "visuals": [
+    {
+     "type": "agenda",
+     "title": {
+      "en": "Today: eight stories",
+      "zh": "今天分享八件新闻"
+     },
+     "lines": [
+      {
+       "en": "US and Israel bomb Iran again",
+       "zh": "美国和以色列又炸伊朗了"
+      },
+      {
+       "en": "Is Iran's supreme leader alive?",
+       "zh": "伊朗最高领袖生死不明"
+      },
+      {
+       "en": "Iran bans tankers from Gulf oil ports",
+       "zh": "伊朗不准油轮停靠海湾油港"
+      },
+      {
+       "en": "Iran fires missiles at Gulf countries",
+       "zh": "伊朗朝海湾国家打了导弹"
+      },
+      {
+       "en": "The New Year truce runs out",
+       "zh": "新年停火到期，警报又响"
+      },
+      {
+       "en": "Congo: a one-month truce",
+       "zh": "刚果（金）停火一个月"
+      },
+      {
+       "en": "US may be getting ready to hit Cuba again",
+       "zh": "美国可能再次空袭古巴"
+      },
+      {
+       "en": "It's now illegal to sell China the top AI chips",
+       "zh": "美国立法：最强AI芯片不卖中国"
+      }
+     ]
+    }
+   ],
+   "en": [
+    "Hello, and welcome to PL&RS, where every day we share the stories that are changing our world.",
+    "Today is Saturday, the 2nd of January, 2027.",
+    "And today, I'd like to share eight stories with you."
+   ],
+   "zh": [
+    "大家好，欢迎来到 PL&RS 频道。每天，我们在这里和你分享正在改变世界的大事。",
+    "今天是2027年1月2日，星期六。",
+    "今天，我想和你分享八件新闻。"
+   ]
+  },
+  {
+   "id": "e1f1",
+   "event": "e1",
+   "part": "news",
+   "head": {
+    "en": "US and Israel bomb Iran again",
+    "zh": "美国和以色列又炸伊朗了"
+   },
+   "en": [
+    "Our first story today: the US and Israel started bombing Iran again early on Saturday.",
+    "Iran fired missiles and drones back at Israel, and at Gulf countries with American bases.",
+    "Officials say at least 13 people died in one Iranian province, and one in Dubai."
+   ],
+   "zh": [
+    "今天分享的第一件新闻，是伊朗又挨炸了。星期六凌晨，美国和以色列动的手。",
+    "伊朗马上还手，用导弹和无人机打以色列，也打驻着美军的海湾国家。",
+    "伊朗官员说，有一个省至少死了13人。迪拜也死了一个人。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e1"
+    },
+    {
+     "type": "image",
+     "asset": "e1a13"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "What officials report so far",
+      "zh": "目前各方怎么说"
+     },
+     "lines": [
+      {
+       "en": "Fars province, Iran: at least 13 killed",
+       "zh": "伊朗法尔斯省：至少13人死亡"
+      },
+      {
+       "en": "Dubai: falling debris killed 1, hurt 2",
+       "zh": "迪拜：碎片掉下来，1死2伤"
+      },
+      {
+       "en": "Israel: 108 lightly hurt running for shelter",
+       "zh": "以色列：108人跑向防空洞时受轻伤"
+      },
+      {
+       "en": "Iran: no full national toll yet",
+       "zh": "伊朗：还没公布全国死亡人数"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e1f2",
+   "event": "e1",
+   "part": "causes",
+   "head": {
+    "en": "Why now?",
+    "zh": "为什么现在动手"
+   },
+   "en": [
+    "Why now? Donald Trump says Iran was rushing to make chemical weapons. Iran denies it.",
+    "CNN's sources say US spy agencies hadn't found any immediate threat.",
+    "Trump also says blocking Iran's ports was too slow."
+   ],
+   "zh": [
+    "为什么打？特朗普说，伊朗在赶着造化学武器。伊朗说，没这回事。",
+    "美国有线电视新闻网的消息人士说，情报部门没发现眼前有威胁。",
+    "特朗普还嫌，光封港口太慢。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e1a14"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Was there an urgent threat?",
+      "zh": "威胁真有那么急吗"
+     },
+     "lines": [
+      {
+       "en": "Trump: Iran was rushing to make chemical weapons",
+       "zh": "特朗普：伊朗在赶着造化学武器"
+      },
+      {
+       "en": "Iran: has denied it many times",
+       "zh": "伊朗：多次说没这回事"
+      },
+      {
+       "en": "CNN's sources: no immediate threat found",
+       "zh": "CNN消息人士：没发现眼前的威胁"
+      },
+      {
+       "en": "Trump: blocking Iran's ports was too slow",
+       "zh": "特朗普：封港口见效太慢"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e1f3",
+   "event": "e1",
+   "part": "view",
+   "head": {
+    "en": "What bombing won't get him",
+    "zh": "光靠炸，两样都拿不到"
+   },
+   "en": [
+    "Trump wants two things, and I think bombing alone won't get him either.",
+    "He wants control of Iran's uranium, and oil moving safely through the Strait of Hormuz.",
+    "The US says it dropped its biggest non-nuclear bomb on an Iranian island.",
+    "But bombs can't count uranium. Inspectors can, if Iran lets them in."
+   ],
+   "zh": [
+    "我觉得，特朗普想要的两样东西，光靠炸都拿不到。",
+    "一是管住伊朗的浓缩铀，二是让油轮平安过霍尔木兹海峡。",
+    "美军说，最大的非核炸弹扔到了伊朗一座岛上。",
+    "可炸弹数不出铀还剩多少，得伊朗放人进去查。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Two things Trump wants",
+      "zh": "美国想要的两样东西"
+     },
+     "lines": [
+      {
+       "en": "1. Control of Iran's enriched uranium",
+       "zh": "一、管住伊朗的浓缩铀"
+      },
+      {
+       "en": "About 440 kg enriched to 60% in June 2025",
+       "zh": "2025年6月：约440公斤，丰度60%"
+      },
+      {
+       "en": "2. Safe shipping in the Strait of Hormuz",
+       "zh": "二、油轮平安过霍尔木兹海峡"
+      },
+      {
+       "en": "Oil getting through: about two-thirds of the pre-war level",
+       "zh": "运油量：战前的三分之二左右"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "asset": "e1a10"
+    }
+   ]
+  },
+  {
+   "id": "e1f4",
+   "event": "e1",
+   "part": "view",
+   "head": {
+    "en": "It stops, then it starts again",
+    "zh": "停一阵，又打一阵"
+   },
+   "en": [
+    "Start on the left. The US bombed Iran in June 2025, then came a ceasefire.",
+    "War broke out last February, with a truce in April.",
+    "They signed a deal in June. By July the US was bombing again.",
+    "Trump stopped in August, then started again within weeks. Now it's back on, and neither problem's fixed."
+   ],
+   "zh": [
+    "从左边看。2025年6月，美国炸了伊朗，几天后停火。",
+    "去年2月底全面打起来，4月停火。",
+    "6月签了备忘录，结果7月美国又炸上了。",
+    "8月特朗普喊停，没到一个月又打上了。现在再来一轮，两样还是没着落。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e1",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e1f5",
+   "event": "e1",
+   "part": "view",
+   "head": {
+    "en": "Didn't it work last June?",
+    "zh": "去年6月不是管用过吗"
+   },
+   "en": [
+    "Supporters would say it worked last June. Iran was hurting, and agreed to both.",
+    "True, but in return, the US promised to end its blockade.",
+    "This time, Trump says he isn't after a deal."
+   ],
+   "zh": [
+    "有人会说，去年6月不是管用吗？伊朗挨了炸，两样都答应了。",
+    "没错，可那次是交换，美国也答应放开港口。",
+    "这回特朗普说，不找伊朗谈协议。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "The June 2026 deal",
+      "zh": "2026年6月的备忘录"
+     },
+     "lines": [
+      {
+       "en": "Iran: help ships get through safely",
+       "zh": "伊朗：尽力让商船安全通过"
+      },
+      {
+       "en": "Iran: water down its enriched uranium",
+       "zh": "伊朗：把浓缩铀稀释"
+      },
+      {
+       "en": "US: end the blockade within 30 days",
+       "zh": "美国：30天内放开港口"
+      },
+      {
+       "en": "US: let Iran sell oil",
+       "zh": "美国：让伊朗卖油"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "asset": "e1a14"
+    }
+   ]
+  },
+  {
+   "id": "e1f6",
+   "event": "e1",
+   "part": "outlook",
+   "head": {
+    "en": "What would winning look like?",
+    "zh": "怎样算赢，他还没说"
+   },
+   "en": [
+    "This probably goes on for days, maybe weeks, until Trump calls it off.",
+    "He hasn't said what winning means, so he can stop any time.",
+    "If he says the uranium can stay buried, this round's probably nearly over."
+   ],
+   "zh": [
+    "所以多半还要炸几天，甚至几个星期，最后特朗普自己喊停。",
+    "怎样算赢，他没说，哪天停都行。",
+    "接下来就听他怎么说那批铀。他要说埋着就行，这轮多半快打完了。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e1",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e2f1",
+   "event": "e2",
+   "part": "news",
+   "head": {
+    "en": "Is Iran's supreme leader alive?",
+    "zh": "伊朗最高领袖生死不明"
+   },
+   "en": [
+    "Our second story today: no one's sure if Iran's supreme leader is alive.",
+    "Early on Saturday, the US and Israel hit a compound in Mashhad, reportedly to get him.",
+    "Israel reportedly thinks the leader, Mojtaba Khamenei, is dead. Iran won't say.",
+    "Iranian state media do say his adviser, Saeed Jalili, was killed, reportedly in Tehran."
+   ],
+   "zh": [
+    "今天分享的第二件新闻，伊朗最高领袖是死是活，谁也说不准。",
+    "星期六凌晨，美国和以色列炸了马什哈德的一处院子。",
+    "据报道，就是冲着领袖穆杰塔巴去的。以色列认为他死了，伊朗没表态。",
+    "伊朗官媒还说，领袖的高级顾问贾利利给炸死了，据报道是在德黑兰。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e2"
+    },
+    {
+     "type": "image",
+     "asset": "e2a13"
+    },
+    {
+     "type": "clip",
+     "asset": "e2a02",
+     "from": 138.5
+    }
+   ]
+  },
+  {
+   "id": "e2f2",
+   "event": "e2",
+   "part": "causes",
+   "head": {
+    "en": "A truce that didn't last",
+    "zh": "停了火，又打起来"
+   },
+   "en": [
+    "The war started last February, and Mojtaba's father, the leader back then, was killed on day one.",
+    "The son took over. There was a truce, then a deal in June, but the truce fell apart in July.",
+    "Talks went nowhere. Now Donald Trump says he wants to win, not make a deal."
+   ],
+   "zh": [
+    "去年2月底，当时的领袖是穆杰塔巴的父亲，开战头一天就给炸死了。",
+    "儿子接了班。4月停火，6月签协议，到7月又不算数了。",
+    "后来谈了几个月没谈成。现在特朗普说，要胜利，不要协议。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e2a03",
+     "from": 6
+    },
+    {
+     "type": "image",
+     "asset": "e2a12"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "From a truce to new strikes",
+      "zh": "从停火到再次空袭"
+     },
+     "lines": [
+      {
+       "en": "April 2026: two-week truce",
+       "zh": "2026年4月：停火两周"
+      },
+      {
+       "en": "June 2026: a deal to end the war",
+       "zh": "2026年6月：签了结束战争的备忘录"
+      },
+      {
+       "en": "July 2026: the truce falls apart",
+       "zh": "2026年7月：停火不算数了"
+      },
+      {
+       "en": "January 2027: new US and Israeli strikes",
+       "zh": "2027年1月：美国和以色列又来空袭"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e2f3",
+   "event": "e2",
+   "part": "view",
+   "head": {
+    "en": "Why it's now harder to stop",
+    "zh": "这仗为什么更难停"
+   },
+   "en": [
+    "So if he's dead, doesn't the war end sooner?",
+    "I think it gets harder to stop.",
+    "Iran fired back the same day, without a word from him.",
+    "Stopping's different. Iran says he okayed the April truce and the June deal."
+   ],
+   "zh": [
+    "你可能会想，领袖要是死了，仗不就快打完了吗？",
+    "我觉得正好相反，仗更难停了。",
+    "领袖没消息，伊朗当天照样还手。",
+    "可要停火，就得他点头。去年4月停火，6月签协议，伊朗都说他批准了。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "With and without the leader",
+      "zh": "有没有领袖，差别在哪儿"
+     },
+     "lines": [
+      {
+       "en": "2 January: Iran fires back, no word from him",
+       "zh": "1月2日：领袖没消息，伊朗照样还手"
+      },
+      {
+       "en": "April truce: Iran says he okayed it",
+       "zh": "去年4月停火：伊朗说他批准了"
+      },
+      {
+       "en": "June deal: Iran says he okayed it",
+       "zh": "去年6月签备忘录：伊朗说他准许了"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e2f4",
+   "event": "e2",
+   "part": "view",
+   "head": {
+    "en": "First a new leader, then a truce",
+    "zh": "前两次，都是换了人才停火"
+   },
+   "en": [
+    "In 2024, Israel killed Hezbollah's leader in Lebanon. His deputy took over, and about a month later there was a truce.",
+    "Same in Iran last year. The truce came a month after the son took over.",
+    "Back then, Iran quickly said its leader was dead. Now it's saying nothing, so no one new can step in."
+   ],
+   "zh": [
+    "2024年，以色列炸死了黎巴嫩真主党领导人，副手接班快一个月，才停火。",
+    "去年伊朗也一样，儿子接班一个月，才停火。",
+    "那次伊朗很快承认人死了，这次什么都不说，想换人也没法换。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e2",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e2f5",
+   "event": "e2",
+   "part": "view",
+   "head": {
+    "en": "Weren't the generals in charge anyway?",
+    "zh": "不是早就将领说了算吗？"
+   },
+   "en": [
+    "Weren't the generals running things anyway?",
+    "Mostly, Reuters says. But even with his name on the June deal, hardliners called the people behind it traitors.",
+    "Without his name, who'd sign the next one?"
+   ],
+   "zh": [
+    "有人会说，拿主意的，不早就是将领们了吗？",
+    "路透社也这么报道过。可6月那次，领袖点了头，去谈的人还是让强硬派骂成叛徒。",
+    "下回连领袖的名字都没有，谁还敢签？"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e2a13"
+    }
+   ]
+  },
+  {
+   "id": "e2f6",
+   "event": "e2",
+   "part": "outlook",
+   "head": {
+    "en": "Watch for who's in charge in Iran",
+    "zh": "接下来看谁出来做主"
+   },
+   "en": [
+    "So the fighting probably goes on, and a deal before March isn't likely.",
+    "Watch for the day Iran shows who's in charge, and whether they'll talk."
+   ],
+   "zh": [
+    "所以这仗多半还得打，2月底以前很难签成协议。",
+    "接下来就看伊朗谁出来做主，这个人愿不愿意谈。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e2",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e3f1",
+   "event": "e3",
+   "part": "news",
+   "head": {
+    "en": "Iran bans tankers from Gulf oil ports",
+    "zh": "伊朗不准油轮停靠海湾油港"
+   },
+   "en": [
+    "Our third story today: Iran says tankers can't pull in at the oil ports around the Gulf.",
+    "From five on Saturday afternoon, Tehran time, if a port lets one in, the Revolutionary Guards say they'll hit it.",
+    "Some reports say the ships, too."
+   ],
+   "zh": [
+    "今天分享的第三件新闻，是伊朗下了禁令：海湾一带的油港，不准油轮停靠。",
+    "伊朗革命卫队说，当地时间星期六下午五点起，哪个油港不听，就打哪个。",
+    "还有报道说，船也打。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e3"
+    },
+    {
+     "type": "clip",
+     "asset": "e3a03",
+     "from": 52.6
+    },
+    {
+     "type": "image",
+     "asset": "e3a12"
+    }
+   ]
+  },
+  {
+   "id": "e3f2",
+   "event": "e3",
+   "part": "causes",
+   "head": {
+    "en": "Why Iran did it",
+    "zh": "伊朗为什么这么做"
+   },
+   "en": [
+    "Early on Saturday, the US and Israel started bombing Iran again. The Guards, part of Iran's military, say this is payback.",
+    "It won't cost Iran many sales. The US Navy's already blocking its oil."
+   ],
+   "zh": [
+    "为什么呢？星期六凌晨，美国和以色列又炸伊朗了，革命卫队说，这是还手。",
+    "美国封了海路，伊朗自己的油早就运不出去，别人停了，它不吃亏。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "How we got here",
+      "zh": "禁令是怎么来的"
+     },
+     "lines": [
+      {
+       "en": "Early on 2 January: the US and Israel start bombing again",
+       "zh": "1月2日凌晨：美国和以色列又炸伊朗"
+      },
+      {
+       "en": "Hours later: the Guards announce the ban",
+       "zh": "几小时后：革命卫队下了禁令"
+      },
+      {
+       "en": "The Guards say bridges and power substations were hit",
+       "zh": "革命卫队说：桥和变电站挨了打"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "asset": "e3a13"
+    }
+   ]
+  },
+  {
+   "id": "e3f3",
+   "event": "e3",
+   "part": "view",
+   "head": {
+    "en": "Why go after the ports?",
+    "zh": "为什么改打油港"
+   },
+   "en": [
+    "The Guards' navy says it's done chasing ships. It'll just hit the places where they load.",
+    "I think chasing them wasn't working.",
+    "In late December, The National reports, about two-thirds of the pre-war oil was still getting through the Strait of Hormuz."
+   ],
+   "zh": [
+    "他们的海军还说，以后不追船了，直接打装油的地方。",
+    "我觉得，这等于承认，光追船没把油堵住。",
+    "据《国民报》报道，12月底，霍尔木兹海峡过的油，还有打仗前的六成多。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e3a09"
+    },
+    {
+     "type": "image",
+     "asset": "e3a14"
+    }
+   ]
+  },
+  {
+   "id": "e3f4",
+   "event": "e3",
+   "part": "view",
+   "head": {
+    "en": "It's been tried before",
+    "zh": "以前几次，后来怎么样了"
+   },
+   "en": [
+    "On the left, Houthi fighters hit Yemen's oil ports in 2022, and exports stopped for years.",
+    "Last March, Iran shut Hormuz, and drones hit Fujairah, a port in the Emirates. It was loading again the next day.",
+    "It stopped again later, but by September more oil was getting through Hormuz.",
+    "Yemen had a couple of small ports. The Gulf has plenty of big ones."
+   ],
+   "zh": [
+    "从左往右看：2022年，也门的胡塞武装打了油港，石油出口一停就是好几年。",
+    "去年3月，伊朗关了海峡，阿联酋的富查伊拉油港挨了打，隔天又装上油了。",
+    "后来又停过，不过到了9月，海峡里过的油还是多起来了。",
+    "也门就几个小港口，海湾的大油港多着呢。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e3",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e3f5",
+   "event": "e3",
+   "part": "view",
+   "head": {
+    "en": "Iran doesn't just talk",
+    "zh": "伊朗以前真动过手"
+   },
+   "en": [
+    "To be fair, Iran doesn't just talk. That same March, it badly damaged Qatar's gas plant.",
+    "But Israel had just bombed Iran's own gas field.",
+    "Now Trump says if Iran does that again, he'll destroy its energy industry. So it'll probably start with threats."
+   ],
+   "zh": [
+    "有人会说，伊朗真敢打，去年3月就打坏了卡塔尔的天然气基地。",
+    "没错，不过那回，是以色列先炸了伊朗的气田。",
+    "特朗普说了，伊朗敢打这些地方，就毁掉它的能源工业，所以伊朗多半先吓唬人。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Who hit what, and Trump's threat",
+      "zh": "能源设施：谁打过，谁放过话"
+     },
+     "lines": [
+      {
+       "en": "2 March 2026: drones hit a Saudi refinery",
+       "zh": "2026年3月2日：沙特炼油厂挨了打"
+      },
+      {
+       "en": "18 March: Israel bombs Iran's gas field",
+       "zh": "3月18日：以色列炸了伊朗气田"
+      },
+      {
+       "en": "18 March: Iran hits Qatar's gas plant",
+       "zh": "3月18日：伊朗打了卡塔尔天然气基地"
+      },
+      {
+       "en": "1 January 2027: Trump threatens Iran's energy industry",
+       "zh": "2027年1月1日：特朗普警告伊朗别打"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e3f6",
+   "event": "e3",
+   "part": "outlook",
+   "head": {
+    "en": "Watch Iran's own oil and gas",
+    "zh": "接下来看伊朗自己的油气"
+   },
+   "en": [
+    "So the oil will probably keep coming. But shipowners are nervous, so it'll stop and start, and cost more.",
+    "Watch Iran's own oil and gas fields. If they get bombed, we could run short."
+   ],
+   "zh": [
+    "船东一害怕就不来，海湾的油多半会走走停停，也更贵，但断不了。",
+    "接下来就看伊朗自己的油气田挨不挨炸，真炸了，油可能就不够用了。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e3a15"
+    },
+    {
+     "type": "image",
+     "asset": "e3a13"
+    }
+   ]
+  },
+  {
+   "id": "e4f1",
+   "event": "e4",
+   "part": "news",
+   "head": {
+    "en": "Iran fires missiles at Gulf countries",
+    "zh": "伊朗朝海湾国家打了导弹"
+   },
+   "en": [
+    "Our fourth story today is from the Gulf. Iran has fired missiles at several countries, and someone in Dubai has been killed.",
+    "Something was shot down early on Saturday, and the wreckage hit a building."
+   ],
+   "zh": [
+    "今天分享的第四件新闻，是星期六一大早，伊朗朝好几个海湾国家打了导弹。",
+    "在迪拜，导弹是拦下来了，可碎片砸中一栋楼，死了一个人。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e4"
+    },
+    {
+     "type": "clip",
+     "asset": "e4a01",
+     "from": 121.0
+    }
+   ]
+  },
+  {
+   "id": "e4f2",
+   "event": "e4",
+   "part": "causes",
+   "head": {
+    "en": "Who is Iran aiming at?",
+    "zh": "伊朗打的到底是谁"
+   },
+   "en": [
+    "The US and Israel had just bombed Iran again. Iran says it's hitting back at US forces in the Gulf.",
+    "Saudi Arabia and Kuwait see it differently. They say Iran attacked them."
+   ],
+   "zh": [
+    "美国和以色列刚又狠狠炸了伊朗。伊朗说这是还手，打的是海湾的美军。",
+    "沙特和科威特不认，说打的就是他们国家。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Two sides of the story",
+      "zh": "两边的说法"
+     },
+     "lines": [
+      {
+       "en": "Iran: we're hitting US and Israeli forces",
+       "zh": "伊朗：打的是美军和以色列"
+      },
+      {
+       "en": "Saudi Arabia, Kuwait: you attacked us",
+       "zh": "沙特、科威特：打的是我们国家"
+      }
+     ]
+    },
+    {
+     "type": "clip",
+     "asset": "e4a04",
+     "from": 39.7
+    }
+   ]
+  },
+  {
+   "id": "e4f3",
+   "event": "e4",
+   "part": "view",
+   "head": {
+    "en": "Will the Gulf get Trump to stop?",
+    "zh": "海湾国家劝得住特朗普吗"
+   },
+   "en": [
+    "You'd expect Gulf leaders to stop Trump once their cities get hurt.",
+    "I think he probably won't this time."
+   ],
+   "zh": [
+    "你可能会想，海湾国家挨了打，就会去求特朗普停手。",
+    "我觉得，这回多半没那么好劝。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e4a04",
+     "from": 9.0
+    }
+   ]
+  },
+  {
+   "id": "e4f4",
+   "event": "e4",
+   "part": "view",
+   "head": {
+    "en": "It worked twice, then it didn't",
+    "zh": "前两次劝住了，这次没有"
+   },
+   "en": [
+    "In May and August last year, Gulf leaders asked Trump to hold off. He said a deal was close, and waited.",
+    "On Friday, the Saudi crown prince reportedly asked again. No deal was close, and Trump went ahead."
+   ],
+   "zh": [
+    "去年5月和8月，海湾国家一劝，特朗普就先不打了。那时候他说快谈成了。",
+    "据报道，这个星期五，沙特王储又打电话劝特朗普。可这回离谈成还早，没劝住。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e4",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e4f5",
+   "event": "e4",
+   "part": "view",
+   "head": {
+    "en": "What's different this time",
+    "zh": "这次哪里不一样"
+   },
+   "en": [
+    "To be fair, fear did work last year. Gulf leaders were scared Iran would hit back, and Trump listened.",
+    "But the big attack hadn't started then. Now it has, and more missiles make a deal harder."
+   ],
+   "zh": [
+    "有人会说，吓唬海湾国家管用啊。那两次，他们就是怕报复才去劝的。",
+    "这话没错。可那两次还没大打，这回已经炸起来了。伊朗再打海湾，只会更难谈。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Three times the Gulf asked",
+      "zh": "海湾国家劝了三次"
+     },
+     "lines": [
+      {
+       "en": "May 2026: Trump puts off a strike",
+       "zh": "2026年5月：特朗普说先不打了"
+      },
+      {
+       "en": "August 2026: Trump calls off a big attack",
+       "zh": "2026年8月：大规模打击取消了"
+      },
+      {
+       "en": "1 January 2027: the strikes go ahead",
+       "zh": "2027年1月1日：没劝住，还是打了"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e4f6",
+   "event": "e4",
+   "part": "outlook",
+   "head": {
+    "en": "Watch the oil tankers",
+    "zh": "接下来看油轮"
+   },
+   "en": [
+    "So Gulf countries probably won't openly join the war. It'd make their cities bigger targets.",
+    "One might quietly do its own deal with Iran.",
+    "Iran has told oil tankers not to dock in the Gulf. Watch whether they still come."
+   ],
+   "zh": [
+    "所以海湾国家多半不会公开参战，不然自己的城市更容易挨打。",
+    "也有可能，哪个国家悄悄去找伊朗，先谈好。",
+    "伊朗还下了命令，不准油轮靠海湾的石油码头。接下来就看，还有没有油轮去装油。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e4a01",
+     "from": 26.0
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Iran's ban on oil tankers",
+      "zh": "伊朗不准油轮靠码头"
+     },
+     "lines": [
+      {
+       "en": "Starts 13:30 GMT on 2 January",
+       "zh": "格林尼治时间1月2日13:30起"
+      },
+      {
+       "en": "Covers the Gulf and the Gulf of Oman",
+       "zh": "包括波斯湾和阿曼湾"
+      },
+      {
+       "en": "Iran: any terminal that ignores it is a target",
+       "zh": "伊朗说：哪个码头不听，就可以打哪个"
+      },
+      {
+       "en": "Trump: hit energy sites and you'll lose yours",
+       "zh": "特朗普：敢打能源设施，就毁掉伊朗的能源"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e5f1",
+   "event": "e5",
+   "part": "news",
+   "head": {
+    "en": "The New Year truce runs out",
+    "zh": "新年停火到期，警报又响"
+   },
+   "en": [
+    "Our fifth story today: Russia and Ukraine's New Year truce ran out late on Friday.",
+    "Within minutes, missile sirens were going in Kyiv.",
+    "In the city of Sumy, flats were hit. Rescuers say at least 11 people were hurt.",
+    "Ukraine's drones were back over Russia, too."
+   ],
+   "zh": [
+    "今天分享的第五件新闻，俄乌新年停火，周五深夜到点了。",
+    "没过几分钟，基辅就响起了导弹警报。",
+    "乌克兰说，苏梅市一栋居民楼挨了炸，至少伤了11个人。",
+    "当天夜里，乌克兰无人机也飞进了俄罗斯。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e5"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "The night the truce ended",
+      "zh": "停火到期这一夜"
+     },
+     "lines": [
+      {
+       "en": "11:01 pm Friday, Kyiv time: truce ends",
+       "zh": "基辅时间周五晚11点01分：到期"
+      },
+      {
+       "en": "Sumy: nine-storey block of flats hit",
+       "zh": "苏梅：一栋九层居民楼挨了炸"
+      },
+      {
+       "en": "Ukraine says Russia sent missiles and 107 drones",
+       "zh": "乌方：俄军用了导弹和107架无人机"
+      },
+      {
+       "en": "Russia says it shot down 91 Ukrainian drones",
+       "zh": "俄方：打下91架乌克兰无人机"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e5f2",
+   "event": "e5",
+   "part": "causes",
+   "head": {
+    "en": "Three truces, two days each",
+    "zh": "停三次，每次两天"
+   },
+   "en": [
+    "In December, Trump and Putin agreed on three holiday truces, two days each.",
+    "Ukraine's President Zelensky publicly asked for one long one.",
+    "Moscow says no one asked."
+   ],
+   "zh": [
+    "去年12月，特朗普和普京说好，过节停火三次，每次两天。",
+    "乌克兰总统泽连斯基公开说，干脆连着停。",
+    "俄罗斯说，没收到这个提议。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e5a04",
+     "from": 202.5
+    },
+    {
+     "type": "clip",
+     "asset": "e5a03",
+     "from": 110.0
+    }
+   ]
+  },
+  {
+   "id": "e5f3",
+   "event": "e5",
+   "part": "view",
+   "head": {
+    "en": "Comment: Moscow can stop when it wants to",
+    "zh": "评论：导弹说停就能停"
+   },
+   "en": [
+    "Here's the odd bit. Ukraine says the drones kept coming, but Russia's missiles stopped.",
+    "I think Moscow can hold back when it wants to.",
+    "Its army hardly moved last year, so missiles are its best way to push in winter."
+   ],
+   "zh": [
+    "乌克兰说，无人机一直没停，俄军导弹真停了。",
+    "我觉得，导弹打不打，就是俄罗斯一句话的事。",
+    "去年俄军几乎没往前走，冬天逼乌克兰，主要靠导弹。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e5a03",
+     "from": 139.0
+    },
+    {
+     "type": "clip",
+     "asset": "e5a04",
+     "from": 7.2
+    }
+   ]
+  },
+  {
+   "id": "e5f4",
+   "event": "e5",
+   "part": "view",
+   "head": {
+    "en": "Comment: the strikes keep coming back",
+    "zh": "评论：每次一到期，又打起来"
+   },
+   "en": [
+    "Start on the left. Russia said it'd leave Kyiv's power plants alone until the 1st of February. Days later, it hit them.",
+    "After May's truce, it took two nights. After Christmas, about an hour.",
+    "In February, they argued about the end date. This one was set to the minute."
+   ],
+   "zh": [
+    "从左边看，去年1月底，俄罗斯答应先不打基辅电厂，2月1号到期，没两天就打了。",
+    "5月那次隔了两天，圣诞节才隔一个来小时。",
+    "2月那次哪天到期，两边说的不一样，这回几点都定好了。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e5",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e5f5",
+   "event": "e5",
+   "part": "view",
+   "head": {
+    "en": "Comment: is this how peace starts?",
+    "zh": "评论：这算和平的开头吗"
+   },
+   "en": [
+    "To be fair, the missiles did stop. Peace has to start somewhere.",
+    "But these breaks aren't getting longer."
+   ],
+   "zh": [
+    "有人会说，导弹毕竟停了，和平得慢慢来。",
+    "有道理，可那也该越停越久，现在还是两天。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Two days of truce: who says what",
+      "zh": "停火这两天，各方怎么说"
+     },
+     "lines": [
+      {
+       "en": "US military: no major long-range strikes reported",
+       "zh": "美军：没接到大规模远程袭击的报告"
+      },
+      {
+       "en": "Ukraine: 16 civilians killed, Russia broke it 9,775 times",
+       "zh": "乌方：16名平民死亡，俄军违反9775次"
+      },
+      {
+       "en": "Russia: we stuck to it, Ukraine broke it 4,007 times",
+       "zh": "俄方：自己守了停火，乌军违反4007次"
+      },
+      {
+       "en": "No one independent has checked either count",
+       "zh": "两边的数字，都没有第三方核实过"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e5f6",
+   "event": "e5",
+   "part": "outlook",
+   "head": {
+    "en": "Next: the night of the 7th of January",
+    "zh": "接下来看1月7日夜里"
+   },
+   "en": [
+    "The next truce, on the 6th, will very likely go the same way.",
+    "Watch Kyiv after 11 pm on the 7th."
+   ],
+   "zh": [
+    "1月6号又要停两天，停完很可能接着打。",
+    "就看7号晚上11点以后，警报还响不响。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "The third truce",
+      "zh": "第三次停火"
+     },
+     "lines": [
+      {
+       "en": "Orthodox Christmas, 6th and 7th of January, Moscow time",
+       "zh": "东正教圣诞节，莫斯科时间6日和7日"
+      },
+      {
+       "en": "Ends at 11:01 pm on the 7th of January, Kyiv time",
+       "zh": "基辅时间1月7日晚11点01分结束"
+      },
+      {
+       "en": "Ukraine says they'll swap 500 prisoners a side around then",
+       "zh": "乌方：7日前后再换战俘，每边500人"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e6f1",
+   "event": "e6",
+   "part": "news",
+   "head": {
+    "en": "Congo: a one-month truce",
+    "zh": "刚果（金）停火一个月"
+   },
+   "en": [
+    "Our sixth story today is from eastern Congo, where the government and M23 rebels have called a month's truce.",
+    "Ebola's killed over 7,000 people there.",
+    "The rebels say the army's already broken it. That's not confirmed."
+   ],
+   "zh": [
+    "今天分享的第六件新闻，是刚果（金）政府和反对派M23说好停火一个月。",
+    "那边正闹埃博拉，死了7000多人。",
+    "反对派说，头一天政府军就动了手，还没人核实。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e6"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Day one of the truce",
+      "zh": "停火第一天"
+     },
+     "lines": [
+      {
+       "en": "FRN (once M23) says army used artillery, drones at Bitare",
+       "zh": "FRN（原M23）：政府军用重炮和无人机打了比塔雷"
+      },
+      {
+       "en": "No one has independently confirmed it",
+       "zh": "这个说法还没人独立核实"
+      },
+      {
+       "en": "The government hadn't replied when this was reported",
+       "zh": "报道发出时，政府还没回应"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e6f2",
+   "event": "e6",
+   "part": "causes",
+   "head": {
+    "en": "Why Ebola's so hard to stop",
+    "zh": "疫情为什么压不下去"
+   },
+   "en": [
+    "This Ebola has no approved vaccine, so you have to find everyone who's been near a patient.",
+    "That's hard. In November, 34,000 people fled attacks near a town called Beni."
+   ],
+   "zh": [
+    "这种埃博拉没有获批的疫苗，谁接触过病人，只能一个个找。",
+    "可去年11月贝尼市附近遭了袭击，3万4千人逃了。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Stopping it the slow way",
+      "zh": "没有疫苗，只能一个个找"
+     },
+     "lines": [
+      {
+       "en": "The virus is Bundibugyo, a less common type of Ebola",
+       "zh": "病毒：比较少见的本迪布焦型"
+      },
+      {
+       "en": "There's no approved vaccine or treatment",
+       "zh": "还没有批准使用的疫苗和特效药"
+      },
+      {
+       "en": "In mid-December, 74.4% of contacts were being followed up",
+       "zh": "12月中旬，74.4%的接触者有人跟踪"
+      },
+      {
+       "en": "The target is 95%",
+       "zh": "目标是95%"
+      }
+     ]
+    },
+    {
+     "type": "clip",
+     "asset": "e6a02",
+     "from": 7.4
+    }
+   ]
+  },
+  {
+   "id": "e6f3",
+   "event": "e6",
+   "part": "view",
+   "head": {
+    "en": "Comment: it's about Uvira, not Ebola",
+    "zh": "评论：停火看的是仗打到哪"
+   },
+   "en": [
+    "Say you're a rebel commander, closing in on a city called Uvira.",
+    "You'd love a month's rest.",
+    "I think this truce is about that fight, not Ebola.",
+    "It reportedly leaves out Ituri, the worst-hit province."
+   ],
+   "zh": [
+    "假如你是反对派，眼看要打到乌维拉市了。",
+    "歇一个月，地盘不丢，你多半会答应。",
+    "我觉得，停火看的是仗打到哪，不是病传到哪。",
+    "有报道说，疫情最重的伊图里省没算进去。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "Four days apart",
+      "zh": "前后只差四天"
+     },
+     "lines": [
+      {
+       "en": "27 December: FRN (once M23) takes Katabona, near Uvira",
+       "zh": "12月27日：FRN（原M23）拿下卡塔博纳"
+      },
+      {
+       "en": "31 December: the truce starts",
+       "zh": "12月31日：停火开始"
+      },
+      {
+       "en": "The Ruzizi Plain, near Uvira, is one of the priority areas",
+       "zh": "优先停火的，有乌维拉附近的鲁济济平原"
+      },
+      {
+       "en": "Neither side has said the two are linked",
+       "zh": "这两件事有没有关系，双方都没说过"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Where the Ebola cases are",
+      "zh": "埃博拉病例在哪儿"
+     },
+     "lines": [
+      {
+       "en": "Ituri and North Kivu: 94% of all cases",
+       "zh": "伊图里和北基伍：占全部病例的94%"
+      },
+      {
+       "en": "South Kivu: 3 confirmed cases in the whole outbreak",
+       "zh": "南基伍：整场疫情只确诊3例"
+      },
+      {
+       "en": "The truce's four top-priority areas are in South Kivu",
+       "zh": "最优先停火的四个地方，都在南基伍"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e6f4",
+   "event": "e6",
+   "part": "view",
+   "head": {
+    "en": "Comment: we've seen truces here before",
+    "zh": "评论：以前也停过火"
+   },
+   "en": [
+    "There was a truce in July 2024. Six months later, M23 took Goma.",
+    "They signed another in July 2025. By December, they were in Uvira.",
+    "The rules are clearer now, but no one's settled who gets those cities."
+   ],
+   "zh": [
+    "2024年7月也停过，半年后M23拿下戈马市。",
+    "2025年7月又签了，12月它就进了乌维拉。",
+    "这次规矩细了，可两座城归谁管还没谈妥。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e6",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e6f5",
+   "event": "e6",
+   "part": "view",
+   "head": {
+    "en": "Comment: who didn't sign",
+    "zh": "评论：还有人没签字"
+   },
+   "en": [
+    "To be fair, it covers parts of North Kivu, where most new cases are.",
+    "If fewer people have to run, Ebola spreads less.",
+    "But another group's blamed for those Beni attacks. It hasn't signed."
+   ],
+   "zh": [
+    "停火也有用，北基伍省新病例最多，有些地方也停了。",
+    "逃难的人少了，病就传得慢。",
+    "可当地官员说，袭击贝尼一带的是另一支武装，没签字。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "What the truce covers",
+      "zh": "停火管哪些地方"
+     },
+     "lines": [
+      {
+       "en": "Joint statement: fighting stops on all active fronts",
+       "zh": "联合声明：所有正在交火的前线都停火"
+      },
+      {
+       "en": "Reports: parts of North and South Kivu, not Ituri",
+       "zh": "有报道说：只管南北基伍部分地区，没有伊图里"
+      },
+      {
+       "en": "New cases on 28 December: 37 in North Kivu, 18 in Ituri",
+       "zh": "12月28日新增：北基伍37例，伊图里18例"
+      }
+     ]
+    },
+    {
+     "type": "clip",
+     "asset": "e6a02",
+     "from": 7.4
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Around Beni",
+      "zh": "贝尼一带"
+     },
+     "lines": [
+      {
+       "en": "Local officials blamed the ADF for November's attack",
+       "zh": "当地官员说，11月的袭击是ADF干的"
+      },
+      {
+       "en": "The ADF is linked to Islamic State and hasn't signed",
+       "zh": "ADF：和“伊斯兰国”有联系，没签字"
+      },
+      {
+       "en": "Radio Okapi: some Ebola checkpoints empty on 28 December",
+       "zh": "奥卡皮电台：12月28日，好几个检查站没人"
+      },
+      {
+       "en": "Staff were on strike, owed six to seven months of bonuses",
+       "zh": "补贴欠了六七个月，工作人员在罢工"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e6f6",
+   "event": "e6",
+   "part": "outlook",
+   "head": {
+    "en": "Next: the 31st of January",
+    "zh": "接下来看1月31日"
+   },
+   "en": [
+    "Ebola will very likely keep spreading, and fighting will probably start again by late March.",
+    "If they renew on the 31st of January, see if Ituri's included."
+   ],
+   "zh": [
+    "埃博拉很可能还会传，3月底前两边多半又打起来。",
+    "停火1月31日到期，要续的话，就看有没有伊图里。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "The truce ends on 31 January",
+      "zh": "1月31日停火到期"
+     },
+     "lines": [
+      {
+       "en": "It can be renewed if both sides agree",
+       "zh": "双方都同意，就能接着停"
+      },
+      {
+       "en": "The head of the WHO had asked for at least six months",
+       "zh": "世卫组织总干事之前要求至少停六个月"
+      },
+      {
+       "en": "The WHO chief also wants Ituri included",
+       "zh": "他还呼吁把伊图里算进去"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e7f1",
+   "event": "e7",
+   "part": "news",
+   "head": {
+    "en": "US may be getting ready to hit Cuba again",
+    "zh": "美国可能再次空袭古巴"
+   },
+   "en": [
+    "Our seventh story today is Cuba. The Wall Street Journal says the US is moving weapons in and could strike again.",
+    "Some officials say President Trump hasn't decided yet."
+   ],
+   "zh": [
+    "今天分享的第七件新闻，是古巴的事。《华尔街日报》说，美国在调装备，可能再炸一次。",
+    "有官员说，特朗普总统还没拍板。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e7"
+    }
+   ]
+  },
+  {
+   "id": "e7f2",
+   "event": "e7",
+   "part": "causes",
+   "head": {
+    "en": "Bombing Cuba hasn't got talks going",
+    "zh": "炸了一次，没谈起来"
+   },
+   "en": [
+    "The US bombed a Havana shipyard on the 28th of December, saying Cuba's drones were a threat.",
+    "Cuba says they're just for defence.",
+    "It cut ties that same day, and talks haven't got anywhere."
+   ],
+   "zh": [
+    "上个月28号，美国炸了哈瓦那一个船厂，说古巴的无人机有威胁。",
+    "古巴说，那是拿来防守的。",
+    "古巴当天就断了交，两边到现在也没谈起来。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e7a02",
+     "from": 28.5
+    },
+    {
+     "type": "clip",
+     "asset": "e7a03",
+     "from": 41.5
+    },
+    {
+     "type": "image",
+     "asset": "e7a09"
+    }
+   ]
+  },
+  {
+   "id": "e7f3",
+   "event": "e7",
+   "part": "view",
+   "head": {
+    "en": "Comment: look at what the US is asking for",
+    "zh": "评论：要紧的是那张单子"
+   },
+   "en": [
+    "What matters, I think, is what the US wants.",
+    "The Journal says it wants state companies sold and the internet opened up, and it's offered some leaders exile.",
+    "For them, that means giving up power, and more bombs won't get a yes."
+   ],
+   "zh": [
+    "我觉得，最要紧的是美国开的那张单子。",
+    "报道说，美国要古巴卖国企、放开互联网，还说有些高官可以去国外流亡。",
+    "这不就是叫古巴领导人交权吗？再炸一次也没用。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "What the US wants, as reported",
+      "zh": "报道说，美国要古巴做这些"
+     },
+     "lines": [
+      {
+       "en": "Free political prisoners",
+       "zh": "释放政治犯"
+      },
+      {
+       "en": "Sell state companies, change the banks",
+       "zh": "卖掉国企，改革银行"
+      },
+      {
+       "en": "Open up the internet",
+       "zh": "放开互联网"
+      },
+      {
+       "en": "End security ties with Russia and China",
+       "zh": "不再跟俄罗斯、中国搞安全合作"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e7f4",
+   "event": "e7",
+   "part": "view",
+   "head": {
+    "en": "Comment: what happened in Iraq and Iran",
+    "zh": "评论：伊拉克和伊朗的往事"
+   },
+   "en": [
+    "In 2003, Iraq's leaders were told to leave. A huge army was waiting, and they still said no.",
+    "In 2025 the US hit Iran. Talks failed, and then there was a war.",
+    "Now it's Cuba, but Israel isn't helping, so a full war's less likely."
+   ],
+   "zh": [
+    "2003年，美国大军都到边上了，叫伊拉克领导人走，他们就是不走。",
+    "再看伊朗，2025年先挨了炸，后来没谈成，就真打起来了。",
+    "古巴也挨了炸，不过没有以色列帮着打，多半闹不成大仗。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e7",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e7f5",
+   "event": "e7",
+   "part": "view",
+   "head": {
+    "en": "Comment: would one more hit do it?",
+    "zh": "评论：再炸一次有用吗？"
+   },
+   "en": [
+    "You might say, Cuba's short of fuel, so wouldn't one more hit do it?",
+    "Months of heavy bombing might, but that's not what's being reported."
+   ],
+   "zh": [
+    "你可能会问，古巴连油都缺了，再炸一下不就松口了？",
+    "狠狠炸几个月，也许行。可报道里说的不是这种打法。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e7a03",
+     "from": 172.0
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Would another strike work?",
+      "zh": "再炸一次，有没有用？"
+     },
+     "lines": [
+      {
+       "en": "US officials: it may help Cubans who want to talk",
+       "zh": "美国官员：能帮到想谈判的人"
+      },
+      {
+       "en": "CNN's sources: no sign the government's about to fall",
+       "zh": "CNN消息人士：没有要垮的迹象"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e7f6",
+   "event": "e7",
+   "part": "outlook",
+   "head": {
+    "en": "What to watch: does the US ask for less?",
+    "zh": "接下来看美国肯不肯少要"
+   },
+   "en": [
+    "There'll probably be another small strike. Stopping now would look like backing down.",
+    "Watch whether the US asks for less. That's when real talks can start."
+   ],
+   "zh": [
+    "现在收手就像认输，所以美国多半还会小炸一次。",
+    "接下来就看美国肯不肯少要一点，肯了才谈得起来。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e7a09"
+    }
+   ]
+  },
+  {
+   "id": "e8f1",
+   "event": "e8",
+   "part": "news",
+   "head": {
+    "en": "It's now illegal to sell China the top AI chips",
+    "zh": "美国立法：最强AI芯片不卖中国"
+   },
+   "en": [
+    "Our eighth story today is about AI chips. It's now against US law to sell China the best ones.",
+    "President Trump didn't sign it or stop it. The deadline passed, and it became law.",
+    "China says it'll hit back."
+   ],
+   "zh": [
+    "今天分享的第八件新闻，美国有了新法律，最强的AI芯片，一律不准卖给中国。",
+    "特朗普总统没签字，也没拦着，期限一到就成了法律。",
+    "中国说一定会还手。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e8"
+    },
+    {
+     "type": "clip",
+     "asset": "e8a08",
+     "from": 251.5
+    }
+   ]
+  },
+  {
+   "id": "e8f2",
+   "event": "e8",
+   "part": "causes",
+   "head": {
+    "en": "Why Congress stepped in",
+    "zh": "国会为什么要管这件事"
+   },
+   "en": [
+    "Last month there were claims chips from Nvidia, a US company, were being smuggled into China.",
+    "That worried Congress, and the lower house passed the law 331 to nil."
+   ],
+   "zh": [
+    "上个月，有人说美国公司英伟达的芯片，偷偷运进了中国。",
+    "国会坐不住了，众议院331票赞成，没人反对。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e8a12"
+    }
+   ]
+  },
+  {
+   "id": "e8f3",
+   "event": "e8",
+   "part": "view",
+   "head": {
+    "en": "Comment: we've been here three times before",
+    "zh": "评论：这样的事有过三回"
+   },
+   "en": [
+    "In 2022 the US limited China's chips. Nearly nine months later, China limited two metals America needs.",
+    "In 2024 it happened again, but China hit back within days.",
+    "In 2025 it was rare earths, which US factories need. Then both sides hit pause."
+   ],
+   "zh": [
+    "2022年，美国先卡芯片，快九个月后，中国才管起美国要用的两种金属。",
+    "2024年美国又收紧，中国马上还手。",
+    "2025年中国连稀土也管了，不过才一个月，两边都停了手。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "event": "e8",
+     "chart": "time"
+    }
+   ]
+  },
+  {
+   "id": "e8f4",
+   "event": "e8",
+   "part": "view",
+   "head": {
+    "en": "Comment: a law is harder to undo",
+    "zh": "评论：这回不是说停就能停"
+   },
+   "en": [
+    "I think this one's harder to undo.",
+    "The others were rules officials could switch off.",
+    "This is a law, so the White House can't bargain over the best chips before mid-2028."
+   ],
+   "zh": [
+    "我觉得，这次没那么好谈了。",
+    "以前是部门定的规矩，官员说停就停。",
+    "这次是国会立的法，2028年年中前，白宫没法拿最强的芯片谈条件。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e8a15"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "What the law says",
+      "zh": "法律是怎么写的"
+     },
+     "lines": [
+      {
+       "en": "Most powerful AI chips: can't be sold to China",
+       "zh": "最强的AI芯片：卖给中国一律不批"
+      },
+      {
+       "en": "Weaker ones, like Nvidia's H200: can still apply",
+       "zh": "弱一些的，比如英伟达H200：还能申请"
+      },
+      {
+       "en": "What counts as a top chip: can't change until mid-2028",
+       "zh": "哪些算“最强”：2028年年中前不能改"
+      },
+      {
+       "en": "Became law: most say 1 or 2 Jan; Times of India says 8 Jan",
+       "zh": "成为法律：多家说1月1日或2日，《印度时报》说8日"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e8f5",
+   "event": "e8",
+   "part": "view",
+   "head": {
+    "en": "Comment: what about TikTok?",
+    "zh": "评论：TikTok那次拖过去了"
+   },
+   "en": [
+    "What about TikTok? Trump put off that ban five times and got his deal.",
+    "But TikTok kept running if nobody did anything. These chips need someone to say yes."
+   ],
+   "zh": [
+    "你可能想起TikTok，法律说要禁，特朗普拖了五次，还是谈成了买卖。",
+    "不过TikTok没人管，照样能用。芯片没人点头，就卖不了。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e8a02",
+     "from": 6.5
+    },
+    {
+     "type": "clip",
+     "asset": "e8a06",
+     "from": 187.0
+    }
+   ]
+  },
+  {
+   "id": "e8f6",
+   "event": "e8",
+   "part": "outlook",
+   "head": {
+    "en": "Next: the 10th of January",
+    "zh": "接下来看1月10日"
+   },
+   "en": [
+    "China will probably start small, to keep the trade truce going.",
+    "Its pause on new rare earth limits ends on the 10th of January. Watch whether they extend it."
+   ],
+   "zh": [
+    "所以中国还手多半先轻一点，它也想让贸易休战撑到7月。",
+    "稀土新限制，中国先停到1月10号，就看之后用不用。"
+   ],
+   "visuals": [
+    {
+     "type": "clip",
+     "asset": "e8a02",
+     "from": 23.5
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "Dates to watch",
+      "zh": "接下来的几个日子"
+     },
+     "lines": [
+      {
+       "en": "10 January: China's pause on rare earth limits ends",
+       "zh": "1月10日：中国的稀土新限制，先停到这天"
+      },
+      {
+       "en": "27 January: China's pause on its gallium ban ends",
+       "zh": "1月27日：镓等金属的出口禁令，也先停到这天"
+      },
+      {
+       "en": "About 31 May: US deadline for allies to match its rules",
+       "zh": "约5月31日：美国要盟友在这之前跟上"
+      },
+      {
+       "en": "10 July: US-China trade truce ends",
+       "zh": "7月10日：中美贸易休战到这天为止"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": {
+    "en": "Who's stuck in the middle?",
+    "zh": "这几件事，谁夹在中间？"
+   },
+   "en": [
+    "The US is bombing Iran. The Wall Street Journal says it's getting ready in case Trump hits Cuba again.",
+    "Trump says Iran's leader might be dead, but Iran's still firing at its neighbours.",
+    "Trump helped with Ukraine's truce, and let new limits on chips for China become law.",
+    "The Gulf's in the middle. The Saudis reportedly asked Trump to hold off. Now oil ports are threatened. Ebola's a separate story."
+   ],
+   "zh": [
+    "美国正在打伊朗。《华尔街日报》说，美军可能还要再炸古巴，特朗普还没拍板。",
+    "伊朗最高领袖是死是活，还没准信。伊朗照样朝海湾邻国打导弹，还说要打油港。",
+    "俄乌停火，特朗普也帮着谈过。美国立法限制芯片卖给中国，他没签字，也没拦。",
+    "海湾国家夹在中间，据报道，沙特劝过特朗普别打。刚果（金）的埃博拉是另一回事。"
+   ],
+   "visuals": [
+    {
+     "type": "chart",
+     "chart": "clusters"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "What's linked to what",
+      "zh": "谁和哪几件事有关"
+     },
+     "lines": [
+      {
+       "en": "Trump: Iran, Cuba, the Ukraine truce, chips for China",
+       "zh": "特朗普：伊朗、古巴、俄乌停火、对华芯片"
+      },
+      {
+       "en": "New US limits on chips for China: now law",
+       "zh": "美国对华芯片新限制：已经成了法律"
+      },
+      {
+       "en": "The Gulf: hit by missiles, oil ports under threat",
+       "zh": "海湾：挨了导弹，油港也受威胁"
+      },
+      {
+       "en": "Ebola in DR Congo: a separate story",
+       "zh": "刚果（金）的埃博拉：另一回事"
+      }
+     ]
+    }
+   ],
+   "id": "links",
+   "event": null,
+   "part": "links"
+  },
+  {
+   "head": {
+    "en": "Keep an eye on the Gulf's oil ports",
+    "zh": "接下来，就看海湾的油港"
+   },
+   "en": [
+    "So what would I watch next? The Gulf's oil ports. Iran says it'll hit any port that lets a tanker in.",
+    "If tankers keep loading, the threat hasn't scared them off. If a big port gets knocked out, the war probably gets a lot bigger.",
+    "Trump called off strikes a few times last year. I think he'll probably do it again, even if Iran won't give in.",
+    "Thanks for listening. I'll see you tomorrow morning."
+   ],
+   "zh": [
+    "接下来看什么？就看海湾的油港。伊朗放了话，哪个港口让油轮停靠，就打哪个。",
+    "油轮要是照样来装油，就说明没吓住人。要是哪个大油港真炸瘫了，这仗多半越打越大。",
+    "特朗普去年就喊停过好几次。我觉得，这回多半也是他自己先停手，不是伊朗认输。",
+    "谢谢你听到这儿，明天早上再见。"
+   ],
+   "visuals": [
+    {
+     "type": "card",
+     "title": {
+      "en": "The oil ports: who's said what",
+      "zh": "油港：两边都放了狠话"
+     },
+     "lines": [
+      {
+       "en": "Iran: no tankers from 5 pm Saturday, Tehran time",
+       "zh": "伊朗：德黑兰时间周六下午5点起，不准油轮停靠"
+      },
+      {
+       "en": "That's the Persian Gulf and the Gulf of Oman",
+       "zh": "波斯湾和阿曼湾的油港都算在内"
+      },
+      {
+       "en": "Iran hasn't said which ports, or when it ends",
+       "zh": "哪几个港口，到哪天为止，伊朗没说"
+      },
+      {
+       "en": "Trump: if Iran hits energy sites, he'll wreck Iran's",
+       "zh": "特朗普：伊朗敢打能源设施，就毁掉它自己的"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "When Trump stopped or held off in 2026",
+      "zh": "2026年，特朗普几次喊停"
+     },
+     "lines": [
+      {
+       "en": "7 April: agreed to a truce",
+       "zh": "4月7日：同意停火"
+      },
+      {
+       "en": "11 June: called off a round of strikes",
+       "zh": "6月11日：取消了一次空袭"
+      },
+      {
+       "en": "27 July: put the strikes on hold",
+       "zh": "7月27日：暂停空袭"
+      },
+      {
+       "en": "1 August: called off another planned attack",
+       "zh": "8月1日：又取消了一次空袭"
+      }
+     ]
+    }
+   ],
+   "id": "close",
+   "event": null,
+   "part": "close"
+  }
+ ],
+ "short": [
+  {
+   "head": {
+    "en": "US and Israel bomb Iran again; Iran hits back",
+    "zh": "美国以色列又炸伊朗，伊朗还手了"
+   },
+   "id": "hello",
+   "event": null,
+   "part": "open",
+   "visuals": [
+    {
+     "type": "agenda",
+     "title": {
+      "en": "Today: eight stories",
+      "zh": "今天分享八件新闻"
+     },
+     "lines": [
+      {
+       "en": "US and Israel bomb Iran again",
+       "zh": "美国和以色列又炸伊朗了"
+      },
+      {
+       "en": "Is Iran's supreme leader alive?",
+       "zh": "伊朗最高领袖生死不明"
+      },
+      {
+       "en": "Iran bans tankers from Gulf oil ports",
+       "zh": "伊朗不准油轮停靠海湾油港"
+      },
+      {
+       "en": "Iran fires missiles at Gulf countries",
+       "zh": "伊朗朝海湾国家打了导弹"
+      },
+      {
+       "en": "The New Year truce runs out",
+       "zh": "新年停火到期，警报又响"
+      },
+      {
+       "en": "Congo: a one-month truce",
+       "zh": "刚果（金）停火一个月"
+      },
+      {
+       "en": "US may be getting ready to hit Cuba again",
+       "zh": "美国可能再次空袭古巴"
+      },
+      {
+       "en": "It's now illegal to sell China the top AI chips",
+       "zh": "美国立法：最强AI芯片不卖中国"
+      }
+     ]
+    }
+   ],
+   "en": [
+    "Hello, this is PL&RS.",
+    "It's the 2nd of January, and I'd like to share eight stories with you."
+   ],
+   "zh": [
+    "大家好，这里是 PL&RS 频道。",
+    "今天是1月2日，我想和你分享八件新闻。"
+   ]
+  },
+  {
+   "id": "e1s1",
+   "event": "e1",
+   "part": "news",
+   "head": {
+    "en": "US and Israel bomb Iran again",
+    "zh": "美国和以色列又炸伊朗了"
+   },
+   "en": [
+    "Our first story: the US and Israel are bombing Iran again. There are reports of explosions in Tehran and other cities.",
+    "Iran's fired missiles and drones back at Israel, and at Gulf countries with American bases.",
+    "Donald Trump says there's no time limit on the strikes."
+   ],
+   "zh": [
+    "第一件新闻，美国和以色列又炸伊朗了，德黑兰等地都有爆炸声。",
+    "伊朗马上还手，用导弹和无人机打以色列，也打驻着美军的海湾国家。",
+    "要打多久？特朗普说，没有期限。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e1"
+    },
+    {
+     "type": "image",
+     "asset": "e1a13"
+    },
+    {
+     "type": "image",
+     "asset": "e1a14"
+    }
+   ]
+  },
+  {
+   "id": "e2s1",
+   "event": "e2",
+   "part": "news",
+   "head": {
+    "en": "Is Iran's supreme leader alive?",
+    "zh": "伊朗最高领袖生死不明"
+   },
+   "en": [
+    "Our second story: no one's sure if Iran's supreme leader is alive.",
+    "Early on Saturday, the US and Israel hit a compound in the city of Mashhad, reportedly to get him.",
+    "Israel reportedly thinks he's dead. Iran won't say, but it's already firing back."
+   ],
+   "zh": [
+    "第二件新闻，伊朗最高领袖是死是活，谁也说不准。",
+    "星期六凌晨，美国和以色列炸了马什哈德市。",
+    "据报道就是冲他去的，以色列认为他死了。伊朗没表态，当天还了手。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e2"
+    },
+    {
+     "type": "image",
+     "asset": "e2a13"
+    }
+   ]
+  },
+  {
+   "id": "e3s1",
+   "event": "e3",
+   "part": "news",
+   "head": {
+    "en": "Iran bans tankers from Gulf oil ports",
+    "zh": "伊朗不准油轮停靠海湾油港"
+   },
+   "en": [
+    "Our third story: Iran says oil tankers can't pull in at the oil ports around the Gulf.",
+    "If a port lets one in, Iran's Revolutionary Guards say they'll hit it.",
+    "This came just hours after the US and Israel started bombing Iran again."
+   ],
+   "zh": [
+    "第三件新闻，伊朗不准油轮停靠海湾一带的油港了。",
+    "伊朗革命卫队放了话，哪个油港不听，就打哪个。",
+    "下禁令前几个小时，美国和以色列刚刚又开始炸伊朗。"
+   ],
+   "visuals": [
+    {
+     "type": "image",
+     "asset": "e3a15"
+    },
+    {
+     "type": "clip",
+     "asset": "e3a03",
+     "from": 52.6
+    },
+    {
+     "type": "map",
+     "event": "e3"
+    }
+   ]
+  },
+  {
+   "id": "e4s1",
+   "event": "e4",
+   "part": "news",
+   "head": {
+    "en": "Iran fires missiles at Gulf countries",
+    "zh": "伊朗朝海湾国家打了导弹"
+   },
+   "en": [
+    "Our fourth story: the US and Israel bombed Iran again, and now Iran has fired missiles at several Gulf countries.",
+    "In Dubai, falling wreckage killed one person and hurt two more.",
+    "Iran says it's after US forces. Saudi Arabia and Kuwait say it attacked them."
+   ],
+   "zh": [
+    "第四件新闻，美国和以色列又炸了伊朗，伊朗就朝海湾国家打了导弹。",
+    "碎片掉在迪拜，死了一个人，伤了两个。",
+    "伊朗说打的是美军，沙特和科威特说打的是他们国家。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e4"
+    },
+    {
+     "type": "clip",
+     "asset": "e4a01",
+     "from": 121.0
+    },
+    {
+     "type": "clip",
+     "asset": "e4a04",
+     "from": 39.7
+    }
+   ]
+  },
+  {
+   "id": "e5s1",
+   "event": "e5",
+   "part": "news",
+   "head": {
+    "en": "The New Year truce runs out",
+    "zh": "新年停火到期，警报又响"
+   },
+   "en": [
+    "Our fifth story: the New Year truce between Russia and Ukraine lasted two days, then ran out late on Friday night.",
+    "Within minutes, missile sirens were going in Kyiv.",
+    "Ukraine's President, Volodymyr Zelensky, wanted it to keep going, but Moscow stuck to two days."
+   ],
+   "zh": [
+    "第五件新闻，俄罗斯和乌克兰的新年停火，周五深夜到点了。",
+    "没过几分钟，基辅就响起了导弹警报。",
+    "乌克兰总统泽连斯基想接着停，可俄罗斯每次还是只停两天。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e5"
+    },
+    {
+     "type": "clip",
+     "asset": "e5a03",
+     "from": 110.0
+    }
+   ]
+  },
+  {
+   "id": "e6s1",
+   "event": "e6",
+   "part": "news",
+   "head": {
+    "en": "Congo: a one-month truce",
+    "zh": "刚果（金）停火一个月"
+   },
+   "en": [
+    "Our sixth story is from eastern Congo, where the government and M23 rebels have called a month's truce to let aid in.",
+    "Ebola's killed over 7,000 people there. Only West Africa's outbreak in 2014 killed more.",
+    "But the truce reportedly leaves out Ituri, the worst-hit province."
+   ],
+   "zh": [
+    "第六件新闻，刚果（金）政府和反对派M23停火一个月，让救援进去。",
+    "那边闹埃博拉，死了7000多人，只比当年西非少。",
+    "有报道说，最严重的伊图里省没算进去。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e6"
+    },
+    {
+     "type": "image",
+     "asset": "e6a12"
+    },
+    {
+     "type": "card",
+     "title": {
+      "en": "What the truce covers",
+      "zh": "停火管哪些地方"
+     },
+     "lines": [
+      {
+       "en": "Joint statement: fighting stops on all active fronts",
+       "zh": "联合声明：所有正在交火的前线都停火"
+      },
+      {
+       "en": "Reports: parts of North and South Kivu, not Ituri",
+       "zh": "有报道说：只管南北基伍部分地区，没有伊图里"
+      },
+      {
+       "en": "It runs until 31 January",
+       "zh": "停到1月31日"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e7s1",
+   "event": "e7",
+   "part": "news",
+   "head": {
+    "en": "US may be getting ready to hit Cuba again",
+    "zh": "美国可能再次空袭古巴"
+   },
+   "en": [
+    "Our seventh story is Cuba. The Wall Street Journal says the US is moving weapons in and could strike again.",
+    "Some officials say President Trump hasn't decided yet.",
+    "The first strike was in late December, on a shipyard in Havana."
+   ],
+   "zh": [
+    "第七件新闻，《华尔街日报》说，美国正在调装备，可能要再炸一次古巴。",
+    "有美国官员说，特朗普总统还没拍板。",
+    "上个月28号，美国已经炸过哈瓦那的一个船厂。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e7"
+    },
+    {
+     "type": "clip",
+     "asset": "e7a03",
+     "from": 172.0
+    },
+    {
+     "type": "clip",
+     "asset": "e7a02",
+     "from": 28.5
+    }
+   ]
+  },
+  {
+   "id": "e8s1",
+   "event": "e8",
+   "part": "news",
+   "head": {
+    "en": "It's now illegal to sell China the top AI chips",
+    "zh": "美国立法：最强AI芯片不卖中国"
+   },
+   "en": [
+    "Our eighth story: it's now against US law to sell China the most powerful AI chips.",
+    "President Trump wouldn't sign it, but he didn't stop it either. The deadline passed, and it became law.",
+    "China says it'll hit back, but it hasn't said how."
+   ],
+   "zh": [
+    "第八件新闻，美国有了一条新法律，最强的AI芯片，一律不准卖给中国。",
+    "特朗普总统没签字，也没拦着，期限一到就成了法律。",
+    "中国说一定会还手，不过没说怎么做。"
+   ],
+   "visuals": [
+    {
+     "type": "map",
+     "event": "e8"
+    },
+    {
+     "type": "clip",
+     "asset": "e8a08",
+     "from": 251.5
+    },
+    {
+     "type": "clip",
+     "asset": "e8a02",
+     "from": 23.5
+    }
+   ]
+  }
+ ],
+ "posts": {
+  "full": {
+   "en": {
+    "title": "US and Israel bomb Iran again, and Iran threatens the Gulf's oil ports | PL&RS",
+    "text": "The US and Israel are bombing Iran again, and no one's sure if its supreme leader is alive. Iran's fired back at Israel and at Gulf countries, and says it'll hit any oil port that lets a tanker in. We also get to the end of the New Year truce in Ukraine, a one-month truce in eastern Congo in the middle of an Ebola outbreak, a Wall Street Journal report that the US could hit Cuba again, and a new US law against selling China the top AI chips. This is the full PL&RS episode, so there's commentary as well as news: after each story I tell you what I make of it and what to watch next.",
+    "tags": [
+     "world news",
+     "Iran",
+     "Israel",
+     "Gulf oil ports",
+     "Ukraine",
+     "Cuba",
+     "AI chips",
+     "news commentary"
+    ]
+   },
+   "zh": {
+    "title": "美国和以色列又炸伊朗，伊朗放话要打海湾的油港 | PL&RS",
+    "text": "美国和以色列又开始轰炸伊朗，伊朗最高领袖是死是活，现在谁也说不准。伊朗朝以色列和海湾国家打了导弹，还放话说，哪个油港让油轮停靠就打哪个。这一期还会讲到俄乌新年停火到期、刚果（金）停火一个月和那边的埃博拉、《华尔街日报》说美国可能再炸古巴，还有美国立法不准把最强的AI芯片卖给中国。这是 PL&RS 的完整版，有新闻也有评论：每件事讲完，我会说说自己怎么看，接下来该看什么。",
+    "tags": [
+     "国际新闻",
+     "伊朗",
+     "以色列",
+     "海湾油港",
+     "俄乌停火",
+     "古巴",
+     "AI芯片",
+     "新闻评论"
+    ]
+   }
+  },
+  "short": {
+   "en": {
+    "title": "Eight stories: Iran bombed again, Gulf oil ports threatened, Ukraine truce over | PL&RS",
+    "text": "The US and Israel are bombing Iran again, and Iran's firing back. It's also threatening the Gulf's oil ports. Plus Ukraine's truce running out, a truce in Congo, Cuba, and a new US law on AI chips. Eight quick stories from PL&RS. #News #Iran #Ukraine",
+    "tags": [
+     "world news",
+     "Iran",
+     "Ukraine",
+     "Congo",
+     "Cuba",
+     "AI chips",
+     "PL&RS"
+    ]
+   },
+   "zh": {
+    "title": "今天8件新闻：伊朗又挨炸，海湾油港受威胁，俄乌停火到期 | PL&RS",
+    "text": "美国和以色列又轰炸伊朗，伊朗马上还手，还放话要打海湾的油港。另外还有俄乌停火到期、刚果（金）停火一个月、《华尔街日报》说美国可能再炸古巴，和美国不准把最强AI芯片卖给中国的新法律。PL&RS 用两分钟左右，带你听完今天这8件事。#新闻 #伊朗 #俄乌",
+    "tags": [
+     "国际新闻",
+     "伊朗",
+     "俄乌停火",
+     "刚果（金）",
+     "古巴",
+     "AI芯片",
+     "PL&RS"
+    ]
+   }
+  }
+ }
+}

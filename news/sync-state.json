@@ -74,6 +74,26 @@
   "news/days/2027-01-02/networks/e9.json": "e87e5f62a9969dd62c3060625fb2c7d818dc4283",
   "news/days/2027-01-02/analysis/e10.json": "1445df301c29fbf12ac5899fb42729ef732b5814",
   "news/days/2027-01-02/networks/e10.json": "47c5b1f4867396ef05aeaa2fa8f6009ab3b92007",
-  "news/days/2027-01-02/README.md": "4249a804ccb2dfb7335ac2a02dab69bea7cce1cb"
+  "news/days/2027-01-02/README.md": "4249a804ccb2dfb7335ac2a02dab69bea7cce1cb",
+  "news/days/2027-01-02-pm/events.json": "429000df39674ca4e078004c373817f83c98de61",
+  "news/days/2027-01-02-pm/metrics.json": "999c0ea300b0cc88ce7fddcfc1e22ff519b11347",
+  "news/days/2027-01-02-pm/script.json": "e947ddd6b66d453769168b2f7172d23d30bfbfc2",
+  "news/days/2027-01-02-pm/analysis/e1.json": "7dd2290dac2096e6d30d365e9503b6c3a687c4a4",
+  "news/days/2027-01-02-pm/networks/e1.json": "3f4eb5b032e9b76c26e134ef71fa1e491b3e886d",
+  "news/days/2027-01-02-pm/analysis/e2.json": "09898e03acc71a50a473f8a639b106e57a807d58",
+  "news/days/2027-01-02-pm/networks/e2.json": "50d8728f3a2091fc6fd35a6d04587618e3707242",
+  "news/days/2027-01-02-pm/analysis/e3.json": "1fd4fbf180563a7e6060c637496aeded04a154b3",
+  "news/days/2027-01-02-pm/networks/e3.json": "2c3e1d025f3e73bd584aaf8f56e6739a0391c8c4",
+  "news/days/2027-01-02-pm/analysis/e4.json": "9954f7a6ddbabd4136090086f146b8e3784b46a3",
+  "news/days/2027-01-02-pm/networks/e4.json": "500684934010987b23bc1bff8e0a8c460b4df432",
+  "news/days/2027-01-02-pm/analysis/e5.json": "31c12ee631649a92cabfc9bdb53e6d38a0abde6d",
+  "news/days/2027-01-02-pm/networks/e5.json": "566511a454d7c6875360b30ebf8268c7e17fc72b",
+  "news/days/2027-01-02-pm/analysis/e6.json": "2f05fc4c6edb7bad47090fa7595073395915318f",
+  "news/days/2027-01-02-pm/networks/e6.json": "da8ae843f53870dd6ee84c25735fcb58b0954681",
+  "news/days/2027-01-02-pm/analysis/e7.json": "b0e1132a7945ac634a8391728ec874c49bfced18",
+  "news/days/2027-01-02-pm/networks/e7.json": "5adf7a613ec5fd3c58b4d5a466139d1bbf1af8d9",
+  "news/days/2027-01-02-pm/analysis/e8.json": "93cac2e09fa6c61da2bff71168e96aeed002691b",
+  "news/days/2027-01-02-pm/networks/e8.json": "7e91668766fcb5492dc6f9b48cf111612a1dad57",
+  "news/days/2027-01-02-pm/README.md": "b5adecfde77f506b7b1f15ab29034d1e106c9f81"
  }
 }

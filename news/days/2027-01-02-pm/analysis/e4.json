@@ -1,0 +1,393 @@
+{
+ "id": "e4",
+ "facts": [
+  {
+   "en": "Early on Saturday 2 January, debris from an air defence interception fell on a building in Dubai's Nad Al Sheba area. Dubai's government media office says one person was killed and two were hurt. Gulf News says the person killed was an Indian national.",
+   "zh": "1月2日星期六清早，迪拜纳德谢巴一带，拦截导弹后掉下来的碎片砸中一栋楼。迪拜政府媒体办公室说，一人死亡，两人受伤。据《海湾新闻》报道，死者是印度人。",
+   "sources": [
+    "https://gulfnews.com/uae/1-dead-2-hurt-by-debris-caused-by-irans-attack-1.500803068",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/debris-air-defence-interception-falls-dubai-building-one-killed"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "On 2 January Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain and Jordan all reported missiles or other attacks from the air. Iran's Revolutionary Guards said they had hit targets in Israel, Kuwait, Saudi Arabia, Qatar and the UAE, after new US and Israeli strikes on Iran.",
+   "zh": "1月2日，沙特、阿联酋、科威特、卡塔尔、巴林和约旦都说遇到了导弹或别的空中袭击。伊朗革命卫队说，美国和以色列又来轰炸伊朗，所以他们打了以色列、科威特、沙特、卡塔尔和阿联酋境内的目标。",
+   "sources": [
+    "https://www.khaleejtimes.com/uae/uae-missile-alert-january-2-2027-after-137-days-us-israel-iran-renewed-hostilities",
+    "https://en.yenisafak.com/world/iran-targets-at-least-7-countries-in-saturday-strikes-3727423",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-says-seven-missiles-intercepted-irgc-hits-bases-saudi-uae"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Saudi Arabia's defence ministry says it shot down seven ballistic missiles on 2 January, first five and then two more, all heading for Al-Kharj, where there is a base used by US forces. Jordan's military also says it destroyed seven. The Revolutionary Guards say they did hit the Al-Kharj base.",
+   "zh": "沙特国防部说，1月2日一共打下七枚弹道导弹，先是五枚，后来又有两枚，都是冲着海尔季去的，那里有美军使用的基地。约旦军方也说打下了七枚。伊朗革命卫队却说，海尔季的基地被他们打中了。",
+   "sources": [
+    "https://kelo.com/2027/01/01/saudi-arabia-says-it-intercepts-five-missiles-launched-from-iran-reserves-right-to-respond/",
+    "https://www.rte.ie/news/2027/0102/1604489-iran-middle-east/",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-says-seven-missiles-intercepted-irgc-hits-bases-saudi-uae"
+   ],
+   "status": "disputed"
+  },
+  {
+   "en": "On Friday 1 January, hours before President Trump confirmed the strikes, Saudi Crown Prince Mohammed bin Salman urged him in a phone call not to hit Iran again. AP, CNN and the Wall Street Journal all reported this, each from unnamed sources.",
+   "zh": "1月1日星期五，就在特朗普总统证实动手的几个小时前，沙特王储穆罕默德·本·萨勒曼在电话里劝他不要再打伊朗。美联社、CNN和《华尔街日报》都报道了这件事，消息来源都没有公开姓名。",
+   "sources": [
+    "https://gulfnews.com/world/mena/saudi-crown-prince-urged-trump-not-to-strike-iran-report-1.500802925",
+    "https://www.news-gazette.com/news/nation-world/saudi-arabia-s-mohammed-bin-salman-discouraged-trump-from-new-iran-strikes-ap-source-says/article_5ff0c249-cab7-5c86-a4fb-e09329f44c7d.html",
+    "https://www.yahoo.com/news/politics/articles/saudi-crown-prince-urged-trump-033753790.html"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The Revolutionary Guards announced a ban on oil tankers docking at terminals in the Gulf and the Gulf of Oman, starting at 13:30 GMT on 2 January. They said any terminal that breaks the ban would be a \"legitimate target\".",
+   "zh": "伊朗革命卫队宣布，从格林尼治时间1月2日13点30分起，不准油轮停靠波斯湾和阿曼湾的石油码头。他们说，哪个码头不听，就是“合法目标”。",
+   "sources": [
+    "https://defapress.ir/en/news/88459/oil-tanker-docking-at-oil-terminals-in-the-persian-gulf-and-the-gulf-of-oman-is-prohibited",
+    "https://www.yahoo.com/news/world/articles/iran-warns-tankers-against-docking-063351930.html",
+    "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Trump warned that if Iran attacks energy sites in the region, Iran's own energy sector, infrastructure and economy will be \"simultaneously obliterated\".",
+   "zh": "特朗普警告说，伊朗要是打这一带的能源设施，美国就会把伊朗的能源、基础设施和经济同时毁掉。",
+   "sources": [
+    "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+    "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The UAE closed part of its airspace for a time on 2 January. According to The National, Emirates stopped check-in in Dubai for almost three hours, started again at 10:15 am and cancelled 58 flights that day.",
+   "zh": "1月2日，阿联酋一度关闭部分领空。据阿联酋《国民报》报道，阿联酋航空在迪拜停办登机手续将近三个小时，上午10点15分才恢复，当天取消了58个航班。",
+   "sources": [
+    "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "Iraq's defence ministry says air strikes on an army site in Anbar killed three soldiers and wounded 14. The Popular Mobilisation Forces, a group of mostly Shia militias on the state payroll, say they lost 10 fighters. Neither named who did it.",
+   "zh": "伊拉克国防部说，安巴尔省一处军队驻地遭到空袭，三名士兵死亡，十四人受伤。由官方发饷、以什叶派民兵为主的“人民动员力量”说，自己死了十个人。双方都没有说是谁干的。",
+   "sources": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/three-iraqi-soldiers-10-pmf-fighters-killed-attacks-across-various",
+    "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+   ],
+   "status": "confirmed"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "Did the missiles get through? The Revolutionary Guards say they hit fuel depots at Al Minhad in the UAE, and radar and fuel tanks at Al Udeid in Qatar. Gulf governments talk about interceptions, and Qatar says there was no damage in residential areas. Reporters have not been able to check Iran's claims.",
+   "zh": "导弹到底打中没有？伊朗革命卫队说，打中了阿联酋明哈德基地的油库，还有卡塔尔乌代德基地的雷达和油罐。海湾各国说的都是拦截，卡塔尔说居民区没有损失。伊朗的说法，媒体还没办法核实。"
+  },
+  {
+   "en": "Who was the target? Iran says it is hitting US and Israeli forces, and tells its neighbours not to let their land be used against it. Saudi Arabia, Kuwait and Bahrain say it was an attack on their countries and broke international law.",
+   "zh": "打的到底是谁？伊朗说打的是美军和以色列，还要邻国别把地方借给别人来打它。沙特、科威特和巴林说，这就是打他们的国家，违反了国际法。"
+  },
+  {
+   "en": "Who fired at the UAE? The first UAE statements spoke of a threat and did not say where it came from. The Revolutionary Guards themselves say they attacked targets in the UAE.",
+   "zh": "打向阿联酋的是谁？阿联酋一开始只说发现威胁，没有说是从哪里来的。伊朗革命卫队自己说，打了阿联酋境内的目标。"
+  },
+  {
+   "en": "When did Trump make up his mind? Axios says he and Israel's prime minister secretly agreed on the strikes on 22 December. ABC's sources say he decided on Thursday 31 December and gave the final go-ahead on Friday. But on Thursday Trump himself told Axios that no decision had been made.",
+   "zh": "特朗普是什么时候拿定主意的？Axios新闻网说，12月22日他就和以色列总理私下说好了要打。美国广播公司的消息人士说，他是12月31日星期四决定的，星期五才最后下令。可星期四那天，特朗普自己对Axios说，还没有决定。"
+  }
+ ],
+ "background": {
+  "en": "The war began on 28 February 2026, when the US and Israel attacked Iran. Iran hit back at Israel and at Gulf countries that host US forces. A ceasefire came in April and a framework deal in June, but the deal fell apart in July. After that there were quiet weeks and sudden flare-ups, until the US and Israel went back to large-scale strikes on 1 January US time.",
+  "zh": "这场仗是2026年2月28日开打的，美国和以色列先动手打伊朗。伊朗还击以色列，也打有美军驻扎的海湾国家。4月停了火，6月谈出一个框架协议，7月就垮了。后来打打停停，直到美国时间1月1日，美国和以色列又开始大规模轰炸。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "The US and Israel started a new round of heavy strikes on Iran. The Guards say their missiles are the answer to that, and the attacks on the Gulf began within hours.",
+    "zh": "美国和以色列对伊朗发动新一轮大轰炸。革命卫队说，发射导弹就是还击。几个小时之内，海湾国家就挨打了。",
+    "sources": [
+     "https://www.khaleejtimes.com/uae/uae-missile-alert-january-2-2027-after-137-days-us-israel-iran-renewed-hostilities",
+     "https://en.yenisafak.com/world/iran-targets-at-least-7-countries-in-saturday-strikes-3727423"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "US bases sit inside Gulf countries, a short missile flight from Iran. Iran can't match the US in a straight fight, so, as analysts told Reuters in November, it tries to wear the US down and put pressure on the countries that host its forces.",
+    "zh": "美军基地就在海湾国家境内，离伊朗很近。正面打，伊朗打不过美国。去年11月有分析人士对路透社说，伊朗的办法是慢慢消耗美国，同时给收留美军的国家施压。",
+    "sources": [
+     "https://www.al-monitor.com/originals/2026/11/analysis-trumps-iran-threat-renews-gulf-fears-war-it-didnt-choose"
+    ]
+   },
+   {
+    "en": "The main quarrels were never settled. Iran wants the US naval blockade and sanctions lifted. The US wants Iran to give up its nuclear program and its claim over the Strait of Hormuz.",
+    "zh": "最要紧的几件事一直没谈成。伊朗要美国撤掉海上封锁，取消制裁。美国要伊朗放弃核计划，也别再说霍尔木兹海峡归它管。",
+    "sources": [
+     "https://cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "security",
+   "en": "Gulf cities are under missile alerts again. The UAE alert was its first in 137 days, according to Khaleej Times. Even a successful interception can kill people on the ground.",
+   "zh": "海湾城市又响起了导弹警报。据《海湾时报》报道，阿联酋上一次发警报是137天以前。就算导弹拦下来了，碎片掉下来也会死人。"
+  },
+  {
+   "field": "economy",
+   "en": "Flights across the region were cancelled or sent the long way round on a busy New Year weekend. If tankers stay away from the oil terminals, oil exports will very likely suffer too.",
+   "zh": "新年假期正是出门的时候，这一带很多航班取消或者绕路。油轮要是不敢靠码头，石油出口很可能也会受影响。"
+  },
+  {
+   "field": "politics",
+   "en": "Saudi Arabia and Kuwait are doing two things at once: saying they have the right to hit back, and asking for mediation to start again.",
+   "zh": "沙特和科威特同时在做两件事：一边说自己有权还手，一边要求重新开始调解。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "security",
+   "until": "2027-01-31",
+   "leaning": "strong",
+   "en": "By the end of January, no Gulf Arab government will have publicly announced its own military strike on Iranian soil.",
+   "zh": "到1月底，多半不会有哪个海湾阿拉伯国家公开宣布自己出兵打了伊朗本土。",
+   "basis": {
+    "en": "Last spring they took far heavier fire. Even then, the Saudi and UAE strikes on Iran only came out through the media in May, and neither government confirmed them. Going public would make their cities, airports and oil plants bigger targets. This time the first answers are again protests and calls for mediation.",
+    "zh": "去年春天他们挨的打重得多。就算那样，沙特和阿联酋打伊朗的事，也是5月才被媒体报出来，两国政府都没有承认。一公开，自己的城市、机场和油厂就更容易挨打。这一次，他们先做的还是抗议和要求调解。"
+   },
+   "signals": {
+    "en": "Watch whether the words move from \"reserves the right to respond\" to naming a date, a target or a joint operation.",
+    "zh": "看他们的话有没有变：是一直说“保留还手的权利”，还是开始说时间、目标，或者联合行动。"
+   },
+   "against": {
+    "en": "A direct hit that kills many people in a Gulf city, or one that knocks out a major oil or water plant.",
+    "zh": "海湾某个城市被直接打中，死了很多人；或者大型油厂、海水淡化厂被打瘫。"
+   },
+   "from": [
+    "S4"
+   ]
+  },
+  {
+   "field": "economy",
+   "until": "2027-01-31",
+   "leaning": "moderate",
+   "en": "By the end of January, at least one Gulf Arab country will very likely confirm that an oil or gas site, an oil terminal or a tanker off its coast has been hit.",
+   "zh": "到1月底，很可能至少有一个海湾阿拉伯国家证实，自己的油气设施、石油码头，或者近海的油轮被打中了。",
+   "basis": {
+    "en": "Iran has already named the terminals as targets, and it hit refineries and oil ports in the Gulf last March and April. Tankers were still being attacked in December. Trump's threat to wreck Iran's own energy sector is a brake, so a few hits are more likely than an all-out campaign.",
+    "zh": "伊朗已经点名要打码头。去年3月和4月，它打过海湾的炼油厂和石油港口，12月还有油轮遭到袭击。特朗普说要毁掉伊朗的能源，这会让伊朗有顾虑，所以更像是零星地打，不像是全面开打。"
+   },
+   "signals": {
+    "en": "Watch whether tankers keep loading after the ban starts, and whether the US begins to bomb Iranian oil sites.",
+    "zh": "看禁令生效以后油轮还装不装油，也看美国会不会开始炸伊朗的石油设施。"
+   },
+   "against": {
+    "en": "A quick truce, or Iran quietly letting the ban drop.",
+    "zh": "很快停火，或者伊朗悄悄不再提这条禁令。"
+   },
+   "from": [
+    "S3"
+   ]
+  },
+  {
+   "field": "politics",
+   "until": "2027-03-31",
+   "leaning": "slight",
+   "en": "By the end of March, it could well come out, from a government or a major news agency, that at least one Gulf Arab country under fire has reached its own understanding with Iran to cut or stop attacks, separate from any US-Iran deal.",
+   "zh": "到3月底，也有可能由政府公布，或者由大通讯社报道出来：至少有一个挨打的海湾阿拉伯国家，撇开美国和伊朗的谈判，自己跟伊朗说好了少打或者不打。",
+   "basis": {
+    "en": "Talking is the easy part. The Saudi and Iranian foreign ministers met in Doha on 5 December, and they also spoke by phone in September and October, so another call would prove little. A real understanding to ease off is rarer. We know of one in this war: Reuters reported that Saudi Arabia and Iran reached one in late March, and that only came out in May. In December several Gulf states were asking Tehran for promises not to hit them, but no breakthrough was reported, and Saudi Arabia, Qatar and the UAE have now been attacked anyway. The motive is strong but the record is thin, so this is only a lean.",
+    "zh": "光是谈，不难。去年12月5日，沙特和伊朗的外长在多哈见过面，9月和10月也通过电话，所以再打一次电话说明不了什么。真正说好少打，就少见了。这场仗里我们知道的只有一次：据路透社报道，去年3月底沙特和伊朗有过这样的默契，到5月才传出来。12月，好几个海湾国家都在找伊朗要保证，要它别打自己，可没听说谈成，现在沙特、卡塔尔和阿联酋还是挨了打。他们很想谈成，可成功的例子太少，所以只能说有这个可能。"
+   },
+   "signals": {
+    "en": "Iran had invited the Saudi, Qatari and other foreign ministers to Tehran for talks around 3 January. Watch whether that meeting goes ahead or gets a new date, whether the Saudi minister turns up, and whether attacks on one Gulf country drop off while others are still being hit.",
+    "zh": "伊朗原本请了沙特、卡塔尔等国外长，1月3日前后到德黑兰开会。看这场会还开不开、改不改期，沙特外长去不去；也看会不会有哪个海湾国家挨的打明显少了，别的国家却还在挨打。"
+   },
+   "against": {
+    "en": "Saudi Arabia throws out Iran's ambassador, Gulf countries openly join the war, or the US and Iran reach a full ceasefire first, so no separate deal is needed.",
+    "zh": "沙特赶走伊朗大使；海湾国家公开参战；或者美国和伊朗先全面停火，用不着单独谈了。"
+   },
+   "from": [
+    "S5"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "geopolitics",
+  "claim": {
+   "en": "Iran is hitting the Gulf to get it to lean on Trump. Gulf leaders did talk him out of strikes last May and August, when he thought a deal was close. This time he had reportedly made up his mind before the Saudi crown prince rang, so the missiles will mostly push Gulf states to look after themselves.",
+   "zh": "伊朗打海湾国家，是想让他们去劝特朗普停手。去年5月和8月，海湾国家真的劝住过他，因为那时候他觉得快谈成了。这次没劝住：据报道，沙特王储打电话之前，他已经拿定主意。所以这些导弹换来的，多半是海湾国家各自想办法保护自己。"
+  },
+  "evidence": [
+   {
+    "en": "The Saudi crown prince reportedly asked Trump on the phone on Friday, about 4 pm Washington time, to hold off. But ABC's sources say Trump had decided on Thursday and only gave the final go-ahead on Friday. Axios goes further and says he agreed on the strikes with Israel's prime minister on 22 December. It also says that when Qatar's emir appealed to him, he answered that Iran needed to be punished. Trump now says the strikes are \"not finished by a long shot\". That doesn't show Gulf appeals never work. It shows they don't get far once he has stopped waiting for a deal.",
+    "zh": "据报道，沙特王储是星期五在电话里劝特朗普先别打的，当时是华盛顿时间下午4点左右。可美国广播公司的消息人士说，特朗普星期四就决定了，星期五只是最后下令。Axios说得更早：12月22日，他就和以色列总理说好了。Axios还说，卡塔尔埃米尔也劝过，他回答说，伊朗就该受罚。现在他又说，离打完早着呢。这不能说明劝他从来没用，只能说明，他一旦不想再等协议了，别人就很难劝住。",
+    "sources": [
+     "https://www.yahoo.com/news/politics/articles/saudi-crown-prince-urged-trump-033753790.html",
+     "https://gulfnews.com/world/mena/saudi-crown-prince-urged-trump-not-to-strike-iran-report-1.500802925",
+     "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063&entryId=139302765",
+     "https://www.iranintl.com/en/202701027759",
+     "https://www.rte.ie/news/2027/0102/1604489-iran-middle-east/"
+    ]
+   },
+   {
+    "en": "Pressure on host countries is how analysts read Iran's plan. They told Reuters in November that Iran wants to wear down the US and squeeze the states that host it. Iran's foreign ministry said much the same on Saturday: don't let your land be used against us.",
+    "zh": "说伊朗想给这些国家施压，是分析人士的看法。他们去年11月对路透社说，伊朗要消耗美国，也要逼一逼收留美军的国家。伊朗外交部星期六的话也是这个意思：别把地方借给人家来打我们。",
+    "sources": [
+     "https://www.al-monitor.com/originals/2026/11/analysis-trumps-iran-threat-renews-gulf-fears-war-it-didnt-choose",
+     "https://www.presstv.co.uk/Detail/2027/01/02/784620/iran-urges-regional-countries-to-deny-us-israel-assistance-and-territory"
+    ]
+   },
+   {
+    "en": "Gulf cities live off trade and travel, and war hurts both. Official figures show Dubai's economy shrank 2.3% in the first half of 2026, with transport and storage down 7.4%. That is a strong reason not to join the war in the open.",
+    "zh": "海湾的大城市靠做生意、靠人来人往，一打仗两样都受伤。官方数字显示，2026年上半年迪拜经济缩小了2.3%，运输和仓储下降了7.4%。所以他们很不愿意公开参战。",
+    "sources": [
+     "https://focus.hidubai.com/dubai-posts-aed473-billion-real-gdp-in-h1-2026/"
+    ]
+   },
+   {
+    "en": "On Saturday Kuwait kept its right to defend itself and, in the same statement, asked for mediation to start again. Saudi Arabia said the same kind of thing. And some Gulf states already had their own lines to Tehran. The Saudi and Iranian foreign ministers met in Doha on 5 December, and the Financial Times reported that month that Saudi Arabia, Qatar, the UAE and Oman were each seeking a promise not to be hit. That is how countries act when they don't want to rely on Washington alone.",
+    "zh": "科威特星期六的声明说了两件事：一是有权自卫，二是希望重新调解。沙特的说法也差不多。其实有些海湾国家早就自己在跟伊朗联系了：去年12月5日，沙特和伊朗的外长在多哈见了面；同一个月，英国《金融时报》报道，沙特、卡塔尔、阿联酋和阿曼都在找伊朗要保证，要它别打自己。这样做，就是不想把安全全押在美国身上。",
+    "sources": [
+     "https://www.anews.com.tr/world/2026/12/05/saudi-iranian-foreign-ministers-discuss-regional-security-at-doha-forum",
+     "https://english.aaj.tv/news/330485420/gulf-states-hold-direct-talks-with-iran-as-us-deal-stalls",
+     "https://kuwaittimes.com/article/56545/kuwait/kuwait-condemns-renewed-iranian-attack-reserves-right-to-respond/",
+     "https://caspianpost.com/iran/bahrain-and-saudi-arabia-denounce-iranian-attacks"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2025-06-23",
+    "en": "Iran fired 14 missiles at Al Udeid, a base in Qatar used by US forces, a day after the US bombed its nuclear sites. Trump said Iran had given early warning. Nobody was hurt. Qatar said it had the right to respond, then helped broker a truce between Israel and Iran, which Trump announced the same day.",
+    "zh": "美国炸了伊朗核设施，第二天，伊朗向卡塔尔的乌代德基地打了14枚导弹，那里有美军。特朗普说，伊朗事先打过招呼。没有人伤亡。卡塔尔说自己有权还手，随后却帮着调解。当天，特朗普就宣布以色列和伊朗停火。",
+    "alike": {
+     "en": "Iran answered US bombing by hitting a US base in a Gulf country, and that country kept its right to respond on paper.",
+     "zh": "也是美国先炸，伊朗就去打海湾国家里的美军基地；挨打的国家也是嘴上说有权还手。"
+    },
+    "differs": {
+     "en": "That was one volley with a warning, and it gave everyone a chance to stop. This time at least six Arab countries came under fire, someone died in Dubai, and Trump says he isn't finished. A quick ending is much harder.",
+     "zh": "那次只打了一轮，还提前说了，等于给大家一个台阶。这次至少六个阿拉伯国家挨打，迪拜还死了人，特朗普也说没打完。想很快收场，难多了。"
+    },
+    "sources": [
+     "https://www.airandspaceforces.com/iran-missile-attack-al-udeid/"
+    ]
+   },
+   {
+    "when": "2026-03",
+    "en": "Reuters reported, citing unnamed Western and Iranian officials, that Saudi Arabia secretly struck Iran in late March, told Tehran about it, and then talked. By Reuters' count, attacks on the kingdom fell from more than 105 in the last week of March to just over 25 in the first six days of April. They jumped again on 7 and 8 April.",
+    "zh": "据路透社援引不具名的西方和伊朗官员报道，去年3月下旬，沙特悄悄打了伊朗，还告诉了对方，然后双方去谈。按路透社的统计，沙特在3月最后一周挨了105次以上的袭击，4月头六天降到25次多一点。不过4月7日和8日又多了起来。",
+    "alike": {
+     "en": "Saudi Arabia is again taking missiles from Iran in a war it says it didn't want, and again says it may respond when it chooses.",
+     "zh": "沙特又在挨伊朗的导弹，又说自己不想打这一仗，也又说会自己挑时候还手。"
+    },
+    "differs": {
+     "en": "Iran's leadership is under heavier attack now, and the fate of its supreme leader is unclear. It may be harder to find someone in Tehran who can make a promise and keep it.",
+     "zh": "这次伊朗领导层被打得更狠，最高领袖现在怎么样也不清楚。在德黑兰，要找一个说话算数的人，可能更难。"
+    },
+    "sources": [
+     "https://www.spokesman.com/stories/2026/may/12/saudi-arabia-launched-covert-attacks-on-iran-as-re/",
+     "https://babel.ua/en/news/126930-reuters-saudi-arabia-secretly-attacked-iran-in-response-to-strikes-on-its-territory"
+    ]
+   },
+   {
+    "when": "2026-04-07",
+    "en": "After more than five weeks of war, Trump agreed on the evening of 7 April to a two-week ceasefire. His condition was that Iran fully open the Strait of Hormuz. The next day Brent crude, the world oil benchmark, fell about 13% to $94.75 a barrel.",
+    "zh": "打了五个多星期以后，4月7日晚上，特朗普同意先停火两周，条件是伊朗完全开放霍尔木兹海峡。第二天，布伦特原油，也就是国际油价的主要参考，跌了大约13%，收在每桶94.75美元。",
+    "alike": {
+     "en": "Iran has both tools again: missiles at the Gulf and threats to shipping.",
+     "zh": "伊朗手里还是这两样：一样是打海湾国家的导弹，一样是对油轮的威胁。"
+    },
+    "differs": {
+     "en": "Back then the strait was shut and a deadline was running. Now Iran is starting with an order about oil terminals, and the US has its own blockade of Iranian ports.",
+     "zh": "那时候海峡是关着的，美国还定了最后期限。现在伊朗先下手的是石油码头，美国自己也在封锁伊朗的港口。"
+    },
+    "sources": [
+     "https://www.cnbc.com/2026/04/07/oil-prices-iran-war-trump-deadline-strait-hormuz.html"
+    ]
+   },
+   {
+    "when": "2026-08-02",
+    "en": "This one went the other way. Trump said he had called off a massive attack on Iran after hearing from Saudi Arabia, Qatar and the UAE. He said the Saudis told him they would much prefer a deal. It was the second time: on 18 May he put off a strike planned for the next day because the leaders of the same three countries asked. The May pause was short, and within about ten days the US was hitting Iranian drones and a launch site, which it called defensive. After August there was no lasting deal either, but the next major US-Israeli assault didn't come until 1 January.",
+    "zh": "这一次的结果正好相反。特朗普说，听了沙特、卡塔尔和阿联酋的意见，他取消了一次对伊朗的大规模打击。他说，沙特告诉他，他们更希望谈成。这已经是第二回了：5月18日，也是这三国领导人开口，他推迟了原定第二天的打击。5月那次没停多久，十天左右，美国就又打了伊朗的无人机和一个发射点，说是自卫。8月以后，和平协议也一直没谈成，不过美国和以色列再次大打，是今年1月1日的事了。",
+    "alike": {
+     "en": "Gulf leaders asked for the same thing, and the worry was the same: that Iran would hit back at the Gulf.",
+     "zh": "海湾国家的领导人求的是同一件事，怕的也一样：怕伊朗报复，打到海湾来。"
+    },
+    "differs": {
+     "en": "Both times Trump said a deal was close, so the Gulf was asking him to wait for something. This time he reportedly decided before the Saudi call and talked about punishing Iran. With no deal in sight, waiting had little to offer him.",
+     "zh": "那两次，特朗普都说快谈成了，海湾国家是劝他再等一等。这次据报道，沙特王储来电话之前他就决定了，还说要惩罚伊朗。眼前没有快谈成的协议，再等下去，对他就没什么吸引力。"
+    },
+    "sources": [
+     "https://www.wtvr.com/news/national/iran-war/trump-says-gulf-leaders-input-calling-off-iran-strikes-aug-2-2026",
+     "https://www.jta.org/2026/08/02/united-states/heeding-a-saudi-plea-trump-says-he-canceled-a-joint-u-s-israel-assault-on-iran",
+     "https://www.cnbc.com/2026/05/18/trump-iran-attack-saudi-uae-qatar-deal.html",
+     "https://www.axios.com/2026/05/18/trump-iran-attack-suspend-nuclear-talks",
+     "https://www.semafor.com/article/05/28/2026/us-iran-trade-new-strikes-as-hopes-of-peace-deal-dim"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "Because Gulf appeals stopped Trump in May and August, when he said a deal was close, but failed this time, when he had reportedly already decided, a Gulf plea seems to work best when there is a deal to wait for. Missiles on Gulf cities don't create that deal. So for now, scaring Gulf leaders gives Iran little pull in Washington.",
+    "zh": "5月和8月，特朗普说快谈成了，海湾国家一劝，他就停了。这次据报道他早就决定了，再劝就没劝住。这么看，眼前有个快谈成的协议，海湾国家的话才更管用。可导弹打到海湾城市，打不出协议来。所以眼下，吓唬海湾国家的领导人，很难让美国停手。",
+    "rests_on": [
+     "F4",
+     "E1",
+     "P4"
+    ]
+   },
+   {
+    "en": "Because the April ceasefire was tied to opening the Strait of Hormuz, Iran has good reason to think oil is the thing Trump listens to. So it makes sense that the same morning brought a ban on tankers using Gulf terminals.",
+    "zh": "4月停火的条件是开放霍尔木兹海峡，伊朗自然会觉得，特朗普真正在乎的是石油。所以就在同一天早上，它又不准油轮靠码头。",
+    "rests_on": [
+     "P3",
+     "F5",
+     "S1"
+    ]
+   },
+   {
+    "en": "Because Iran needs the ban to look real, it will very likely hit something if tankers keep loading. But Trump has threatened to wreck Iran's own energy sector in return, so Iran has a reason to keep it to a few hits.",
+    "zh": "禁令总得让人相信。油轮要是照样装油，伊朗很可能真的会打一两处。可特朗普说过，会拿伊朗自己的能源来报复，所以伊朗也有理由不把事情做绝。",
+    "rests_on": [
+     "S2",
+     "F5",
+     "F6"
+    ]
+   },
+   {
+    "en": "Because Gulf cities lose trade and flights every time missiles fly, joining the war in the open costs them too much. But doing nothing invites more. So they will most likely protest in public and, if they do hit back, keep quiet about it, as Saudi Arabia reportedly did last March.",
+    "zh": "导弹一飞，海湾城市的生意和航班就受损，公开参战代价太大。可什么都不做，又怕人家接着打。所以他们多半是明面上抗议，真要还手，也不声张。据报道，沙特去年3月就是这么做的。",
+    "rests_on": [
+     "E3",
+     "E4",
+     "F7",
+     "P2"
+    ]
+   },
+   {
+    "en": "Because that quiet mix of force and talks was followed by fewer attacks last spring, and because asking Washington wasn't enough this time, Gulf states have good reason to push harder on the lines they already have to Tehran. Iran has a reason to listen too, since every neighbour that stays out is one less enemy. So a Gulf country could well get some relief through its own side deal before the US and Iran stop fighting.",
+    "zh": "去年春天，沙特悄悄打、悄悄谈，后来挨的打确实少了。这次光靠劝美国又没劝住，海湾国家就更有理由直接找伊朗谈，反正有几国本来就有联系。伊朗也有理由听：少一个邻国参战，就少一个对手。所以也有可能，美国和伊朗还没停手，就有海湾国家靠自己谈，先松一口气。",
+    "rests_on": [
+     "P2",
+     "E4",
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "Iran would say this pressure has worked, and not long ago. In May Trump put off a strike because Qatar, Saudi Arabia and the UAE asked. In August he called off a massive attack, said he'd listened to the Gulf, and said it would have been \"disastrous\" for the Saudis. Behind both appeals was the fear of Iran hitting back. So fear of Iranian missiles really has held the US back. Keep the pain up, the calls will keep coming, and Trump will look for a way out again.",
+   "zh": "伊朗会说，这种压力管用过，而且就在不久前。5月，卡塔尔、沙特和阿联酋一开口，特朗普就把打击推迟了。8月，他取消了一次大规模打击，说听了海湾国家的意见，还说真要打，对沙特会是一场灾难。两次海湾国家怕的，都是伊朗报复。所以，怕伊朗的导弹，确实拦住过美国。只要继续让他们疼，他们就会不停打电话，特朗普最后还是得找个台阶下。"
+  },
+  "answer": {
+   "en": "That's a strong point, and it puts a limit on our view: Gulf leaders can hold Trump back. But look at when. Both times the big attack hadn't started, and he said a deal was close. Fear gave Gulf leaders a reason to call, and the hope of a deal gave him a reason to say yes. Now the attack is under way, he says he's far from finished, and firing at the Gulf makes a deal harder. If serious talks start again, the Gulf's voice will count again. Oil could change things too: if tankers stop and prices jump, Washington will feel it directly.",
+   "zh": "这话很有分量，我们的观点也得打个折扣：海湾国家确实能劝住特朗普。可要看是什么时候。那两次，大规模打击还没开始，他又说快谈成了。害怕，让海湾国家去打电话；有希望谈成，才让特朗普点头。现在已经大打起来了，他还说离打完早着呢，伊朗再往海湾打导弹，协议只会更难谈。要是重新认真谈起来，海湾国家的话又会有分量。石油也可能改变局面：油轮真停了，油价猛涨，美国自己就会疼。"
+  },
+  "outlook": {
+   "en": "The Gulf will very likely stay out of the war in public and take a few more hits around its oil, and one of its countries could well reach its own quiet deal with Tehran. The turning point is the oil terminals: if they keep loading, Iran's threat loses its force; if a big one is knocked out, the whole war gets wider.",
+   "zh": "海湾国家很可能明面上不参战，石油设施附近还会再挨几下，也有可能有哪一国悄悄跟伊朗先谈妥。最要紧的是看石油码头：要是照样装油，伊朗的威胁就不灵了；要是有大码头被打瘫，这场仗就会越打越大。"
+  },
+  "confidence": "medium"
+ }
+}

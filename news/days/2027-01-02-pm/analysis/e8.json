@@ -1,0 +1,436 @@
+{
+ "id": "e8",
+ "facts": [
+  {
+   "en": "The Export Controls Modernization Act of 2026 (S. 6088) has become US law without Donald Trump's signature. Reuters, in a story updated on 2 January, says he neither signed nor vetoed it before the 1 January deadline. Voice of America also says it became law on Friday 1 January.",
+   "zh": "美国《2026年出口管制现代化法案》（S.6088）已经成为法律，特朗普没有签字。路透社1月2日更新的报道说，到1月1日的期限，他既没签字也没否决。美国之音也说，法案在1月1日星期五成为法律。",
+   "sources": [
+    "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+    "https://www.voachinese.com/a/new-us-chip-curbs-expose-china-s-reliance-on-foreign-equipment-and-technical-expertise-20270101/8242808.html"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The Senate passed the bill on 20 December 2026 with nobody objecting. The House passed it the next day, 331 to 0.",
+   "zh": "2026年12月20日，参议院没有人反对，通过了法案。第二天，众议院以331票对0票通过。",
+   "sources": [
+    "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/",
+    "https://ioplus.nl/en/posts/trump-refuses-to-sign-match-act-but-asml-still-faces-curbs"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Under the text, the US Commerce Department must refuse every licence to sell the most powerful AI chips to China. Weaker data-centre chips, such as Nvidia's H200, can still be sold with a licence, but Congress must be told at least 15 days before approval, and shipments of a chip to mainland China and Macau can't be more than half of what goes to US customers.",
+   "zh": "按法律条文，最强的人工智能芯片要卖给中国，美国商务部必须一律不批。弱一些的数据中心芯片，比如英伟达的H200，还可以申请许可，但批准前至少15天要告诉国会，而且同一款芯片卖到中国内地和澳门的数量，不能超过卖给美国客户的一半。",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+    "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "On chipmaking machines, the US has 150 days, until about 31 May 2027, to get allies such as the Netherlands and Japan to match its rules. That can be stretched once, by up to 90 days. If an ally doesn't match them, the US must put its own controls on that country's machines, including on repair work in China.",
+   "zh": "造芯片的设备方面，美国有150天时间，大约到2027年5月31日，要让荷兰、日本这些盟友的规定跟上美国。这个期限可以延长一次，最多90天。哪个盟友没跟上，美国就必须直接管它的设备，连在中国的维修也要管。",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+    "https://www.voachinese.com/a/new-us-chip-curbs-expose-china-s-reliance-on-foreign-equipment-and-technical-expertise-20270101/8242808.html"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "On 24 December Trump told NBC he would sign the bill. On 27 December he said he wouldn't, calling it \"not necessary\" and saying it \"does serious damage to our relationship with China\", but he let it go ahead.",
+   "zh": "12月24日，特朗普对美国全国广播公司说他会签字。12月27日他又说不签，说这项法律“没有必要”，会“严重损害”美国和中国的关系，但他没有拦它。",
+   "sources": [
+    "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+    "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "China's Commerce Ministry said on 25 December that China \"will certainly\" hit back at the chip law. In reports up to 2 January we found no specific step announced against it. The ministry's promise on 1 January to announce countermeasures \"at an appropriate time\" was about a different US law, the one banning Chinese cars.",
+   "zh": "中国商务部12月25日说，对这项芯片法律，中方“必将坚决反制”。到1月2日为止的报道里，没有查到针对它的具体措施。商务部1月1日说“将适时公布反制措施”，针对的是另一项美国法律，也就是禁止中国汽车的那一项。",
+   "sources": [
+    "https://www.mofcom.gov.cn/syxwfb/art/2026/art_9c02d085f8f9496fbd75a9a66b6f3790.html",
+    "https://www.voachinese.com/a/new-us-chip-curbs-expose-china-s-reliance-on-foreign-equipment-and-technical-expertise-20270101/8242808.html",
+    "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
+    "https://auto.ifeng.com/c/8zKXbYZhcOt"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "On 23 December the US said its trade truce with China would run six more months, to 10 July 2027. China confirmed it the next day. But China's published pause on its wider rare earth controls still ends on 10 January, and its pause on banning gallium, germanium and antimony sales to the US ends on 27 January.",
+   "zh": "12月23日，美国宣布和中国的贸易休战再延长六个月，到2027年7月10日。第二天中国也确认了。不过，中国已经公布的文件里，暂停扩大稀土管制只到1月10日，暂停禁止向美国出口镓、锗、锑只到1月27日。",
+   "sources": [
+    "https://finance.yahoo.com/news/us-china-agree-6-month-211850248.html",
+    "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/",
+    "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/",
+    "https://globalsanctions.com/2026/11/china-extends-suspension-of-export-ban-for-certain-dual-use-materials-to-the-us-until-january-2027/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Reuters reported on 23 December that China was weighing broad new limits on rare earth exports, possibly even a full ban, if the chip bill became law. China's government has not confirmed this.",
+   "zh": "据路透社12月23日报道，如果芯片法案成为法律，中国在考虑大范围限制稀土出口，甚至可能全面禁止。中国政府没有证实。",
+   "sources": [
+    "https://finance.yahoo.com/news/us-china-agree-6-month-211850248.html",
+    "https://world.storm.mg/articles/1196227"
+   ],
+   "status": "single"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "The date. A Times of India report says the bill becomes law on 8 January and doesn't explain why. Reuters, CBS and Voice of America say 1 January. Bloomberg, as quoted by Taiwan's United Daily News, had expected 2 January. NBC says the bill reached Trump on 21 December; ten days without counting the Sunday runs out on 1 January. We found no notice from the White House or Congress and no public law number yet.",
+   "zh": "日期说法不同。《印度时报》说1月8日才成为法律，但没说为什么。路透社、哥伦比亚广播公司和美国之音说是1月1日。台湾《联合报》引述彭博社，说的是1月2日。美国全国广播公司说，法案12月21日送到特朗普手里；按十天、不算星期天来数，正好到1月1日。目前还没查到白宫或国会的公告，也没查到法律编号。"
+  },
+  {
+   "en": "Whether the chip law breaks the truce. A senior US official said the truce is narrow and doesn't cover export controls. China's Foreign Ministry says the law goes against what the two presidents agreed.",
+   "zh": "芯片法律算不算破坏休战，双方说法不同。美国一名高级官员说，休战范围很窄，不包括出口管制。中国外交部说，这项法律违背了两国元首的共识。"
+  },
+  {
+   "en": "Whether the law helps the US. Its backers in Congress say it keeps the best US technology away from China's Communist Party. Trump says it isn't needed, hurts American farmers and will push China to build its own chips.",
+   "zh": "这项法律对美国有没有好处，美国内部说法也不同。国会里支持的人说，它能防止最先进的技术落到中国共产党手里。特朗普说没有必要，会伤害美国农民，还会逼中国自己造芯片。"
+  },
+  {
+   "en": "Whether allies should follow. Congress wants them to match US rules. Dutch Prime Minister Rob Jetten calls the law \"unnecessary and unwise\" and says Dutch controls are already strict. The EU says this isn't how close partners should treat each other.",
+   "zh": "盟友该不该跟，说法也不同。美国国会要盟友跟上美国的规定。荷兰首相耶滕说这项法律“没必要，也不明智”，荷兰自己的管制已经很严。欧盟说，亲密伙伴之间不该这样做。"
+  }
+ ],
+ "background": {
+  "en": "The US began broad limits on chips and chipmaking machines for China in October 2022, mostly through rules written by the Commerce Department. In 2025 the two sides went tit for tat, then struck a truce in Busan, South Korea, that October: the US paused one tough export rule and China paused new rare earth controls. In January 2026 the US let Nvidia's H200 chip be sold to China case by case. Late in 2026, reports about Nvidia and chips getting into China pushed Congress to write tighter limits into law.",
+  "zh": "2022年10月，美国开始大范围限制向中国出口芯片和造芯片的设备，靠的主要是商务部的规定。2025年，两边你来我往，10月在韩国釜山谈成休战：美国暂停一条很严的出口规定，中国暂停新的稀土管制。2026年1月，美国又放开英伟达的H200芯片，一单一单地审批。到2026年底，英伟达的风波和芯片流入中国的报道，推动国会把更严的限制写进了法律。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "A scandal around Nvidia, and claims that its chips were being smuggled into China, came to a head in December 2026. A Senate committee questioned the company's boss, Jensen Huang, on 3 December, and the bill passed less than three weeks later.",
+    "zh": "2026年12月，英伟达的风波，还有它的芯片被走私到中国的说法，一下子闹大了。12月3日，参议院一个委员会当面质问公司老板黄仁勋，不到三个星期法案就通过了。",
+    "sources": [
+     "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+     "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    ]
+   },
+   {
+    "en": "A veto would probably only have bought Trump a little time. NBC reports that if he had vetoed the bill, lawmakers were almost certain to pass it again once the new Congress was sworn in in January. That may be why he let the clock run out.",
+    "zh": "特朗普就算否决，多半也只能拖一阵子。据美国全国广播公司报道，他要是否决，1月新一届国会上任后，也几乎肯定会再通过一次。这可能就是他干脆等期限自己到的原因。",
+    "sources": [
+     "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "Congress may have stopped trusting the White House to hold the line. Papers released by a House committee show the Commerce Department had approved sales of more than 879,000 AI chips to Chinese companies by May 2026.",
+    "zh": "国会可能已经不放心让白宫来把关。众议院一个委员会公布的文件显示，到2026年5月，商务部批准向中国公司出售的人工智能芯片超过87.9万块。",
+    "sources": [
+     "https://www.cnbc.com/2026/11/19/nvidia-amd-china-chip-sales-congress.html"
+    ]
+   },
+   {
+    "en": "Each side holds something the other needs. Chinese chip factories depend on foreign machines and repairs, and US factories depend on Chinese rare earths. So each side keeps reaching for export limits as a weapon.",
+    "zh": "两边手里都有对方离不开的东西。中国的芯片厂要靠外国设备和外国人维修，美国的工厂要靠中国的稀土。所以两边都爱拿出口限制当武器。",
+    "sources": [
+     "https://www.voachinese.com/a/new-us-chip-curbs-expose-china-s-reliance-on-foreign-equipment-and-technical-expertise-20270101/8242808.html",
+     "https://world.storm.mg/articles/1196227"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "technology",
+   "en": "The most powerful US AI chips are now shut out of China by law, not just by a rule. Chinese chip factories will probably find it harder to fix and expand their foreign machines once the equipment rules arrive.",
+   "zh": "美国最强的人工智能芯片，现在是法律不让卖给中国，不再只是一条规定。等设备方面的规定出来，中国芯片厂要修外国设备、要扩产，很可能会更难。"
+  },
+  {
+   "field": "economy",
+   "en": "Dutch machine maker ASML has the most to work out in Europe. It says China will be about 20 per cent of its 2026 sales, down from 29 per cent in 2025, and repairs on machines already in China are now in doubt.",
+   "zh": "欧洲这边，最头疼的是荷兰设备公司阿斯麦。公司称，中国大约占它2026年销售额的20%，2025年是29%。已经卖到中国的机器以后还能不能修，现在也说不准了。"
+  },
+  {
+   "field": "politics",
+   "en": "The US is heading for a hard few months with its own friends. The Dutch government says it will keep opposing the law, and the EU's trade chief is expected in Washington in January.",
+   "zh": "接下来几个月，美国和自己的盟友也不好谈。荷兰政府说会继续反对这项法律，欧盟的贸易负责人预计1月去华盛顿。"
+  },
+  {
+   "field": "security",
+   "en": "Exporters face a much longer shadow. The government now has ten years to bring a case, and a civil fine can reach 1.2 million US dollars or four times the value of the deal.",
+   "zh": "出口企业的风险拉长了很多。美国政府追查的时间变成十年，民事罚款最高可以到120万美元，或者交易额的四倍。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "economy",
+   "until": "2027-01-31",
+   "leaning": "strong",
+   "en": "China most likely won't ban all rare earth exports to the US by the end of January.",
+   "zh": "到1月底，中国很可能不会全面禁止向美国出口稀土。",
+   "basis": {
+    "en": "China confirmed a truce to 10 July only days ago. In December 2024 it answered US chip limits within a day, but picked a few metals. In October 2025 it went bigger, and then paused those rules within weeks once it got a deal. A full ban now would use up its strongest card before the US has even written its equipment rules.",
+    "zh": "中国几天前才确认休战到7月10日。2024年12月，美国限制芯片，中国一天内就还手，但只挑了几种金属。2025年10月出手更重，可谈成以后，几个星期就暂停了。现在全面禁止，等于美国的设备规定还没写出来，就先把最大的牌打掉。"
+   },
+   "signals": {
+    "en": "Whether China formally extends its pause on rare earth controls around 10 January, and what it does when the gallium pause ends on 27 January.",
+    "zh": "看1月10日前后，中国会不会正式延长暂停稀土管制；再看1月27日镓、锗这些金属的暂停到期后怎么办。"
+   },
+   "against": {
+    "en": "China lets the 10 January date pass with no extension, or the US quickly adds a big group of Chinese companies to its blacklist.",
+    "zh": "1月10日到了，中国没有延长；或者美国很快又把一大批中国公司列进黑名单。"
+   },
+   "from": [
+    "S3"
+   ]
+  },
+  {
+   "field": "politics",
+   "until": "2027-03-31",
+   "leaning": "moderate",
+   "en": "By the end of March, China will probably announce at least one specific step against the chip law, and it will be a limited one that can be undone.",
+   "zh": "到3月底，中国多半会公布至少一项针对芯片法律的具体措施，范围有限，以后还能收回。",
+   "basis": {
+    "en": "China has promised in public to hit back. On speed, the record points both ways. In December 2024 it acted within a day, and in October 2025 within ten days. But after the US limits of October 2022 it took two months just to complain to the World Trade Organization, and seven to nine months to act on Micron, gallium and germanium. One possible reason is that its export rules were still scattered across many documents then. Now they're in one system, and some limits are written and only paused, so a faster answer is more likely this time. Chinese advisers quoted by Bloomberg also expect a light start, with heavier steps kept for when the US enforces the law. Because the 2022 case was slow, this is a lean, not a sure thing.",
+    "zh": "中国已经公开说要反制。至于快慢，往事两种都有。2024年12月一天内就出手，2025年10月是十天。可2022年10月美国限制芯片那次，中国过了两个月才去世贸组织申诉，过了七到九个月才对美光、镓和锗动手。那次慢，一个可能的原因是出口管制的规定还很零散。现在规定统一了，有些限制也写好了，只是暂停着，所以这次更可能快一些。彭博社采访的几位中国学者也认为，会先轻后重，等美国真正执行再加码。不过有2022年那次慢的例子，所以只能说多半会这样。"
+   },
+   "signals": {
+    "en": "Notices from China's Commerce Ministry on single metals such as yttrium or gallium, on US farm goods, or on named US companies.",
+    "zh": "看中国商务部的公告：有没有单独限制钇、镓这类材料，有没有动美国农产品，有没有点名美国公司。"
+   },
+   "against": {
+    "en": "China folds its answer into the one on cars and never names the chip law, or it goes straight to a sweeping ban.",
+    "zh": "中国把反制都算在汽车那件事上，不提芯片法律；或者一上来就全面禁止。"
+   },
+   "from": [
+    "S3"
+   ]
+  },
+  {
+   "field": "technology",
+   "until": "2027-06-15",
+   "leaning": "moderate",
+   "en": "When the 150 days run out at the end of May, the US will probably use its one-off extension instead of putting its own rules on Dutch and Japanese machines straight away.",
+   "zh": "5月底150天到期时，美国多半会用掉那一次延期，而不是马上直接管荷兰和日本的设备。",
+   "basis": {
+    "en": "Last time, the allies took about nine to eleven months to bring in their own rules after the US moved in October 2022. This time they have five. Trump dislikes the law, the allies oppose it, and the text gives his officials a legal way to wait up to 90 more days.",
+    "zh": "上一次，美国2022年10月动手，盟友过了九到十一个月才有自己的规定。这次只给五个月。特朗普不喜欢这项法律，盟友也反对，条文又正好允许官员再等最多90天。"
+   },
+   "signals": {
+    "en": "How the EU trade chief's visit to Washington goes, and whether the Dutch and Japanese governments start drafting new rules.",
+    "zh": "看欧盟贸易负责人去华盛顿谈得怎么样，再看荷兰和日本政府有没有开始起草新规定。"
+   },
+   "against": {
+    "en": "The Dutch and Japanese governments agree to matching rules by May, or Congress blocks any delay.",
+    "zh": "荷兰和日本5月前就同意跟上，或者美国国会不让拖。"
+   },
+   "from": [
+    "S4"
+   ]
+  },
+  {
+   "field": "security",
+   "until": "2027-12-31",
+   "leaning": "strong",
+   "en": "The US most likely won't approve any sale to China of chips above the law's top limit this year, even if the two presidents strike a new trade deal.",
+   "zh": "今年之内，就算两国元首谈成新的贸易协议，美国也很可能不会批准向中国出售超过法律上限的芯片。",
+   "basis": {
+    "en": "The text says these licences must be refused, and the line for which chips are caught can't be changed before mid-2028, well after this year ends. Past laws that Trump disliked were slowed down when they needed him to act. This one works by officials simply not approving, and a company that ships without approval can be taken to court for the next ten years.",
+    "zh": "条文写明这类许可必须拒绝，而且2028年年中以前不能改上限，今年之内动不了。以前特朗普不喜欢的法律能拖，是因为要他主动去做。这一次，官员不批就行了；企业没批就卖，往后十年都可能被告。"
+   },
+   "signals": {
+    "en": "Any licence notices sent to Congress, and whether any new trade deal mentions advanced chips.",
+    "zh": "看有没有新的许可通知送到国会，再看新的贸易协议里提不提先进芯片。"
+   },
+   "against": {
+    "en": "Congress changes the law and lets the limit move before mid-2028, or a court throws out the licence rules.",
+    "zh": "国会修改法律，让上限在2028年年中以前就能动；或者法院推翻许可规定。"
+   },
+   "from": [
+    "S5"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "law",
+  "claim": {
+   "en": "The biggest change isn't which chips China can't buy. It's that, until at least the middle of 2028, the White House can't put the limits on the best chips on the table. So until then, the kind of swap that calmed things down in 2025 can't simply be done again.",
+   "zh": "我们认为，这项法律最大的变化，不是中国又买不到哪种芯片，而是至少在2028年年中以前，白宫没法拿最强芯片的限制去做交易。2025年让局面降温的那种交换，在那之前没法照样再来一次。"
+  },
+  "evidence": [
+   {
+    "en": "The text says officials must refuse every licence for the top chips going to China, and it gives the president no waiver on that. There is one door, but it opens late. Once the law is 18 months old, around 1 July 2028, the Commerce Department can change the technical line that decides which chips count as top chips. It has to publish the change in the Federal Register, it can't harm US national security, and Congress must be consulted and sent the change at least 30 days before it starts. Congress doesn't have to vote, and the text doesn't say the line can't go up. So until mid-2028 the decision is out of the White House's hands. After that, some of it comes back.",
+    "zh": "条文说，最强的芯片卖给中国，许可必须一律拒绝，也没有给总统破例的权力。门还是有一扇，只是开得晚。法律满18个月以后，大约从2028年7月1日起，商务部可以改技术标准，也就是哪些芯片算“最强”。要改，得在《联邦公报》上公布，不能损害美国国家安全，生效前至少30天还要和国会有关委员会商量，并把改动交过去。但条文没有要求国会投票同意，也没说上限不能调高。所以在2028年年中以前，这件事白宫说了不算；在那以后，白宫又能拿回一部分。",
+    "sources": [
+     "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+     "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/",
+     "https://bocktradelaw.com/insights/export-controls-modernization-act-2026/"
+    ]
+   },
+   {
+    "en": "The government now gets ten years to bring a case, up from five, CBS reports. That is longer than the eight years a president can normally serve now. So even if today's officials look the other way, a company's lawyers have to think about the next government.",
+    "zh": "据哥伦比亚广播公司报道，美国政府追查的时间从五年变成十年。这比一位总统现在通常最多能做的八年还长。所以就算现在的官员睁一只眼闭一只眼，公司的律师也得想想下一届政府会不会追究。",
+    "sources": [
+     "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+     "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html"
+    ]
+   },
+   {
+    "en": "China wasn't rushing to buy the chips it was allowed to have. The US approved more than 879,000 AI chips, but Nvidia said H200 sales to China were under 1 per cent of its data-centre income in the quarter to July 2026. Analysts say Beijing didn't clear big orders. So losing some chips isn't the main blow. Losing room to bargain is.",
+    "zh": "能买的芯片，中国也没有抢着买。美国批准了超过87.9万块人工智能芯片，可是英伟达称，到2026年7月的那个季度，卖到中国的H200还不到数据中心收入的1%。分析人士说，是北京没有放行大订单。所以少买几种芯片不是最痛的，最痛的是少了讨价还价的余地。",
+    "sources": [
+     "https://www.cnbc.com/2026/11/19/nvidia-amd-china-chip-sales-congress.html"
+    ]
+   },
+   {
+    "en": "Right now, the most slack is on machines made by allies. After the US moved in October 2022, Japan's rules started in July 2023 and the Dutch ones in September 2023. Now allies get 150 days, plus up to 90. That is where most of the delay and bargaining can happen.",
+    "zh": "眼下松动余地最大的，是盟友造的设备。美国2022年10月动手以后，日本的规定到2023年7月才生效，荷兰的到9月。这次给盟友150天，最多再加90天。要拖、要谈，主要就在这里。",
+    "sources": [
+     "https://www.caixinglobal.com/2025-07-31/export-restriction-timeline-102347181.html",
+     "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2024-12-03",
+    "en": "The US put 140 companies, nearly all in China, under chip export limits. Almost at once, on 3 December 2024, China banned sales of gallium, germanium and antimony to the US. China paused that ban in November 2025, after the two presidents met. It wasn't always this quick. After the big US chip limits of 7 October 2022, China's first formal step was a complaint to the World Trade Organization on 12 December. It told key infrastructure operators to stop buying from US chipmaker Micron on 21 May 2023, and announced export licences for gallium and germanium on 3 July 2023, almost nine months later.",
+    "zh": "美国把140家公司列入芯片出口管制名单，几乎都在中国。紧接着，2024年12月3日，中国就禁止向美国出口镓、锗和锑。2025年11月，两国元首见面以后，中国暂停了这项禁令。不过，中国也不是每次都这么快。2022年10月7日美国大范围限制芯片以后，中国到12月12日才向世贸组织提出申诉；2023年5月21日，要求关键基础设施企业停止采购美国美光公司的产品；7月3日才宣布镓和锗出口要许可，这时已经过了快九个月。",
+    "alike": {
+     "en": "The US tightens chip limits, and China has metals the US needs.",
+     "zh": "同样是美国收紧芯片，同样是中国手里有美国要用的金属。"
+    },
+    "differs": {
+     "en": "In December 2024 there was no truce to protect. Now there is one until July, which gives China a reason to start small. And unlike in 2022, China now has its tools ready: a single set of export rules for goods with both civilian and military uses took effect on 1 December 2024, and its rare earth and gallium limits are written and only paused.",
+     "zh": "2024年12月那时候，没有休战要保。现在休战到7月，中国更有理由先轻一点。和2022年也不一样：中国现在工具是现成的。军用民用都能用的东西怎么管出口，2024年12月1日起有了一套统一的规定；稀土和镓的限制也都写好了，只是暂停着。"
+    },
+    "sources": [
+     "https://www.ksat.com/business/2024/12/03/china-bans-exports-of-gallium-and-other-key-high-tech-materials-hitting-back-at-us-chip-sanctions/",
+     "https://www.cnbc.com/2025/11/10/china-suspends-some-critical-mineral-export-curbs-to-the-us-as-trade-truce-takes-hold.html",
+     "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds615_e.htm",
+     "https://techcrunch.com/2023/05/21/china-bans-micron",
+     "https://www.technologyreview.com/2023/07/10/1076025/china-export-control-semiconductor-material/",
+     "https://www.mofo.com/resources/insights/241216-china-s-new-export-control-framework-key-changes"
+    ]
+   },
+   {
+    "when": "2025-10-09",
+    "en": "On 29 September 2025 the US stretched its blacklist to companies at least half owned by listed firms. Ten days later China announced sweeping rare earth controls. By 10 November both sides had paused their rules for a year.",
+    "zh": "2025年9月29日，美国把黑名单扩大到名单企业持股至少一半的公司。十天后，中国宣布大范围管制稀土。到11月10日，两边都把自己的规定暂停了一年。",
+    "alike": {
+     "en": "China used rare earths to answer a wider US export limit.",
+     "zh": "同样是美国扩大出口限制，中国拿稀土来回应。"
+    },
+    "differs": {
+     "en": "The US side of that swap was a department's rule, and officials could pause it. This time it's an act of Congress, and the line for the top chips can't be moved before mid-2028. So until then, the same swap isn't on offer for them.",
+     "zh": "那次美国拿出来交换的，是一个部门的规定，官员说停就停。这次是国会立的法，最强芯片的标准，2028年年中以前动不了。所以在那之前，没法再这样换。"
+    },
+    "sources": [
+     "https://www.jonesday.com/en/insights/2025/11/bis-suspends-affiliates-rule_china-pauses-rare-earth-export-controls",
+     "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/"
+    ]
+   },
+   {
+    "when": "2017-08-02",
+    "en": "Congress passed a sanctions law on Russia, Iran and North Korea, 419 to 3 and 98 to 2. Trump signed it but called it \"seriously flawed\". In January 2018 his government chose not to use it yet. Still, it stayed on the books and was used on a Chinese military buyer in September 2018 and on Turkey in December 2020.",
+    "zh": "美国国会以419比3、98比2通过了制裁俄罗斯、伊朗和朝鲜的法律。特朗普签了字，但说它“有严重缺陷”。2018年1月，他的政府决定先不动用。可是法律一直在，2018年9月用在了中国军队的一个采购部门身上，2020年12月又用在了土耳其身上。",
+    "alike": {
+     "en": "Near-total support in Congress forced a law on a president who wanted better ties with the other side.",
+     "zh": "同样是国会几乎一边倒，把一项法律塞给了想和对方搞好关系的总统。"
+    },
+    "differs": {
+     "en": "That law needed the government to go out and punish someone. The new one blocks sales from day one unless officials say yes, so it's much harder to sit on.",
+     "zh": "那项法律要政府主动去罚人。这一次，官员不点头就不能卖，第一天就管用，想拖难得多。"
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Countering_America%27s_Adversaries_Through_Sanctions_Act",
+     "https://www.cnbc.com/2018/01/30/passing-on-sanctions-trump-goes-even-softer-on-russia-than-expected.html"
+    ]
+   },
+   {
+    "when": "2025-01-20",
+    "en": "A US law said TikTok's Chinese owner had to sell by 19 January 2025 or be banned. Trump put off enforcing it five times. The app kept running, and a deal closed on 22 January 2026. Here a president did bend a law on China.",
+    "zh": "美国法律规定，TikTok的中国母公司要在2025年1月19日前卖掉它，不然就禁用。特朗普五次推迟执行，软件照样能用，到2026年1月22日才完成交易。这一次，总统确实把一项对华法律拖软了。",
+    "alike": {
+     "en": "A law on China passed by Congress, and a president who wanted a deal instead.",
+     "zh": "同样是国会立的对华法律，同样是总统更想谈交易。"
+    },
+    "differs": {
+     "en": "TikTok was already on people's phones, so doing nothing kept it alive. With chips, doing nothing means no licence and no sale.",
+     "zh": "TikTok早就装在大家手机里，政府什么都不做，它就能活。芯片正好反过来，政府什么都不做，就是没有许可，就卖不了。"
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Efforts_to_ban_TikTok_in_the_United_States",
+     "https://www.federalregister.gov/documents/2025/09/30/2025-19139/saving-tiktok-while-protecting-national-security"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "Because the law says top-chip licences must be refused, and the line can't be moved for the first 18 months, the White House can't offer those limits in a trade deal until at least mid-2028.",
+    "zh": "因为法律规定最强芯片的许可必须拒绝，头18个月又不能改标准，所以至少在2028年年中以前，白宫没法把这项限制拿到谈判桌上去换东西。",
+    "rests_on": [
+     "F3",
+     "E1"
+    ]
+   },
+   {
+    "en": "In 2025 both sides calmed down by each pausing a rule. Because the US limit on top chips is now law and frozen until mid-2028, squeezing Washington hard won't win China the same prize before then. For now it gets more from shaping how the law is carried out.",
+    "zh": "2025年能降温，是因为两边各停一条规定。现在美国对最强芯片的限制成了法律，2028年年中以前又动不了，所以这段时间里，中国就算使劲压白宫，也换不回同样的东西。眼下更划算的，是去影响这项法律怎么执行。",
+    "rests_on": [
+     "S1",
+     "P2"
+    ]
+   },
+   {
+    "en": "China has promised an answer. It was slow after October 2022, but fast in 2024 and 2025, and its tools are now ready, so it will probably move sooner this time. But because it also wants the truce to last until July, and a full rare earth ban works best as a threat, it will probably pick small steps first and keep the big one back.",
+    "zh": "中国已经说了要反制。2022年那次出手慢，但最近两次，也就是2024年和2025年，出手很快，现在工具又是现成的，所以这次多半不会拖太久。但它也想把休战保到7月，而且全面禁稀土这张牌，留着吓人比打出去更有用。所以中国很可能先出小招，把大招留着。",
+    "rests_on": [
+     "S2",
+     "P1",
+     "P2",
+     "F6",
+     "F7"
+    ]
+   },
+   {
+    "en": "Trump has slowed laws he disliked before. Because this one leaves the most slack, for now, on allies' machines, and the allies need time and don't like it, that is where the White House will probably drag its feet.",
+    "zh": "特朗普以前就拖过自己不喜欢的法律。这项法律眼下留的余地，主要在盟友的设备上，盟友又不乐意，也需要时间。所以白宫要拖，多半就拖在这里。",
+    "rests_on": [
+     "F4",
+     "E4",
+     "P3",
+     "P4"
+    ]
+   },
+   {
+    "en": "On the top chips, dragging feet doesn't help a seller. No approval means no sale, and breaking the rule can be punished for ten years. So companies will stay away even if the White House goes soft.",
+    "zh": "可是在最强的芯片上，拖着不办帮不了卖家。没有批准就不能卖，违规了十年内都能追究。所以就算白宫手软，公司也不敢碰。",
+    "rests_on": [
+     "S1",
+     "E2",
+     "P4"
+    ]
+   },
+   {
+    "en": "Put together: the limits on top chips stay until at least mid-2028, China's first answer is probably small, and the real fight moves to the machines and to the end of May, when the US has to decide whether to force its allies.",
+    "zh": "合起来看：最强芯片的限制，至少到2028年年中都会留着，中国第一轮反制多半不大，真正的较量会转到设备上，时间就在5月底，那时美国要决定是不是硬逼盟友。",
+    "rests_on": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "The strongest case against this has two parts. First, the lock has a time limit. From about July 2028 Trump's own Commerce Department can move the line for top chips. It has to consult Congress, but it doesn't need a vote, and nothing in the text says the line can't go up. Trump's term runs to January 2029, so he could promise Beijing now and deliver later. Second, a law is only as strong as the people who enforce it. Trump delayed the TikTok law five times and got the deal he wanted. His officials write the details here too, including which machines count and how hard to chase smugglers, and the H200 can still be sold with a licence. So he still has plenty to trade, and Beijing knows it.",
+   "zh": "最有力的反对意见有两条。第一，这把锁是有期限的。大约从2028年7月起，特朗普手下的商务部就能改最强芯片的标准。要和国会商量，但不用国会投票，条文也没说上限不能调高。特朗普的任期到2029年1月，他完全可以现在先答应北京，到时候再兑现。第二，法律硬不硬，要看执行的人。TikTok那项法律，特朗普拖了五次，最后谈成了他要的交易。这一次，细则也是他手下的官员写，哪些设备算数、查走私查得多严，都由他们定，H200有许可也还能卖。所以他手里能交换的东西还很多，北京也清楚这一点。"
+  },
+  "answer": {
+   "en": "The first point is right, and it's why our claim runs to mid-2028 and doesn't say \"forever\". But a promise about 2028 is a weak thing to trade in 2027. The change has to be public, it can't harm national security, and Congress gets at least 30 days' warning, enough to start a fight over it. Trump would also have only about half a year left. China would be giving up something real today for something that may never come. On the second point, the H200, the timing for allies and how hard officials look are all still open to haggling. But TikTok survived because nobody acted. A top chip can't be sold unless somebody says yes, and the law tells that somebody to say no. So there is still something to trade, but until mid-2028 the biggest item isn't on the table.",
+   "zh": "第一条说得对，所以我们的观点只管到2028年年中，不说“永远”。但拿2028年的承诺，在2027年换东西，分量很轻。标准要改，得公开，不能损害国家安全，还要至少提前30天交给国会，国会有时间闹起来。到那时，特朗普的任期也只剩半年左右。等于要中国今天就拿出实在的东西，去换一个以后不一定兑现的承诺。第二条，H200、给盟友的时间、查得严不严，确实都还能谈。但TikTok能活下来，是因为没人动手。最强的芯片要卖，得有人点头，而法律要求这个人必须摇头。所以能谈的还有，可在2028年年中以前，最大的那一样不在桌上。"
+  },
+  "outlook": {
+   "en": "Expect a limited Chinese answer first, no full rare earth ban in January, and the top chips staying blocked until at least mid-2028, even if the two presidents strike a new deal before then. The turning point is the end of May, when the US must either push Dutch and Japanese machine makers or buy more time. It will probably buy time.",
+   "zh": "接下来，中国很可能先出一轮有限的反制，1月不会全面禁稀土；至少在2028年年中以前，就算两国元首谈成新协议，最强的芯片还是卖不过去。转折点在5月底：美国要么硬压荷兰和日本的设备企业，要么再拖一拖。多半会先拖。"
+  },
+  "confidence": "medium"
+ }
+}

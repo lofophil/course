@@ -1,0 +1,408 @@
+{
+ "id": "e3",
+ "facts": [
+  {
+   "en": "On Saturday 2 January 2027, Iran's Revolutionary Guards said oil tankers may not dock at oil terminals in the Persian Gulf or the Gulf of Oman from 5 pm Tehran time (13:30 UTC). They said any terminal that breaks the ban is a \"legitimate target\". They gave no list of terminals, no end date and no exemptions.",
+   "zh": "2027年1月2日星期六，伊朗革命卫队宣布，从德黑兰时间下午5点（北京时间晚上9点半）起，油轮不准停靠波斯湾和阿曼湾的油码头，哪个码头违反，就是“合法打击目标”。声明没说具体是哪些码头，没说什么时候结束，也没说谁可以例外。",
+   "sources": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-bans-oil-tankers-docking-gulf-gulf-oman-terminals",
+    "https://www.interfax.ru/world/1140118",
+    "https://www.businesstoday.in/world/story/us-israel-strikes-on-iran-irgc-bans-oil-tankers-from-docking-at-persian-gulf-gulf-of-oman-global-supplies-likely-to-be-impacted-576802-2027-01-02",
+    "https://wallstreetcn.com/articles/3789422"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "The Guards' navy also said on 2 January that it no longer needs to track down ships that break its rules, because it will strike the places where they load.",
+   "zh": "革命卫队海军1月2日还说，以后用不着再去追那些违规的船了，会直接打它们装油的地方。",
+   "sources": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-bans-oil-tankers-docking-gulf-gulf-oman-terminals",
+    "https://www.chinanews.com.cn/gj/2027/01-02/10758936.shtml"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "As of about 07:30 UTC on 2 January, the deadline had not yet arrived. Reports published by then said no attack on a Gulf oil facility had been verified in this round of fighting. IntelliNews reported that US intelligence expects Iran to go after such sites, but that this had not been officially confirmed.",
+   "zh": "截至北京时间1月2日下午3点半左右，禁令还没到生效的时间。到那时为止的报道说，这一轮交火中，还没有哪处海湾石油设施被证实遭到袭击。据IntelliNews报道，美国情报部门认为伊朗会打这类目标，但这个说法没有得到官方证实。",
+   "sources": [
+    "https://www.yahoo.com/news/world/articles/iran-expected-target-gulf-oil-010615270.html",
+    "https://www.newsquawk.com/headlines/analysis-us-and-israel-resume-major-strikes-on-iran-irgc-bans-tankers-from-docking-at-oil-terminals-in-the-gulf-and-gulf-of-oman-us-presser-at-1400gmt",
+    "https://www.infomoney.com.br/mundo/ira-veta-petroleiros-golfo-ameaca-israel/"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "On 1 January, as he confirmed the new strikes, US President Donald Trump warned that if Iran attacks energy sites in the region, its own energy industry, infrastructure and economy will be \"simultaneously obliterated\".",
+   "zh": "1月1日，美国总统特朗普在确认新一轮空袭时警告说，伊朗要是打这个地区的能源设施，它自己的能源、基础设施和经济会“同时被彻底摧毁”。",
+   "sources": [
+    "https://thedefensepost.com/2027/01/01/trump-threatens-to-obliterate-irans-energy-sector-if-it-hits-regional-facilities/",
+    "https://www.yahoo.com/news/world/articles/iran-expected-target-gulf-oil-010615270.html"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Before the ban, a lot of oil was still getting out. The National, citing Kpler data, says flows through the Strait of Hormuz averaged 10.9 million barrels a day in the week to 29 December 2026, against 17.1 million before the war.",
+   "zh": "禁令出来以前，其实还有很多油运得出去。据《国民报》（The National）引用Kpler的数据，截至2026年12月29日的那一周，平均每天有1090万桶油通过霍尔木兹海峡，战前是1710万桶。",
+   "sources": [
+    "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+   ],
+   "status": "single"
+  },
+  {
+   "en": "Attacks on tankers had already jumped in December 2026. Reuters reported at least eight tankers hit in 24 hours in mid-December, the worst day of the war. The British navy's shipping agency UKMTO recorded at least 13 vessels hit from 14 to 20 December.",
+   "zh": "2026年12月，油轮遇袭的次数已经猛增。据路透社报道，12月中旬有一天，24小时内至少8艘油轮被打，是开战以来最多的一天。英国海上贸易行动办公室（UKMTO）记录到，12月14日到20日至少有13艘船被击中。",
+   "sources": [
+    "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+    "https://hngn.com/articles/274272/20261230/strait-hormuz-ship-attacks-running-tracker.htm"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Brent crude closed at $90.33 a barrel on 31 December 2026, up 7.1% that day, before the new strikes. Over the weekend, US crude rose nearly 8% on the broker IG's own platform. That is one broker's quote; the main futures markets were still shut.",
+   "zh": "2026年12月31日，布伦特原油收在每桶90.33美元，一天涨了7.1%，那时新一轮空袭还没开始。到了周末，美国原油在经纪商IG自己的平台上涨了将近8%。这只是一家经纪商的报价，主要的期货市场还没开门。",
+   "sources": [
+    "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
+    "https://en.sedaily.com/world/2027/01/02/oil-nears-100-as-us-israel-strike-iran-straining-energy",
+    "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "en": "Iran has hit big Gulf energy plants before. On 18 March 2026, the day Israel bombed Iran's South Pars gas field, Iranian missiles did \"extensive damage\" to Qatar's Ras Laffan gas export plant. Drones then hit Kuwait's Mina al-Ahmadi refinery on 19 and 20 March, and some units were shut. A refinery in Bahrain and a gas plant in the UAE were hit that month too. These were gas plants and refineries, not berths where tankers load crude. Saudi authorities say Iranian drones had already attacked the Ras Tanura refinery on 2 March, before South Pars was bombed. It had to stop work for a while.",
+   "zh": "伊朗以前就打过海湾的大型能源设施。2026年3月18日，以色列轰炸了伊朗的南帕尔斯气田，同一天，伊朗导弹打中卡塔尔的拉斯拉凡天然气出口基地，造成“大面积损坏”。3月19日和20日，科威特的艾哈迈迪港炼油厂连着两天被无人机打中，部分装置停产。那个月，巴林的一座炼油厂和阿联酋的一处天然气设施也中了招。这些都是天然气设施和炼油厂，不是给油轮装原油的码头。更早的3月2日，南帕尔斯还没挨炸，沙特官方就说，拉斯坦努拉炼油厂遭到伊朗无人机袭击，停工了一阵子。",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/3/20/kuwait-oil-refinery-hit-again-as-iran-targets-gulf-energy-infrastructure",
+    "https://uk.news.yahoo.com/kuwait-says-mina-al-ahmadi-044921084.html",
+    "https://www.rigzone.com/news/wire/several_oil_gas_assets_damaged_in_iran_war-19-mar-2026-183250-article/",
+    "https://www.yahoo.com/news/world/articles/iran-expected-target-gulf-oil-010615270.html",
+    "https://www.euronews.com/2026/03/02/drones-hit-saudi-ras-tanura-refinery-as-iran-strikes-targets-across-region"
+   ],
+   "status": "confirmed"
+  }
+ ],
+ "disputes": [
+  {
+   "en": "Who gets hit? Most outlets quote the Guards as saying the terminals are the target. Russia's Interfax says ships that break the ban are targets. China News Service, citing CCTV, says both the ships and the places they load.",
+   "zh": "到底打谁？多数媒体引用的说法是打码头。俄罗斯国际文传电讯社说，打的是违反禁令的船。中新网引用央视新闻的消息说，船和装油的地方都打。"
+  },
+  {
+   "en": "When does it start? Most outlets say 5 pm Tehran time on Saturday. China News Service says \"from now on\". They seem to be quoting two separate statements: the Guards' ban has a start time, while the navy's threat does not.",
+   "zh": "什么时候开始？多数媒体说是德黑兰时间周六下午5点，中新网说是“即刻起”。看起来他们引用的是两份不同的声明：革命卫队的禁令写了时间，海军的那份威胁没写。"
+  },
+  {
+   "en": "How much traffic is left in Hormuz? Kpler's figures put oil flows at about two-thirds of the pre-war level. Newsquawk, citing UKMTO, says ship transits are about 80% below it. One counts barrels and the other counts ships, so they can't be compared directly.",
+   "zh": "霍尔木兹海峡现在还有多少船在走？按Kpler的数据，油量大约是战前的三分之二。Newsquawk引用UKMTO的数据说，过往船只比战前少了八成左右。一个算的是油，一个算的是船，不能直接放在一起比。"
+  },
+  {
+   "en": "What has been blowing up the tankers? Iran's forces blame sea mines. US Central Command says no ship has hit a mine in the recognised shipping lanes, and an AFP review of about 200 attacks found no case of a ship hitting a mine.",
+   "zh": "之前那些油轮是怎么炸的？伊朗军方说是撞上了水雷。美军中央司令部说，公认的航道里没有船撞过水雷。法新社查了大约200起袭击，也没找到一起是撞水雷的。"
+  },
+  {
+   "en": "The Guards say they have already hit fuel depots in the United Arab Emirates and Qatar. The German news agency dpa says this could not be independently verified.",
+   "zh": "革命卫队说，已经打中了阿联酋和卡塔尔的燃料库。德新社说，这个说法没法独立核实。"
+  }
+ ],
+ "background": {
+  "en": "The US and Israel began bombing Iran on 28 February 2026, and within days Iran had all but shut the Strait of Hormuz. A June deal to end the war fell apart in July, and ships have been attacked ever since. Gulf producers kept selling by using pipelines that skip the strait, and by moving oil from ship to ship in the Gulf of Oman. A US naval blockade, meanwhile, has stopped Iran's own crude exports. The latest US and Israeli strikes began late on 1 January, and the ban came hours later.",
+  "zh": "2026年2月28日，美国和以色列开始轰炸伊朗，没几天，伊朗就把霍尔木兹海峡差不多封死了。6月双方签了停战协议，7月又谈崩了，从那以后船只一直在挨打。海湾产油国想了别的办法接着卖油：一是走绕开海峡的管道，二是在阿曼湾把油从一条船倒到另一条船上。另一边，美国海军的封锁让伊朗自己的原油卖不出去。1月1日深夜，美以又开始空袭，几个小时后，伊朗就发了这道禁令。"
+ },
+ "causes": {
+  "direct": [
+   {
+    "en": "The new US and Israeli strikes that began late on 1 January. The Guards say the ban answers attacks on bridges, power substations and civilian figures. That is Iran's account of what was hit.",
+    "zh": "直接原因是1月1日深夜开始的新一轮美以空袭。革命卫队说，对方打了桥梁、变电站，还有非军方的人物，所以用禁令来回击。打了什么，这是伊朗一方的说法。",
+    "sources": [
+     "https://www.azernews.az/region/270280.html",
+     "https://www.theweek.in/news/middle-east/2027/01/02/irgc-issues-oil-tanker-ultimatum-what-happens-after-5-pm.html",
+     "https://www.yahoo.com/news/world/articles/iran-warns-tankers-against-docking-063351930.html"
+    ]
+   }
+  ],
+  "deep": [
+   {
+    "en": "Iran's hold on Hormuz had been loosening. Oil flows through the strait were near zero in March 2026 but have averaged about 10 million barrels a day since September. That may be why the new order reaches past the strait to ports in the Gulf of Oman.",
+    "zh": "伊朗对霍尔木兹海峡的控制其实在变松。2026年3月，几乎没有油能过海峡，可是从9月起，平均每天又有大约1000万桶过得去。这可能就是新禁令管到海峡外面、连阿曼湾的港口也算上的原因。",
+    "sources": [
+     "https://boereport.com/2026/12/14/gulf-oil-exports-stall-as-iran-expands-tanker-strike-range-bousso/",
+     "https://www.newsquawk.com/headlines/analysis-us-and-israel-resume-major-strikes-on-iran-irgc-bans-tankers-from-docking-at-oil-terminals-in-the-gulf-and-gulf-of-oman-us-presser-at-1400gmt"
+    ]
+   },
+   {
+    "en": "Iran can't sell its own crude by sea because of the US blockade. With its own exports stopped, squeezing its neighbours' exports is one of the few ways it has left to put pressure on Washington.",
+    "zh": "美国一封锁，伊朗自己的原油走不了海路。自己卖不成，那么卡住邻国的油，就成了它手里不多的几张能给华盛顿施压的牌。",
+    "sources": [
+     "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/",
+     "https://www.yahoo.com/news/world/articles/iran-expected-target-gulf-oil-010615270.html"
+    ]
+   }
+  ]
+ },
+ "effects": [
+  {
+   "field": "economy",
+   "en": "Oil had already jumped before the ban. When the main markets reopen on Monday, prices will very likely open higher, and petrol and freight costs will follow if loading slows.",
+   "zh": "禁令出来前，油价就已经涨了一大截。周一主要市场一开门，油价很可能高开。要是装油真的慢下来，汽油和运费也会跟着涨。"
+  },
+  {
+   "field": "security",
+   "en": "Ports that sit outside the Strait of Hormuz, such as Fujairah in the UAE, are now inside the threatened area, because the ban covers the Gulf of Oman. Iran did not name any single port.",
+   "zh": "禁令把阿曼湾也算了进去，所以像阿联酋富查伊拉这样在海峡外面的港口，现在也进了危险区。不过伊朗没有点名说是哪个港口。"
+  },
+  {
+   "field": "politics",
+   "en": "Gulf governments that are not fighting Iran now have to choose between loading ships under threat and losing oil income. Iraq is badly exposed. Finance ministry figures released on 14 December, as reported by Kapita Research and Iraqi News, show oil brought in about 78% of state revenue from January to October 2026.",
+   "zh": "海湾这些没跟伊朗打仗的国家，现在很为难：要么顶着威胁继续装油，要么眼看着石油收入没了。伊拉克就特别难。据Kapita Research和Iraqi News转述伊拉克财政部12月14日公布的数据，2026年1月到10月，国家收入里大约78%来自石油。"
+  },
+  {
+   "field": "society",
+   "en": "Asian buyers would feel a slowdown first. India's oil ministry data show the country imports nearly 89% of the crude it uses.",
+   "zh": "要是装油慢下来，最先难受的是亚洲买家。印度石油部门的数据显示，印度用的原油将近89%靠进口。"
+  }
+ ],
+ "forecasts": [
+  {
+   "field": "security",
+   "until": "2027-01-16",
+   "leaning": "moderate",
+   "en": "Within two weeks, at least one oil port in the Gulf or the Gulf of Oman will very likely stop loading for a while, because of an attack or the fear of one.",
+   "zh": "两周之内，波斯湾或阿曼湾很可能至少有一个油港要停一阵子装油，不是因为真挨了打，就是因为怕挨打。",
+   "basis": {
+    "en": "It has happened more than once in this war. In March 2026 Fujairah stopped some loading after a drone attack on the 14th, restarted on the 15th, then had to stop loading the state company ADNOC's crude when drones came back on the 16th. Basra paused pumping on 20 December. This time Iran has said terminals themselves are targets, which makes a pause more likely.",
+    "zh": "这场仗里已经出过不止一回了。2026年3月14日，富查伊拉遭无人机袭击，停了一部分装油，15日恢复，16日无人机又来了，阿布扎比国家石油公司（ADNOC）的原油只好再次停装。12月20日，巴士拉也暂停过输油。这回伊朗直接说要打码头，停工就更容易发生。"
+   },
+   "signals": {
+    "en": "Watch for port notices from Fujairah, Basra, Ras Tanura and Kuwait, warnings from UKMTO, and tankers waiting offshore instead of docking.",
+    "zh": "看富查伊拉、巴士拉、拉斯坦努拉和科威特的港口通知，看UKMTO的警告，再看油轮是不是停在外海等着、不肯靠港。"
+   },
+   "against": {
+    "en": "Two weeks of normal loading at all the big terminals, or a quick ceasefire that lifts the ban.",
+    "zh": "各大油港连着两周都正常装油，或者很快停火、禁令取消。"
+   },
+   "from": [
+    "S3"
+   ]
+  },
+  {
+   "field": "economy",
+   "until": "2027-02-15",
+   "leaning": "moderate",
+   "en": "Less oil will probably leave through Hormuz in January than in December, but it won't drop to almost nothing the way it did in March 2026.",
+   "zh": "1月份从霍尔木兹海峡运出去的油多半会比12月少，但不会像2026年3月那样几乎断掉。",
+   "basis": {
+    "en": "More attacks in early December went along with a drop in flows from 11.8 to 10.5 million barrels a day. That was a dent, not a stop. Shipping had already stopped once in March and then found ways to keep going. The past cases split, though: in Yemen, a similar threat stopped exports for years.",
+    "zh": "12月初袭击变多，每天的油量也从1180万桶降到1050万桶，是少了一截，没有断。3月份断过一次，后来航运业也摸索出了继续跑的办法。不过往事的结果不一样：在也门，差不多的威胁让出口停了好几年。"
+   },
+   "signals": {
+    "en": "Kpler's weekly flow numbers, tanker hire rates, insurance prices, and whether Saudi Arabia shifts more oil to the Red Sea.",
+    "zh": "看Kpler每周的油量数据、油轮运费、保险价格，还有沙特是不是把更多的油改到红海那边运。"
+   },
+   "against": {
+    "en": "A direct hit that knocks out a big terminal such as Ras Tanura, or insurers pulling cover across the whole Gulf again.",
+    "zh": "像拉斯坦努拉这样的大油港被直接打瘫，或者保险公司又一次全面停保。"
+   },
+   "from": [
+    "S4"
+   ]
+  },
+  {
+   "field": "politics",
+   "until": "2027-02-28",
+   "leaning": "slight",
+   "en": "By the end of February, Iran may well say publicly that it will spare the ports of at least one Gulf oil exporter from this ban, most likely Iraq's.",
+   "zh": "到2月底，伊朗也有可能公开表态，说这道禁令不针对海湾某个产油国的港口，最可能放过的是伊拉克。",
+   "basis": {
+    "en": "Iran has done this before: on 4 April 2026 its military said Iraq was exempt from its limits on Hormuz. Reuters also reported, citing its sources, that Iran agreed in June to stop attacking the UAE in return for frozen money. The UAE denies any deal. But the latest try has shown no result. An Iraqi team held talks in Tehran on 26 December and called the mood positive, but no deal was announced. The ban itself lists no exemptions. So this is a cautious call.",
+    "zh": "伊朗有过先例：2026年4月4日，伊朗军方宣布，霍尔木兹海峡的限制不针对伊拉克。路透社还引用消息人士的话说，6月伊朗答应不再打阿联酋，换对方放出被冻结的钱，阿联酋否认有这笔交易。不过最近这一次没谈出看得见的结果：12月26日，伊拉克代表团已经去德黑兰谈过，自己说气氛积极，但没公布任何协议。这道禁令也没写谁可以例外。所以话不能说满。"
+   },
+   "signals": {
+    "en": "Statements from Iran's military and the Guards that name a country or port they will spare, another Iraqi trip to Tehran, and what Iraq's oil ministry says about loading at Basra.",
+    "zh": "看伊朗军方和革命卫队会不会点名说放过哪个国家、哪个港口，看伊拉克会不会再派人去德黑兰，再看伊拉克石油部怎么说巴士拉的装油情况。"
+   },
+   "against": {
+    "en": "Iran hits an Iraqi oil port and owns up to it, or Baghdad and Tehran fall out over disarming Iran-backed armed groups in Iraq.",
+    "zh": "伊朗打了伊拉克的油港还公开承认，或者因为伊拉克要收缴亲伊朗武装的武器，两边闹翻了。"
+   },
+   "from": [
+    "S5"
+   ]
+  }
+ ],
+ "view": {
+  "lens": "security",
+  "claim": {
+   "en": "Iran has stopped chasing ships and started threatening ports because chasing ships wasn't working. The ban will slow Gulf oil and make it dearer, but it won't shut it off.",
+   "zh": "伊朗不追船了，改成吓唬港口，是因为追船没把油堵住。这道禁令会让海湾的油运得更慢、更贵，但断不了。"
+  },
+  "evidence": [
+   {
+    "en": "A Reuters column using Kpler data says Hormuz flows fell from 11.8 million barrels a day in November to 10.5 million in early December as attacks spread. Ship-to-ship transfers in the Gulf of Oman also dropped by about 2 million barrels a day. So attacks do scare ships away, but most of the oil still moved.",
+    "zh": "路透社一篇专栏引用Kpler的数据说，随着袭击范围扩大，霍尔木兹海峡的油量从11月的每天1180万桶，降到12月上旬的1050万桶；阿曼湾里船对船倒油的量，每天也少了大约200万桶。这说明袭击确实能吓走一部分船，可大部分油还是运出去了。",
+    "sources": [
+     "https://boereport.com/2026/12/14/gulf-oil-exports-stall-as-iran-expands-tanker-strike-range-bousso/"
+    ]
+   },
+   {
+    "en": "A Kpler analyst says the US blockade has stopped Iran's crude exports, which averaged about 1.75 million barrels a day before the war. So if other countries' ports go quiet, Iran loses almost no sales of its own. That makes the threat cheap for Tehran to issue.",
+    "zh": "Kpler的分析师说，美国的封锁已经让伊朗的原油出口停了，战前平均每天能卖大约175万桶。所以别国的港口要是停了，伊朗自己几乎不少卖一桶油。对德黑兰来说，放这句狠话成本很低。",
+    "sources": [
+     "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/",
+     "https://www.yahoo.com/news/world/articles/iran-expected-target-gulf-oil-010615270.html"
+    ]
+   },
+   {
+    "en": "The US Energy Information Administration says ports that bypass Hormuz shipped about 5.5 million barrels a day from March to November 2026, up from 2.4 million in 2025. Fujairah, on the Gulf of Oman, is now covered by the ban. Saudi Arabia's Yanbu, on the Red Sea, is not. So the ban threatens one escape route but leaves another out.",
+    "zh": "美国能源信息署说，2026年3月到11月，绕开霍尔木兹的几个港口平均每天运出大约550万桶，2025年只有240万桶。其中，阿曼湾的富查伊拉这回被禁令管住了，红海边上沙特的延布没有。也就是说，禁令威胁到一条后路，另一条没管到。",
+    "sources": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=68684"
+    ]
+   }
+  ],
+  "precedents": [
+   {
+    "when": "2026-03",
+    "en": "On 2 March 2026 a Guards commander said Hormuz was closed and that ships trying to pass would be set ablaze. At least five tankers were damaged and insurers pulled out. Windward counted just four ships crossing on 3 March, against a seven-day average of 77. On 4 April Iran's military said Iraq was exempt. Saudi Arabia's Ras Tanura oil port loaded nothing between 8 March and 26 June, because ships couldn't get through. Flows recovered later, to about 10 million barrels a day from September.",
+    "zh": "2026年3月2日，革命卫队一名指挥官说霍尔木兹海峡关了，谁硬闯就烧谁的船。至少5艘油轮受损，保险公司纷纷撤走。据Windward统计，3月3日只有4艘船通过，而之前七天平均每天有77艘。4月4日，伊朗军方说伊拉克可以例外。沙特的拉斯坦努拉油港因为船过不了海峡，3月8日以后就没再装过油，到6月26日才恢复。后来油量慢慢回升，从9月起，每天大约有1000万桶油能过去。",
+    "alike": {
+     "en": "The same force made the threat, and it worked mainly by scaring shipowners and insurers.",
+     "zh": "放话的是同一支部队，靠的也主要是吓住船东和保险公司。"
+    },
+    "differs": {
+     "en": "In March it came as a shock. Now shippers have ten months of practice, with pipelines and shuttle tankers in place, so a total stop is less likely.",
+     "zh": "3月那次谁都没准备。现在航运业已经练了十个月，有管道，也有专门来回倒油的船，所以全停的可能小了。"
+    },
+    "sources": [
+     "https://www.aljazeera.com/economy/2026/3/3/shutdown-of-hormuz-strait-raises-fears-of-soaring-oil-prices",
+     "https://windward.ai/blog/march-4-iran-war-maritime-intelligence-daily/",
+     "https://gcaptain.com/iran-says-iraqi-ships-are-allowed-to-use-strait-of-hormuz/",
+     "https://www.thenationalnews.com/business/energy/2026/06/26/saudi-aramco-restarts-oil-loading-at-ras-tanura-terminal-after-four-month-halt/",
+     "https://boereport.com/2026/12/14/gulf-oil-exports-stall-as-iran-expands-tanker-strike-range-bousso/"
+    ]
+   },
+   {
+    "when": "2026-03-14",
+    "en": "Iran told people to leave three UAE ports, including Fujairah. A fire broke out in Fujairah's oil zone the same day after a drone attack, and some loading stopped. Industry sources told Reuters it restarted on 15 March. On 16 March drones came back and started more fires, and the state company ADNOC stopped loading its crude there. Other loading resumed, with two of the three mooring points working, but ADNOC's crude was still halted on the 17th. A later Reuters investigation found the March strikes had damaged both of the port's main pipe hubs. Loading fell to 440,000 barrels a day in the week of 16 March, then hit a weekly record of 3.2 million a day by the end of the month. Strikes in April and May hit it again.",
+    "zh": "伊朗叫人们撤离阿联酋的三个港口，其中就有富查伊拉。当天，富查伊拉石油区遭无人机袭击起火，一部分装油停了。业内人士告诉路透社，3月15日就恢复了。可16日无人机又来了，又着了火，阿布扎比国家石油公司（ADNOC）的原油只好停装。别的装油后来恢复了，三个系泊点有两个能用，但到17日，ADNOC的原油还没恢复。路透社后来调查发现，3月的几次袭击把港口两处主要的管道枢纽都打坏了。3月16日开始的那一周，平均每天只装了44万桶；到了月底，又冲到每天320万桶，创下单周最高纪录。4月和5月，这里又接着挨打。",
+    "alike": {
+     "en": "Iran openly named an oil port outside the strait as a target.",
+     "zh": "都是伊朗公开点名，要打海峡外面的油港。"
+    },
+    "differs": {
+     "en": "That time Iran named three ports, and the strikes still kept coming back. This ban covers every oil terminal on two gulfs and has no end date, so several ports could be stopping and starting at once.",
+     "zh": "那次只点名了三个港口，就已经反复挨打。这回两个海湾的油码头全算上，还没说哪天结束，所以可能好几个港口同时停停开开。"
+    },
+    "sources": [
+     "https://srnnews.com/oil-loading-resumes-at-uaes-fujairah-port-after-an-attack-sources-say/",
+     "https://ca.news.yahoo.com/attacks-uaes-fujairah-port-shah-074214830.html",
+     "https://sana.sy/en/economic/2303432/",
+     "https://boereport.com/2026/10/15/irans-precision-strikes-picked-apart-gulf-infrastructure-blunting-us-war-plans/",
+     "https://www.timeslive.co.za/news/world/2026-03-14-fire-at-uae-oil-hub-as-iran-vows-retaliation-for-us-attack-on-kharg-island/",
+     "https://www.turkiyetoday.com/business/uaes-fujairah-export-hub-resumes-oil-loading-after-iran-drone-attack-3216261"
+    ]
+   },
+   {
+    "when": "2026-12",
+    "en": "Drones hit tankers at and near Iraq's Basra oil port several times from 15 December. Pumping was paused on 20 December. On 23 December a security official said Iraq could not export, but the oil ministry said shipments were continuing. Iraq has not said who did it. On 26 December an Iraqi team led by Hadi al-Amiri, head of the Badr Organisation, met Iran's security chief in Tehran and flew home the same day. Amiri's office said the mood was positive, but no deal was announced. An Iraqi security source said Iran denied hitting the tankers.",
+    "zh": "从12月15日起，伊拉克巴士拉油港一带的油轮好几次被无人机打中。12月20日，输油停过一阵。12月23日，一名安全官员说伊拉克出口不了油，石油部却说还在照常装运。伊拉克没说是谁干的。12月26日，巴德尔组织领导人阿米里带着伊拉克代表团到德黑兰，见了伊朗最高国家安全委员会秘书，当天就回国了。阿米里办公室说气氛积极，但没有公布任何协议。一名伊拉克安全人士说，伊朗否认打过这些油轮。",
+    "alike": {
+     "en": "Ships were hit where they load, and the port's customers had to decide whether to keep coming.",
+     "zh": "都是在装油的地方打船，来拉油的人得想清楚还敢不敢来。"
+    },
+    "differs": {
+     "en": "Nobody claimed those attacks. This time Iran has given the order in its own name, which puts more fear into shipowners but also makes it easier for the US to hit back.",
+     "zh": "那几次没人认账。这回是伊朗自己下的命令，船东会更怕，可美国要报复也更有理由了。"
+    },
+    "sources": [
+     "https://www.seanews.com.tr/article/three-tankers-hit-off-basra-in-a-day-export-status-disputed",
+     "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/",
+     "https://www.iranintl.com/en/202612273352",
+     "https://www.24newshd.tv/27-Dec-2026/iraqi-delegation-returns-iran-talks-tanker-attacks-factions",
+     "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+     "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+    ]
+   },
+   {
+    "when": "2022-10",
+    "en": "Here's a case that went the other way. Yemen's Houthis warned tankers off government oil ports, then sent drones at two of them in October 2022. The first strikes caused no reported damage, but one tanker left without its 2 million barrels. A later attack wrecked an export pump. In July 2026, Yemen's oil exports were still almost entirely stopped.",
+    "zh": "也有结果相反的例子。2022年10月，也门胡塞武装先警告油轮别去政府控制的油港，接着用无人机打了其中两个。头几次没听说有什么损失，可有一艘油轮本来要装200万桶，结果空着走了。后来又有一次袭击打坏了出口用的油泵。到2026年7月，也门的石油出口还是几乎全停着。",
+    "alike": {
+     "en": "The threat was aimed at the loading port, not at ships at sea, and fear alone emptied the berth.",
+     "zh": "威胁的都是装油的港口，不是海上跑的船，而且光是害怕，就能让码头空下来。"
+    },
+    "differs": {
+     "en": "Yemen had a couple of small ports with weak air defences. The Gulf has many big terminals, strong air defences and US forces nearby, and far more money riding on them staying open.",
+     "zh": "也门只有几个小港口，防空也弱。海湾有很多大油港，防空强，美军就在边上，而且港口停一天，损失的钱要多得多。"
+    },
+    "sources": [
+     "https://sanaacenter.org/the-yemen-review/october-2022/19004",
+     "https://south24.net/news/newse.php?nid=3626",
+     "https://www.arabnews.com/node/2652130/amp"
+    ]
+   }
+  ],
+  "reasoning": [
+   {
+    "en": "Iran hit more tankers in December, yet about 10.9 million barrels a day still got through at the end of the month. Ships move, hide and can be replaced. Ports can't move. So the Guards switched to the target that is easiest to find, and their own navy said as much.",
+    "zh": "12月伊朗打船打得更凶了，可到月底，每天还是有大约1090万桶油运出去。船会跑、会躲，没了还能换一条，港口可跑不了。所以革命卫队改挑最好找的目标，他们的海军自己也是这么说的。",
+    "rests_on": [
+     "F2",
+     "F5",
+     "F6",
+     "E1"
+    ]
+   },
+   {
+    "en": "Making the threat costs Iran little, because its own crude can't get out anyway. Carrying it out could cost a lot, because Trump has said he would destroy Iran's energy industry in return. That doesn't mean Iran won't do it. It hit big Gulf plants in March, and some of the heaviest blows came right after Israel bombed its gas field. This time the Guards talk about bridges and substations being hit, and early reports show no confirmed strike on Iran's oil or gas sites. So Iran may well start with threats and smaller strikes, but that restraint probably won't last if its own oil and gas sites are bombed.",
+    "zh": "放狠话，伊朗没什么损失，反正它自己的原油也运不出去。真动手代价可能很大，特朗普已经说了，会毁掉伊朗的能源工业。但这不等于伊朗不敢。3月它就打过海湾的大型能源设施，其中很重的几下，是在以色列炸了它的气田之后。这一回，革命卫队说挨打的是桥梁和变电站，从早些时候的报道看，还没有伊朗油气设施被打的确切消息。所以伊朗有可能先靠吓唬，再加上小一点的袭击。可要是它自己的油气设施挨了炸，这份克制多半就保不住了。",
+    "rests_on": [
+     "E2",
+     "F4",
+     "F8",
+     "S1"
+    ]
+   },
+   {
+    "en": "Fear can be enough, because the people who decide are shipowners, insurers and port managers, not generals. In Yemen one scare sent a tanker away empty, and in March 2026 insurers pulled out within days. So some ships will hold off and some ports will pause, even if few terminals are hit.",
+    "zh": "光靠怕，有时候就够了，因为拍板的是船东、保险公司和港口的管理人员，不是将军。在也门，吓一次，油轮就空着走了；2026年3月，没几天保险公司就撤了。所以就算没几个码头真挨打，也会有船不敢来，有港口先停一停。",
+    "rests_on": [
+     "P1",
+     "P4",
+     "S2"
+    ]
+   },
+   {
+    "en": "But a port that stops can start again. Fujairah was loading a day after its fire on 14 March, had to stop ADNOC's crude the day after that, and was still shipping record amounts by the end of the month. Then it was hit again. During the Basra attacks, Iraq's oil ministry also insisted it kept shipping. Gulf states live on oil money, so they have every reason to repair and reload fast, and Yanbu on the Red Sea is outside this ban. So the likely pattern is ports that recover but keep getting knocked back. The oil slows down, but it doesn't stop.",
+    "zh": "可港口停了，还能再开。富查伊拉3月14日着火，隔天就恢复装油，再过一天，ADNOC的原油又停了，可到月底，运出去的油反而创了纪录，后来又接着挨打。巴士拉接连挨打的时候，伊拉克石油部也坚持说一直在装运。海湾国家靠卖油过日子，肯定想抢着修、抢着装，红海边的延布也不在这次禁令里。所以更可能的情况是：停了能恢复，但会反复停。油会变慢，但不会断。",
+    "rests_on": [
+     "P2",
+     "P3",
+     "E3",
+     "S3"
+    ]
+   },
+   {
+    "en": "Put together, we get a stop-start trade: dearer freight, short closures and nervous prices. The countries losing money without being in the fight then have the most reason to seek a side deal. Iraq has already tried: its team went to Tehran on 26 December and no deal was announced. But Iran did let Iraq off its Hormuz limits in April, and sparing a friendly neighbour helps keep that neighbour from drifting towards Washington. So it may well make an exception again.",
+    "zh": "合在一起看，往后就是走走停停：运费更贵，港口时不时关一下，油价一惊一乍。那些没参战却在赔钱的国家，最有理由私下找伊朗商量。伊拉克已经试过了，12月26日派人去德黑兰谈，没公布什么协议。不过4月份，伊朗在霍尔木兹海峡确实给伊拉克开过口子。放过一个关系近的邻居，也能让它别往美国那边靠。所以伊朗也有可能再破一次例。",
+    "rests_on": [
+     "P1",
+     "P3",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "counter": {
+   "en": "The strongest case against this goes like this. Iran isn't just talking, because it has done it before. In March 2026 it badly damaged Qatar's giant gas plant, hit refineries in Kuwait and Saudi Arabia, and broke the pipe hubs that feed oil to tankers at Fujairah. The Saudi refinery was hit before Iran's gas field was. Now Iran's leaders are under direct attack again and may feel they have nothing left to lose, so Trump's threat won't hold them back. One good hit on a giant oil port like Ras Tanura would do more than a hundred hits on ships, and Yemen shows that a port threat can stop exports for years.",
+   "zh": "最有力的反对意见是这样的：伊朗不是光说不练，它真干过。2026年3月，它把卡塔尔的大型天然气基地打得很惨，打了科威特和沙特的炼油厂，还打坏了富查伊拉给油轮送油的管道枢纽。而且沙特那座炼油厂挨打的时候，伊朗自己的气田还没被炸。现在伊朗领导层又在直接挨打，可能觉得已经没什么可输的了，特朗普的威胁就拦不住他们。像拉斯坦努拉这样的大油港，只要打准一次，比打一百条船都管用。也门的例子也摆在那儿：威胁港口，真能让出口停上好几年。"
+  },
+  "answer": {
+   "en": "That's a real danger, and after March nobody should count on Iran holding back for long. But Iran still has power stations and petrochemical plants to lose. Its adviser said in October that if those were hit, Iran would hit the same kind of sites in nine countries. That sounds like it is keeping its biggest blows as a reply. If Iran's own oil and gas sites are bombed, expect much heavier strikes on the Gulf. Even then, March showed that a damaged port can come back: Fujairah went from less than half its usual loading to a record in about two weeks. And unlike Yemen, the Gulf has many ports and another way out through the Red Sea, though that route has been attacked too.",
+   "zh": "这个危险是真的，有了3月的教训，谁也别指望伊朗会一直忍着。但伊朗还有发电厂和石化厂舍不得丢。最高领袖的一名顾问10月放过话，谁打这些地方，伊朗就去打九个国家的同类设施。听这意思，最狠的一手是留着报复用的。要是伊朗自己的油气设施挨了炸，海湾多半会被打得更重。就算到了那一步，3月的事也说明，港口打坏了还能缓过来：富查伊拉的装油量先掉到平时的一半以下，两周左右又创了纪录。再说，海湾跟也门不一样：港口多，红海那边还有一条路，虽然那条路也挨过打。"
+  },
+  "outlook": {
+   "en": "Expect Gulf oil to keep moving in fits and starts, with ports pausing, restarting and pausing again, and prices staying jumpy. The turning point is whether Iran's own oil and gas sites get bombed, or a major Gulf terminal gets knocked out. If either happens, this stops being just a scare and could become a real shortage.",
+   "zh": "接下来，海湾的油多半还会往外运，只是走走停停，港口关了又开、开了又关，油价跟着上蹿下跳。关键看两件事：伊朗自己的油气设施会不会挨炸，海湾有没有哪个大油港被打瘫。只要出了一件，就不只是吓唬人了，可能会真的缺油。"
+  },
+  "confidence": "medium"
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "id": "e2",
+ "events": [
+  {
+   "id": "n1",
+   "when": "2024-09-27",
+   "title": {
+    "en": "Israel kills Hassan Nasrallah",
+    "zh": "以色列炸死纳斯鲁拉"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "id": "n2",
+   "when": "2024-10-29",
+   "title": {
+    "en": "Deputy Naim Qassem takes over",
+    "zh": "副手卡西姆接班"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "id": "n3",
+   "when": "2024-11-27",
+   "title": {
+    "en": "Israel-Hezbollah truce begins",
+    "zh": "真主党和以色列停火"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "id": "n4",
+   "when": "2026-02-28",
+   "title": {
+    "en": "Ali Khamenei killed",
+    "zh": "老哈梅内伊被炸死"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n5",
+   "when": "2026-03-08",
+   "title": {
+    "en": "Son Mojtaba takes over",
+    "zh": "儿子穆杰塔巴接班"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "id": "n6",
+   "when": "2026-04-07",
+   "title": {
+    "en": "Iran truce announced",
+    "zh": "伊朗宣布停火两周"
+   },
+   "rests_on": [
+    "P1",
+    "E2"
+   ]
+  },
+  {
+   "id": "n7",
+   "when": "2027-01-02",
+   "title": {
+    "en": "Strikes reportedly target leader",
+    "zh": "据报空袭瞄准最高领袖"
+   },
+   "rests_on": [
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "id": "n8",
+   "when": "2027-01-02",
+   "title": {
+    "en": "Iran fires back",
+    "zh": "伊朗还击"
+   },
+   "rests_on": [
+    "F6",
+    "E1"
+   ]
+  }
+ ],
+ "things": [
+  {
+   "id": "t1",
+   "kind": "place",
+   "name": {
+    "en": "Israel",
+    "zh": "以色列"
+   }
+  },
+  {
+   "id": "t2",
+   "kind": "person",
+   "name": {
+    "en": "Mojtaba Khamenei",
+    "zh": "穆杰塔巴"
+   }
+  }
+ ],
+ "links": [
+  {
+   "from": "n1",
+   "to": "n2",
+   "label": {
+    "en": "32 days later",
+    "zh": "32天后"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "from": "n2",
+   "to": "n3",
+   "label": {
+    "en": "29 days later",
+    "zh": "29天后"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "from": "n4",
+   "to": "n5",
+   "label": {
+    "en": "8 days later",
+    "zh": "8天后"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n5",
+   "to": "n6",
+   "label": {
+    "en": "30 days later",
+    "zh": "30天后"
+   },
+   "rests_on": [
+    "P1"
+   ]
+  },
+  {
+   "from": "n1",
+   "to": "t1",
+   "label": {
+    "en": "its strike",
+    "zh": "它动的手"
+   },
+   "rests_on": [
+    "P4"
+   ]
+  },
+  {
+   "from": "t1",
+   "to": "n7",
+   "label": {
+    "en": "takes part",
+    "zh": "这次也参与"
+   },
+   "rests_on": [
+    "F1"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n6",
+   "label": {
+    "en": "in his name",
+    "zh": "用他的名义"
+   },
+   "rests_on": [
+    "E2"
+   ]
+  },
+  {
+   "from": "t2",
+   "to": "n7",
+   "label": {
+    "en": "fate unknown",
+    "zh": "生死不明"
+   },
+   "rests_on": [
+    "F2"
+   ]
+  },
+  {
+   "from": "n7",
+   "to": "n8",
+   "label": {
+    "en": "same day",
+    "zh": "当天"
+   },
+   "rests_on": [
+    "F6"
+   ]
+  }
+ ],
+ "next": {
+  "title": {
+   "en": "Likely more firing, no deal by March",
+   "zh": "很可能接着打，协议拖过2月"
+  },
+  "from": [
+   "n6",
+   "n7",
+   "n8"
+  ],
+  "rests_on": [
+   "S1",
+   "S5"
+  ]
+ },
+ "reading": {
+  "en": "Look at the two truces, in Lebanon and in Iran: each one came about a month after a new leader took over, and this time nobody can say for sure if the leader's even alive.",
+  "zh": "看图上这两次停火，黎巴嫩一次，伊朗一次，都是新领袖上台差不多一个月以后才来的；可这一次，领袖是死是活都还没人说得准。"
+ }
+}
